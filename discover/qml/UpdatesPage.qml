@@ -282,12 +282,16 @@ DiscoverPage {
                     Layout.leftMargin: Kirigami.Units.largeSpacing
                     Layout.rightMargin: Kirigami.Units.largeSpacing
 
-                    RowLayout {
+                    GridLayout {
                         visible: resourcesUpdatesModel.isProgressing
-                        spacing: Kirigami.Units.smallSpacing
+                        columns: page.compact ? 1 : 2
+                        rowSpacing: Kirigami.Units.smallSpacing
+                        columnSpacing: Kirigami.Units.smallSpacing
                         Layout.fillWidth: true
 
                         QQC2.Label {
+                            Layout.fillWidth: page.compact
+                            wrapMode: Text.Wrap
                             text: KI18n.i18nc("@info After updates complete, shut down/restart/quit", "After updates complete:")
                         }
 
