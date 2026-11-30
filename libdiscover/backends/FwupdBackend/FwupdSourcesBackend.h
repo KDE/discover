@@ -8,6 +8,7 @@
 #pragma once
 
 #include "FwupdBackend.h"
+#include <QPersistentModelIndex>
 #include <QStandardItemModel>
 #include <resources/AbstractSourcesBackend.h>
 
@@ -38,7 +39,8 @@ public:
     void proceed() override;
     void cancel() override;
 
-    QStandardItem *m_currentItem = nullptr;
+    void setEnabled(const QModelIndex &index, bool enabled);
+    QPersistentModelIndex m_currentIndex;
 
 private:
     FwupdSourcesModel *m_sources;

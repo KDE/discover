@@ -7,7 +7,9 @@
 
 #include "FwupdTransaction.h"
 
+#include <QPointer>
 #include <QTimer>
+#include <memory>
 #include <resources/AbstractBackendUpdater.h>
 
 FwupdTransaction::FwupdTransaction(FwupdResource *app, FwupdBackend *backend)
@@ -30,16 +32,33 @@ FwupdTransaction::~FwupdTransaction()
 
 void FwupdTransaction::install()
 {
-    g_autoptr(GError) error = nullptr;
-
     if (m_app->isDeviceLocked()) {
         QString device_id = m_app->deviceId();
         if (device_id.isEmpty()) {
             qWarning() << "Fwupd Error: No Device ID set, cannot unlock device " << this << m_app->name();
-        } else if (!fwupd_client_unlock(m_backend->m_client.get(), device_id.toUtf8().constData(), m_cancellable.get(), &error)) {
-            m_backend->handleError(error);
+            setStatus(DoneWithErrorStatus);
+        } else {
+            setStatus(CommittingStatus);
+            fwupd_client_unlock_async(
+                m_backend->m_client.get(),
+                device_id.toUtf8().constData(),
+                m_cancellable.get(),
+                [](GObject *source, GAsyncResult *result, gpointer data) {
+                    std::unique_ptr<QPointer<FwupdTransaction>> transaction(static_cast<QPointer<FwupdTransaction> *>(data));
+                    g_autoptr(GError) error = nullptr;
+                    const bool success = fwupd_client_unlock_finish(FWUPD_CLIENT(source), result, &error);
+                    if (!*transaction || g_cancellable_is_cancelled((*transaction)->m_cancellable.get())) {
+                        return;
+                    }
+                    if (!success) {
+                        (*transaction)->m_backend->handleError(error);
+                        (*transaction)->setStatus(DoneWithErrorStatus);
+                    } else {
+                        (*transaction)->finishTransaction();
+                    }
+                },
+                new QPointer<FwupdTransaction>(this));
         }
-        setStatus(DoneWithErrorStatus);
         return;
     }
 
@@ -66,6 +85,10 @@ void FwupdTransaction::install()
             file->close();
             file->deleteLater();
 
+            if (g_cancellable_is_cancelled(m_cancellable.get())) {
+                file->remove();
+                return;
+            }
             if (reply->error() != QNetworkReply::NoError) {
                 qWarning() << "Fwupd Error: Could not download" << reply->url() << reply->errorString();
                 file->remove();
@@ -84,19 +107,28 @@ void FwupdTransaction::install()
 
 void FwupdTransaction::fwupdInstall(const QString &file)
 {
-    FwupdInstallFlags install_flags = FWUPD_INSTALL_FLAG_NONE;
-    g_autoptr(GError) error = nullptr;
-
-    if (!fwupd_client_install(m_backend->m_client.get(),
-                              m_app->deviceId().toUtf8().constData(),
-                              file.toUtf8().constData(),
-                              install_flags,
-                              m_cancellable.get(),
-                              &error)) {
-        m_backend->handleError(error);
-        setStatus(DoneWithErrorStatus);
-    } else
-        finishTransaction();
+    setStatus(CommittingStatus);
+    fwupd_client_install_async(
+        m_backend->m_client.get(),
+        m_app->deviceId().toUtf8().constData(),
+        file.toUtf8().constData(),
+        FWUPD_INSTALL_FLAG_NONE,
+        m_cancellable.get(),
+        [](GObject *source, GAsyncResult *result, gpointer userData) {
+            std::unique_ptr<QPointer<FwupdTransaction>> transaction(static_cast<QPointer<FwupdTransaction> *>(userData));
+            g_autoptr(GError) error = nullptr;
+            const bool success = fwupd_client_install_finish(FWUPD_CLIENT(source), result, &error);
+            if (!*transaction || g_cancellable_is_cancelled((*transaction)->m_cancellable.get())) {
+                return;
+            }
+            if (!success) {
+                (*transaction)->m_backend->handleError(error);
+                (*transaction)->setStatus(DoneWithErrorStatus);
+            } else {
+                (*transaction)->finishTransaction();
+            }
+        },
+        new QPointer<FwupdTransaction>(this));
 }
 
 void FwupdTransaction::updateProgress()
