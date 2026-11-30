@@ -88,6 +88,7 @@ private:
     void refreshDevices();
     ResultsStream *resourceForFile(const QUrl &);
     void addUpdates();
+    void finishRefresh();
     void addResource(FwupdResource *res);
 
     static QMap<GChecksumType, QCryptographicHash::Algorithm> gchecksumToQChryptographicHash();
