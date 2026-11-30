@@ -9,9 +9,9 @@
 #include "DiscoverConfig.h"
 
 #include <QObject>
-#include <QPair>
 #include <QVariantList>
 #include <QVector>
+#include <utility>
 
 #include "AbstractResource.h"
 #include "DiscoverAction.h"

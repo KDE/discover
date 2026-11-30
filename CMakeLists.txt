@@ -65,6 +65,10 @@ ecm_set_disabled_deprecation_versions(QT 6.8.1
     KF 6.32.0
 )
 
+if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
+    add_definitions(-DQT_NO_QPAIR)
+endif()
+
 # TODO add -DQT_ENABLE_STRICT_MODE_UP_TO=0x060A00
 # once we depennd on https://github.com/qcoro/qcoro/commit/600ea5529886f1993450f06e58bcd0a111f71252
 add_definitions(-DQT_NO_SIGNALS_SLOTS_KEYWORDS -DQT_NO_URL_CAST_FROM_STRING)

@@ -7,11 +7,11 @@
 #pragma once
 
 #include <QObject>
-#include <QPair>
 #include <QSet>
 #include <QString>
 #include <QUrl>
 #include <QVector>
+#include <utility>
 #include <variant>
 
 #include "discovercommon_export.h"
