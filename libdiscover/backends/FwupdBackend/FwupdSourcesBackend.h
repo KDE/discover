@@ -17,6 +17,12 @@ class FwupdSourcesBackend : public AbstractSourcesBackend
 {
     Q_OBJECT
 public:
+    enum Roles {
+        ApprovalRole = Qt::UserRole + 1000,
+        AgreementRole,
+    };
+    Q_ENUM(Roles)
+
     explicit FwupdSourcesBackend(AbstractResourcesBackend *parent);
 
     FwupdBackend *backend;
@@ -38,6 +44,7 @@ public:
     void proceed() override;
     void cancel() override;
 
+    void setEnabled(QStandardItem *item, bool enabled);
     QStandardItem *m_currentItem = nullptr;
 
 private:
