@@ -147,5 +147,4 @@ QHash<int, QByteArray> AbstractAppsModel::roleNames() const
     return {{Qt::UserRole, "application"}};
 }
 
-#include "AbstractAppsModel.moc"
 #include "moc_AbstractAppsModel.cpp"
