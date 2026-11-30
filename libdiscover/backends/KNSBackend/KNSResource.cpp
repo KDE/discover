@@ -68,8 +68,10 @@ QString KNSResource::comment()
         if (newLine > 0) {
             ret.truncate(newLine);
         }
-        ret.remove(QRegularExpression(QStringLiteral("\\[\\/?[a-z]*\\]")));
-        ret.remove(QRegularExpression(QStringLiteral("<[^>]*>")));
+        static const QRegularExpression bbCode(QStringLiteral("\\[\\/?[a-z]*\\]"));
+        ret.remove(bbCode);
+        static const QRegularExpression htmlTags(QStringLiteral("<[^>]*>"));
+        ret.remove(htmlTags);
     }
     return ret;
 }
@@ -87,7 +89,8 @@ QString KNSResource::longDescription()
     ret.remove(QLatin1Char('\r'));
     ret.replace(QStringLiteral("[li]"), QStringLiteral("\n* "));
     // Get rid of all BBCode markup we don't handle above
-    ret.remove(QRegularExpression(QStringLiteral("\\[\\/?[a-z]*\\]")));
+    static const QRegularExpression bbCode(QStringLiteral("\\[\\/?[a-z]*\\]"));
+    ret.remove(bbCode);
     // Find anything that looks like a link (but which also is not some html
     // tag value or another already) and make it a link
     static const QRegularExpression urlRegExp(

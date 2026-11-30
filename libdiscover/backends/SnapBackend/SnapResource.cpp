@@ -542,7 +542,8 @@ public:
         auto s = m_res->snap();
         const auto risks = { QLatin1StringView("stable"), QLatin1StringView("candidate"), QLatin1StringView("beta"), QLatin1StringView("edge")};
         QStringList tempChannels;
-        for (auto track : s->tracks()) {
+        const auto tracks = s->tracks();
+        for (const auto &track : tracks) {
             for (const auto &risk : risks) {
                 auto channel = s->matchChannel(track + QLatin1Char('/') + risk);
                 if (channel && !tempChannels.contains(channel->name())) {

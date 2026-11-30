@@ -275,7 +275,8 @@ void FlatpakTransactionThread::run()
             bool correct = false;
             if (app->state() == AbstractResource::Upgradeable && app->isInstalled()) {
                 correct = flatpak_transaction_add_update(m_transaction, refName.toUtf8().constData(), nullptr, nullptr, &localError);
-                for (const QByteArray &subref : app->toUpdate()) {
+                const auto subrefs = app->toUpdate();
+                for (const QByteArray &subref : subrefs) {
                     correct = correct && flatpak_transaction_add_update(m_transaction, subref.constData(), nullptr, nullptr, &localError);
                 }
             } else if (app->flatpakFileType() == FlatpakResource::FileFlatpak) {

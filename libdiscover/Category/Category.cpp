@@ -286,7 +286,7 @@ void Category::sortCategories(QList<std::shared_ptr<Category>> &cats)
     }
 #endif
     std::sort(cats.begin(), cats.end(), &categoryLessThan);
-    for (const auto &cat : cats) {
+    for (const auto &cat : std::as_const(cats)) {
         sortCategories(cat->m_subCategories);
     }
     Q_ASSERT(isSorted(cats));

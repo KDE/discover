@@ -27,7 +27,7 @@ static void installationChanged(GFileMonitor *monitor, GFile *child, GFile *othe
     if (!notifier)
         return;
 
-    for (const auto &installation : notifier->m_installations) {
+    for (const auto &installation : std::as_const(notifier->m_installations)) {
         if (installation->m_monitor == monitor) {
             notifier->loadRemoteUpdates(installation);
         }

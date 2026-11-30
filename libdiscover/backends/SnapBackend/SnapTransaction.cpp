@@ -78,7 +78,6 @@ void SnapTransaction::setRequest(QSnapdRequest *req)
 
     setCancellable(true);
     connect(m_request.data(), &QSnapdRequest::progress, this, &SnapTransaction::progressed);
-    connect(m_request.data(), &QSnapdRequest::cancel, this, &SnapTransaction::finishTransaction);
     connect(m_request.data(), &QSnapdRequest::complete, this, &SnapTransaction::finishTransaction);
 
     setStatus(CommittingStatus);

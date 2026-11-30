@@ -60,7 +60,7 @@ void ReadFile::openNow()
 
 void ReadFile::processPath(QString &path)
 {
-    const QRegularExpression envRx(QStringLiteral("\\$([A-Z_]+)"));
+    static const QRegularExpression envRx(QStringLiteral("\\$([A-Z_]+)"));
     auto matchIt = envRx.globalMatch(path);
     while (matchIt.hasNext()) {
         auto match = matchIt.next();

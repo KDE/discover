@@ -15,7 +15,7 @@ LimitedRowCountProxyModel::LimitedRowCountProxyModel(QObject *object)
     // Compress events to avoid excessive filter runs
     m_invalidateTimer.setInterval(250ms);
     m_invalidateTimer.setSingleShot(true);
-    connect(&m_invalidateTimer, &QTimer::timeout, this, &LimitedRowCountProxyModel::invalidateRowsFilter);
+    connect(&m_invalidateTimer, &QTimer::timeout, this, &LimitedRowCountProxyModel::refreshRowsFilter);
 
     connect(this, &QSortFilterProxyModel::sourceModelChanged, this, [this] {
         if (!sourceModel()) {
@@ -32,7 +32,7 @@ LimitedRowCountProxyModel::LimitedRowCountProxyModel(QObject *object)
         connect(sourceModel(), &QAbstractItemModel::rowsInserted, &m_invalidateTimer, QOverload<>::of(&QTimer::start));
         connect(sourceModel(), &QAbstractItemModel::rowsRemoved, &m_invalidateTimer, QOverload<>::of(&QTimer::start));
         connect(sourceModel(), &QAbstractItemModel::modelReset, &m_invalidateTimer, QOverload<>::of(&QTimer::start));
-        invalidateRowsFilter();
+        refreshRowsFilter();
     });
 }
 
@@ -49,10 +49,16 @@ void LimitedRowCountProxyModel::setPageSize(int count)
         return;
     }
 
+    beginFilterChange();
     m_pageSize = count;
+    endFilterChange(QSortFilterProxyModel::Direction::Rows);
     Q_EMIT pageSizeChanged();
+}
 
-    invalidateRowsFilter();
+void LimitedRowCountProxyModel::refreshRowsFilter()
+{
+    beginFilterChange();
+    endFilterChange(QSortFilterProxyModel::Direction::Rows);
 }
 
 bool LimitedRowCountProxyModel::filterAcceptsRow(int source_row, [[maybe_unused]] const QModelIndex &source_parent) const

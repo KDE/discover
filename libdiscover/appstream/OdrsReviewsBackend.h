@@ -9,13 +9,13 @@
 
 #include <ReviewsBackend/AbstractReviewsBackend.h>
 #include <ReviewsBackend/ReviewsModel.h>
+#include <resources/AbstractResourcesBackend.h>
 
 #include <QJsonDocument>
 #include <QMap>
 #include <QNetworkReply>
 
 class KJob;
-class AbstractResourcesBackend;
 class CachedNetworkAccessManager;
 
 class DISCOVERCOMMON_EXPORT OdrsReviewsBackend : public AbstractReviewsBackend

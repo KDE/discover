@@ -39,6 +39,7 @@ protected:
     [[nodiscard]] bool filterAcceptsRow(int source_row, const QModelIndex &source_parent) const override;
 
 private:
+    void refreshRowsFilter();
     int m_pageSize = 1;
     bool m_connected = false;
     QTimer m_invalidateTimer;

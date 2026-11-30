@@ -1998,7 +1998,7 @@ ResultsStream *FlatpakBackend::findResourceByPackageName(const QUrl &url)
                             });
                         }
                         std::sort(resourcesFound.begin(), resourcesFound.end(), sorter);
-                        for (auto result : resourcesFound) {
+                        for (auto result : std::as_const(resourcesFound)) {
                             auto [x, inserted] = resources.insert(result.resource);
                             if (inserted) {
                                 resourcesVector.append(result);

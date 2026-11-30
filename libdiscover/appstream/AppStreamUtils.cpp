@@ -256,7 +256,8 @@ DISCOVERCOMMON_EXPORT bool AppStreamUtils::kIconLoaderHasIcon(const QString &nam
 QIcon AppStreamUtils::iconForComponent(const AppStream::Component &component, const QString &iconPath)
 {
     QIcon ret;
-    for (const AppStream::Icon &icon : component.icons()) {
+    const auto icons = component.icons();
+    for (const AppStream::Icon &icon : icons) {
         switch (icon.kind()) {
         case AppStream::Icon::KindLocal:
         case AppStream::Icon::KindCached: {

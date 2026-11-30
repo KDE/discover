@@ -144,7 +144,7 @@ void FwupdBackend::addUpdates()
 
                     const QString version = i18n("Version %1", QString::fromUtf8(fwupd_release_get_version(release)));
 
-                    descriptions << ((rels->len == 1) ? description : QStringLiteral("### %1  <br/>\n\n%2").arg(version).arg(description));
+                    descriptions << ((rels->len == 1) ? description : QStringLiteral("### %1  <br/>\n\n%2").arg(version, description));
                 }
                 res->setDescription(descriptions.join(QStringLiteral("\n\n")));
 
