@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-17 23:15+0000\n"
+"POT-Creation-Date: 2026-11-30 23:31+0000\n"
 "PO-Revision-Date: 2025-03-15 10:38+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -17,6 +17,345 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: translate-po (https://github.com/zcribe/translate-po)\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
+#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/DiscoverObject.cpp:517 discover/main.cpp:120
+#, kde-format
+msgid "Discover"
+msgstr "Discover"
+
+#: discover/bigscreen/main.cpp:59
+#, fuzzy, kde-format
+#| msgid "An application explorer"
+msgid "An application explorer for Plasma Bigscreen"
+msgstr "Aplika esploristo"
+
+#: discover/bigscreen/main.cpp:61 discover/main.cpp:124
+#, fuzzy, kde-format
+#| msgid "© 2010-2025 Plasma Development Team"
+msgid "© 2010-2026 Plasma Development Team"
+msgstr "© 2010-2025 Plasma Disvolva Teamo"
+
+#: discover/bigscreen/main.cpp:62
+#, kde-format
+msgid "Devin Lin"
+msgstr ""
+
+#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Oliver Kellogg"
+
+#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "olivermkellogg@gmail.com"
+
+#: discover/bigscreen/qml/AppPage.qml:21
+#, fuzzy, kde-format
+#| msgctxt "@action:button as in, 'update all items'"
+#| msgid "Update All"
+msgid "Update available"
+msgstr "Ĝisdatigi Ĉion"
+
+#: discover/bigscreen/qml/AppPage.qml:22
+#, fuzzy, kde-format
+#| msgid "Installed"
+msgid "Installed"
+msgstr "Instalita"
+
+#: discover/bigscreen/qml/AppPage.qml:23
+#, fuzzy, kde-format
+#| msgctxt "@item %1 is a person's age in number of years"
+#| msgid "%1+"
+msgctxt "@info minimum age to use an app"
+msgid "%1+"
+msgstr "%1+"
+
+#: discover/bigscreen/qml/AppPage.qml:27
+#, fuzzy, kde-format
+#| msgid "Version:"
+msgctxt "@label"
+msgid "Version"
+msgstr "Versio:"
+
+#: discover/bigscreen/qml/AppPage.qml:28
+#, fuzzy, kde-format
+#| msgid "Size"
+msgctxt "@label"
+msgid "Size"
+msgstr "Grandeco"
+
+#: discover/bigscreen/qml/AppPage.qml:29
+#, fuzzy, kde-format
+#| msgid "Add Source…"
+msgctxt "@label"
+msgid "Source"
+msgstr "Aldoni Fonton…"
+
+#: discover/bigscreen/qml/AppPage.qml:30
+#, fuzzy, kde-format
+#| msgid "License:"
+#| msgid_plural "Licenses:"
+msgctxt "@label"
+msgid "License"
+msgstr "Permesilo:"
+
+#: discover/bigscreen/qml/AppPage.qml:31
+#, fuzzy, kde-format
+#| msgid "Release date"
+msgctxt "@label"
+msgid "Released"
+msgstr "Eldondato"
+
+#: discover/bigscreen/qml/AppPage.qml:105
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Next Screenshot"
+msgctxt "@title"
+msgid "Screenshots"
+msgstr "Sekva Ekrankopio"
+
+#: discover/bigscreen/qml/AppPage.qml:116
+#, kde-format
+msgctxt "@info"
+msgid "Screenshot %1 of %2"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:141
+#: discover/bigscreen/qml/SettingsPage.qml:61
+#, fuzzy, kde-format
+#| msgid "&About"
+msgctxt "@title"
+msgid "About"
+msgstr "&Pri"
+
+#: discover/bigscreen/qml/AppPage.qml:183
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Show Next"
+msgctxt "@action:button"
+msgid "Show more"
+msgstr "Montri Sekvan"
+
+#: discover/bigscreen/qml/AppPage.qml:234
+#, fuzzy, kde-format
+#| msgid "Remove"
+msgctxt "@title:window"
+msgid "Remove %1?"
+msgstr "Forigi"
+
+#: discover/bigscreen/qml/AppPage.qml:238
+#, kde-format
+msgid "You can install it again later."
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:243
+#, fuzzy, kde-format
+#| msgid "Remove"
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Forigi"
+
+#: discover/bigscreen/qml/HomePage.qml:42
+#, fuzzy, kde-format
+#| msgid "Unable to load applications"
+msgid "Unable to load apps"
+msgstr "Ne eblas ŝargi aplikaĵojn"
+
+#: discover/bigscreen/qml/HomePage.qml:43
+#, kde-format
+msgid "Check your internet connection, or the sources in settings."
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:77
+#, kde-format
+msgctxt "@title"
+msgid "Featured"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:85
+#, fuzzy, kde-format
+#| msgctxt "@title:group"
+#| msgid "Most Popular"
+msgctxt "@title"
+msgid "Most popular"
+msgstr "Plej populara"
+
+#: discover/bigscreen/qml/HomePage.qml:93
+#, kde-format
+msgctxt "@title"
+msgid "Watch"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:98
+#, kde-format
+msgctxt "@title"
+msgid "Listen"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:103
+#, kde-format
+msgctxt "@title"
+msgid "Games"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:108
+#, kde-format
+msgctxt "@title"
+msgid "Emulators"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:113
+#, kde-format
+msgctxt "@title"
+msgid "Recently updated"
+msgstr ""
+
+#: discover/bigscreen/qml/InstallButton.qml:26
+#, kde-format
+msgctxt "%1 is a status such as Downloading, %2 is a percentage"
+msgid "%1 %2%"
+msgstr ""
+
+#: discover/bigscreen/qml/InstallButton.qml:30
+#, fuzzy, kde-format
+#| msgctxt "State being fetched"
+#| msgid "Loading…"
+msgid "Loading…"
+msgstr "Ŝargante…"
+
+#: discover/bigscreen/qml/InstallButton.qml:33
+#, fuzzy, kde-format
+#| msgid "Remove"
+msgid "Remove"
+msgstr "Forigi"
+
+#: discover/bigscreen/qml/InstallButton.qml:35
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Install"
+msgid "Install"
+msgstr "Instali"
+
+#: discover/bigscreen/qml/Main.qml:19
+#, fuzzy, kde-format
+#| msgid "&Updates (%1)"
+msgctxt "@title %1 is the number of updates"
+msgid "Updates (%1)"
+msgstr "Ĝisdatig&oj (%1)"
+
+#: discover/bigscreen/qml/Main.qml:20
+#: discover/bigscreen/qml/SettingsPage.qml:27
+#, fuzzy, kde-format
+#| msgid "Updates"
+msgctxt "@title"
+msgid "Updates"
+msgstr "Ĝisdatigoj"
+
+#: discover/bigscreen/qml/Main.qml:28
+#, fuzzy, kde-format
+#| msgctxt "@title:window the name of a top-level 'home' page"
+#| msgid "Home"
+msgctxt "@title"
+msgid "Home"
+msgstr "Hejmo"
+
+#: discover/bigscreen/qml/Main.qml:33
+#, kde-format
+msgctxt "@title"
+msgid "Browse"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:37
+#, kde-format
+msgctxt "@title"
+msgid "Library"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:45
+#, fuzzy, kde-format
+#| msgid "Search"
+msgctxt "@title"
+msgid "Search"
+msgstr "Serĉi"
+
+#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/SettingsPage.qml:14
+#, fuzzy, kde-format
+#| msgid "Settings"
+msgctxt "@title"
+msgid "Settings"
+msgstr "Agordoj"
+
+#: discover/bigscreen/qml/ScreenshotPage.qml:83
+#, kde-format
+msgctxt "%1 is the current screenshot, %2 how many there are"
+msgid "%1 / %2"
+msgstr ""
+
+#: discover/bigscreen/qml/SearchPage.qml:28
+#, fuzzy, kde-format
+#| msgid "Search…"
+msgid "Search for apps…"
+msgstr "Serĉi…"
+
+#: discover/bigscreen/qml/SearchPage.qml:58
+#, fuzzy, kde-format
+#| msgid "Resources for '%1'"
+msgid "No apps found for “%1”"
+msgstr "Rimedoj por '%1'"
+
+#: discover/bigscreen/qml/SearchPage.qml:59
+#, fuzzy, kde-format
+#| msgid "Search"
+msgid "Search apps"
+msgstr "Serĉi"
+
+#: discover/bigscreen/qml/SettingsPage.qml:35
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Should check for updates"
+msgctxt "@action:button"
+msgid "Check for updates"
+msgstr "Devus kontroli ĝisdatigojn"
+
+#: discover/bigscreen/qml/SettingsPage.qml:37
+#, fuzzy, kde-format
+#| msgctxt "@action:button as in, 'update all items'"
+#| msgid "Update All"
+msgid "1 update available"
+msgid_plural "%1 updates available"
+msgstr[0] "Ĝisdatigi Ĉion"
+msgstr[1] "Ĝisdatigi Ĉion"
+
+#: discover/bigscreen/qml/SettingsPage.qml:38
+#, kde-format
+msgid "Look for new versions of your apps and system"
+msgstr ""
+
+#: discover/bigscreen/qml/SettingsPage.qml:48
+#, kde-format
+msgctxt "@title"
+msgid "Appearance"
+msgstr ""
+
+#: discover/bigscreen/qml/StateBadge.qml:32
+#, fuzzy, kde-format
+#| msgid "Updates"
+msgctxt "@info:status the app has an update"
+msgid "Update"
+msgstr "Ĝisdatigoj"
+
+#: discover/bigscreen/qml/StateBadge.qml:50
+#, fuzzy, kde-format
+#| msgid "Installed"
+msgctxt "@info:status"
+msgid "Installed"
+msgstr "Instalita"
 
 #: discover/DiscoverObject.cpp:197
 #, fuzzy, kde-format
@@ -131,12 +470,6 @@ msgid ""
 "link>"
 msgstr ""
 
-#: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
-#: discover/main.cpp:120
-#, kde-format
-msgid "Discover"
-msgstr "Discover"
-
 #: discover/DiscoverObject.cpp:518
 #, kde-format
 msgid ""
@@ -207,12 +540,6 @@ msgstr "Elportas appstream: url-skemo"
 msgid "An application explorer"
 msgstr "Aplika esploristo"
 
-#: discover/main.cpp:124
-#, fuzzy, kde-format
-#| msgid "© 2010-2025 Plasma Development Team"
-msgid "© 2010-2026 Plasma Development Team"
-msgstr "© 2010-2025 Plasma Disvolva Teamo"
-
 #: discover/main.cpp:125
 #, kde-format
 msgid "Aleix Pol Gonzalez"
@@ -238,18 +565,6 @@ msgstr "Dan Leinir Turthra Jensen"
 #, kde-format
 msgid "KNewStuff"
 msgstr "KNewStuff"
-
-#: discover/main.cpp:139
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "Oliver Kellogg"
-
-#: discover/main.cpp:139
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "olivermkellogg@gmail.com"
 
 #: discover/main.cpp:159
 #, kde-format
@@ -2100,9 +2415,6 @@ msgstr "Nuligi"
 
 #~ msgid "Update from:"
 #~ msgstr "Ĝisdatigo de:"
-
-#~ msgid "&Updates (%1)"
-#~ msgstr "Ĝisdatig&oj (%1)"
 
 #, fuzzy
 #~| msgid "Please report this issue to the packagers of your distribution."

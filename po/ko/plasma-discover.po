@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-17 23:15+0000\n"
+"POT-Creation-Date: 2026-11-30 23:31+0000\n"
 "PO-Revision-Date: 2026-11-21 23:36+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -17,6 +17,359 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 25.12.3\n"
+
+#: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
+#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/DiscoverObject.cpp:517 discover/main.cpp:120
+#, kde-format
+msgid "Discover"
+msgstr "Discover"
+
+#: discover/bigscreen/main.cpp:59
+#, fuzzy, kde-format
+#| msgid "An application explorer"
+msgid "An application explorer for Plasma Bigscreen"
+msgstr "앱 탐색기"
+
+#: discover/bigscreen/main.cpp:61 discover/main.cpp:124
+#, kde-format
+msgid "© 2010-2026 Plasma Development Team"
+msgstr "© 2010-2026 Plasma Development Team"
+
+#: discover/bigscreen/main.cpp:62
+#, kde-format
+msgid "Devin Lin"
+msgstr ""
+
+#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "박신조"
+
+#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "kde@peremen.name"
+
+#: discover/bigscreen/qml/AppPage.qml:21
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip for badge with update counts"
+#| msgid "Updates available"
+msgid "Update available"
+msgstr "업데이트 사용 가능"
+
+#: discover/bigscreen/qml/AppPage.qml:22
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Installed"
+msgid "Installed"
+msgstr "설치됨"
+
+#: discover/bigscreen/qml/AppPage.qml:23
+#, fuzzy, kde-format
+#| msgctxt "@info %1 is a person's age in number of years"
+#| msgid "%1+"
+msgctxt "@info minimum age to use an app"
+msgid "%1+"
+msgstr "%1+"
+
+#: discover/bigscreen/qml/AppPage.qml:27
+#, fuzzy, kde-format
+#| msgctxt "@label"
+#| msgid "Version:"
+msgctxt "@label"
+msgid "Version"
+msgstr "버전:"
+
+#: discover/bigscreen/qml/AppPage.qml:28
+#, fuzzy, kde-format
+#| msgctxt "@item:inmenu sort by size"
+#| msgid "Size"
+msgctxt "@label"
+msgid "Size"
+msgstr "크기"
+
+#: discover/bigscreen/qml/AppPage.qml:29
+#, fuzzy, kde-format
+#| msgid "Sources"
+msgctxt "@label"
+msgid "Source"
+msgstr "원본"
+
+#: discover/bigscreen/qml/AppPage.qml:30
+#, fuzzy, kde-format
+#| msgctxt "label"
+#| msgid "License:"
+#| msgid_plural "Licenses:"
+msgctxt "@label"
+msgid "License"
+msgstr "라이선스:"
+
+#: discover/bigscreen/qml/AppPage.qml:31
+#, fuzzy, kde-format
+#| msgctxt "@item:inmenu sort by release date"
+#| msgid "Release date"
+msgctxt "@label"
+msgid "Released"
+msgstr "공개 날짜"
+
+#: discover/bigscreen/qml/AppPage.qml:105
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Next Screenshot"
+msgctxt "@title"
+msgid "Screenshots"
+msgstr "다음 스크린샷"
+
+#: discover/bigscreen/qml/AppPage.qml:116
+#, kde-format
+msgctxt "@info"
+msgid "Screenshot %1 of %2"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:141
+#: discover/bigscreen/qml/SettingsPage.qml:61
+#, fuzzy, kde-format
+#| msgctxt "@action opens about page"
+#| msgid "&About"
+msgctxt "@title"
+msgid "About"
+msgstr "정보(&A)"
+
+#: discover/bigscreen/qml/AppPage.qml:183
+#, fuzzy, kde-format
+#| msgid "More..."
+msgctxt "@action:button"
+msgid "Show more"
+msgstr "더 보기..."
+
+#: discover/bigscreen/qml/AppPage.qml:234
+#, fuzzy, kde-format
+#| msgctxt "@action:button remove application"
+#| msgid "Remove"
+msgctxt "@title:window"
+msgid "Remove %1?"
+msgstr "삭제"
+
+#: discover/bigscreen/qml/AppPage.qml:238
+#, kde-format
+msgid "You can install it again later."
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:243
+#, fuzzy, kde-format
+#| msgctxt "@action:button remove application"
+#| msgid "Remove"
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "삭제"
+
+#: discover/bigscreen/qml/HomePage.qml:42
+#, fuzzy, kde-format
+#| msgctxt "@info placeholdermessage text"
+#| msgid "Unable to load applications"
+msgid "Unable to load apps"
+msgstr "앱을 불러올 수 없음"
+
+#: discover/bigscreen/qml/HomePage.qml:43
+#, kde-format
+msgid "Check your internet connection, or the sources in settings."
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:77
+#, fuzzy, kde-format
+#| msgid "Featured"
+msgctxt "@title"
+msgid "Featured"
+msgstr "인기 항목"
+
+#: discover/bigscreen/qml/HomePage.qml:85
+#, fuzzy, kde-format
+#| msgctxt "@title:group"
+#| msgid "Most Popular"
+msgctxt "@title"
+msgid "Most popular"
+msgstr "인기 항목"
+
+#: discover/bigscreen/qml/HomePage.qml:93
+#, kde-format
+msgctxt "@title"
+msgid "Watch"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:98
+#, fuzzy, kde-format
+#| msgid "List"
+msgctxt "@title"
+msgid "Listen"
+msgstr "목록"
+
+#: discover/bigscreen/qml/HomePage.qml:103
+#, kde-format
+msgctxt "@title"
+msgid "Games"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:108
+#, kde-format
+msgctxt "@title"
+msgid "Emulators"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:113
+#, kde-format
+msgctxt "@title"
+msgid "Recently updated"
+msgstr ""
+
+#: discover/bigscreen/qml/InstallButton.qml:26
+#, kde-format
+msgctxt "%1 is a status such as Downloading, %2 is a percentage"
+msgid "%1 %2%"
+msgstr ""
+
+#: discover/bigscreen/qml/InstallButton.qml:30
+#, kde-format
+msgid "Loading…"
+msgstr "불러오는 중…"
+
+#: discover/bigscreen/qml/InstallButton.qml:33
+#, fuzzy, kde-format
+#| msgctxt "@action:button remove application"
+#| msgid "Remove"
+msgid "Remove"
+msgstr "삭제"
+
+#: discover/bigscreen/qml/InstallButton.qml:35
+#, fuzzy, kde-format
+#| msgctxt "@action:button install application"
+#| msgid "Install"
+msgid "Install"
+msgstr "설치"
+
+#: discover/bigscreen/qml/Main.qml:19
+#, fuzzy, kde-format
+#| msgid "&Updates (%1)"
+msgctxt "@title %1 is the number of updates"
+msgid "Updates (%1)"
+msgstr "업데이트(%1)(&U)"
+
+#: discover/bigscreen/qml/Main.qml:20
+#: discover/bigscreen/qml/SettingsPage.qml:27
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Updates"
+msgctxt "@title"
+msgid "Updates"
+msgstr "업데이트"
+
+#: discover/bigscreen/qml/Main.qml:28
+#, fuzzy, kde-format
+#| msgctxt "@title:window the name of a top-level 'home' page"
+#| msgid "Home"
+msgctxt "@title"
+msgid "Home"
+msgstr "홈"
+
+#: discover/bigscreen/qml/Main.qml:33
+#, kde-format
+msgctxt "@title"
+msgid "Browse"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:37
+#, kde-format
+msgctxt "@title"
+msgid "Library"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:45
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Search"
+msgctxt "@title"
+msgid "Search"
+msgstr "검색"
+
+#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/SettingsPage.qml:14
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Settings"
+msgctxt "@title"
+msgid "Settings"
+msgstr "설정"
+
+#: discover/bigscreen/qml/ScreenshotPage.qml:83
+#, kde-format
+msgctxt "%1 is the current screenshot, %2 how many there are"
+msgid "%1 / %2"
+msgstr ""
+
+#: discover/bigscreen/qml/SearchPage.qml:28
+#, fuzzy, kde-format
+#| msgctxt "@info:placeholder for search field"
+#| msgid "Search…"
+msgid "Search for apps…"
+msgstr "검색…"
+
+#: discover/bigscreen/qml/SearchPage.qml:58
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title %1 is mimetype description"
+#| msgid "Resources for “%1”"
+msgid "No apps found for “%1”"
+msgstr "“%1”의 리소스"
+
+#: discover/bigscreen/qml/SearchPage.qml:59
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Search"
+msgid "Search apps"
+msgstr "검색"
+
+#: discover/bigscreen/qml/SettingsPage.qml:35
+#, fuzzy, kde-format
+#| msgid "Checking for updates..."
+msgctxt "@action:button"
+msgid "Check for updates"
+msgstr "업데이트 검색 중..."
+
+#: discover/bigscreen/qml/SettingsPage.qml:37
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip for badge with update counts"
+#| msgid "Updates available"
+msgid "1 update available"
+msgid_plural "%1 updates available"
+msgstr[0] "업데이트 사용 가능"
+
+#: discover/bigscreen/qml/SettingsPage.qml:38
+#, kde-format
+msgid "Look for new versions of your apps and system"
+msgstr ""
+
+#: discover/bigscreen/qml/SettingsPage.qml:48
+#, kde-format
+msgctxt "@title"
+msgid "Appearance"
+msgstr ""
+
+#: discover/bigscreen/qml/StateBadge.qml:32
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Updates"
+msgctxt "@info:status the app has an update"
+msgid "Update"
+msgstr "업데이트"
+
+#: discover/bigscreen/qml/StateBadge.qml:50
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Installed"
+msgctxt "@info:status"
+msgid "Installed"
+msgstr "설치됨"
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -121,12 +474,6 @@ msgstr ""
 "(%1에 대한 항목 없음)<nl/><nl/><link url='%2'>%3에 이 오류를 보고해 주십시오."
 "</link>"
 
-#: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
-#: discover/main.cpp:120
-#, kde-format
-msgid "Discover"
-msgstr "Discover"
-
 #: discover/DiscoverObject.cpp:518
 #, kde-format
 msgid ""
@@ -194,11 +541,6 @@ msgstr "appstream: URL 형식 지원"
 msgid "An application explorer"
 msgstr "앱 탐색기"
 
-#: discover/main.cpp:124
-#, kde-format
-msgid "© 2010-2026 Plasma Development Team"
-msgstr "© 2010-2026 Plasma Development Team"
-
 #: discover/main.cpp:125
 #, kde-format
 msgid "Aleix Pol Gonzalez"
@@ -223,18 +565,6 @@ msgstr "Dan Leinir Turthra Jensen"
 #, kde-format
 msgid "KNewStuff"
 msgstr "KNewStuff"
-
-#: discover/main.cpp:139
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "박신조"
-
-#: discover/main.cpp:139
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "kde@peremen.name"
 
 #: discover/main.cpp:159
 #, kde-format
@@ -1900,9 +2230,6 @@ msgstr "취소"
 #~ msgid "Update from:"
 #~ msgstr "업데이트 위치:"
 
-#~ msgid "&Updates (%1)"
-#~ msgstr "업데이트(%1)(&U)"
-
 #, fuzzy
 #~| msgid "Please report this issue to the packagers of your distribution."
 #~ msgctxt "@info %1 is an additional error reference"
@@ -2066,23 +2393,12 @@ msgstr "취소"
 #~ msgid "Error message copied to clipboard"
 #~ msgstr "클립보드에 오류 메시지 복사됨"
 
-#~ msgid "Sources"
-#~ msgstr "원본"
-
 #~ msgid "Distributed by"
 #~ msgstr "배포자"
-
-#~ msgid "Featured"
-#~ msgstr "인기 항목"
 
 #~ msgctxt "Short for 'show updates'"
 #~ msgid "Show"
 #~ msgstr "표시"
-
-#, fuzzy
-#~| msgid "More..."
-#~ msgid "Show more..."
-#~ msgstr "더 보기..."
 
 #~ msgid "proprietary"
 #~ msgstr "독점"
@@ -2092,9 +2408,6 @@ msgstr "취소"
 
 #~ msgid "Quit Anyway"
 #~ msgstr "그래도 닫기"
-
-#~ msgid "Loading…"
-#~ msgstr "불러오는 중…"
 
 #~ msgid "Return to the Featured page"
 #~ msgstr "인기 항목 페이지로 돌아가기"
@@ -2265,9 +2578,6 @@ msgstr "취소"
 #~ msgid "Review..."
 #~ msgstr "리뷰..."
 
-#~ msgid "Checking for updates..."
-#~ msgstr "업데이트 검색 중..."
-
 #~ msgid "No Updates"
 #~ msgstr "업데이트 없음"
 
@@ -2372,9 +2682,6 @@ msgstr "취소"
 
 #~ msgid "Origin"
 #~ msgstr "원본"
-
-#~ msgid "List"
-#~ msgstr "목록"
 
 #~ msgid "Grid"
 #~ msgstr "바둑판식"

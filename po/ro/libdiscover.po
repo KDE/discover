@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:06+0000\n"
+"POT-Creation-Date: 2026-12-01 01:01+0000\n"
 "PO-Revision-Date: 2026-06-15 14:47+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -1009,7 +1009,7 @@ msgstr "Introduceți un URI de depozit Flatpak (*.flatpakrepo):"
 msgid "Adding remote “%1” in %2 from %3"
 msgstr "Se adaugă de la distanță „%1” în %2 din %3"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:339
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:340
 #, fuzzy, kde-format
 #| msgctxt "@info:status"
 #| msgid ""
@@ -1023,7 +1023,7 @@ msgstr ""
 "Nu se poate crea tranzacția pentru „%1”:<nl/>%2<nl/><nl/>Raportați aceasta "
 "la <a href='%3'>%3</a>"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:425
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:426
 #, kde-format
 msgctxt "fallback error message"
 msgid ""
@@ -1033,13 +1033,13 @@ msgstr ""
 "A intervenit o eroare internă. Raportați aceasta la https://bugs.kde.org/"
 "enter_bug.cgi?product=Discover"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:463
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:464
 #, kde-format
 msgctxt "@title"
 msgid "Replacement Available"
 msgstr "Înlocuire disponibilă"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:465
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:466
 #, kde-kuit-format
 msgctxt ""
 "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
@@ -1059,13 +1059,13 @@ msgstr ""
 "lansatorului de aplicații, va trebui să o eliminați și să o adăugați manual "
 "pe cea nouă în loc."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:473
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:474
 #, kde-format
 msgctxt "@title"
 msgid "Automatic Removal"
 msgstr "Eliminare automată"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:475
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:476
 #, kde-kuit-format
 msgctxt ""
 "@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)"
@@ -1254,7 +1254,7 @@ msgstr "Eroare neprevăzută în platforma %1. Contactați-vă distribuitorul."
 msgid "Wrong KNewStuff URI: %1"
 msgstr "URI KNewStuff greșit: %1"
 
-#: libdiscover/backends/KNSBackend/KNSResource.cpp:169
+#: libdiscover/backends/KNSBackend/KNSResource.cpp:172
 #, kde-format
 msgctxt "The name of the KDE Store"
 msgid "KDE Store"
@@ -2756,12 +2756,12 @@ msgstr "Permisiuni pentru %1"
 msgid "Snap"
 msgstr "Snap"
 
-#: libdiscover/backends/SnapBackend/SnapResource.cpp:579
+#: libdiscover/backends/SnapBackend/SnapResource.cpp:580
 #, kde-format
 msgid "Verified Publisher on snapcraft.io"
 msgstr "Editor verificat pe snapcraft.io"
 
-#: libdiscover/backends/SnapBackend/SnapResource.cpp:581
+#: libdiscover/backends/SnapBackend/SnapResource.cpp:582
 #, kde-format
 msgid "Starred Publisher on snapcraft.io"
 msgstr "Editor apreciat pe snapcraft.io"

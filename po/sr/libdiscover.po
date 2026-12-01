@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libdiscover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:06+0000\n"
+"POT-Creation-Date: 2026-12-01 01:01+0000\n"
 "PO-Revision-Date: 2026-11-14 16:15+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -1013,7 +1013,7 @@ msgstr "Унесите УРИ флатпак ризнице (*.flatpakrepo):"
 msgid "Adding remote “%1” in %2 from %3"
 msgstr "Додајем удаљену ризницу „%1“ у %2 из %3"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:339
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:340
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -1023,7 +1023,7 @@ msgstr ""
 "Не могу да направим трансакцију за „%1“:<nl/>%2<nl/><nl/>Пријавите ово на <a "
 "href='%3'>%3</a>"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:425
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:426
 #, kde-format
 msgctxt "fallback error message"
 msgid ""
@@ -1033,13 +1033,13 @@ msgstr ""
 "Дошло је до унутрашње грешке. Пријавите грешку на https://bugs.kde.org/"
 "enter_bug.cgi?product=Discover"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:463
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:464
 #, kde-format
 msgctxt "@title"
 msgid "Replacement Available"
 msgstr "Доступна замена"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:465
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:466
 #, kde-kuit-format
 msgctxt ""
 "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
@@ -1058,13 +1058,13 @@ msgstr ""
 "вашем панелу или међу омиљенима у покретачу програма, мораћете да га "
 "уклоните и тамо ручно додате нови."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:473
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:474
 #, kde-format
 msgctxt "@title"
 msgid "Automatic Removal"
 msgstr "Аутоматско уклањање"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:475
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:476
 #, kde-kuit-format
 msgctxt ""
 "@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)"
@@ -1251,7 +1251,7 @@ msgstr "Необрађена грешка у позадини %1. Обратит
 msgid "Wrong KNewStuff URI: %1"
 msgstr "Погрешан УРИ К‑новотарија: %1"
 
-#: libdiscover/backends/KNSBackend/KNSResource.cpp:169
+#: libdiscover/backends/KNSBackend/KNSResource.cpp:172
 #, kde-format
 msgctxt "The name of the KDE Store"
 msgid "KDE Store"
@@ -2713,12 +2713,12 @@ msgstr "Дозволе за %1"
 msgid "Snap"
 msgstr "снап"
 
-#: libdiscover/backends/SnapBackend/SnapResource.cpp:579
+#: libdiscover/backends/SnapBackend/SnapResource.cpp:580
 #, kde-format
 msgid "Verified Publisher on snapcraft.io"
 msgstr "Оверени издавач на snapcraft.io"
 
-#: libdiscover/backends/SnapBackend/SnapResource.cpp:581
+#: libdiscover/backends/SnapBackend/SnapResource.cpp:582
 #, kde-format
 msgid "Starred Publisher on snapcraft.io"
 msgstr "Издавач са звездицом на snapcraft.io"

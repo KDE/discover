@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-17 23:15+0000\n"
+"POT-Creation-Date: 2026-11-30 23:31+0000\n"
 "PO-Revision-Date: 2021-09-19 20:01+0630\n"
 "Last-Translator: ဇေယျာလွင် <lw1nzayar@yandex.com>\n"
 "Language-Team: Burmese <kde-i18n-doc@kde.org>\n"
@@ -17,6 +17,332 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.0\n"
+
+#: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
+#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/DiscoverObject.cpp:517 discover/main.cpp:120
+#, kde-format
+msgid "Discover"
+msgstr "ဒစ်(စ)ကာဗာ"
+
+#: discover/bigscreen/main.cpp:59
+#, fuzzy, kde-format
+#| msgid "An application explorer"
+msgid "An application explorer for Plasma Bigscreen"
+msgstr "အပ္ပလီကေးရှင်း-ရှာဖွေကိရိယာ"
+
+#: discover/bigscreen/main.cpp:61 discover/main.cpp:124
+#, fuzzy, kde-format
+#| msgid "© 2010-2021 Plasma Development Team"
+msgid "© 2010-2026 Plasma Development Team"
+msgstr "© ၂၀၁၀-၂၀၂၁ ပလက်စမာ တိုးတက်မှု ဆောင်ရွက်သော အဖွဲ့"
+
+#: discover/bigscreen/main.cpp:62
+#, kde-format
+msgid "Devin Lin"
+msgstr ""
+
+#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "ဇေယျာလွင်"
+
+#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "lw1nzayar@yandex.com"
+
+#: discover/bigscreen/qml/AppPage.qml:21
+#, fuzzy, kde-format
+#| msgid "Updates are available"
+msgid "Update available"
+msgstr "အပ်ဒိတ်များ ရရှိနေပါပြီ"
+
+#: discover/bigscreen/qml/AppPage.qml:22
+#, fuzzy, kde-format
+#| msgid "Installed"
+msgid "Installed"
+msgstr "တပ်ဆင်ပြီး"
+
+#: discover/bigscreen/qml/AppPage.qml:23
+#, fuzzy, kde-format
+#| msgid "%1"
+msgctxt "@info minimum age to use an app"
+msgid "%1+"
+msgstr "%1"
+
+#: discover/bigscreen/qml/AppPage.qml:27
+#, fuzzy, kde-format
+#| msgid "Version:"
+msgctxt "@label"
+msgid "Version"
+msgstr "ဗားရှင်း -"
+
+#: discover/bigscreen/qml/AppPage.qml:28
+#, fuzzy, kde-format
+#| msgid "Size"
+msgctxt "@label"
+msgid "Size"
+msgstr "အရွယ်အစား"
+
+#: discover/bigscreen/qml/AppPage.qml:29
+#, fuzzy, kde-format
+#| msgid "Sources"
+msgctxt "@label"
+msgid "Source"
+msgstr "ပရိုဂရမ်ဇစ်မြစ်များ"
+
+#: discover/bigscreen/qml/AppPage.qml:30
+#, fuzzy, kde-format
+#| msgid "License:"
+msgctxt "@label"
+msgid "License"
+msgstr "လိုင်စင် -"
+
+#: discover/bigscreen/qml/AppPage.qml:31
+#, fuzzy, kde-format
+#| msgid "Release Date"
+msgctxt "@label"
+msgid "Released"
+msgstr "ထုတ်လွှင့်သော ရက်စွဲ"
+
+#: discover/bigscreen/qml/AppPage.qml:105
+#, kde-format
+msgctxt "@title"
+msgid "Screenshots"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:116
+#, kde-format
+msgctxt "@info"
+msgid "Screenshot %1 of %2"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:141
+#: discover/bigscreen/qml/SettingsPage.qml:61
+#, fuzzy, kde-format
+#| msgid "&About"
+msgctxt "@title"
+msgid "About"
+msgstr "&Aအကြောင်း"
+
+#: discover/bigscreen/qml/AppPage.qml:183
+#, fuzzy, kde-format
+#| msgid "Show contents"
+msgctxt "@action:button"
+msgid "Show more"
+msgstr "ပါဝင်အကြောင်းအရာများ ပြမည်"
+
+#: discover/bigscreen/qml/AppPage.qml:234
+#, fuzzy, kde-format
+#| msgid "Remove"
+msgctxt "@title:window"
+msgid "Remove %1?"
+msgstr "ဖယ်ရှားမည်"
+
+#: discover/bigscreen/qml/AppPage.qml:238
+#, kde-format
+msgid "You can install it again later."
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:243
+#, fuzzy, kde-format
+#| msgid "Remove"
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "ဖယ်ရှားမည်"
+
+#: discover/bigscreen/qml/HomePage.qml:42
+#, fuzzy, kde-format
+#| msgid "Unable to load applications"
+msgid "Unable to load apps"
+msgstr "အပ္ပလီကေးရှင်းများ မတင်သွင်းနိုင်ပါ"
+
+#: discover/bigscreen/qml/HomePage.qml:43
+#, kde-format
+msgid "Check your internet connection, or the sources in settings."
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:77
+#, fuzzy, kde-format
+#| msgid "Featured"
+msgctxt "@title"
+msgid "Featured"
+msgstr "ကြော်ငြာများ"
+
+#: discover/bigscreen/qml/HomePage.qml:85
+#, kde-format
+msgctxt "@title"
+msgid "Most popular"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:93
+#, kde-format
+msgctxt "@title"
+msgid "Watch"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:98
+#, kde-format
+msgctxt "@title"
+msgid "Listen"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:103
+#, kde-format
+msgctxt "@title"
+msgid "Games"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:108
+#, kde-format
+msgctxt "@title"
+msgid "Emulators"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:113
+#, kde-format
+msgctxt "@title"
+msgid "Recently updated"
+msgstr ""
+
+#: discover/bigscreen/qml/InstallButton.qml:26
+#, kde-format
+msgctxt "%1 is a status such as Downloading, %2 is a percentage"
+msgid "%1 %2%"
+msgstr ""
+
+#: discover/bigscreen/qml/InstallButton.qml:30
+#, kde-format
+msgid "Loading…"
+msgstr "တင်သွင်းနေသည်…"
+
+#: discover/bigscreen/qml/InstallButton.qml:33
+#, fuzzy, kde-format
+#| msgid "Remove"
+msgid "Remove"
+msgstr "ဖယ်ရှားမည်"
+
+#: discover/bigscreen/qml/InstallButton.qml:35
+#, fuzzy, kde-format
+#| msgid "Install"
+msgid "Install"
+msgstr "တပ်ဆင်မည်"
+
+#: discover/bigscreen/qml/Main.qml:19
+#, fuzzy, kde-format
+#| msgid "Updates"
+msgctxt "@title %1 is the number of updates"
+msgid "Updates (%1)"
+msgstr "အပ်ဒိတ်များ"
+
+#: discover/bigscreen/qml/Main.qml:20
+#: discover/bigscreen/qml/SettingsPage.qml:27
+#, fuzzy, kde-format
+#| msgid "Updates"
+msgctxt "@title"
+msgid "Updates"
+msgstr "အပ်ဒိတ်များ"
+
+#: discover/bigscreen/qml/Main.qml:28
+#, fuzzy, kde-format
+#| msgid "&Home"
+msgctxt "@title"
+msgid "Home"
+msgstr "&Hအိမ်"
+
+#: discover/bigscreen/qml/Main.qml:33
+#, kde-format
+msgctxt "@title"
+msgid "Browse"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:37
+#, kde-format
+msgctxt "@title"
+msgid "Library"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:45
+#, fuzzy, kde-format
+#| msgid "Search"
+msgctxt "@title"
+msgid "Search"
+msgstr "ရှာဖွေမည်"
+
+#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/SettingsPage.qml:14
+#, fuzzy, kde-format
+#| msgid "Settings"
+msgctxt "@title"
+msgid "Settings"
+msgstr "ဆက်တင်များ"
+
+#: discover/bigscreen/qml/ScreenshotPage.qml:83
+#, kde-format
+msgctxt "%1 is the current screenshot, %2 how many there are"
+msgid "%1 / %2"
+msgstr ""
+
+#: discover/bigscreen/qml/SearchPage.qml:28
+#, fuzzy, kde-format
+#| msgid "Search…"
+msgid "Search for apps…"
+msgstr "ရှာဖွေမည်…"
+
+#: discover/bigscreen/qml/SearchPage.qml:58
+#, fuzzy, kde-format
+#| msgid "Resources for '%1'"
+msgid "No apps found for “%1”"
+msgstr "'%1' အတွက်ရင်းမြစ်များ"
+
+#: discover/bigscreen/qml/SearchPage.qml:59
+#, fuzzy, kde-format
+#| msgid "Search"
+msgid "Search apps"
+msgstr "ရှာဖွေမည်"
+
+#: discover/bigscreen/qml/SettingsPage.qml:35
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Should check for updates"
+msgctxt "@action:button"
+msgid "Check for updates"
+msgstr "အပ်ဒိတ်ရှိ၊မရှိ စစ်ဆေးသင့်"
+
+#: discover/bigscreen/qml/SettingsPage.qml:37
+#, fuzzy, kde-format
+#| msgid "Updates are available"
+msgid "1 update available"
+msgid_plural "%1 updates available"
+msgstr[0] "အပ်ဒိတ်များ ရရှိနေပါပြီ"
+
+#: discover/bigscreen/qml/SettingsPage.qml:38
+#, kde-format
+msgid "Look for new versions of your apps and system"
+msgstr ""
+
+#: discover/bigscreen/qml/SettingsPage.qml:48
+#, kde-format
+msgctxt "@title"
+msgid "Appearance"
+msgstr ""
+
+#: discover/bigscreen/qml/StateBadge.qml:32
+#, fuzzy, kde-format
+#| msgid "Updates"
+msgctxt "@info:status the app has an update"
+msgid "Update"
+msgstr "အပ်ဒိတ်များ"
+
+#: discover/bigscreen/qml/StateBadge.qml:50
+#, fuzzy, kde-format
+#| msgid "Installed"
+msgctxt "@info:status"
+msgid "Installed"
+msgstr "တပ်ဆင်ပြီး"
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -103,12 +429,6 @@ msgid ""
 "link>"
 msgstr ""
 
-#: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
-#: discover/main.cpp:120
-#, kde-format
-msgid "Discover"
-msgstr "ဒစ်(စ)ကာဗာ"
-
 #: discover/DiscoverObject.cpp:518
 #, kde-format
 msgid ""
@@ -176,12 +496,6 @@ msgstr "အပ်စထရင်း-ယူအာအယ်လ် အစီအစ�
 msgid "An application explorer"
 msgstr "အပ္ပလီကေးရှင်း-ရှာဖွေကိရိယာ"
 
-#: discover/main.cpp:124
-#, fuzzy, kde-format
-#| msgid "© 2010-2021 Plasma Development Team"
-msgid "© 2010-2026 Plasma Development Team"
-msgstr "© ၂၀၁၀-၂၀၂၁ ပလက်စမာ တိုးတက်မှု ဆောင်ရွက်သော အဖွဲ့"
-
 #: discover/main.cpp:125
 #, kde-format
 msgid "Aleix Pol Gonzalez"
@@ -207,18 +521,6 @@ msgstr "ဒန်လိန်နာတာသရာဂျန်ဆန်"
 #, kde-format
 msgid "KNewStuff"
 msgstr "ကေနယူးစတပ်ဖ်"
-
-#: discover/main.cpp:139
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "ဇေယျာလွင်"
-
-#: discover/main.cpp:139
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "lw1nzayar@yandex.com"
 
 #: discover/main.cpp:159
 #, kde-format
@@ -2001,12 +2303,6 @@ msgstr "ပယ်ဖျက်မည်"
 #~ msgid "&Up to date"
 #~ msgstr "&Uနောက်ဆုံးပေါ်"
 
-#~ msgid "Sources"
-#~ msgstr "ပရိုဂရမ်ဇစ်မြစ်များ"
-
-#~ msgid "Featured"
-#~ msgstr "ကြော်ငြာများ"
-
 #~ msgctxt "Short for 'show updates'"
 #~ msgid "Show"
 #~ msgstr "ပြမည်"
@@ -2018,9 +2314,6 @@ msgstr "ပယ်ဖျက်မည်"
 
 #~ msgid "Quit Anyway"
 #~ msgstr "ဘာဖြစ်ဖြစ်ထွက်မည်"
-
-#~ msgid "Loading…"
-#~ msgstr "တင်သွင်းနေသည်…"
 
 #~ msgid "Return to the Featured page"
 #~ msgstr "ကြော်ငြာစာမျက်နှာသို့ပြန်မည်"

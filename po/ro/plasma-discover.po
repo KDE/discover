@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-17 23:15+0000\n"
+"POT-Creation-Date: 2026-11-30 23:31+0000\n"
 "PO-Revision-Date: 2026-05-17 13:57+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -17,6 +17,344 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
 "X-Generator: Lokalize 25.12.3\n"
+
+#: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
+#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/DiscoverObject.cpp:517 discover/main.cpp:120
+#, kde-format
+msgid "Discover"
+msgstr "Discover"
+
+#: discover/bigscreen/main.cpp:59
+#, fuzzy, kde-format
+#| msgid "An application explorer"
+msgid "An application explorer for Plasma Bigscreen"
+msgstr "Explorator de aplicații"
+
+#: discover/bigscreen/main.cpp:61 discover/main.cpp:124
+#, kde-format
+msgid "© 2010-2026 Plasma Development Team"
+msgstr "© 2010-2026 Echipa de dezvoltatori Plasma"
+
+#: discover/bigscreen/main.cpp:62
+#, kde-format
+msgid "Devin Lin"
+msgstr ""
+
+#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Sergiu Bivol"
+
+#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "sergiu@cip.md"
+
+#: discover/bigscreen/qml/AppPage.qml:21
+#, fuzzy, kde-format
+#| msgid "Updates available"
+msgid "Update available"
+msgstr "Actualizări disponibile"
+
+#: discover/bigscreen/qml/AppPage.qml:22
+#, fuzzy, kde-format
+#| msgid "Installed"
+msgid "Installed"
+msgstr "Instalat"
+
+#: discover/bigscreen/qml/AppPage.qml:23
+#, fuzzy, kde-format
+#| msgctxt "@item %1 is a person's age in number of years"
+#| msgid "%1+"
+msgctxt "@info minimum age to use an app"
+msgid "%1+"
+msgstr "%1+"
+
+#: discover/bigscreen/qml/AppPage.qml:27
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Version:"
+msgctxt "@label"
+msgid "Version"
+msgstr "Versiune:"
+
+#: discover/bigscreen/qml/AppPage.qml:28
+#, fuzzy, kde-format
+#| msgid "Size"
+msgctxt "@label"
+msgid "Size"
+msgstr "Dimensiune"
+
+#: discover/bigscreen/qml/AppPage.qml:29
+#, fuzzy, kde-format
+#| msgid "Sources"
+msgctxt "@label"
+msgid "Source"
+msgstr "Surse"
+
+#: discover/bigscreen/qml/AppPage.qml:30
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "License:"
+#| msgid_plural "Licenses:"
+msgctxt "@label"
+msgid "License"
+msgstr "Licență:"
+
+#: discover/bigscreen/qml/AppPage.qml:31
+#, fuzzy, kde-format
+#| msgid "Release date"
+msgctxt "@label"
+msgid "Released"
+msgstr "Data lansării"
+
+#: discover/bigscreen/qml/AppPage.qml:105
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Next Screenshot"
+msgctxt "@title"
+msgid "Screenshots"
+msgstr "Captura următoare"
+
+#: discover/bigscreen/qml/AppPage.qml:116
+#, kde-format
+msgctxt "@info"
+msgid "Screenshot %1 of %2"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:141
+#: discover/bigscreen/qml/SettingsPage.qml:61
+#, fuzzy, kde-format
+#| msgid "&About"
+msgctxt "@title"
+msgid "About"
+msgstr "&Despre"
+
+#: discover/bigscreen/qml/AppPage.qml:183
+#, fuzzy, kde-format
+#| msgid "More..."
+msgctxt "@action:button"
+msgid "Show more"
+msgstr "Mai multe..."
+
+#: discover/bigscreen/qml/AppPage.qml:234
+#, fuzzy, kde-format
+#| msgid "Remove"
+msgctxt "@title:window"
+msgid "Remove %1?"
+msgstr "Elimină"
+
+#: discover/bigscreen/qml/AppPage.qml:238
+#, kde-format
+msgid "You can install it again later."
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:243
+#, fuzzy, kde-format
+#| msgid "Remove"
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Elimină"
+
+#: discover/bigscreen/qml/HomePage.qml:42
+#, fuzzy, kde-format
+#| msgid "Unable to load applications"
+msgid "Unable to load apps"
+msgstr "Nu se pot încărca aplicațiile"
+
+#: discover/bigscreen/qml/HomePage.qml:43
+#, kde-format
+msgid "Check your internet connection, or the sources in settings."
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:77
+#, fuzzy, kde-format
+#| msgid "Featured"
+msgctxt "@title"
+msgid "Featured"
+msgstr "Promovat"
+
+#: discover/bigscreen/qml/HomePage.qml:85
+#, fuzzy, kde-format
+#| msgctxt "@title:group"
+#| msgid "Most Popular"
+msgctxt "@title"
+msgid "Most popular"
+msgstr "Cele mai populare"
+
+#: discover/bigscreen/qml/HomePage.qml:93
+#, kde-format
+msgctxt "@title"
+msgid "Watch"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:98
+#, fuzzy, kde-format
+#| msgid "List"
+msgctxt "@title"
+msgid "Listen"
+msgstr "Listă"
+
+#: discover/bigscreen/qml/HomePage.qml:103
+#, kde-format
+msgctxt "@title"
+msgid "Games"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:108
+#, kde-format
+msgctxt "@title"
+msgid "Emulators"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:113
+#, kde-format
+msgctxt "@title"
+msgid "Recently updated"
+msgstr ""
+
+#: discover/bigscreen/qml/InstallButton.qml:26
+#, kde-format
+msgctxt "%1 is a status such as Downloading, %2 is a percentage"
+msgid "%1 %2%"
+msgstr ""
+
+#: discover/bigscreen/qml/InstallButton.qml:30
+#, kde-format
+msgid "Loading…"
+msgstr "Se încarcă…"
+
+#: discover/bigscreen/qml/InstallButton.qml:33
+#, fuzzy, kde-format
+#| msgid "Remove"
+msgid "Remove"
+msgstr "Elimină"
+
+#: discover/bigscreen/qml/InstallButton.qml:35
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Install"
+msgid "Install"
+msgstr "Instalează"
+
+#: discover/bigscreen/qml/Main.qml:19
+#, fuzzy, kde-format
+#| msgid "&Update (%1)"
+#| msgid_plural "&Updates (%1)"
+msgctxt "@title %1 is the number of updates"
+msgid "Updates (%1)"
+msgstr "Act&ualizare (%1)"
+
+#: discover/bigscreen/qml/Main.qml:20
+#: discover/bigscreen/qml/SettingsPage.qml:27
+#, fuzzy, kde-format
+#| msgid "Updates"
+msgctxt "@title"
+msgid "Updates"
+msgstr "Actualizări"
+
+#: discover/bigscreen/qml/Main.qml:28
+#, fuzzy, kde-format
+#| msgctxt "@title:window the name of a top-level 'home' page"
+#| msgid "Home"
+msgctxt "@title"
+msgid "Home"
+msgstr "Acasă"
+
+#: discover/bigscreen/qml/Main.qml:33
+#, kde-format
+msgctxt "@title"
+msgid "Browse"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:37
+#, kde-format
+msgctxt "@title"
+msgid "Library"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:45
+#, fuzzy, kde-format
+#| msgid "Search"
+msgctxt "@title"
+msgid "Search"
+msgstr "Caută"
+
+#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/SettingsPage.qml:14
+#, fuzzy, kde-format
+#| msgid "Settings"
+msgctxt "@title"
+msgid "Settings"
+msgstr "Configurări"
+
+#: discover/bigscreen/qml/ScreenshotPage.qml:83
+#, kde-format
+msgctxt "%1 is the current screenshot, %2 how many there are"
+msgid "%1 / %2"
+msgstr ""
+
+#: discover/bigscreen/qml/SearchPage.qml:28
+#, fuzzy, kde-format
+#| msgid "Search…"
+msgid "Search for apps…"
+msgstr "Caută…"
+
+#: discover/bigscreen/qml/SearchPage.qml:58
+#, fuzzy, kde-format
+#| msgid "Resources for '%1'"
+msgid "No apps found for “%1”"
+msgstr "Resurse pentru „%1”"
+
+#: discover/bigscreen/qml/SearchPage.qml:59
+#, fuzzy, kde-format
+#| msgid "Search"
+msgid "Search apps"
+msgstr "Caută"
+
+#: discover/bigscreen/qml/SettingsPage.qml:35
+#, fuzzy, kde-format
+#| msgid "Update"
+msgctxt "@action:button"
+msgid "Check for updates"
+msgstr "Actualizează"
+
+#: discover/bigscreen/qml/SettingsPage.qml:37
+#, fuzzy, kde-format
+#| msgid "Updates available"
+msgid "1 update available"
+msgid_plural "%1 updates available"
+msgstr[0] "Actualizări disponibile"
+msgstr[1] "Actualizări disponibile"
+msgstr[2] "Actualizări disponibile"
+
+#: discover/bigscreen/qml/SettingsPage.qml:38
+#, kde-format
+msgid "Look for new versions of your apps and system"
+msgstr ""
+
+#: discover/bigscreen/qml/SettingsPage.qml:48
+#, kde-format
+msgctxt "@title"
+msgid "Appearance"
+msgstr ""
+
+#: discover/bigscreen/qml/StateBadge.qml:32
+#, fuzzy, kde-format
+#| msgid "Updates"
+msgctxt "@info:status the app has an update"
+msgid "Update"
+msgstr "Actualizări"
+
+#: discover/bigscreen/qml/StateBadge.qml:50
+#, fuzzy, kde-format
+#| msgid "Installed"
+msgctxt "@info:status"
+msgid "Installed"
+msgstr "Instalat"
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -125,12 +463,6 @@ msgstr ""
 "(nicio înregistrare pentru %1)<nl/><nl/>Vă rugăm să <link url='%2'>raportați "
 "această problemă la %3.</link>"
 
-#: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
-#: discover/main.cpp:120
-#, kde-format
-msgid "Discover"
-msgstr "Discover"
-
 #: discover/DiscoverObject.cpp:518
 #, kde-format
 msgid ""
@@ -202,11 +534,6 @@ msgstr "Susține schema de URL appstream:"
 msgid "An application explorer"
 msgstr "Explorator de aplicații"
 
-#: discover/main.cpp:124
-#, kde-format
-msgid "© 2010-2026 Plasma Development Team"
-msgstr "© 2010-2026 Echipa de dezvoltatori Plasma"
-
 #: discover/main.cpp:125
 #, kde-format
 msgid "Aleix Pol Gonzalez"
@@ -232,18 +559,6 @@ msgstr "Dan Leinir Turthra Jensen"
 #, kde-format
 msgid "KNewStuff"
 msgstr "KNewStuff"
-
-#: discover/main.cpp:139
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "Sergiu Bivol"
-
-#: discover/main.cpp:139
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "sergiu@cip.md"
 
 #: discover/main.cpp:159
 #, kde-format
@@ -2197,12 +2512,6 @@ msgstr "Renunță"
 #~ msgstr "Actualizare de la:"
 
 #, fuzzy
-#~| msgid "&Update (%1)"
-#~| msgid_plural "&Updates (%1)"
-#~ msgid "&Updates (%1)"
-#~ msgstr "Act&ualizare (%1)"
-
-#, fuzzy
 #~| msgid "Please report this issue to the packagers of your distribution."
 #~ msgctxt "@info %1 is an additional error reference"
 #~ msgid ""
@@ -2374,23 +2683,12 @@ msgstr "Renunță"
 #~ msgid "Error message copied to clipboard"
 #~ msgstr "Mesaj de eroare copiat în clipboard"
 
-#~ msgid "Sources"
-#~ msgstr "Surse"
-
 #~ msgid "Distributed by"
 #~ msgstr "Distribuit de"
-
-#~ msgid "Featured"
-#~ msgstr "Promovat"
 
 #~ msgctxt "Short for 'show updates'"
 #~ msgid "Show"
 #~ msgstr "Arată"
-
-#, fuzzy
-#~| msgid "More..."
-#~ msgid "Show more..."
-#~ msgstr "Mai multe..."
 
 #~ msgid "proprietary"
 #~ msgstr "proprietar"
@@ -2402,9 +2700,6 @@ msgstr "Renunță"
 
 #~ msgid "Quit Anyway"
 #~ msgstr "Termină oricum"
-
-#~ msgid "Loading…"
-#~ msgstr "Se încarcă…"
 
 #~ msgid "Return to the Featured page"
 #~ msgstr "Înapoi la pagina Promovat"
@@ -2563,11 +2858,6 @@ msgstr "Renunță"
 
 #, fuzzy
 #~| msgid "Update"
-#~ msgid "Checking for updates..."
-#~ msgstr "Actualizează"
-
-#, fuzzy
-#~| msgid "Update"
 #~ msgid "No Updates"
 #~ msgstr "Actualizează"
 
@@ -2641,9 +2931,6 @@ msgstr "Renunță"
 
 #~ msgid "Origin"
 #~ msgstr "Origine"
-
-#~ msgid "List"
-#~ msgstr "Listă"
 
 #~ msgid "Grid"
 #~ msgstr "Grilă"

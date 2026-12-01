@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:06+0000\n"
-"PO-Revision-Date: 2026-11-11 11:03+0200\n"
+"POT-Creation-Date: 2026-12-01 01:01+0000\n"
+"PO-Revision-Date: 2026-11-28 14:32+0200\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -914,6 +914,7 @@ msgstr ""
 msgctxt "@info:status"
 msgid "Failed to move data for <application>%1</application> to the trash: %2"
 msgstr ""
+"Neizdevās pārvietot „<application>%1</application>“ datus uz atkritni: %2"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1137
 #, kde-format
@@ -990,7 +991,7 @@ msgstr "Ievadiet „Flatpak“ repozitorija URI (*.flatpakrepo):"
 msgid "Adding remote “%1” in %2 from %3"
 msgstr "Tiek pievienots attāls „%1“ uz „%2“ no „%3“"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:339
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:340
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -1000,7 +1001,7 @@ msgstr ""
 "Neizdodas izveidot „%1“ transakciju:<nl/>%2<nl/><nl/>Ziņojiet par kļūdu <a "
 "href='%3'>%3</a> vietnē"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:425
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:426
 #, kde-format
 msgctxt "fallback error message"
 msgid ""
@@ -1010,13 +1011,13 @@ msgstr ""
 "Notika iekšēja kļūda. Lūdzu, iesniedziet kļūdas ziņojumu „https://bugs.kde."
 "org/enter_bug.cgi?product=Discover“"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:463
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:464
 #, kde-format
 msgctxt "@title"
 msgid "Replacement Available"
 msgstr "Pieejams aizstājējs"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:465
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:466
 #, kde-kuit-format
 msgctxt ""
 "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
@@ -1036,13 +1037,13 @@ msgstr ""
 "starp programmu palaidēja izlases vienumiem, tā būs manuāli jānoņem un "
 "jāpievieno jaunā."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:473
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:474
 #, kde-format
 msgctxt "@title"
 msgid "Automatic Removal"
 msgstr "Automātiska noņemšana"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:475
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:476
 #, kde-kuit-format
 msgctxt ""
 "@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)"
@@ -1227,7 +1228,7 @@ msgstr "Kritiska kļūda aizmugursistēmā %1. Sazinieties ar izplatītāju."
 msgid "Wrong KNewStuff URI: %1"
 msgstr "Nepareiza „KNewStuff“ URI: %1"
 
-#: libdiscover/backends/KNSBackend/KNSResource.cpp:169
+#: libdiscover/backends/KNSBackend/KNSResource.cpp:172
 #, kde-format
 msgctxt "The name of the KDE Store"
 msgid "KDE Store"
@@ -1284,10 +1285,9 @@ msgstr ""
 "atbalstītu versiju."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:970
-#, fuzzy, kde-format
-#| msgid "Cannot remove “%1”"
+#, kde-format
 msgid "Cannot install “%1”"
-msgstr "Neizdodas noņemt „%1“"
+msgstr "Neizdodas ieinstalēt „%1“"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:980
 #, kde-format
@@ -2691,12 +2691,12 @@ msgstr "Atļaujas attiecībā uz %1"
 msgid "Snap"
 msgstr "Snap"
 
-#: libdiscover/backends/SnapBackend/SnapResource.cpp:579
+#: libdiscover/backends/SnapBackend/SnapResource.cpp:580
 #, kde-format
 msgid "Verified Publisher on snapcraft.io"
 msgstr "Pārbaudīts izplatītājs vietnē „snapcraft.io“"
 
-#: libdiscover/backends/SnapBackend/SnapResource.cpp:581
+#: libdiscover/backends/SnapBackend/SnapResource.cpp:582
 #, kde-format
 msgid "Starred Publisher on snapcraft.io"
 msgstr "Izcelts kā iecienīts publicētājs vietnē „snapcraft.io“"

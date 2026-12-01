@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-17 23:15+0000\n"
+"POT-Creation-Date: 2026-11-30 23:31+0000\n"
 "PO-Revision-Date: 2026-11-19 09:09+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -19,6 +19,365 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Lokalize 25.12.1\n"
+
+#: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
+#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/DiscoverObject.cpp:517 discover/main.cpp:120
+#, kde-format
+msgid "Discover"
+msgstr "Пошук"
+
+#: discover/bigscreen/main.cpp:59
+#, fuzzy, kde-format
+#| msgid "An application explorer"
+msgid "An application explorer for Plasma Bigscreen"
+msgstr "Програма для вивчення сховища програм"
+
+#: discover/bigscreen/main.cpp:61 discover/main.cpp:124
+#, kde-format
+msgid "© 2010-2026 Plasma Development Team"
+msgstr "© Команда розробників Плазми, 2010–2026"
+
+#: discover/bigscreen/main.cpp:62
+#, kde-format
+msgid "Devin Lin"
+msgstr ""
+
+#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Юрій Чорноіван"
+
+#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "yurchor@ukr.net"
+
+#: discover/bigscreen/qml/AppPage.qml:21
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip for badge with update counts"
+#| msgid "Updates available"
+msgid "Update available"
+msgstr "Доступні оновлення"
+
+#: discover/bigscreen/qml/AppPage.qml:22
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Installed"
+msgid "Installed"
+msgstr "Встановлено"
+
+#: discover/bigscreen/qml/AppPage.qml:23
+#, fuzzy, kde-format
+#| msgctxt "@info %1 is a person's age in number of years"
+#| msgid "%1+"
+msgctxt "@info minimum age to use an app"
+msgid "%1+"
+msgstr "%1+"
+
+#: discover/bigscreen/qml/AppPage.qml:27
+#, fuzzy, kde-format
+#| msgctxt "@label"
+#| msgid "Version:"
+msgctxt "@label"
+msgid "Version"
+msgstr "Версія:"
+
+#: discover/bigscreen/qml/AppPage.qml:28
+#, fuzzy, kde-format
+#| msgctxt "@item:inmenu sort by size"
+#| msgid "Size"
+msgctxt "@label"
+msgid "Size"
+msgstr "Розмір"
+
+#: discover/bigscreen/qml/AppPage.qml:29
+#, fuzzy, kde-format
+#| msgid "Sources"
+msgctxt "@label"
+msgid "Source"
+msgstr "Джерела"
+
+#: discover/bigscreen/qml/AppPage.qml:30
+#, fuzzy, kde-format
+#| msgctxt "label"
+#| msgid "License:"
+#| msgid_plural "Licenses:"
+msgctxt "@label"
+msgid "License"
+msgstr "Ліцензування:"
+
+#: discover/bigscreen/qml/AppPage.qml:31
+#, fuzzy, kde-format
+#| msgctxt "@item:inmenu sort by release date"
+#| msgid "Release date"
+msgctxt "@label"
+msgid "Released"
+msgstr "Дата випуску"
+
+#: discover/bigscreen/qml/AppPage.qml:105
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Next Screenshot"
+msgctxt "@title"
+msgid "Screenshots"
+msgstr "Наступний знімок вікна"
+
+#: discover/bigscreen/qml/AppPage.qml:116
+#, kde-format
+msgctxt "@info"
+msgid "Screenshot %1 of %2"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:141
+#: discover/bigscreen/qml/SettingsPage.qml:61
+#, fuzzy, kde-format
+#| msgctxt "@action opens about page"
+#| msgid "&About"
+msgctxt "@title"
+msgid "About"
+msgstr "Пр&о програму"
+
+#: discover/bigscreen/qml/AppPage.qml:183
+#, fuzzy, kde-format
+#| msgid "Show more..."
+msgctxt "@action:button"
+msgid "Show more"
+msgstr "Докладніше…"
+
+#: discover/bigscreen/qml/AppPage.qml:234
+#, fuzzy, kde-format
+#| msgctxt "@action:button remove application"
+#| msgid "Remove"
+msgctxt "@title:window"
+msgid "Remove %1?"
+msgstr "Вилучити"
+
+#: discover/bigscreen/qml/AppPage.qml:238
+#, kde-format
+msgid "You can install it again later."
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:243
+#, fuzzy, kde-format
+#| msgctxt "@action:button remove application"
+#| msgid "Remove"
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Вилучити"
+
+#: discover/bigscreen/qml/HomePage.qml:42
+#, fuzzy, kde-format
+#| msgctxt "@info placeholdermessage text"
+#| msgid "Unable to load applications"
+msgid "Unable to load apps"
+msgstr "Не вдалося завантажити програми"
+
+#: discover/bigscreen/qml/HomePage.qml:43
+#, kde-format
+msgid "Check your internet connection, or the sources in settings."
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:77
+#, fuzzy, kde-format
+#| msgid "Featured"
+msgctxt "@title"
+msgid "Featured"
+msgstr "Рекомендовані"
+
+#: discover/bigscreen/qml/HomePage.qml:85
+#, fuzzy, kde-format
+#| msgctxt "@title:group"
+#| msgid "Most Popular"
+msgctxt "@title"
+msgid "Most popular"
+msgstr "Найпопулярніші"
+
+#: discover/bigscreen/qml/HomePage.qml:93
+#, kde-format
+msgctxt "@title"
+msgid "Watch"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:98
+#, fuzzy, kde-format
+#| msgid "List"
+msgctxt "@title"
+msgid "Listen"
+msgstr "Список"
+
+#: discover/bigscreen/qml/HomePage.qml:103
+#, kde-format
+msgctxt "@title"
+msgid "Games"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:108
+#, kde-format
+msgctxt "@title"
+msgid "Emulators"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:113
+#, kde-format
+msgctxt "@title"
+msgid "Recently updated"
+msgstr ""
+
+#: discover/bigscreen/qml/InstallButton.qml:26
+#, fuzzy, kde-format
+#| msgctxt "TransactioName TransactionStatus"
+#| msgid "%1 %2"
+msgctxt "%1 is a status such as Downloading, %2 is a percentage"
+msgid "%1 %2%"
+msgstr "%1 %2"
+
+#: discover/bigscreen/qml/InstallButton.qml:30
+#, kde-format
+msgid "Loading…"
+msgstr "Завантаження…"
+
+#: discover/bigscreen/qml/InstallButton.qml:33
+#, fuzzy, kde-format
+#| msgctxt "@action:button remove application"
+#| msgid "Remove"
+msgid "Remove"
+msgstr "Вилучити"
+
+#: discover/bigscreen/qml/InstallButton.qml:35
+#, fuzzy, kde-format
+#| msgctxt "@action:button install application"
+#| msgid "Install"
+msgid "Install"
+msgstr "Встановити"
+
+#: discover/bigscreen/qml/Main.qml:19
+#, fuzzy, kde-format
+#| msgid "&Updates (%1)"
+msgctxt "@title %1 is the number of updates"
+msgid "Updates (%1)"
+msgstr "О&новлення (%1)"
+
+#: discover/bigscreen/qml/Main.qml:20
+#: discover/bigscreen/qml/SettingsPage.qml:27
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Updates"
+msgctxt "@title"
+msgid "Updates"
+msgstr "Оновлення"
+
+#: discover/bigscreen/qml/Main.qml:28
+#, fuzzy, kde-format
+#| msgctxt "@title:window the name of a top-level 'home' page"
+#| msgid "Home"
+msgctxt "@title"
+msgid "Home"
+msgstr "Домівка"
+
+#: discover/bigscreen/qml/Main.qml:33
+#, kde-format
+msgctxt "@title"
+msgid "Browse"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:37
+#, fuzzy, kde-format
+#| msgid "Libraries"
+msgctxt "@title"
+msgid "Library"
+msgstr "Бібліотеки"
+
+#: discover/bigscreen/qml/Main.qml:45
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Search"
+msgctxt "@title"
+msgid "Search"
+msgstr "Пошук"
+
+#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/SettingsPage.qml:14
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Settings"
+msgctxt "@title"
+msgid "Settings"
+msgstr "Параметри"
+
+#: discover/bigscreen/qml/ScreenshotPage.qml:83
+#, kde-format
+msgctxt "%1 is the current screenshot, %2 how many there are"
+msgid "%1 / %2"
+msgstr ""
+
+#: discover/bigscreen/qml/SearchPage.qml:28
+#, fuzzy, kde-format
+#| msgctxt "@info:placeholder for search field"
+#| msgid "Search…"
+msgid "Search for apps…"
+msgstr "Пошук"
+
+#: discover/bigscreen/qml/SearchPage.qml:58
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title %1 is mimetype description"
+#| msgid "Resources for “%1”"
+msgid "No apps found for “%1”"
+msgstr "Ресурси для «%1»"
+
+#: discover/bigscreen/qml/SearchPage.qml:59
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Search"
+msgid "Search apps"
+msgstr "Пошук"
+
+#: discover/bigscreen/qml/SettingsPage.qml:35
+#, fuzzy, kde-format
+#| msgid "Checking for updates..."
+msgctxt "@action:button"
+msgid "Check for updates"
+msgstr "Шукаємо оновлення…"
+
+#: discover/bigscreen/qml/SettingsPage.qml:37
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip for badge with update counts"
+#| msgid "Updates available"
+msgid "1 update available"
+msgid_plural "%1 updates available"
+msgstr[0] "Доступні оновлення"
+msgstr[1] "Доступні оновлення"
+msgstr[2] "Доступні оновлення"
+msgstr[3] "Доступні оновлення"
+
+#: discover/bigscreen/qml/SettingsPage.qml:38
+#, kde-format
+msgid "Look for new versions of your apps and system"
+msgstr ""
+
+#: discover/bigscreen/qml/SettingsPage.qml:48
+#, kde-format
+msgctxt "@title"
+msgid "Appearance"
+msgstr ""
+
+#: discover/bigscreen/qml/StateBadge.qml:32
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Updates"
+msgctxt "@info:status the app has an update"
+msgid "Update"
+msgstr "Оновлення"
+
+#: discover/bigscreen/qml/StateBadge.qml:50
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Installed"
+msgctxt "@info:status"
+msgid "Installed"
+msgstr "Встановлено"
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -126,12 +485,6 @@ msgstr ""
 "(Немає запису для %1)<nl/><nl/>Будь ласка, <link url='%2'>повідомте про цю "
 "проблему %3.</link>"
 
-#: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
-#: discover/main.cpp:120
-#, kde-format
-msgid "Discover"
-msgstr "Пошук"
-
 #: discover/DiscoverObject.cpp:518
 #, kde-format
 msgid ""
@@ -204,11 +557,6 @@ msgstr "Підтримує appstream: схема адрес"
 msgid "An application explorer"
 msgstr "Програма для вивчення сховища програм"
 
-#: discover/main.cpp:124
-#, kde-format
-msgid "© 2010-2026 Plasma Development Team"
-msgstr "© Команда розробників Плазми, 2010–2026"
-
 #: discover/main.cpp:125
 #, kde-format
 msgid "Aleix Pol Gonzalez"
@@ -233,18 +581,6 @@ msgstr "Dan Leinir Turthra Jensen"
 #, kde-format
 msgid "KNewStuff"
 msgstr "KNewStuff"
-
-#: discover/main.cpp:139
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "Юрій Чорноіван"
-
-#: discover/main.cpp:139
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "yurchor@ukr.net"
 
 #: discover/main.cpp:159
 #, kde-format
@@ -1957,9 +2293,6 @@ msgstr "Скасувати"
 #~ msgid "Update from:"
 #~ msgstr "Оновлення з:"
 
-#~ msgid "&Updates (%1)"
-#~ msgstr "О&новлення (%1)"
-
 #~| msgid "Please report this issue to the packagers of your distribution."
 #~ msgctxt "@info %1 is an additional error reference"
 #~ msgid ""
@@ -2135,22 +2468,12 @@ msgstr "Скасувати"
 #~ msgid "Error message copied to clipboard"
 #~ msgstr "Повідомлення про помилку скопійовано до буфера обміну даними"
 
-#~ msgid "Sources"
-#~ msgstr "Джерела"
-
 #~ msgid "Distributed by"
 #~ msgstr "Поширювач"
-
-#~ msgid "Featured"
-#~ msgstr "Рекомендовані"
 
 #~ msgctxt "Short for 'show updates'"
 #~ msgid "Show"
 #~ msgstr "Показати"
-
-#~| msgid "More..."
-#~ msgid "Show more..."
-#~ msgstr "Докладніше…"
 
 #~ msgid "proprietary"
 #~ msgstr "пропрієтарний"
@@ -2162,9 +2485,6 @@ msgstr "Скасувати"
 
 #~ msgid "Quit Anyway"
 #~ msgstr "Вийти попри це"
-
-#~ msgid "Loading…"
-#~ msgstr "Завантаження…"
 
 #~ msgid "Return to the Featured page"
 #~ msgstr "Повернутися до сторінки рекомендацій"
@@ -2337,9 +2657,6 @@ msgstr "Скасувати"
 #~ msgid "Review..."
 #~ msgstr "Рецензування…"
 
-#~ msgid "Checking for updates..."
-#~ msgstr "Шукаємо оновлення…"
-
 #~ msgid "No Updates"
 #~ msgstr "Немає оновлень"
 
@@ -2376,9 +2693,6 @@ msgstr "Скасувати"
 #~ "<ul><li>KDE Frameworks %1</li><li>Qt %2 (зібрано з %3)</li><li>Система "
 #~ "керування вікнами <em>%4</em></li></ul>"
 
-#~ msgid "Libraries"
-#~ msgstr "Бібліотеки"
-
 #~ msgid "Authors"
 #~ msgstr "Автори"
 
@@ -2402,10 +2716,6 @@ msgstr "Скасувати"
 #~ msgctxt "@info"
 #~ msgid "Looking for updates"
 #~ msgstr "Шукаємо оновлення"
-
-#~ msgctxt "TransactioName TransactionStatus"
-#~ msgid "%1 %2"
-#~ msgstr "%1 %2"
 
 #~ msgid "Summary:"
 #~ msgstr "Резюме:"
@@ -2481,9 +2791,6 @@ msgstr "Скасувати"
 
 #~ msgid "Origin"
 #~ msgstr "Походження"
-
-#~ msgid "List"
-#~ msgstr "Список"
 
 #~ msgid "Grid"
 #~ msgstr "Таблиця"

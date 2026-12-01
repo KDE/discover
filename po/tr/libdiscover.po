@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extragear-sysadmin-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:06+0000\n"
+"POT-Creation-Date: 2026-12-01 01:01+0000\n"
 "PO-Revision-Date: 2026-11-26 16:54+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -1005,7 +1005,7 @@ msgstr "Bir Flatpak deposu URI’si gir (*.flatpakrepo):"
 msgid "Adding remote “%1” in %2 from %3"
 msgstr "%2 içindeki “%1” uzak sunucusu %3 konumundan ekleniyor"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:339
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:340
 #, kde-format
 msgctxt "@info:status"
 msgid ""
@@ -1015,7 +1015,7 @@ msgstr ""
 "“%1” için işlem oluşturulamıyor:<nl/>%2<nl/><nl/>Bunu, <a href='%3'>%3</a> "
 "topluluğuna bildirin."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:425
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:426
 #, kde-format
 msgctxt "fallback error message"
 msgid ""
@@ -1025,13 +1025,13 @@ msgstr ""
 "Bir iç hata oluştu. Lütfen https://bugs.kde.org/enter_bug.cgi?"
 "product=Discover adresinden bir hata kaydı açın."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:463
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:464
 #, kde-format
 msgctxt "@title"
 msgid "Replacement Available"
 msgstr "Alternatif Kullanılabilir"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:465
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:466
 #, kde-kuit-format
 msgctxt ""
 "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
@@ -1050,13 +1050,13 @@ msgstr ""
 "><nl/>Eski uygulama panelinizde veya Uygulama Başlatıcısı favorilerinizde "
 "bulunuyorsa onu kaldırmanız ve yenisini elle eklemeniz gerekecektir."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:473
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:474
 #, kde-format
 msgctxt "@title"
 msgid "Automatic Removal"
 msgstr "Kendiliğinden Kaldır"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:475
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:476
 #, kde-kuit-format
 msgctxt ""
 "@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)"
@@ -1242,7 +1242,7 @@ msgstr "%1 arka ucunda ele alınmamış hata. Dağıtıcınız ile iletişime ge
 msgid "Wrong KNewStuff URI: %1"
 msgstr "Hatalı KNewStuff URI’si: %1"
 
-#: libdiscover/backends/KNSBackend/KNSResource.cpp:169
+#: libdiscover/backends/KNSBackend/KNSResource.cpp:172
 #, kde-format
 msgctxt "The name of the KDE Store"
 msgid "KDE Store"
@@ -2702,12 +2702,12 @@ msgstr "%1 İzinleri"
 msgid "Snap"
 msgstr "Snap"
 
-#: libdiscover/backends/SnapBackend/SnapResource.cpp:579
+#: libdiscover/backends/SnapBackend/SnapResource.cpp:580
 #, kde-format
 msgid "Verified Publisher on snapcraft.io"
 msgstr "snapcraft.io üzerinde Doğrulanmış Yayımcı"
 
-#: libdiscover/backends/SnapBackend/SnapResource.cpp:581
+#: libdiscover/backends/SnapBackend/SnapResource.cpp:582
 #, kde-format
 msgid "Starred Publisher on snapcraft.io"
 msgstr "snapcraft.io Üzerinde Yıldızlı Yayımcı"

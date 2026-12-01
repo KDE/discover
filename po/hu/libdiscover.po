@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:06+0000\n"
+"POT-Creation-Date: 2026-12-01 01:01+0000\n"
 "PO-Revision-Date: 2026-06-18 22:23+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -1013,7 +1013,7 @@ msgstr "Adjon meg egy Flatpak tároló URI-t (*.flatpakrepo)"
 msgid "Adding remote “%1” in %2 from %3"
 msgstr "„%1” hozzáadása itt: %2, innen: %3"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:339
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:340
 #, fuzzy, kde-format
 #| msgctxt "@info:status"
 #| msgid ""
@@ -1027,7 +1027,7 @@ msgstr ""
 "Nem hozható létre tranzakció ehhez: „%1”:<nl/>%2<nl/><nl/>Jelentse ezt itt:"
 "<a href='%3'>%3</a>"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:425
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:426
 #, kde-format
 msgctxt "fallback error message"
 msgid ""
@@ -1037,13 +1037,13 @@ msgstr ""
 "Belső hiba történt. Kérjük, küldjön hibajelzést a https://bugs.kde.org/"
 "enter_bug.cgi?product=Discover címen"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:463
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:464
 #, kde-format
 msgctxt "@title"
 msgid "Replacement Available"
 msgstr "Csere érhető el"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:465
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:466
 #, fuzzy, kde-kuit-format
 #| msgctxt ""
 #| "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
@@ -1065,13 +1065,13 @@ msgstr ""
 "A(z) <resource>%1</resource> nem kap többé frissítéseket.<nl/><nl/>Cseréli "
 "a(z) <resource>%2</resource> által biztosított támogatott verzióra?"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:473
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:474
 #, kde-format
 msgctxt "@title"
 msgid "Automatic Removal"
 msgstr "Automatikus eltávolítás"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:475
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:476
 #, kde-kuit-format
 msgctxt ""
 "@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)"
@@ -1262,7 +1262,7 @@ msgstr "Nem kezelt hiba a(z) %1 backendben. Lépjen kapcsolatba a terjesztővel.
 msgid "Wrong KNewStuff URI: %1"
 msgstr "Hibás KNewStuff URI: %1"
 
-#: libdiscover/backends/KNSBackend/KNSResource.cpp:169
+#: libdiscover/backends/KNSBackend/KNSResource.cpp:172
 #, kde-format
 msgctxt "The name of the KDE Store"
 msgid "KDE Store"
@@ -2765,12 +2765,12 @@ msgstr "A(z) %1 jogosultságai"
 msgid "Snap"
 msgstr "Snap"
 
-#: libdiscover/backends/SnapBackend/SnapResource.cpp:579
+#: libdiscover/backends/SnapBackend/SnapResource.cpp:580
 #, kde-format
 msgid "Verified Publisher on snapcraft.io"
 msgstr "Ellenőrzött kiadó a snapcraft.io-n"
 
-#: libdiscover/backends/SnapBackend/SnapResource.cpp:581
+#: libdiscover/backends/SnapBackend/SnapResource.cpp:582
 #, kde-format
 msgid "Starred Publisher on snapcraft.io"
 msgstr "Minősített kiadó a snapcraft.io-n"

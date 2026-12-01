@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-17 23:15+0000\n"
+"POT-Creation-Date: 2026-11-30 23:31+0000\n"
 "PO-Revision-Date: 2024-12-15 15:57+0530\n"
 "Last-Translator: Kali <EMAIL@ADDRESS>\n"
 "Language-Team: Hindi <fedora-trans-hi@redhat.com>\n"
@@ -16,6 +16,302 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+#: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
+#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/DiscoverObject.cpp:517 discover/main.cpp:120
+#, kde-format
+msgid "Discover"
+msgstr ""
+
+#: discover/bigscreen/main.cpp:59
+#, kde-format
+msgid "An application explorer for Plasma Bigscreen"
+msgstr ""
+
+#: discover/bigscreen/main.cpp:61 discover/main.cpp:124
+#, kde-format
+msgid "© 2010-2026 Plasma Development Team"
+msgstr ""
+
+#: discover/bigscreen/main.cpp:62
+#, kde-format
+msgid "Devin Lin"
+msgstr ""
+
+#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr ""
+
+#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:21
+#, kde-format
+msgid "Update available"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:22
+#, kde-format
+msgid "Installed"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:23
+#, kde-format
+msgctxt "@info minimum age to use an app"
+msgid "%1+"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:27
+#, kde-format
+msgctxt "@label"
+msgid "Version"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:28
+#, kde-format
+msgctxt "@label"
+msgid "Size"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:29
+#, kde-format
+msgctxt "@label"
+msgid "Source"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:30
+#, kde-format
+msgctxt "@label"
+msgid "License"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:31
+#, kde-format
+msgctxt "@label"
+msgid "Released"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:105
+#, kde-format
+msgctxt "@title"
+msgid "Screenshots"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:116
+#, kde-format
+msgctxt "@info"
+msgid "Screenshot %1 of %2"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:141
+#: discover/bigscreen/qml/SettingsPage.qml:61
+#, kde-format
+msgctxt "@title"
+msgid "About"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:183
+#, kde-format
+msgctxt "@action:button"
+msgid "Show more"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:234
+#, kde-format
+msgctxt "@title:window"
+msgid "Remove %1?"
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:238
+#, kde-format
+msgid "You can install it again later."
+msgstr ""
+
+#: discover/bigscreen/qml/AppPage.qml:243
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:42
+#, kde-format
+msgid "Unable to load apps"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:43
+#, kde-format
+msgid "Check your internet connection, or the sources in settings."
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:77
+#, kde-format
+msgctxt "@title"
+msgid "Featured"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:85
+#, kde-format
+msgctxt "@title"
+msgid "Most popular"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:93
+#, kde-format
+msgctxt "@title"
+msgid "Watch"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:98
+#, kde-format
+msgctxt "@title"
+msgid "Listen"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:103
+#, kde-format
+msgctxt "@title"
+msgid "Games"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:108
+#, kde-format
+msgctxt "@title"
+msgid "Emulators"
+msgstr ""
+
+#: discover/bigscreen/qml/HomePage.qml:113
+#, kde-format
+msgctxt "@title"
+msgid "Recently updated"
+msgstr ""
+
+#: discover/bigscreen/qml/InstallButton.qml:26
+#, kde-format
+msgctxt "%1 is a status such as Downloading, %2 is a percentage"
+msgid "%1 %2%"
+msgstr ""
+
+#: discover/bigscreen/qml/InstallButton.qml:30
+#, kde-format
+msgid "Loading…"
+msgstr ""
+
+#: discover/bigscreen/qml/InstallButton.qml:33
+#, kde-format
+msgid "Remove"
+msgstr ""
+
+#: discover/bigscreen/qml/InstallButton.qml:35
+#, kde-format
+msgid "Install"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:19
+#, kde-format
+msgctxt "@title %1 is the number of updates"
+msgid "Updates (%1)"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:20
+#: discover/bigscreen/qml/SettingsPage.qml:27
+#, kde-format
+msgctxt "@title"
+msgid "Updates"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:28
+#, kde-format
+msgctxt "@title"
+msgid "Home"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:33
+#, kde-format
+msgctxt "@title"
+msgid "Browse"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:37
+#, kde-format
+msgctxt "@title"
+msgid "Library"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:45
+#, kde-format
+msgctxt "@title"
+msgid "Search"
+msgstr ""
+
+#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/SettingsPage.qml:14
+#, kde-format
+msgctxt "@title"
+msgid "Settings"
+msgstr ""
+
+#: discover/bigscreen/qml/ScreenshotPage.qml:83
+#, kde-format
+msgctxt "%1 is the current screenshot, %2 how many there are"
+msgid "%1 / %2"
+msgstr ""
+
+#: discover/bigscreen/qml/SearchPage.qml:28
+#, kde-format
+msgid "Search for apps…"
+msgstr ""
+
+#: discover/bigscreen/qml/SearchPage.qml:58
+#, kde-format
+msgid "No apps found for “%1”"
+msgstr ""
+
+#: discover/bigscreen/qml/SearchPage.qml:59
+#, kde-format
+msgid "Search apps"
+msgstr ""
+
+#: discover/bigscreen/qml/SettingsPage.qml:35
+#, kde-format
+msgctxt "@action:button"
+msgid "Check for updates"
+msgstr ""
+
+#: discover/bigscreen/qml/SettingsPage.qml:37
+#, kde-format
+msgid "1 update available"
+msgid_plural "%1 updates available"
+msgstr[0] ""
+msgstr[1] ""
+
+#: discover/bigscreen/qml/SettingsPage.qml:38
+#, kde-format
+msgid "Look for new versions of your apps and system"
+msgstr ""
+
+#: discover/bigscreen/qml/SettingsPage.qml:48
+#, kde-format
+msgctxt "@title"
+msgid "Appearance"
+msgstr ""
+
+#: discover/bigscreen/qml/StateBadge.qml:32
+#, kde-format
+msgctxt "@info:status the app has an update"
+msgid "Update"
+msgstr ""
+
+#: discover/bigscreen/qml/StateBadge.qml:50
+#, kde-format
+msgctxt "@info:status"
+msgid "Installed"
+msgstr ""
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -101,12 +397,6 @@ msgid ""
 "link>"
 msgstr ""
 
-#: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
-#: discover/main.cpp:120
-#, kde-format
-msgid "Discover"
-msgstr ""
-
 #: discover/DiscoverObject.cpp:518
 #, kde-format
 msgid ""
@@ -173,11 +463,6 @@ msgstr ""
 msgid "An application explorer"
 msgstr ""
 
-#: discover/main.cpp:124
-#, kde-format
-msgid "© 2010-2026 Plasma Development Team"
-msgstr ""
-
 #: discover/main.cpp:125
 #, kde-format
 msgid "Aleix Pol Gonzalez"
@@ -201,18 +486,6 @@ msgstr ""
 #: discover/main.cpp:132
 #, kde-format
 msgid "KNewStuff"
-msgstr ""
-
-#: discover/main.cpp:139
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr ""
-
-#: discover/main.cpp:139
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
 msgstr ""
 
 #: discover/main.cpp:159
