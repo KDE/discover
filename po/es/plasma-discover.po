@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: plasma-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 23:31+0000\n"
-"PO-Revision-Date: 2026-11-19 13:21+0100\n"
+"PO-Revision-Date: 2026-12-02 00:03+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -28,10 +28,9 @@ msgid "Discover"
 msgstr "Discover"
 
 #: discover/bigscreen/main.cpp:59
-#, fuzzy, kde-format
-#| msgid "An application explorer"
+#, kde-format
 msgid "An application explorer for Plasma Bigscreen"
-msgstr "Un explorador de aplicaciones"
+msgstr "Un explorador de aplicaciones para Plasma Bigscreen"
 
 #: discover/bigscreen/main.cpp:61 discover/main.cpp:124
 #, kde-format
@@ -41,7 +40,7 @@ msgstr "© 2010-2026 El equipo de desarrollo de Plasma"
 #: discover/bigscreen/main.cpp:62
 #, kde-format
 msgid "Devin Lin"
-msgstr ""
+msgstr "Devin Lin"
 
 #: discover/bigscreen/main.cpp:66 discover/main.cpp:139
 #, kde-format
@@ -56,142 +55,111 @@ msgid "Your emails"
 msgstr "ecuadra@eloihr.net"
 
 #: discover/bigscreen/qml/AppPage.qml:21
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip for badge with update counts"
-#| msgid "Updates available"
+#, kde-format
 msgid "Update available"
-msgstr "Hay actualizaciones disponibles"
+msgstr "Actualización disponible"
 
 #: discover/bigscreen/qml/AppPage.qml:22
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Installed"
+#, kde-format
 msgid "Installed"
 msgstr "Instalado"
 
 #: discover/bigscreen/qml/AppPage.qml:23
-#, fuzzy, kde-format
-#| msgctxt "@info %1 is a person's age in number of years"
-#| msgid "%1+"
+#, kde-format
 msgctxt "@info minimum age to use an app"
 msgid "%1+"
 msgstr "%1+"
 
 #: discover/bigscreen/qml/AppPage.qml:27
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Version:"
+#, kde-format
 msgctxt "@label"
 msgid "Version"
-msgstr "Versión:"
+msgstr "Versión"
 
 #: discover/bigscreen/qml/AppPage.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu sort by size"
-#| msgid "Size"
+#, kde-format
 msgctxt "@label"
 msgid "Size"
 msgstr "Tamaño"
 
 #: discover/bigscreen/qml/AppPage.qml:29
-#, fuzzy, kde-format
-#| msgctxt "@action:button add new package repository"
-#| msgid "Add Source…"
+#, kde-format
 msgctxt "@label"
 msgid "Source"
-msgstr "Añadir fuente…"
+msgstr "Fuente"
 
 #: discover/bigscreen/qml/AppPage.qml:30
-#, fuzzy, kde-format
-#| msgctxt "label"
-#| msgid "License:"
-#| msgid_plural "Licenses:"
+#, kde-format
 msgctxt "@label"
 msgid "License"
-msgstr "Licencia:"
+msgstr "Licencia"
 
 #: discover/bigscreen/qml/AppPage.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu sort by release date"
-#| msgid "Release date"
+#, kde-format
 msgctxt "@label"
 msgid "Released"
-msgstr "Fecha de publicación"
+msgstr "Publicación"
 
 #: discover/bigscreen/qml/AppPage.qml:105
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Next Screenshot"
+#, kde-format
 msgctxt "@title"
 msgid "Screenshots"
-msgstr "Captura de pantalla siguiente"
+msgstr "Capturas de pantalla"
 
 #: discover/bigscreen/qml/AppPage.qml:116
 #, kde-format
 msgctxt "@info"
 msgid "Screenshot %1 of %2"
-msgstr ""
+msgstr "Captura de pantalla %1 de %2"
 
 #: discover/bigscreen/qml/AppPage.qml:141
 #: discover/bigscreen/qml/SettingsPage.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action opens about page"
-#| msgid "&About"
+#, kde-format
 msgctxt "@title"
 msgid "About"
-msgstr "&Acerca de"
+msgstr "Acerca de"
 
 #: discover/bigscreen/qml/AppPage.qml:183
-#, fuzzy, kde-format
-#| msgctxt "@action:button next error if there are multiple"
-#| msgid "Show Next"
+#, kde-format
 msgctxt "@action:button"
 msgid "Show more"
-msgstr "Mostrar siguiente"
+msgstr "Mostrar más"
 
 #: discover/bigscreen/qml/AppPage.qml:234
-#, fuzzy, kde-format
-#| msgctxt "@action:button remove application"
-#| msgid "Remove"
+#, kde-format
 msgctxt "@title:window"
 msgid "Remove %1?"
-msgstr "Eliminar"
+msgstr "¿Eliminar %1?"
 
 #: discover/bigscreen/qml/AppPage.qml:238
 #, kde-format
 msgid "You can install it again later."
-msgstr ""
+msgstr "Puede volver a instalarla más tarde."
 
 #: discover/bigscreen/qml/AppPage.qml:243
-#, fuzzy, kde-format
-#| msgctxt "@action:button remove application"
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Eliminar"
 
 #: discover/bigscreen/qml/HomePage.qml:42
-#, fuzzy, kde-format
-#| msgctxt "@info placeholdermessage text"
-#| msgid "Unable to load applications"
+#, kde-format
 msgid "Unable to load apps"
 msgstr "No se pueden cargar aplicaciones"
 
 #: discover/bigscreen/qml/HomePage.qml:43
 #, kde-format
 msgid "Check your internet connection, or the sources in settings."
-msgstr ""
+msgstr "Compruebe la conexión a internet o las fuentes de las preferencias."
 
 #: discover/bigscreen/qml/HomePage.qml:77
 #, kde-format
 msgctxt "@title"
 msgid "Featured"
-msgstr ""
+msgstr "Destacado"
 
 #: discover/bigscreen/qml/HomePage.qml:85
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Most Popular"
+#, kde-format
 msgctxt "@title"
 msgid "Most popular"
 msgstr "Más popular"
@@ -200,80 +168,68 @@ msgstr "Más popular"
 #, kde-format
 msgctxt "@title"
 msgid "Watch"
-msgstr ""
+msgstr "Ver"
 
 #: discover/bigscreen/qml/HomePage.qml:98
 #, kde-format
 msgctxt "@title"
 msgid "Listen"
-msgstr ""
+msgstr "Oír"
 
 #: discover/bigscreen/qml/HomePage.qml:103
 #, kde-format
 msgctxt "@title"
 msgid "Games"
-msgstr ""
+msgstr "Juegos"
 
 #: discover/bigscreen/qml/HomePage.qml:108
 #, kde-format
 msgctxt "@title"
 msgid "Emulators"
-msgstr ""
+msgstr "Emuladores"
 
 #: discover/bigscreen/qml/HomePage.qml:113
 #, kde-format
 msgctxt "@title"
 msgid "Recently updated"
-msgstr ""
+msgstr "Actualizada recientemente"
 
 #: discover/bigscreen/qml/InstallButton.qml:26
 #, kde-format
 msgctxt "%1 is a status such as Downloading, %2 is a percentage"
 msgid "%1 %2%"
-msgstr ""
+msgstr "%1 %2 %"
 
 #: discover/bigscreen/qml/InstallButton.qml:30
-#, fuzzy, kde-format
-#| msgctxt "State being fetched"
-#| msgid "Loading…"
+#, kde-format
 msgid "Loading…"
 msgstr "Cargando…"
 
 #: discover/bigscreen/qml/InstallButton.qml:33
-#, fuzzy, kde-format
-#| msgctxt "@action:button remove application"
-#| msgid "Remove"
+#, kde-format
 msgid "Remove"
 msgstr "Eliminar"
 
 #: discover/bigscreen/qml/InstallButton.qml:35
-#, fuzzy, kde-format
-#| msgctxt "@action:button install application"
-#| msgid "Install"
+#, kde-format
 msgid "Install"
 msgstr "Instalar"
 
 #: discover/bigscreen/qml/Main.qml:19
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Updates"
+#, kde-format
 msgctxt "@title %1 is the number of updates"
 msgid "Updates (%1)"
-msgstr "Actualizaciones"
+msgstr "Actualizaciones (%1)"
 
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Updates"
+#, kde-format
 msgctxt "@title"
 msgid "Updates"
 msgstr "Actualizaciones"
 
 #: discover/bigscreen/qml/Main.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@title:window the name of a top-level 'home' page"
-#| msgid "Home"
+#, kde-format
 msgctxt "@title"
 msgid "Home"
 msgstr "Inicio"
@@ -282,27 +238,23 @@ msgstr "Inicio"
 #, kde-format
 msgctxt "@title"
 msgid "Browse"
-msgstr ""
+msgstr "Explorar"
 
 #: discover/bigscreen/qml/Main.qml:37
 #, kde-format
 msgctxt "@title"
 msgid "Library"
-msgstr ""
+msgstr "Biblioteca"
 
 #: discover/bigscreen/qml/Main.qml:45
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Search"
+#, kde-format
 msgctxt "@title"
 msgid "Search"
-msgstr "Búsqueda"
+msgstr "Buscar"
 
 #: discover/bigscreen/qml/Main.qml:101
 #: discover/bigscreen/qml/SettingsPage.qml:14
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Settings"
+#, kde-format
 msgctxt "@title"
 msgid "Settings"
 msgstr "Preferencias"
@@ -311,72 +263,58 @@ msgstr "Preferencias"
 #, kde-format
 msgctxt "%1 is the current screenshot, %2 how many there are"
 msgid "%1 / %2"
-msgstr ""
+msgstr "%1 / %2"
 
 #: discover/bigscreen/qml/SearchPage.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@info:placeholder for search field"
-#| msgid "Search…"
+#, kde-format
 msgid "Search for apps…"
-msgstr "Buscar…"
+msgstr "Buscar aplicaciones…"
 
 #: discover/bigscreen/qml/SearchPage.qml:58
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title %1 is mimetype description"
-#| msgid "Resources for “%1”"
+#, kde-format
 msgid "No apps found for “%1”"
-msgstr "Recursos para «%1»"
+msgstr "No se han encontrado aplicaciones para «%1»"
 
 #: discover/bigscreen/qml/SearchPage.qml:59
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Search"
+#, kde-format
 msgid "Search apps"
-msgstr "Búsqueda"
+msgstr "Buscar aplicaciones"
 
 #: discover/bigscreen/qml/SettingsPage.qml:35
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Should check for updates"
+#, kde-format
 msgctxt "@action:button"
 msgid "Check for updates"
-msgstr "Se deben comprobar las actualizaciones"
+msgstr "Comprobar actualizaciones"
 
 #: discover/bigscreen/qml/SettingsPage.qml:37
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip for badge with update counts"
-#| msgid "Updates available"
+#, kde-format
 msgid "1 update available"
 msgid_plural "%1 updates available"
-msgstr[0] "Hay actualizaciones disponibles"
-msgstr[1] "Hay actualizaciones disponibles"
+msgstr[0] "1 actualización disponible"
+msgstr[1] "%1 actualizaciones disponibles"
 
 #: discover/bigscreen/qml/SettingsPage.qml:38
 #, kde-format
 msgid "Look for new versions of your apps and system"
-msgstr ""
+msgstr "Buscar nuevas versiones de sus aplicaciones y del sistema"
 
 #: discover/bigscreen/qml/SettingsPage.qml:48
 #, kde-format
 msgctxt "@title"
 msgid "Appearance"
-msgstr ""
+msgstr "Aspecto visual"
 
 #: discover/bigscreen/qml/StateBadge.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Updates"
+#, kde-format
 msgctxt "@info:status the app has an update"
 msgid "Update"
-msgstr "Actualizaciones"
+msgstr "Actualización"
 
 #: discover/bigscreen/qml/StateBadge.qml:50
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Installed"
+#, kde-format
 msgctxt "@info:status"
 msgid "Installed"
-msgstr "Instalado"
+msgstr "Instalada"
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -1593,7 +1531,7 @@ msgstr "Complementos para %1"
 msgctxt ""
 "@action:button opens progress overlay sheet, %1 is percentage completion"
 msgid "Tasks (%1%)"
-msgstr "Tareas (%1 %)"
+msgstr "Tareas (%1 %)"
 
 #: discover/qml/ProgressView.qml:31
 #, kde-format

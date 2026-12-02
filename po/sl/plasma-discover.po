@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 23:31+0000\n"
-"PO-Revision-Date: 2026-08-23 08:40+0200\n"
+"PO-Revision-Date: 2026-12-01 10:45+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
 #: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
@@ -58,19 +58,21 @@ msgstr "matjaz.jeran@amis.net,miles@filmsi.net"
 
 #: discover/bigscreen/qml/AppPage.qml:21
 #, fuzzy, kde-format
+#| msgctxt "@info:tooltip for badge with update counts"
 #| msgid "Updates available"
 msgid "Update available"
 msgstr "Na voljo so posodobitve"
 
 #: discover/bigscreen/qml/AppPage.qml:22
 #, fuzzy, kde-format
+#| msgctxt "@title:window page title"
 #| msgid "Installed"
 msgid "Installed"
 msgstr "Nameščeno"
 
 #: discover/bigscreen/qml/AppPage.qml:23
 #, fuzzy, kde-format
-#| msgctxt "@item %1 is a person's age in number of years"
+#| msgctxt "@info %1 is a person's age in number of years"
 #| msgid "%1+"
 msgctxt "@info minimum age to use an app"
 msgid "%1+"
@@ -78,7 +80,7 @@ msgstr "%1+"
 
 #: discover/bigscreen/qml/AppPage.qml:27
 #, fuzzy, kde-format
-#| msgctxt "@info"
+#| msgctxt "@label"
 #| msgid "Version:"
 msgctxt "@label"
 msgid "Version"
@@ -86,6 +88,7 @@ msgstr "Različica:"
 
 #: discover/bigscreen/qml/AppPage.qml:28
 #, fuzzy, kde-format
+#| msgctxt "@item:inmenu sort by size"
 #| msgid "Size"
 msgctxt "@label"
 msgid "Size"
@@ -100,7 +103,7 @@ msgstr "Viri"
 
 #: discover/bigscreen/qml/AppPage.qml:30
 #, fuzzy, kde-format
-#| msgctxt "@info"
+#| msgctxt "label"
 #| msgid "License:"
 #| msgid_plural "Licenses:"
 msgctxt "@label"
@@ -109,6 +112,7 @@ msgstr "Licence:"
 
 #: discover/bigscreen/qml/AppPage.qml:31
 #, fuzzy, kde-format
+#| msgctxt "@item:inmenu sort by release date"
 #| msgid "Release date"
 msgctxt "@label"
 msgid "Released"
@@ -131,6 +135,7 @@ msgstr ""
 #: discover/bigscreen/qml/AppPage.qml:141
 #: discover/bigscreen/qml/SettingsPage.qml:61
 #, fuzzy, kde-format
+#| msgctxt "@action opens about page"
 #| msgid "&About"
 msgctxt "@title"
 msgid "About"
@@ -138,7 +143,7 @@ msgstr "O progr&amu"
 
 #: discover/bigscreen/qml/AppPage.qml:183
 #, fuzzy, kde-format
-#| msgctxt "@action:button"
+#| msgctxt "@action:button next error if there are multiple"
 #| msgid "Show Next"
 msgctxt "@action:button"
 msgid "Show more"
@@ -146,6 +151,7 @@ msgstr "Prikaži naslednjo"
 
 #: discover/bigscreen/qml/AppPage.qml:234
 #, fuzzy, kde-format
+#| msgctxt "@action:button remove application"
 #| msgid "Remove"
 msgctxt "@title:window"
 msgid "Remove %1?"
@@ -158,6 +164,7 @@ msgstr ""
 
 #: discover/bigscreen/qml/AppPage.qml:243
 #, fuzzy, kde-format
+#| msgctxt "@action:button remove application"
 #| msgid "Remove"
 msgctxt "@action:button"
 msgid "Remove"
@@ -165,9 +172,10 @@ msgstr "Odstrani"
 
 #: discover/bigscreen/qml/HomePage.qml:42
 #, fuzzy, kde-format
+#| msgctxt "@info placeholdermessage text"
 #| msgid "Unable to load applications"
 msgid "Unable to load apps"
-msgstr "Ni mogoče naložiti programov"
+msgstr "Ni mogoče naložiti aplikacij"
 
 #: discover/bigscreen/qml/HomePage.qml:43
 #, kde-format
@@ -232,13 +240,14 @@ msgstr "Nalaganje…"
 
 #: discover/bigscreen/qml/InstallButton.qml:33
 #, fuzzy, kde-format
+#| msgctxt "@action:button remove application"
 #| msgid "Remove"
 msgid "Remove"
 msgstr "Odstrani"
 
 #: discover/bigscreen/qml/InstallButton.qml:35
 #, fuzzy, kde-format
-#| msgctxt "@action:button"
+#| msgctxt "@action:button install application"
 #| msgid "Install"
 msgid "Install"
 msgstr "Namesti"
@@ -253,6 +262,7 @@ msgstr "Posodobitve (%1)"
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
 #, fuzzy, kde-format
+#| msgctxt "@title:window page title"
 #| msgid "Updates"
 msgctxt "@title"
 msgid "Updates"
@@ -280,6 +290,7 @@ msgstr ""
 
 #: discover/bigscreen/qml/Main.qml:45
 #, fuzzy, kde-format
+#| msgctxt "@title:window page title"
 #| msgid "Search"
 msgctxt "@title"
 msgid "Search"
@@ -288,6 +299,7 @@ msgstr "Iskanje"
 #: discover/bigscreen/qml/Main.qml:101
 #: discover/bigscreen/qml/SettingsPage.qml:14
 #, fuzzy, kde-format
+#| msgctxt "@title:window page title"
 #| msgid "Settings"
 msgctxt "@title"
 msgid "Settings"
@@ -301,18 +313,21 @@ msgstr ""
 
 #: discover/bigscreen/qml/SearchPage.qml:28
 #, fuzzy, kde-format
+#| msgctxt "@info:placeholder for search field"
 #| msgid "Search…"
 msgid "Search for apps…"
-msgstr "Iskanje …"
+msgstr "Iskanje…"
 
 #: discover/bigscreen/qml/SearchPage.qml:58
 #, fuzzy, kde-format
+#| msgctxt "@title:window page title %1 is mimetype description"
 #| msgid "Resources for “%1”"
 msgid "No apps found for “%1”"
 msgstr "Viri za “%1”"
 
 #: discover/bigscreen/qml/SearchPage.qml:59
 #, fuzzy, kde-format
+#| msgctxt "@title:window page title"
 #| msgid "Search"
 msgid "Search apps"
 msgstr "Iskanje"
@@ -327,6 +342,7 @@ msgstr "Preveriti bi morali za posodobitvami"
 
 #: discover/bigscreen/qml/SettingsPage.qml:37
 #, fuzzy, kde-format
+#| msgctxt "@info:tooltip for badge with update counts"
 #| msgid "Updates available"
 msgid "1 update available"
 msgid_plural "%1 updates available"
@@ -348,6 +364,7 @@ msgstr ""
 
 #: discover/bigscreen/qml/StateBadge.qml:32
 #, fuzzy, kde-format
+#| msgctxt "@title:window page title"
 #| msgid "Updates"
 msgctxt "@info:status the app has an update"
 msgid "Update"
@@ -355,6 +372,7 @@ msgstr "Posodobitve"
 
 #: discover/bigscreen/qml/StateBadge.qml:50
 #, fuzzy, kde-format
+#| msgctxt "@title:window page title"
 #| msgid "Installed"
 msgctxt "@info:status"
 msgid "Installed"
@@ -572,50 +590,43 @@ msgid "Available modes:\n"
 msgstr "Razpoložljivi načini:\n"
 
 #: discover/qml/AddonsView.qml:29
-#, fuzzy, kde-format
-#| msgid "Addons for %1"
+#, kde-format
 msgctxt "@title:window page title, addons page, %1 is app name"
 msgid "Addons for %1"
 msgstr "Dodatki za %1"
 
 #: discover/qml/AddonsView.qml:81
-#, fuzzy, kde-format
-#| msgid "More…"
+#, kde-format
 msgctxt "@action:button show more"
 msgid "More…"
 msgstr "Več …"
 
 #: discover/qml/AddonsView.qml:90
-#, fuzzy, kde-format
-#| msgid "Apply Changes"
+#, kde-format
 msgctxt "@action:button install/remove addons"
 msgid "Apply Changes"
 msgstr "Uveljavi spremembe"
 
 #: discover/qml/AddonsView.qml:98
-#, fuzzy, kde-format
-#| msgid "Reset"
+#, kde-format
 msgctxt "@action:button revert changes, don't install/remove addons"
 msgid "Reset"
 msgstr "Ponastavi"
 
 #: discover/qml/AddSourceDialog.qml:22
-#, fuzzy, kde-format
-#| msgid "Add New %1 Repository"
+#, kde-format
 msgctxt "@title:window page title %1 is display name e.g. Flatpak"
 msgid "Add New %1 Repository"
 msgstr "Dodaj novo %1 skladišče"
 
 #: discover/qml/AddSourceDialog.qml:46
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "@action:button add repository"
 msgid "Add"
 msgstr "Dodaj"
 
 #: discover/qml/AddSourceDialog.qml:51
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#, kde-format
 msgctxt "@action:button cancel adding repository"
 msgid "Cancel"
 msgstr "Prekliči"
@@ -624,11 +635,10 @@ msgstr "Prekliči"
 #, kde-format
 msgctxt "@info %1 is number of ratings"
 msgid "(%1)"
-msgstr ""
+msgstr "(%1)"
 
 #: discover/qml/ApplicationDelegate.qml:165
-#, fuzzy, kde-format
-#| msgid "No ratings"
+#, kde-format
 msgctxt "@info"
 msgid "No ratings"
 msgstr "Ni ocen"
@@ -788,8 +798,7 @@ msgid "From %1"
 msgstr "Iz %1"
 
 #: discover/qml/ApplicationPage.qml:209
-#, fuzzy, kde-format
-#| msgid "%1 - %2"
+#, kde-format
 msgctxt "@option:radio %1 is source, %2 is version"
 msgid "%1 - %2"
 msgstr "%1 – %2"
@@ -813,25 +822,22 @@ msgid "Screenshots not available for %1"
 msgstr "Zaslonske slike niso na voljo za %1"
 
 #: discover/qml/ApplicationPage.qml:436
-#, fuzzy, kde-format
-#| msgid "What’s New"
+#, kde-format
 msgctxt "@title:group heading for changelog"
 msgid "What’s New"
 msgstr "Kaj je novega"
 
 #: discover/qml/ApplicationPage.qml:469
-#, fuzzy, kde-format
-#| msgid "Reviews"
+#, kde-format
 msgctxt "@title:group heading for reviews"
 msgid "Reviews"
 msgstr "Mnenja"
 
 #: discover/qml/ApplicationPage.qml:480
-#, fuzzy, kde-format
-#| msgid "Loading reviews for %1"
+#, kde-format
 msgctxt "@info:status %1 is app/addon name"
 msgid "Loading reviews for %1"
-msgstr "Nalaganje ocen za %1"
+msgstr "Nalaganje mnenj za %1"
 
 #: discover/qml/ApplicationPage.qml:489
 #, kde-format
@@ -852,18 +858,16 @@ msgid "Install to write a review"
 msgstr "Namestite, da napišete oceno"
 
 #: discover/qml/ApplicationPage.qml:501
-#, fuzzy, kde-format
-#| msgid "Write a Review"
+#, kde-format
 msgctxt "@action:button placeholdermessage helpfulAction"
 msgid "Write a Review"
 msgstr "Napiši mnenje"
 
 #: discover/qml/ApplicationPage.qml:501
-#, fuzzy, kde-format
-#| msgid "Install to Write a Review"
+#, kde-format
 msgctxt "@action:button placeholdermessage helpfulAction installs app"
 msgid "Install to Write a Review"
-msgstr "Namestite ta program, zato da napišete mnenje"
+msgstr "Namestite, da napišete mnenje"
 
 #: discover/qml/ApplicationPage.qml:529
 #, kde-format
@@ -872,23 +876,19 @@ msgid "Show All Reviews"
 msgstr "Pokaži vsa mnenja"
 
 #: discover/qml/ApplicationPage.qml:545
-#, fuzzy, kde-format
-#| msgid "Write a Review"
+#, kde-format
 msgctxt "@action:button"
 msgid "Write a Review"
-msgstr "Napiši mnenje"
+msgstr "Napišite mnenje"
 
 #: discover/qml/ApplicationPage.qml:545
-#, fuzzy, kde-format
-#| msgid "Install to Write a Review"
+#, kde-format
 msgctxt "@action:button installs app"
 msgid "Install to Write a Review"
-msgstr "Namestite ta program, zato da napišete mnenje"
+msgstr "Namestite, da napišete mnenje"
 
 #: discover/qml/ApplicationPage.qml:571
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "External Links"
+#, kde-format
 msgctxt "@title:group title for link section"
 msgid "External Links"
 msgstr "Zunanje povezave"
@@ -900,87 +900,67 @@ msgid "Read the FAQ"
 msgstr "Preberi pogosto zastavljena vprašanja"
 
 #: discover/qml/ApplicationPage.qml:600
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Read the full documentation"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Read the full documentation"
-msgstr "Preberi celotno dokumentacijo"
+msgstr "Preberite celotno dokumentacijo"
 
 #: discover/qml/ApplicationPage.qml:601
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Read the full documentation"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Read the documentation"
-msgstr "Preberi celotno dokumentacijo"
+msgstr "Preberite dokumentacijo"
 
 #: discover/qml/ApplicationPage.qml:611
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Visit the project’s website"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Visit the project’s website"
-msgstr "Obišči spletno stran projekta"
+msgstr "Obiščite spletno stran projekta"
 
 #: discover/qml/ApplicationPage.qml:621
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Donate to the project"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Donate to the project"
-msgstr "Doniraj projektu"
+msgstr "Donirajte k projektu"
 
 #: discover/qml/ApplicationPage.qml:631
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Report a bug"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Report a bug"
-msgstr "Poročaj o napaki"
+msgstr "Poročajte o napaki"
 
 #: discover/qml/ApplicationPage.qml:641
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Start contributing"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Start contributing"
-msgstr "Začni prispevati"
+msgstr "Začnite prispevati"
 
 #: discover/qml/ApplicationPage.qml:651
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Help with translations"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Help with translations"
 msgstr "Pomagajte s prevodi"
 
 #: discover/qml/ApplicationPage.qml:661
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Contact the developers"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Contact the developers"
-msgstr "Priditi v stik z razvijalci"
+msgstr "Pridite v stik z razvijalci"
 
 #: discover/qml/ApplicationPage.qml:671
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Browse the source code"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Browse the source code"
 msgstr "Brskajte po izvorni kodi"
 
 #: discover/qml/ApplicationPage.qml:700
-#, fuzzy, kde-format
-#| msgid "All Licenses"
+#, kde-format
 msgctxt "title:window overlay title"
 msgid "All Licenses"
 msgstr "Vse licence"
 
 #: discover/qml/ApplicationPage.qml:738
-#, fuzzy, kde-format
-#| msgid "Content Rating"
+#, kde-format
 msgctxt "@title:window dialog"
 msgid "Content Rating"
 msgstr "Ocena vsebine"
@@ -993,9 +973,7 @@ msgstr "Licenčna informacija"
 
 #: discover/qml/ApplicationPageFullComponent.qml:115
 #: discover/qml/ApplicationPageStickyComponent.qml:47
-#, fuzzy, kde-format
-#| msgctxt "As in 'this app is made by an unknown author'"
-#| msgid "Unknown author"
+#, kde-format
 msgctxt "@info As in 'this app is made by an unknown author'"
 msgid "Unknown author"
 msgstr "Neznani avtor"
@@ -1017,25 +995,19 @@ msgid "No ratings yet"
 msgstr "Ni še ocen"
 
 #: discover/qml/ApplicationPageFullComponent.qml:197
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Version:"
+#, kde-format
 msgctxt "@label"
 msgid "Version:"
 msgstr "Različica:"
 
 #: discover/qml/ApplicationPageFullComponent.qml:215
-#, fuzzy, kde-format
-#| msgid "Size:"
+#, kde-format
 msgctxt "@label"
 msgid "Size:"
 msgstr "Velikost:"
 
 #: discover/qml/ApplicationPageFullComponent.qml:243
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "License:"
-#| msgid_plural "Licenses:"
+#, kde-format
 msgctxt "label"
 msgid "License:"
 msgid_plural "Licenses:"
@@ -1048,7 +1020,7 @@ msgstr[3] "Licence:"
 #, kde-format
 msgctxt "@info"
 msgid "The app does not provide any licenses"
-msgstr ""
+msgstr "Ta aplikacija ne nudi nobene licence"
 
 #: discover/qml/ApplicationPageFullComponent.qml:269
 #: discover/qml/ApplicationPageFullComponent.qml:326
@@ -1058,34 +1030,25 @@ msgid "What does this mean?"
 msgstr "Kaj to pomeni?"
 
 #: discover/qml/ApplicationPageFullComponent.qml:349
-#, fuzzy, kde-format
-#| msgctxt "Show all licenses of the package"
-#| msgid "All licenses…"
+#, kde-format
 msgctxt "@action:button Show all licenses of the package"
 msgid "All licenses…"
 msgstr "Vse licence…"
 
 #: discover/qml/ApplicationPageFullComponent.qml:362
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@info The app is suitable for people of the following ages or older"
-#| msgid "Ages:"
+#, kde-format
 msgctxt "@label The app is suitable for people of the following ages or older"
 msgid "Ages:"
 msgstr "Starosti:"
 
 #: discover/qml/ApplicationPageFullComponent.qml:381
-#, fuzzy, kde-format
-#| msgctxt "@item As in, the app is suitable for everyone"
-#| msgid "Everyone"
+#, kde-format
 msgctxt "@info As in, the app is suitable for everyone"
 msgid "Everyone"
 msgstr "Vsakdo"
 
 #: discover/qml/ApplicationPageFullComponent.qml:383
-#, fuzzy, kde-format
-#| msgctxt "@item %1 is a person's age in number of years"
-#| msgid "%1+"
+#, kde-format
 msgctxt "@info %1 is a person's age in number of years"
 msgid "%1+"
 msgstr "%1+"
@@ -1103,9 +1066,7 @@ msgid "Scroll to top"
 msgstr "Pomakni se na vrh"
 
 #: discover/qml/ApplicationsListPage.qml:58
-#, fuzzy, kde-format
-#| msgid "Search: %2 - %3 item"
-#| msgid_plural "Search: %2 - %3 items"
+#, kde-format
 msgctxt "@title:window page title %2 is search term %3 number of results"
 msgid "Search: %2 - %3 item"
 msgid_plural "Search: %2 - %3 items"
@@ -1115,16 +1076,13 @@ msgstr[2] "Iskanje: %2 – %3 elementa"
 msgstr[3] "Iskanje: %2 – %3 elementi"
 
 #: discover/qml/ApplicationsListPage.qml:60
-#, fuzzy, kde-format
-#| msgid "Search: %1"
+#, kde-format
 msgctxt "@title:window page title %1 is search term"
 msgid "Search: %1"
 msgstr "Poišči: %1"
 
 #: discover/qml/ApplicationsListPage.qml:64
-#, fuzzy, kde-format
-#| msgid "%2 - %1 item"
-#| msgid_plural "%2 - %1 items"
+#, kde-format
 msgctxt "@title:window page title %2 is name %1 number of results"
 msgid "%2 - %1 item"
 msgid_plural "%2 - %1 items"
@@ -1134,9 +1092,7 @@ msgstr[2] "%2 – %1 elementa"
 msgstr[3] "%2 – %1 elementi"
 
 #: discover/qml/ApplicationsListPage.qml:70
-#, fuzzy, kde-format
-#| msgid "Search - %1 item"
-#| msgid_plural "Search - %1 items"
+#, kde-format
 msgctxt "@title:window page title %1 is number of results"
 msgid "Search - %1 item"
 msgid_plural "Search - %1 items"
@@ -1146,40 +1102,34 @@ msgstr[2] "Iskanje – %1 elementa"
 msgstr[3] "Iskanje – %1 elementi"
 
 #: discover/qml/ApplicationsListPage.qml:72
-#, fuzzy, kde-format
-#| msgid "Search"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Search"
 msgstr "Iskanje"
 
 #: discover/qml/ApplicationsListPage.qml:103
-#, fuzzy, kde-format
-#| msgid "Sort: %1"
+#, kde-format
 msgctxt "@label listbox-like menu %1 is current value (e.g. Relevance)"
 msgid "Sort: %1"
-msgstr "Razvrsti po: %1"
+msgstr "Razvrsti: %1"
 
 #: discover/qml/ApplicationsListPage.qml:108
-#, fuzzy, kde-format
-#| msgctxt "Search results most relevant to the search query"
-#| msgid "Relevance"
+#, kde-format
 msgctxt "@item:inmenu Search results most relevant to the search query"
 msgid "Relevance"
 msgstr "Relevantnost"
 
 #: discover/qml/ApplicationsListPage.qml:119
-#, fuzzy, kde-format
-#| msgid "Name"
+#, kde-format
 msgctxt "@item:inmenu sort by name"
 msgid "Name"
 msgstr "Ime"
 
 #: discover/qml/ApplicationsListPage.qml:130
-#, fuzzy, kde-format
-#| msgid "Number of reviews"
+#, kde-format
 msgctxt "@item:inmenu sort by number of reviews"
 msgid "Number of reviews"
-msgstr "Število ocen"
+msgstr "Število mnenj"
 
 #: discover/qml/ApplicationsListPage.qml:141
 #, kde-format
@@ -1188,33 +1138,28 @@ msgid "Rating"
 msgstr "Ocena"
 
 #: discover/qml/ApplicationsListPage.qml:152
-#, fuzzy, kde-format
-#| msgid "Size"
+#, kde-format
 msgctxt "@item:inmenu sort by size"
 msgid "Size"
 msgstr "Velikost"
 
 #: discover/qml/ApplicationsListPage.qml:163
-#, fuzzy, kde-format
-#| msgid "Release date"
+#, kde-format
 msgctxt "@item:inmenu sort by release date"
 msgid "Release date"
 msgstr "Datum izdaje"
 
 #: discover/qml/ApplicationsListPage.qml:179
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Group by Type"
+#, kde-format
 msgctxt "@item:inmenu"
 msgid "Group by Type"
 msgstr "Grupiraj po zvrsti"
 
 #: discover/qml/ApplicationsListPage.qml:249
-#, fuzzy, kde-format
-#| msgid "Nothing found"
+#, kde-format
 msgctxt "@info:status placeholdermessage text"
 msgid "Nothing found"
-msgstr "Nič najdenega"
+msgstr "Nič ni bilo najdeno"
 
 #: discover/qml/ApplicationsListPage.qml:257
 #, kde-format
@@ -1255,18 +1200,16 @@ msgstr ""
 "stabilnosti. Uporabljajte ga pazljivo."
 
 #: discover/qml/ApplicationsListPage.qml:303
-#, fuzzy, kde-format
-#| msgid "Search"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Search"
 msgstr "Iskanje"
 
 #: discover/qml/ApplicationsListPage.qml:318
-#, fuzzy, kde-format
-#| msgid "Still looking…"
+#, kde-format
 msgctxt "@info:status"
 msgid "Still looking…"
-msgstr "Iskanje še poteka …"
+msgstr "Še vedno iščemo…"
 
 #: discover/qml/BrowsingPage.qml:21
 #, kde-format
@@ -1275,11 +1218,10 @@ msgid "Home"
 msgstr "Dom"
 
 #: discover/qml/BrowsingPage.qml:55
-#, fuzzy, kde-format
-#| msgid "Unable to load applications"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Unable to load applications"
-msgstr "Ni mogoče naložiti programov"
+msgstr "Ni mogoče naložiti aplikacij"
 
 #: discover/qml/BrowsingPage.qml:91
 #, kde-format
@@ -1362,50 +1304,43 @@ msgid "Next Screenshot"
 msgstr "Naslednja zaslonska slika"
 
 #: discover/qml/DiscoverDrawer.qml:164
-#, fuzzy, kde-format
-#| msgid "Security updates available"
+#, kde-format
 msgctxt "@info:tooltip for badge with update counts"
 msgid "Security updates available"
 msgstr "Na voljo so varnostne posodobitve"
 
 #: discover/qml/DiscoverDrawer.qml:165
-#, fuzzy, kde-format
-#| msgid "Updates available"
+#, kde-format
 msgctxt "@info:tooltip for badge with update counts"
 msgid "Updates available"
 msgstr "Na voljo so posodobitve"
 
 #: discover/qml/DiscoverWindow.qml:52
-#, fuzzy, kde-format
-#| msgid "Running as <em>root</em> is discouraged and unnecessary."
+#, kde-format
 msgctxt "@info:usagetip"
 msgid "Running as <em>root</em> is discouraged and unnecessary."
 msgstr "Zaganjanje kot <em>skrbnik</em> je odsvetovano in nepotrebno."
 
 #: discover/qml/DiscoverWindow.qml:75
-#, fuzzy, kde-format
-#| msgid "&Home"
+#, kde-format
 msgctxt "@action in sidebar, opens featured page"
 msgid "&Home"
 msgstr "Domov"
 
 #: discover/qml/DiscoverWindow.qml:85
-#, fuzzy, kde-format
-#| msgid "&Search"
+#, kde-format
 msgctxt "@info:placeholder for search field"
 msgid "&Search"
 msgstr "Iskanje"
 
 #: discover/qml/DiscoverWindow.qml:93
-#, fuzzy, kde-format
-#| msgid "&Installed"
+#, kde-format
 msgctxt "@action in sidebar, opens page of installed apps"
 msgid "&Installed"
 msgstr "Nameščeno"
 
 #: discover/qml/DiscoverWindow.qml:105
-#, fuzzy, kde-format
-#| msgid "&Updates (Fetching…)"
+#, kde-format
 msgctxt ""
 "@action and @info:status in sidebar, opens updates page, currently "
 "downloading things"
@@ -1413,43 +1348,37 @@ msgid "&Updates (Fetching…)"
 msgstr "Posodobitve (Pridobivanje…)"
 
 #: discover/qml/DiscoverWindow.qml:106
-#, fuzzy, kde-format
-#| msgid "&Updates"
+#, kde-format
 msgctxt "@action in sidebar, opens updates page"
 msgid "&Updates"
 msgstr "Posodobitve"
 
 #: discover/qml/DiscoverWindow.qml:114
-#, fuzzy, kde-format
-#| msgid "&About"
+#, kde-format
 msgctxt "@action opens about page"
 msgid "&About"
 msgstr "O progr&amu"
 
 #: discover/qml/DiscoverWindow.qml:122
-#, fuzzy, kde-format
-#| msgid "S&ettings"
+#, kde-format
 msgctxt "@action opens settings page"
 msgid "S&ettings"
-msgstr "Na&stavitve"
+msgstr "Nastavitve"
 
 #: discover/qml/DiscoverWindow.qml:175
-#, fuzzy, kde-format
-#| msgid "Error"
+#, kde-format
 msgctxt "@title:window title for error page"
 msgid "Error"
 msgstr "Napaka"
 
 #: discover/qml/DiscoverWindow.qml:179
-#, fuzzy, kde-format
-#| msgid "Unable to find resource: %1"
+#, kde-format
 msgctxt "@info:status error message"
 msgid "Unable to find resource: %1"
 msgstr "Ni mogoče najti vira: %1"
 
 #: discover/qml/DiscoverWindow.qml:277
-#, fuzzy, kde-format
-#| msgid "Proceed"
+#, kde-format
 msgctxt ""
 "@action:button generic proceed dialog for various situations with custom "
 "message"
@@ -1457,8 +1386,7 @@ msgid "Proceed"
 msgstr "Nadaljuj"
 
 #: discover/qml/DiscoverWindow.qml:290
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#, kde-format
 msgctxt ""
 "@action:button generic proceed dialog for various situations with custom "
 "message"
@@ -1485,8 +1413,7 @@ msgid ""
 msgstr "Povežite se z omrežjem za namestitev aplikacij in posodobitev sistema."
 
 #: discover/qml/DiscoverWindow.qml:373
-#, fuzzy, kde-format
-#| msgid "Error %1 of %2"
+#, kde-format
 msgctxt ""
 "@title:window error message dialog with technical detail, %1 is total number "
 "of errors, %2 is current error"
@@ -1494,25 +1421,20 @@ msgid "Error %2 of %1"
 msgstr "Napaka %1 od %2"
 
 #: discover/qml/DiscoverWindow.qml:375
-#, fuzzy, kde-format
-#| msgid "Error"
+#, kde-format
 msgctxt ""
 "@title:window error message dialog with technical detail, single error"
 msgid "Error"
 msgstr "Napaka"
 
 #: discover/qml/DiscoverWindow.qml:378
-#, fuzzy, kde-format
-#| msgid "Update Issue"
+#, kde-format
 msgctxt "@title:window error message dialog without technical detail"
 msgid "Update Issue"
 msgstr "Posodobi izdajo"
 
 #: discover/qml/DiscoverWindow.qml:391
-#, fuzzy, kde-format
-#| msgid ""
-#| "There was an issue during the update or installation process. Please try "
-#| "again later."
+#, kde-format
 msgctxt "@info error message dialog content without technical detail"
 msgid ""
 "There was an issue during the update or installation process. Please try "
@@ -1528,46 +1450,37 @@ msgid "Show Previous"
 msgstr "Prikaži prejšnjo"
 
 #: discover/qml/DiscoverWindow.qml:438
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Show Next"
+#, kde-format
 msgctxt "@action:button next error if there are multiple"
 msgid "Show Next"
 msgstr "Prikaži naslednjo"
 
 #: discover/qml/DiscoverWindow.qml:450
-#, fuzzy, kde-format
-#| msgid "See Technical Details"
+#, kde-format
 msgctxt "@action:button switches technical details on"
 msgid "See Technical Details"
 msgstr "Poglejte tehnične podrobnosti"
 
 #: discover/qml/DiscoverWindow.qml:458
-#, fuzzy, kde-format
-#| msgid "Copy to Clipboard"
+#, kde-format
 msgctxt "@action:button copy error"
 msgid "Copy to Clipboard"
 msgstr "Kopiraj na odložišče"
 
 #: discover/qml/DiscoverWindow.qml:492
-#, fuzzy, kde-format
-#| msgid "Error"
+#, kde-format
 msgctxt "@title:window error dialog for distribution-related errors"
 msgid "Error"
 msgstr "Napaka"
 
 #: discover/qml/Feedback.qml:15
-#, fuzzy, kde-format
-#| msgid "Submit Usage Information"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Submit Usage Information"
 msgstr "Pošlji podatke o uporabi"
 
 #: discover/qml/Feedback.qml:16
-#, fuzzy, kde-format
-#| msgid ""
-#| "Sends anonymized usage information to KDE so we can better understand our "
-#| "users. For more information see https://kde.org/privacypolicy-apps.php."
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Sends anonymized usage information to KDE so we can better understand our "
@@ -1577,38 +1490,31 @@ msgstr ""
 "uporabnike. Za več informacij glejte https://kde.org/privacypolicy-apps.php."
 
 #: discover/qml/Feedback.qml:21
-#, fuzzy, kde-format
-#| msgid "Submitting usage information…"
+#, kde-format
 msgctxt "@info status passive notification"
 msgid "Submitting usage information…"
 msgstr "Pošiljanje podatkov o uporabi …"
 
 #: discover/qml/Feedback.qml:23
-#, fuzzy, kde-format
-#| msgid "Configure"
+#, kde-format
 msgctxt "@action:button on passive notification, opens feedback kcm"
 msgid "Configure"
-msgstr "Nastavi"
+msgstr "Konfiguriraj"
 
 #: discover/qml/Feedback.qml:28
-#, fuzzy, kde-format
-#| msgid "Configure Feedback…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure Feedback…"
 msgstr "Nastavi povratne informacije…"
 
 #: discover/qml/Feedback.qml:35
-#, fuzzy, kde-format
-#| msgid "Configure Updates…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Updates…"
-msgstr "Nastavi posodobitve …"
+msgstr "Konfiguriraj posodobitve…"
 
 #: discover/qml/Feedback.qml:64
-#, fuzzy, kde-format
-#| msgid ""
-#| "You can help KDE improve Discover by sharing anonymous information on how "
-#| "you use it."
+#, kde-format
 msgctxt "@info:usagetip passive notification"
 msgid ""
 "You can help KDE improve Discover by sharing anonymous information on how "
@@ -1618,25 +1524,22 @@ msgstr ""
 "informacije o tem, kako ga uporabljate."
 
 #: discover/qml/Feedback.qml:66
-#, fuzzy, kde-format
-#| msgid "Contribute…"
+#, kde-format
 msgctxt "@action:button on passive notification, opens feedback kcm"
 msgid "Contribute…"
-msgstr "Prispevaj…"
+msgstr "Prispevajte…"
 
 #: discover/qml/Feedback.qml:72
-#, fuzzy, kde-format
-#| msgid "We are looking for your feedback!"
+#, kde-format
 msgctxt "@info passive notification"
 msgid "We are looking for your feedback!"
 msgstr "Pričakujemo vaše povratne informacije!"
 
 #: discover/qml/Feedback.qml:74
-#, fuzzy, kde-format
-#| msgid "Participate…"
+#, kde-format
 msgctxt "@action:button on passive notification, opens url in browser"
 msgid "Participate…"
-msgstr "Sodeluj…"
+msgstr "Sodelujte…"
 
 #: discover/qml/InstallApplicationButton.qml:30
 #, kde-format
@@ -1651,163 +1554,136 @@ msgid "Install from %1"
 msgstr "Namesti iz %1"
 
 #: discover/qml/InstallApplicationButton.qml:36
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Install"
+#, kde-format
 msgctxt "@action:button install application"
 msgid "Install"
 msgstr "Namesti"
 
 #: discover/qml/InstallApplicationButton.qml:38
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button remove application"
 msgid "Remove"
 msgstr "Odstrani"
 
 #: discover/qml/InstallApplicationButton.qml:52
 #: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "Prekliči"
 
 #: discover/qml/InstalledPage.qml:15
-#, fuzzy, kde-format
-#| msgid "Installed"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Installed"
 msgstr "Nameščeno"
 
 #: discover/qml/Navigation.qml:37
-#, fuzzy, kde-format
-#| msgid "Resources for “%1”"
+#, kde-format
 msgctxt "@title:window page title %1 is mimetype description"
 msgid "Resources for “%1”"
 msgstr "Viri za “%1”"
 
 #: discover/qml/Navigation.qml:61
-#, fuzzy, kde-format
-#| msgid "Addons for %1"
+#, kde-format
 msgctxt "@title:window page title %1 is app name"
 msgid "Addons for %1"
 msgstr "Dodatki za %1"
 
 #: discover/qml/ProgressView.qml:30
-#, fuzzy, kde-format
-#| msgid "Tasks (%1%)"
+#, kde-format
 msgctxt ""
 "@action:button opens progress overlay sheet, %1 is percentage completion"
 msgid "Tasks (%1%)"
 msgstr "Opravila (%1 %)"
 
 #: discover/qml/ProgressView.qml:31
-#, fuzzy, kde-format
-#| msgid "Tasks"
+#, kde-format
 msgctxt "@action:button opens progress overlay sheet"
 msgid "Tasks"
 msgstr "Opravila"
 
 #: discover/qml/ProgressView.qml:61
-#, fuzzy, kde-format
-#| msgid "Tasks"
+#, kde-format
 msgctxt "@title:window overlay sheet title"
 msgid "Tasks"
 msgstr "Opravila"
 
 #: discover/qml/ProgressView.qml:146
-#, fuzzy, kde-format
-#| msgctxt "TransactioName - TransactionStatus: speed, remaining time"
-#| msgid "%1: %2, %3 remaining"
+#, kde-format
 msgctxt "@info TransactioName - TransactionStatus: speed, remaining time"
 msgid "%1: %2, %3 remaining"
 msgstr "%1 – %2: %3 še ostaja"
 
 #: discover/qml/ProgressView.qml:153
-#, fuzzy, kde-format
-#| msgctxt "TransactioName - TransactionStatus: speed"
-#| msgid "%1: %2"
+#, kde-format
 msgctxt "@info TransactioName - TransactionStatus: speed"
 msgid "%1: %2"
 msgstr "%1: %2"
 
 #: discover/qml/ProgressView.qml:164
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#, kde-format
 msgctxt "@action:button stop in-progress transaction"
 msgid "Cancel"
 msgstr "Prekliči"
 
 #: discover/qml/Rating.qml:120
-#, fuzzy, kde-format
-#| msgid "Rating"
+#, kde-format
 msgctxt "@label;slider accessible description"
 msgid "Rating"
 msgstr "Ocena"
 
 #: discover/qml/ReviewDelegate.qml:59
-#, fuzzy, kde-format
-#| msgid "unknown reviewer"
+#, kde-format
 msgctxt "@info reviewer name not given"
 msgid "unknown reviewer"
-msgstr "mnenje neznane osebe"
+msgstr "neznani recenzent"
 
 #: discover/qml/ReviewDelegate.qml:61
-#, fuzzy, kde-format
-#| msgid "<b>%1</b> by %2"
+#, kde-format
 msgctxt "@info %1 is summary, %2 is author name"
 msgid "<b>%1</b> by %2"
 msgstr "<b>%1</b>, avtorja %2"
 
 #: discover/qml/ReviewDelegate.qml:62
-#, fuzzy, kde-format
-#| msgid "Comment by %1"
+#, kde-format
 msgctxt "@info % is comment author name"
 msgid "Comment by %1"
 msgstr "Opomba od %1"
 
 #: discover/qml/ReviewDelegate.qml:76
-#, fuzzy, kde-format
-#| msgid "Version: %1"
+#, kde-format
 msgctxt "@info %1 is version number of reviewed app"
 msgid "Version: %1"
 msgstr "Različica: %1"
 
 #: discover/qml/ReviewDelegate.qml:76
-#, fuzzy, kde-format
-#| msgid "Version: unknown"
+#, kde-format
 msgctxt "@info version number of reviewed app unknown"
 msgid "Version: unknown"
 msgstr "Različica: neznana"
 
 #: discover/qml/ReviewDelegate.qml:90
-#, fuzzy, kde-format
-#| msgid "Votes: %1 out of %2"
+#, kde-format
 msgctxt "@info %1 of %2 total voters consider this review useful"
 msgid "Votes: %1 out of %2"
 msgstr "Glasov: %1 od vseh %2"
 
 #: discover/qml/ReviewDelegate.qml:97
-#, fuzzy, kde-format
-#| msgid "Was this review useful?"
+#, kde-format
 msgctxt "@label:group for pair of buttons Yes/No"
 msgid "Was this review useful?"
-msgstr "Je bila ta presoja koristna?"
+msgstr "Je bilo to mnenje koristno?"
 
 #: discover/qml/ReviewDelegate.qml:109
-#, fuzzy, kde-format
-#| msgctxt "Keep this string as short as humanly possible"
-#| msgid "Yes"
+#, kde-format
 msgctxt ""
 "@action:button useful review Keep this string as short as humanly possible"
 msgid "Yes"
 msgstr "Da"
 
 #: discover/qml/ReviewDelegate.qml:126
-#, fuzzy, kde-format
-#| msgctxt "Keep this string as short as humanly possible"
-#| msgid "No"
+#, kde-format
 msgctxt ""
 "@action:button review not useful Keep this string as short as humanly "
 "possible"
@@ -1815,25 +1691,19 @@ msgid "No"
 msgstr "Ne"
 
 #: discover/qml/ReviewDialog.qml:27
-#, fuzzy, kde-format
-#| msgid "Reviewing %1"
+#, kde-format
 msgctxt "@title:window page title, %1 ia app name"
 msgid "Reviewing %1"
 msgstr "Izdelava mnenja %1"
 
 #: discover/qml/ReviewDialog.qml:34
-#, fuzzy, kde-format
-#| msgid "Submit review"
+#, kde-format
 msgctxt "@action:button"
 msgid "Submit review"
 msgstr "Pošlji mnenje"
 
 #: discover/qml/ReviewDialog.qml:49
-#, fuzzy, kde-format
-#| msgid ""
-#| "If you love %1, tell people what’s great about it! Focus on "
-#| "functionality, usability, and appearance. If the app didn’t meet your "
-#| "needs, explain why."
+#, kde-format
 msgctxt "@info:usagetip %1 is app name"
 msgid ""
 "If you love %1, tell people what’s great about it! Focus on functionality, "
@@ -1889,22 +1759,19 @@ msgstr ""
 "url='%1'>%1</link> ali pa tukaj podrobneje opišite težavo."
 
 #: discover/qml/ReviewDialog.qml:121
-#, fuzzy, kde-format
-#| msgid "Rating:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Rating:"
 msgstr "Ocena:"
 
 #: discover/qml/ReviewDialog.qml:126
-#, fuzzy, kde-format
-#| msgid "Name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "Ime:"
 
 #: discover/qml/ReviewDialog.qml:134
-#, fuzzy, kde-format
-#| msgid "Title:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Title:"
 msgstr "Naslov:"
@@ -1940,75 +1807,64 @@ msgid "doesn't work,dumb,stupid,crap,junk,suck,terrible,hate"
 msgstr "ne deluje,neumno,bedno,sranje,smeti,zanič,grozno,sovražim"
 
 #: discover/qml/ReviewDialog.qml:194
-#, fuzzy, kde-format
-#| msgid "Enter a rating"
+#, kde-format
 msgctxt "@info:usagetip rating not set yet"
 msgid "Enter a rating"
 msgstr "Vnesite oceno"
 
 #: discover/qml/ReviewDialog.qml:197
-#, fuzzy, kde-format
-#| msgid "Write the title"
+#, kde-format
 msgctxt "@info:usagetip title not set yet"
 msgid "Write the title"
-msgstr "Napiši naslov"
+msgstr "Napišite naslov"
 
 #: discover/qml/ReviewDialog.qml:200
-#, fuzzy, kde-format
-#| msgid "Write the review"
+#, kde-format
 msgctxt "@info:usagetip no review text"
 msgid "Write the review"
-msgstr "Napiši mnenje"
+msgstr "Napišite mnenje"
 
 #: discover/qml/ReviewDialog.qml:203
-#, fuzzy, kde-format
-#| msgid "Keep writing…"
+#, kde-format
 msgctxt "@info:usagetip review text too short"
 msgid "Keep writing…"
-msgstr "Nadaljujte s pisanjem …"
+msgstr "Nadaljujte s pisanjem…"
 
 #: discover/qml/ReviewDialog.qml:206
-#, fuzzy, kde-format
-#| msgid "Too long!"
+#, kde-format
 msgctxt "@info:usagetip review text too long"
 msgid "Too long!"
 msgstr "Predolgo!"
 
 #: discover/qml/ReviewDialog.qml:209
-#, fuzzy, kde-format
-#| msgctxt "@info:usagetip"
-#| msgid "Insert a name"
+#, kde-format
 msgctxt "@info:usagetip name not set yet"
 msgid "Insert a name"
-msgstr "Vstavi ime"
+msgstr "Vstavite ime"
 
 #: discover/qml/ReviewsPage.qml:44
-#, fuzzy, kde-format
-#| msgid "Reviews for %1"
+#, kde-format
 msgctxt "@title window page title %1 is app name"
 msgid "Reviews for %1"
 msgstr "Ocene za %1"
 
 #: discover/qml/ReviewsPage.qml:106
-#, fuzzy, kde-format
-#| msgid "Write a Review…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Write a Review…"
-msgstr "Napiši mnenje …"
+msgstr "Napišite mnenje…"
 
 #: discover/qml/ReviewsPage.qml:119
-#, fuzzy, kde-format
-#| msgid "Install this app to write a review"
+#, kde-format
 msgctxt "@info:usagetip"
 msgid "Install this app to write a review"
-msgstr "Namesti ta program za pisanje mnenja"
+msgstr "Namestite to aplikacijo za pisanje mnenja"
 
 #: discover/qml/ReviewsPage.qml:142
-#, fuzzy, kde-format
-#| msgid "Sort: %1"
+#, kde-format
 msgctxt "@label for listbox-like menu %1 is sort criterion e.g. most relevant"
 msgid "Sort: %1"
-msgstr "Razvrsti po: %1"
+msgstr "Razvrsti: %1"
 
 #: discover/qml/ReviewsPage.qml:146
 #, kde-format
@@ -2029,24 +1885,19 @@ msgid "Highest Ratings"
 msgstr "Najbolje ocenjeno"
 
 #: discover/qml/ReviewsStats.qml:54
-#, fuzzy, kde-format
-#| msgctxt "how many reviews"
-#| msgid "%1 reviews"
+#, kde-format
 msgctxt "@info how many reviews"
 msgid "%1 reviews"
 msgstr "%1 mnenj"
 
 #: discover/qml/ReviewsStats.qml:77
-#, fuzzy, kde-format
-#| msgctxt "widest character in the language"
-#| msgid "M"
+#, kde-format
 msgctxt "widest character in the language, just for metrics, not used in UI"
 msgid "M"
 msgstr "M"
 
 #: discover/qml/ReviewsStats.qml:168
-#, fuzzy, kde-format
-#| msgid "Unknown reviewer"
+#, kde-format
 msgctxt "@info"
 msgid "Unknown reviewer"
 msgstr "Neznani recenzent"
@@ -2064,99 +1915,85 @@ msgid "„"
 msgstr "«"
 
 #: discover/qml/SearchField.qml:28
-#, fuzzy, kde-format
-#| msgid "Search…"
+#, kde-format
 msgctxt "@info:placeholder for search field"
 msgid "Search…"
-msgstr "Iskanje …"
+msgstr "Iskanje…"
 
 #: discover/qml/SearchField.qml:29
-#, fuzzy, kde-format
-#| msgid "Search in “%1”…"
+#, kde-format
 msgctxt "@info:placeholder for search field, %1 is category"
 msgid "Search in “%1”…"
 msgstr "Poišči v “%1”…"
 
 #: discover/qml/SourcesPage.qml:20
-#, fuzzy, kde-format
-#| msgid "Settings"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Settings"
 msgstr "Nastavitve"
 
 #: discover/qml/SourcesPage.qml:24
-#, fuzzy, kde-format
-#| msgid "Configure Updates…"
+#, kde-format
 msgctxt "@action:inmenu opens updates kcm"
 msgid "Configure Updates…"
-msgstr "Nastavi posodobitve …"
+msgstr "Konfiguriraj posodobitve…"
 
 #: discover/qml/SourcesPage.qml:117
-#, fuzzy, kde-format
-#| msgid "Default Source"
+#, kde-format
 msgctxt "@info this source is the default"
 msgid "Default Source"
 msgstr "Privzeti vir"
 
 #: discover/qml/SourcesPage.qml:125
-#, fuzzy, kde-format
-#| msgid "Add Source…"
+#, kde-format
 msgctxt "@action:button add new package repository"
 msgid "Add Source…"
-msgstr "Dodaj vir …"
+msgstr "Dodaj vir…"
 
 #: discover/qml/SourcesPage.qml:152
-#, fuzzy, kde-format
-#| msgid "Make Default"
+#, kde-format
 msgctxt "@action:button mark source as default"
 msgid "Make Default"
 msgstr "Postavi privzeto"
 
 #: discover/qml/SourcesPage.qml:202
-#, fuzzy, kde-format
-#| msgid "Proceed"
+#, kde-format
 msgctxt "@action:button"
 msgid "Proceed"
 msgstr "Nadaljuj"
 
 #: discover/qml/SourcesPage.qml:253
-#, fuzzy, kde-format
-#| msgid "Increase priority"
+#, kde-format
 msgctxt "@info:tooltip rank repository higher"
 msgid "Increase priority"
 msgstr "Povečaj prednost"
 
 #: discover/qml/SourcesPage.qml:261
-#, fuzzy, kde-format
-#| msgid "Failed to increase “%1” preference"
+#, kde-format
 msgctxt "@info:status in passive notification %1, is repository name"
 msgid "Failed to increase “%1” preference"
-msgstr "Nastavitve “%1” ni bilo mogoče povečati"
+msgstr "Preference “%1” ni bilo mogoče povečati"
 
 #: discover/qml/SourcesPage.qml:268
-#, fuzzy, kde-format
-#| msgid "Decrease priority"
+#, kde-format
 msgctxt "@info:tooltip rank repository lower"
 msgid "Decrease priority"
 msgstr "Zmanjšaj prednost"
 
 #: discover/qml/SourcesPage.qml:276
-#, fuzzy, kde-format
-#| msgid "Failed to decrease “%1” preference"
+#, kde-format
 msgctxt "@info:status in passive notification, %1 is repository name"
 msgid "Failed to decrease “%1” preference"
-msgstr "Nastavitve “%1” ni bilo mogoče zmanjšati"
+msgstr "Preference “%1” ni bilo mogoče zmanjšati"
 
 #: discover/qml/SourcesPage.qml:283
-#, fuzzy, kde-format
-#| msgid "Remove repository"
+#, kde-format
 msgctxt "@info;tooltip for button"
 msgid "Remove repository"
 msgstr "Odstrani skladišče"
 
 #: discover/qml/SourcesPage.qml:294
-#, fuzzy, kde-format
-#| msgid "Show contents"
+#, kde-format
 msgctxt "@action:button show packages in repository"
 msgid "Show contents"
 msgstr "Prikaži vsebino"
@@ -2168,43 +2005,37 @@ msgid "Enable this source"
 msgstr "Omogoči ta vir"
 
 #: discover/qml/SourcesPage.qml:337
-#, fuzzy, kde-format
-#| msgid "Missing Backends"
+#, kde-format
 msgctxt "@title:group for list of missing backends"
 msgid "Missing Backends"
 msgstr "Manjkajo programi v ozadju"
 
 #: discover/qml/UpdatesPage.qml:15
-#, fuzzy, kde-format
-#| msgid "Updates"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Updates"
 msgstr "Posodobitve"
 
 #: discover/qml/UpdatesPage.qml:49
-#, fuzzy, kde-format
-#| msgid "Update Issue"
+#, kde-format
 msgctxt "@title:window overlay"
 msgid "Update Issue"
 msgstr "Posodobi izdajo"
 
 #: discover/qml/UpdatesPage.qml:50
-#, fuzzy, kde-format
-#| msgid "Technical details"
+#, kde-format
 msgctxt "@title:window overlay"
 msgid "Technical details"
 msgstr "Tehnične podrobnosti"
 
 #: discover/qml/UpdatesPage.qml:66
-#, fuzzy, kde-format
-#| msgid "There was an issue installing this update. Please try again later."
+#, kde-format
 msgctxt "@info non-technical update error message"
 msgid "There was an issue installing this update. Please try again later."
 msgstr "Prišlo do težave pri posodobitvi. Prosimo poskusite kasneje."
 
 #: discover/qml/UpdatesPage.qml:72
-#, fuzzy, kde-format
-#| msgid "See Technical Details"
+#, kde-format
 msgctxt "@action:button switches to technical detail view"
 msgid "See Technical Details"
 msgstr "Poglejte tehnične podrobnosti"
@@ -2220,8 +2051,7 @@ msgstr ""
 "omrežij, jo poročajte na %1, ne na KDE."
 
 #: discover/qml/UpdatesPage.qml:107
-#, fuzzy, kde-format
-#| msgid "Copy Text"
+#, kde-format
 msgctxt "@action:button copy text to clipboard"
 msgid "Copy Text"
 msgstr "Kopiraj besedilo"
@@ -2259,22 +2089,19 @@ msgid "A pending update will be installed when restarting the system."
 msgstr "čakajoča posodobitev bo nameščena ob ponovnem zagonu sistema."
 
 #: discover/qml/UpdatesPage.qml:214
-#, fuzzy, kde-format
-#| msgid "Ignore"
+#, kde-format
 msgctxt "@action:button ignore inline error message"
 msgid "Ignore"
 msgstr "Prezri"
 
 #: discover/qml/UpdatesPage.qml:264
-#, fuzzy, kde-format
-#| msgid "Select All"
+#, kde-format
 msgctxt "@action:button select all updates"
 msgid "Select All"
 msgstr "Izberi vse"
 
 #: discover/qml/UpdatesPage.qml:272
-#, fuzzy, kde-format
-#| msgid "Select None"
+#, kde-format
 msgctxt "@action:button deselect all updates"
 msgid "Select None"
 msgstr "Ne izberi ničesar"
@@ -2310,8 +2137,7 @@ msgid "Quit Discover"
 msgstr "Zapusti Discover"
 
 #: discover/qml/UpdatesPage.qml:310
-#, fuzzy, kde-format
-#| msgid "Total size: %1"
+#, kde-format
 msgctxt "@info:status total update side"
 msgid "Total size: %1"
 msgstr "Skupna velikost: %1"
@@ -2323,8 +2149,7 @@ msgid "Restart and Install Updates"
 msgstr "Ponovno zaženi in namesti posodobitve"
 
 #: discover/qml/UpdatesPage.qml:532
-#, fuzzy, kde-format
-#| msgid "Installing"
+#, kde-format
 msgctxt "@info:status progress indicator, updates are being installed"
 msgid "Installing"
 msgstr "Nameščanje"
@@ -2395,8 +2220,7 @@ msgid "Time of last update unknown"
 msgstr "Čas zadnje posodobitve je neznan"
 
 #: discover/qml/WebflowDialog.qml:42
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#, kde-format
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Prekliči"
