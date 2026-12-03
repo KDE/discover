@@ -63,8 +63,7 @@ msgid "Update available"
 msgstr "Oppdateringar er tilgjengelege"
 
 #: discover/bigscreen/qml/AppPage.qml:22
-#, fuzzy, kde-format
-#| msgid "Installed"
+#, kde-format
 msgid "Installed"
 msgstr "Installerte"
 
@@ -225,15 +224,12 @@ msgid "%1 %2%"
 msgstr ""
 
 #: discover/bigscreen/qml/InstallButton.qml:30
-#, fuzzy, kde-format
-#| msgctxt "State being fetched"
-#| msgid "Loading…"
+#, kde-format
 msgid "Loading…"
 msgstr "Lastar …"
 
 #: discover/bigscreen/qml/InstallButton.qml:33
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgid "Remove"
 msgstr "Fjern"
 
