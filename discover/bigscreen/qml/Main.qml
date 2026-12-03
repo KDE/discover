@@ -30,16 +30,15 @@ BigscreenUI.ApplicationWindow {
             page: HomePage {}
         },
         Section {
-            text: i18nc("@title", "Browse")
-            icon.name: "view-list-icons"
-        },
-        Section {
-            text: i18nc("@title", "Library")
+            text: i18nc("@title", "Installed")
             icon.name: "view-list-details"
+            page: InstalledPage {}
         },
         Section {
+            id: updatesSection
             text: root.updatesText
             icon.name: "update-none"
+            page: UpdatesPage {}
         },
         Section {
             text: i18nc("@title", "Search")
@@ -134,6 +133,9 @@ BigscreenUI.ApplicationWindow {
         target: Discover.ResourcesModel
         function onPassiveMessage(message: string): void {
             root.showMessage(message);
+        }
+        function onSwitchToUpdates(): void {
+            root.showSection(root.sections.indexOf(updatesSection));
         }
     }
 

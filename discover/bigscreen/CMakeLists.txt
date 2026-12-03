@@ -45,11 +45,13 @@ set(bigscreen_QML
     qml/DescriptionPage.qml
     qml/HomePage.qml
     qml/InstallButton.qml
+    qml/InstalledPage.qml
     qml/Main.qml
     qml/ScreenshotPage.qml
     qml/SearchPage.qml
     qml/SettingsPage.qml
     qml/StateBadge.qml
+    qml/UpdatesPage.qml
 )
 foreach(file IN LISTS bigscreen_QML)
     get_filename_component(alias ${file} NAME)
