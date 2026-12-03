@@ -57,10 +57,17 @@ BasicAbstractCard {
         // Also includes non-default backend badge and app size, if shown
         Item {
             Layout.fillHeight: true
-            Layout.preferredWidth: height
+            // Size to the icon column's content, not to our height: a
+            // height-derived width feeds back into the wrapped app name
+            // (height -> icon column width -> text width -> line count ->
+            // implicit height -> height), which can keep the layout
+            // polishing forever (frozen UI at 100% CPU) or abort in text
+            // layout with Qt 6.12.
+            Layout.preferredWidth: iconColumn.implicitWidth
 
             // Container for app icon and size (if visible)
             ColumnLayout {
+                id: iconColumn
                 anchors.centerIn: parent
                 spacing: 0
 
