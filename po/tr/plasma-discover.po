@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: extragear-sysadmin-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-13 20:52+0000\n"
-"PO-Revision-Date: 2026-11-18 18:35+0300\n"
+"PO-Revision-Date: 2026-12-03 20:50+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -179,7 +179,7 @@ msgstr "Tüm kullanılabilir arka uçları listele"
 #: discover/main.cpp:41
 #, kde-format
 msgid "Search string."
-msgstr "Arama dizisi"
+msgstr "Arama dizgesi"
 
 #: discover/main.cpp:42
 #, kde-format
@@ -454,7 +454,7 @@ msgctxt ""
 "@item:inlistbox %1 is the name of an app source e.g. \"Flathub\" or \"Ubuntu"
 "\""
 msgid "From %1"
-msgstr "%1 konumundan"
+msgstr "Kaynak: %1"
 
 #: discover/qml/ApplicationPage.qml:208
 #, kde-format
