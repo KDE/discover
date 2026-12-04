@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:01+0000\n"
-"PO-Revision-Date: 2026-11-14 16:51+0400\n"
+"PO-Revision-Date: 2026-12-03 11:50+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -1283,10 +1283,9 @@ msgid ""
 msgstr "انتهى دعم نظام تشغيلك في %1. ضع في اعتبارك الترقية إلى إصدار مدعوم."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:970
-#, fuzzy, kde-format
-#| msgid "Cannot remove “%1”"
+#, kde-format
 msgid "Cannot install “%1”"
-msgstr "لا يمكن إزالة ”%1“"
+msgstr "لا يمكن تثبيت ”%1“"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:980
 #, kde-format
@@ -2621,43 +2620,43 @@ msgstr "نوع معاملة مجهول"
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:14
 #, kde-format
 msgid "Dialog"
-msgstr ""
+msgstr "مربع الحوار"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:22
 #, kde-format
 msgid "Log in to the <a href=\"https://login.ubuntu.com/\">Snap store</a>:"
-msgstr ""
+msgstr "لج إلى <a href=\"https://login.ubuntu.com/\">متجر Snap</a>:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:29
 #, kde-format
 msgid "Username:"
-msgstr ""
+msgstr "اسم المستخدم:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, username)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:36
 #, kde-format
 msgid "Username"
-msgstr ""
+msgstr "اسم المستخدم"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:43
 #, kde-format
 msgid "Password:"
-msgstr ""
+msgstr "كلمة السر:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, password)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:53
 #, kde-format
 msgid "Password"
-msgstr ""
+msgstr "كلمة السّر"
 
 #. i18n: ectx: property (text), widget (QLabel, otpLabel)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:60
 #, kde-format
 msgid "Two-Factor:"
-msgstr ""
+msgstr "التحقق المزدوج:"
 
 #: libdiscover/backends/SnapBackend/qml/ChannelsButton.qml:22
 #, kde-format
