@@ -258,14 +258,15 @@ Kirigami.ApplicationWindow {
             // But we do need to put the label into a Layout of some sort so we
             // can limit the width of the sheet.
             ColumnLayout {
-                QQC2.Label {
+                // Selectable so that messages can be copied
+                Kirigami.SelectableLabel {
                     id: descriptionLabel
 
                     Layout.fillWidth: true
                     Layout.maximumWidth: Kirigami.Units.gridUnit * 20
 
-                    textFormat: Text.StyledText
-                    wrapMode: Text.WordWrap
+                    textFormat: TextEdit.RichText
+                    wrapMode: TextEdit.Wrap
                 }
             }
 
