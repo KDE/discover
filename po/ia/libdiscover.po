@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 03:27+0000\n"
-"PO-Revision-Date: 2026-09-13 18:03+0200\n"
+"PO-Revision-Date: 2026-12-04 12:21+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
 "Language: ia\n"
@@ -919,7 +919,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Failed to move data for <application>%1</application> to the trash: %2"
-msgstr ""
+msgstr "Falleva a mover datos pro <application>%1</application> al corbe: %2"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1138
 #, kde-format
