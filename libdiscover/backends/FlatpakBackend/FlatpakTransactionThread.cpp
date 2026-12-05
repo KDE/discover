@@ -472,9 +472,13 @@ bool FlatpakTransactionThread::end_of_lifed_with_rebase(const char *remote,
             break;
         case Execute::Uninstall:
             Q_EMIT proceedRequest(i18nc("@title", "Automatic Removal"),
-                                  xi18nc("@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)",
-                                         "<resource>%1</resource> is no longer receiving updates.<nl/><p>The reason given is: "
-                                         "<message>%2</message></p><nl/><p>Automatically remove it?</p>",
+                                  xi18nc("@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though), "
+                                         "%2 is free-form text provided by the repository, not by Discover",
+                                         "<resource>%1</resource> is no longer receiving updates.<nl/><nl/>"
+                                         "Message from its repository:<nl/><message>%2</message><nl/><nl/>"
+                                         "Removing it will not carry out any steps described in this message. "
+                                         "Your settings and data will be kept.<nl/><nl/>"
+                                         "Remove it now?",
                                          QString::fromUtf8(ref),
                                          QString::fromUtf8(reason)));
             break;
