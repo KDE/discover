@@ -149,7 +149,7 @@ void TransactionModel::addTransaction(Transaction *transaction)
     }
 
     int before = m_transactions.size();
-    beginInsertRows(QModelIndex(), before, before + 1);
+    beginInsertRows(QModelIndex(), before, before);
     m_transactions.append(transaction);
 
     if (before == 0) { // Should emit before count changes

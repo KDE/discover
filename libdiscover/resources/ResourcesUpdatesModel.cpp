@@ -63,6 +63,10 @@ public:
 
     void proceed() override
     {
+        if (m_updatersWaitingForFeedback.isEmpty()) {
+            qCWarning(LIBDISCOVER_LOG) << "No pending request";
+            return;
+        }
         m_updatersWaitingForFeedback.takeFirst()->proceed();
     }
 
