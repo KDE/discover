@@ -190,7 +190,7 @@ DiscoverPage {
             Layout.fillWidth: true
             position: Kirigami.InlineMessage.Position.Header
             visible: resourcesUpdatesModel.needsReboot && page.state !== "fetching" && page.state !== "reboot"
-            text: KI18n.i18nc("@info", "A pending update will be installed when restarting the system.")
+            text: KI18n.i18nc("@info", "Some of these updates will be installed next time the system is restarted.")
             icon.name: "system-reboot-update"
         }
 
