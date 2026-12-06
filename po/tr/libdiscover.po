@@ -134,7 +134,7 @@ msgstr "Yükseltilecek paketlerin listesi alınamadı!"
 #, kde-format
 msgctxt "@info"
 msgid "This is a preview of an AppStream file"
-msgstr "Bu bir AppStream dosyasının önizlemesidir"
+msgstr "Bu bir AppStream dosyasının ön izlemesidir"
 
 #: libdiscover/backends/DummyBackend/dummy-backend-categories.xml:4
 #, kde-format
@@ -645,7 +645,9 @@ msgid "All Files"
 msgstr "Tüm Dosyalar"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:767
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "the user's home directory"
+#| msgid "Home"
 msgid "Home"
 msgstr "Ana Klasör"
 
@@ -919,6 +921,8 @@ msgstr ""
 msgctxt "@info:status"
 msgid "Failed to move data for <application>%1</application> to the trash: %2"
 msgstr ""
+"<application>%1</application> uygulamasının verisi, çöp kutusuna taşınamadı: "
+"%2"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1138
 #, kde-format
@@ -1305,7 +1309,9 @@ msgstr ""
 "uygulayın ve sisteminizi yeniden başlatın."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1051
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button Upgrade to new distro release"
+#| msgid "Upgrade Now"
 msgctxt "@action: button"
 msgid "Upgrade Now"
 msgstr "Şimdi Yükselt"
@@ -1435,7 +1441,7 @@ msgstr "Sistem paketi kaldırılamıyor"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:63
 #, kde-format
 msgid "The PackageKit daemon has crashed"
-msgstr "PackageKit ardalan süreci çöktü"
+msgstr "PackageKit art alan süreci çöktü"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:65
 #, kde-format
@@ -2218,7 +2224,9 @@ msgid "%1 %2"
 msgstr "%1 %2"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:100
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "Major system upgrade upgrade, not a smaller security update"
+#| msgid "System upgrade"
 msgid "System upgrade"
 msgstr "Sistem yükseltmesi"
 
@@ -2235,13 +2243,12 @@ msgid "<h3>%1</h3>Upgrade to new version %2<br/>No release notes provided"
 msgstr "<h3>%1</h3>Yeni %2 sürümüne yükselt<br/>Sürüm notu sağlanmamış"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:205
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "<h3>%1</h3>%2<br/>Release notes:<blockquote>%3</blockquote>"
 msgid ""
 "<h3>%1</h3>Upgrade to new version %2<br/>Release notes:<blockquote>%3</"
 "blockquote>"
-msgstr ""
-"<h3>%1</h3>Yeni %2 sürümüne yükselt<br/>Sürüm notları:<blockquote>%3</"
-"blockquote>"
+msgstr "<h3>%1</h3>%2<br/>Yayım notları:<blockquote>%3</blockquote>"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:231
 #, kde-format
@@ -2420,7 +2427,9 @@ msgstr ""
 "bildirin."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:371
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button Perform a distro upgrade, not just a package update"
+#| msgid "Begin Upgrade…"
 msgctxt "@action: button"
 msgid "Begin Upgrade…"
 msgstr "Yükseltmeyi Başlat…"
@@ -2571,7 +2580,9 @@ msgstr ""
 "açın."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:362
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Canceling rpm-ostree transaction. This may take some time. Please wait."
 msgid ""
 "Cancelling rpm-ostree transaction. This may take some time. Please wait."
 msgstr ""
@@ -2868,6 +2879,48 @@ msgstr "Sistem Yazılımı"
 msgctxt "@item:inlistbox"
 msgid "Addons"
 msgstr "Eklentiler"
+
+#~ msgid "New Permissions"
+#~ msgstr "Yeni İzinler"
+
+#~ msgid "Version %1"
+#~ msgstr "Sürüm %1"
+
+#~ msgid "Cannot install “%1”"
+#~ msgstr "“%1” kurulamıyor"
+
+#~ msgid "<h3>%1</h3>%2"
+#~ msgstr "<h3>%1</h3>%2"
+
+#~ msgid "Dialog"
+#~ msgstr "İletişim Kutusu"
+
+#~ msgid "Log in to the <a href=\"https://login.ubuntu.com/\">Snap store</a>:"
+#~ msgstr ""
+#~ "<a href=\"https://login.ubuntu.com/\">Snap Store</a>’da oturum açın:"
+
+#~ msgid "Username:"
+#~ msgstr "Kullanıcı adı:"
+
+#~ msgid "Username"
+#~ msgstr "Kullanıcı adı"
+
+#~ msgid "Password:"
+#~ msgstr "Parola:"
+
+#~ msgid "Password"
+#~ msgstr "Parola"
+
+#~ msgid "Two-Factor:"
+#~ msgstr "İki aşamalı doğrulama:"
+
+#~ msgctxt "Upgrade status: A system update that has to be downloaded again"
+#~ msgid "Previous installation was incomplete, trying again"
+#~ msgstr "Bir önceki yükseltme tamamlanmadı; yeniden deneniyor"
+
+#~ msgctxt "@info:status"
+#~ msgid "Canceled"
+#~ msgstr "İptal edildi"
 
 #~ msgctxt "Category"
 #~ msgid "CD and DVD"
