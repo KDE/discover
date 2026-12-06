@@ -57,6 +57,7 @@ Name[tg]=Кашфиёт
 Name[tr]=Keşfet
 Name[ug]=Discover
 Name[uk]=Discover
+Name[uz]=Discover
 Name[zh_CN]=Discover 软件中心
 Name[zh_TW]=Discover
 Exec=@DesktopExec@ --check-delay 20
