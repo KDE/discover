@@ -31,6 +31,7 @@
   <name xml:lang="sr-Latn">Pozadina za pregled apstrim fajlova</name>
   <name xml:lang="sr-ijekavian">Позадина за преглед апстрим фајлова</name>
   <name xml:lang="sr-ijekavianlatin">Pozadina za pregled apstrim fajlova</name>
+  <name xml:lang="sv">Gränssnitt för förhandsgranskning av AppStream</name>
   <name xml:lang="ta">AppStream முன்தோற்ற பின்நிலை</name>
   <name xml:lang="tr">AppStream Önizleme Arka Ucu</name>
   <name xml:lang="uk">Модуль попереднього перегляду AppStream</name>
@@ -66,6 +67,7 @@
   <summary xml:lang="sr-Latn">Pregled apstrim fajlova u Otkrivaču</summary>
   <summary xml:lang="sr-ijekavian">Преглед апстрим фајлова у Oткривачу</summary>
   <summary xml:lang="sr-ijekavianlatin">Pregled apstrim fajlova u Otkrivaču</summary>
+  <summary xml:lang="sv">Förhandsgranska AppStream-filer i Upptäck</summary>
   <summary xml:lang="ta">AppStream கோப்புகளின் மன்னோட்டங்களை டிஸ்கவரில் காட்டும்</summary>
   <summary xml:lang="tr">AppStream dosyalarını Keşfet ile önizleyin</summary>
   <summary xml:lang="uk">Попередній перегляд файлів AppStream у Discover</summary>
