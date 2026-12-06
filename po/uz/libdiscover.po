@@ -1,0 +1,2949 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: libdiscover\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-01 01:01+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: libdiscover/appstream/AppStreamUtils.cpp:135
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:326
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:302
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:365
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:391
+#: libdiscover/UpdateModel/UpdateModel.cpp:125
+#: libdiscover/UpdateModel/UpdateModel.cpp:395
+#, kde-format
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: libdiscover/appstream/AppStreamUtils.cpp:137
+#, kde-format
+msgid "Proprietary"
+msgstr "Mulkiy (yopiq kodli)"
+
+#: libdiscover/appstream/AppStreamUtils.cpp:141
+#, kde-format
+msgid "Public Domain"
+msgstr "Jamoat mulki (Public Domain)"
+
+#: libdiscover/appstream/OdrsReviewsBackend.cpp:206
+#, kde-format
+msgid "Error while submitting usefulness: %1"
+msgstr "Foydalilik bahosini yuborişda xatolik: %1"
+
+#: libdiscover/appstream/OdrsReviewsJob.cpp:38
+#, kde-format
+msgid "Error while submitting review: %1"
+msgstr "Şarhni yuborişda xatolik: %1"
+
+#: libdiscover/appstream/OdrsReviewsJob.cpp:68
+#, kde-format
+msgid "Technical error message: %1"
+msgstr "Texnik xato xabari: %1"
+
+#: libdiscover/backends/AlpineApkBackend/AlpineApkAuthActionFactory.cpp:26
+#, kde-format
+msgid "Package management"
+msgstr "Paketlarni boşqariş"
+
+#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:203
+#, kde-format
+msgid "Loading, please wait..."
+msgstr "Yuklanmoqda, iltimos kuting..."
+
+#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:289
+#, kde-format
+msgctxt "Root category name"
+msgid "Alpine Linux packages"
+msgstr "Alpine Linux paketlari"
+
+#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:458
+#, kde-format
+msgctxt "Backend plugin display name"
+msgid "Alpine APK"
+msgstr "Alpine APK"
+
+#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:98
+#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:280
+#, kde-format
+msgid "Authorization denied"
+msgstr "Avtorizatsiya rad etildi"
+
+#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:100
+#, kde-format
+msgid "Error: "
+msgstr "Xato: "
+
+#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:133
+#, kde-format
+msgctxt "Adding repo"
+msgid ""
+"Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
+"alpine/edge/testing/"
+msgstr ""
+"Alpine repozitoriysi URL manzilini kiriting, masalan: http://dl-cdn."
+"alpinelinux.org/alpine/edge/testing/"
+
+#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:77
+#, kde-format
+msgid "Error: Authorization denied"
+msgstr "Xato: Avtorizatsiya rad etildi"
+
+#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:123
+#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:291
+#, kde-format
+msgid "Error"
+msgstr "Xato"
+
+#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:39
+#, kde-format
+msgid "Failed to open APK database!"
+msgstr "APK maʼlumotlar bazasini oçib bölmadi!"
+
+#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:44
+#, kde-format
+msgid "Failed to get a list of packages to upgrade!"
+msgstr "Yangilanadigan paketlar röyxatini olib bölmadi!"
+
+#: libdiscover/backends/AppStreamPreviewBackend/qml/AppStreamPreviewMessage.qml:16
+#, kde-format
+msgctxt "@info"
+msgid "This is a preview of an AppStream file"
+msgstr "Bu AppStream faylini oldindan köriş oynasidir"
+
+#: libdiscover/backends/DummyBackend/dummy-backend-categories.xml:4
+#, kde-format
+msgctxt "Category"
+msgid "Dummy Category"
+msgstr "Sinov turkumi"
+
+#: libdiscover/backends/DummyBackend/dummy-backend-categories.xml:11
+#, kde-format
+msgctxt "Category"
+msgid "dummy"
+msgstr "sinov"
+
+#: libdiscover/backends/DummyBackend/dummy-backend-categories.xml:18
+#, kde-format
+msgctxt "Category"
+msgid "dummy addons"
+msgstr "sinov qöşimçalari"
+
+#: libdiscover/backends/DummyBackend/dummy-backend-categories.xml:26
+#, kde-format
+msgctxt "Category"
+msgid "dummy 1"
+msgstr "sinov 1"
+
+#: libdiscover/backends/DummyBackend/dummy-backend-categories.xml:33
+#, kde-format
+msgctxt "Category"
+msgid "dummy with stuff"
+msgstr "tarkibli sinov"
+
+#: libdiscover/backends/DummyBackend/dummy-backend-categories.xml:40
+#: libdiscover/backends/DummyBackend/dummy-backend-categories.xml:55
+#, kde-format
+msgctxt "Category"
+msgid "dummy 2.1"
+msgstr "sinov 2.1"
+
+#: libdiscover/backends/DummyBackend/dummy-backend-categories.xml:48
+#, kde-format
+msgctxt "Category"
+msgid "dummy with quite some stuff"
+msgstr "katta tarkibli sinov"
+
+#: libdiscover/backends/DummyBackend/dummy-backend-categories.xml:64
+#, kde-format
+msgctxt "Category"
+msgid "dummy 3"
+msgstr "sinov 3"
+
+#: libdiscover/backends/DummyBackend/dummy-backend-categories.xml:74
+#, kde-format
+msgctxt "Category"
+msgid "dummy 4"
+msgstr "sinov 4"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:5
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:5
+#, kde-format
+msgctxt "Category"
+msgid "All Applications"
+msgstr "Barça ilovalar"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:29
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:29
+#, kde-format
+msgctxt "Category"
+msgid "Utilities"
+msgstr "Yordamçi dasturlar"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:40
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:40
+#, kde-format
+msgctxt "Category"
+msgid "Accessibility"
+msgstr "Maxsus imkoniyatlar"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:51
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:51
+#, kde-format
+msgctxt "Category"
+msgid "Development"
+msgstr "Dasturlaş"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:60
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:60
+#, kde-format
+msgctxt "Category"
+msgid "Debugging"
+msgstr "Nosozliklarni tuzatiş (Debugging)"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:70
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:70
+#, kde-format
+msgctxt "Category"
+msgid "Graphic Interface Design"
+msgstr "Grafik interfeys dizayni"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:80
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:80
+#, kde-format
+msgctxt "Category"
+msgid "IDEs"
+msgstr "Integratsiyalaşgan dasturlaş muhitlari (IDE)"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:89
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:89
+#, kde-format
+msgctxt "Category"
+msgid "Localization"
+msgstr "Mahalliylaştiriş (Lokalizatsiya)"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:99
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:99
+#, kde-format
+msgctxt "Category"
+msgid "Profiling"
+msgstr "Profillaş vositalari"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:108
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:108
+#, kde-format
+msgctxt "Category"
+msgid "Web Development"
+msgstr "Veb-dasturlaş"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:121
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:120
+#, kde-format
+msgctxt "Category"
+msgid "Education"
+msgstr "Taʼlim"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:131
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:130
+#, kde-format
+msgctxt "Category"
+msgid "Science & Math"
+msgstr "Fan va matematika"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:140
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:139
+#, kde-format
+msgctxt "Category"
+msgid "Astronomy"
+msgstr "Astronomiya"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:149
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:148
+#, kde-format
+msgctxt "Category"
+msgid "Biology"
+msgstr "Biologiya"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:157
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:156
+#, kde-format
+msgctxt "Category"
+msgid "Chemistry"
+msgstr "Kimyo"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:166
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:165
+#, kde-format
+msgctxt "Category"
+msgid "Computer Science and Robotics"
+msgstr "Informatika va robototexnika"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:177
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:176
+#, kde-format
+msgctxt "Category"
+msgid "Electronics"
+msgstr "Elektronika"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:186
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:185
+#, kde-format
+msgctxt "Category"
+msgid "Engineering"
+msgstr "Muhandislik"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:195
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:194
+#, kde-format
+msgctxt "Category"
+msgid "Geography"
+msgstr "Geografiya"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:204
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:203
+#, kde-format
+msgctxt "Category"
+msgid "Geology"
+msgstr "Geologiya"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:213
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:212
+#, kde-format
+msgctxt "Category"
+msgid "Mathematics"
+msgstr "Matematika"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:224
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:223
+#, kde-format
+msgctxt "Category"
+msgid "Physics"
+msgstr "Fizika"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:235
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:234
+#, kde-format
+msgctxt "Category"
+msgid "Games"
+msgstr "Öyinlar"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:244
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:243
+#, kde-format
+msgctxt "Category"
+msgid "Arcade"
+msgstr "Arkada"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:253
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:252
+#, kde-format
+msgctxt "Category"
+msgid "Board Games"
+msgstr "Stol öyinlari"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:262
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:261
+#, kde-format
+msgctxt "Category"
+msgid "Card Games"
+msgstr "Qarta öyinlari"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:271
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:270
+#, kde-format
+msgctxt "Category"
+msgid "Puzzles"
+msgstr "Boşqotirmalar"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:280
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:279
+#, kde-format
+msgctxt "Category"
+msgid "Role Playing"
+msgstr "Rolli öyinlar (RPG)"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:289
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:288
+#, kde-format
+msgctxt "Category"
+msgid "Simulation"
+msgstr "Simulyatorlar"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:298
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:297
+#, kde-format
+msgctxt "Category"
+msgid "Strategy"
+msgstr "Strategik öyinlar"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:307
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:306
+#, kde-format
+msgctxt "Category"
+msgid "Sports"
+msgstr "Sport öyinlari"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:316
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:315
+#, kde-format
+msgctxt "Category"
+msgid "Action"
+msgstr "Amal"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:325
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:324
+#, kde-format
+msgctxt "Category"
+msgid "Emulators"
+msgstr "Emulyatorlar"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:334
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:333
+#, kde-format
+msgctxt "Category"
+msgid "Launchers"
+msgstr "Işga tuşiruvçilar"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:343
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:342
+#, kde-format
+msgctxt "Category"
+msgid "Tools"
+msgstr "Asboblar"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:355
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:355
+#, kde-format
+msgctxt "Category"
+msgid "Graphics"
+msgstr "Grafika"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:363
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:363
+#, kde-format
+msgctxt "Category"
+msgid "3D"
+msgstr "3D"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:372
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:372
+#, kde-format
+msgctxt "Category"
+msgid "Drawing"
+msgstr "Çizmaçilik va rasm çiziş"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:384
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:384
+#, kde-format
+msgctxt "Category"
+msgid "Painting and Editing"
+msgstr "Rasm çiziş va tahrirlaş"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:397
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:397
+#, kde-format
+msgctxt "Category"
+msgid "Photography"
+msgstr "Fotografiya"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:406
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:406
+#, kde-format
+msgctxt "Category"
+msgid "Publishing"
+msgstr "Naşriyot"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:415
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:415
+#, kde-format
+msgctxt "Category"
+msgid "Scanning and OCR"
+msgstr "Skanerlaş va matnni taniş (OCR)"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:425
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:425
+#, kde-format
+msgctxt "Category"
+msgid "Viewers"
+msgstr "Köriş dasturlari"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:437
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:437
+#, kde-format
+msgctxt "Category"
+msgid "Internet"
+msgstr "Internet"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:445
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:445
+#, kde-format
+msgctxt "Category"
+msgid "Chat"
+msgstr "Muloqot (Çat)"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:455
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:455
+#, kde-format
+msgctxt "Category"
+msgid "File Sharing"
+msgstr "Fayllarni ulaşiş"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:464
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:464
+#, kde-format
+msgctxt "Category"
+msgid "Mail"
+msgstr "Elektron poçta"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:473
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:473
+#, kde-format
+msgctxt "Category"
+msgid "Web Browsers"
+msgstr "Veb-brauzerlar"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:485
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:485
+#, kde-format
+msgctxt "Category"
+msgid "Multimedia"
+msgstr "Multimedia"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:494
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:494
+#, kde-format
+msgctxt "Category"
+msgid "Audio and Video Editors"
+msgstr "Audio va video muharrirlar"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:503
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:503
+#, kde-format
+msgctxt "Category"
+msgid "Audio Players"
+msgstr "Audio pleyerlar"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:524
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:524
+#, kde-format
+msgctxt "Category"
+msgid "Video Players"
+msgstr "Video pleyerlar"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:542
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:542
+#, kde-format
+msgctxt "Category"
+msgid "Disc Burning"
+msgstr "Diskka yoziş"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:554
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:554
+#, kde-format
+msgctxt "Category"
+msgid "Office"
+msgstr "Ofis"
+
+#: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:564
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:564
+#, kde-format
+msgctxt "Category"
+msgid "System"
+msgstr "Tizim"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:208
+#, kde-format
+msgctxt "user denotes this as user-scoped flatpak repo"
+msgid "%1 (user)"
+msgstr "%1 (foydalanuvçi)"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:818
+#, kde-format
+msgid "Local bundle"
+msgstr "Mahalliy paket"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1971
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:866
+#, kde-format
+msgid "Malformed appstream url “%1”"
+msgstr "Notöğri formatdagi AppStream URL manzili “%1”"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2085
+#, kde-format
+msgid "Source “%1” already exists"
+msgstr "“%1” manbasi allaqaçon mavjud"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2102
+#, kde-format
+msgid "Failed to add source “%1”: %2"
+msgstr "“%1” manbasini qöşib bölmadi: %2"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2229
+#, kde-format
+msgid "There are no Flatpak sources."
+msgstr "Flatpak manbalari mavjud emas."
+
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2233
+#, kde-format
+msgid "Failed to load \"%1\" source"
+msgstr "\"%1\" manbasini yuklab bölmadi"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:370
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>This application comes from \"%1\" (hosted at <link>%2</link>). Other "
+"software in this repository will also be made be available in Discover when "
+"the application is installed.</para>"
+msgstr ""
+"<para>Uşbu ilova \"%1\" manbasidan olingan (<link>%2</link> da joylaşgan). "
+"Ilova örnatilganda uşbu repozitoriydagi boşqa dasturiy taʼminotlar ham "
+"Discover da mavjud böladi.</para>"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:468
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:417
+#, kde-format
+msgctxt "@label app size"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:524
+#: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:442
+#: libdiscover/backends/PackageKitBackend/PackageKitSourcesBackend.cpp:70
+#, kde-format
+msgid "Failed to start “%1”: %2"
+msgstr "“%1” ni işga tuşirib bölmadi: %2"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:538
+#, kde-format
+msgid "New Permissions"
+msgstr "Yangi ruxsatlar"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:765
+#, kde-format
+msgid "All Files"
+msgstr "Barça fayllar"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:767
+#, kde-format
+msgctxt "the user's home directory"
+msgid "Home"
+msgstr "Home"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:769
+#, kde-format
+msgid "Downloads"
+msgstr "Yuklanmalar"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:771
+#, kde-format
+msgid "Music"
+msgstr "Musiqa"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:848
+#: libdiscover/backends/KNSBackend/KNSBackend.cpp:461
+#, kde-format
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:866
+#, kde-format
+msgid "Network Access"
+msgstr "Tarmoqqa kiriş"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:867
+#, kde-format
+msgid "Can access the internet"
+msgstr "Internetga ulaniş imkoniyatiga ega"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:876
+#, kde-format
+msgid "Sound system access"
+msgstr "Ovoz tizimiga kiriş"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:877
+#, kde-format
+msgid "Can play and record audio"
+msgstr "Ovozni ijro etiş va yozib oliş imkoniyatiga ega"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:881
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1025
+#, kde-format
+msgid "Session Bus Access"
+msgstr "Seans şinasiga kiriş"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:882
+#, kde-format
+msgid ""
+"Can communicate with all other applications and processes run in this user "
+"account"
+msgstr ""
+"Uşbu foydalanuvçi hisobida işga tuşirilgan barça boşqa ilovalar va "
+"jarayonlar bilan maʼlumot almaşişi mumkin"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:887
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1037
+#, kde-format
+msgid "System Bus Access"
+msgstr "Tizim şinasiga kiriş"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:888
+#, kde-format
+msgid "Can communicate with all other applications and processes on the system"
+msgstr ""
+"Tizimdagi barça boşqa ilovalar va jarayonlar bilan maʼlumot almaşişi mumkin"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:893
+#, kde-format
+msgid "Remote Login Access"
+msgstr "Masofadan tizimga kiriş huquqi"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:894
+#, kde-format
+msgid "Can initiate remote login requests using the SSH protocol"
+msgstr "SSH protokoli yordamida masofadan kiriş sörovlarini boşlaşi mumkin"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:898
+#, kde-format
+msgid "Smart Card Access"
+msgstr "Smart-kartaga kiriş"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:899
+#, kde-format
+msgid "Can integrate and communicate with smart cards"
+msgstr "Smart-kartalar bilan integratsiyalaşişi va maʼlumot almaşişi mumkin"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:903
+#, kde-format
+msgid "Printer Access"
+msgstr "Printerlarga kiriş"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:904
+#, kde-format
+msgid "Can integrate and communicate with printers"
+msgstr "Printerlar bilan integratsiyalaşişi va maʼlumot almaşişi mumkin"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:908
+#, kde-format
+msgid "GPG Agent"
+msgstr "GPG agenti"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:909
+#, kde-format
+msgid ""
+"Allows access to the GPG cryptography service, generally used for signing "
+"and reading signed documents"
+msgstr ""
+"Odatda hujjatlarni imzolaş va imzolangan hujjatlarni öqiş uçun işlatiladigan "
+"GPG kriptografiya xizmatiga kiriş imkonini beradi"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:915
+#, kde-format
+msgid "Bluetooth Access"
+msgstr "Bluetooth orqali kiriş"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:916
+#, kde-format
+msgid "Can integrate and communicate with Bluetooth devices"
+msgstr ""
+"Bluetooth qurilmalari bilan integratsiyalaşişi va maʼlumot almaşişi mumkin"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:920
+#, kde-format
+msgid "Low-Level System Access"
+msgstr "Quyi darajadagi tizimga kiriş"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:921
+#, kde-format
+msgid "Can make low-level system calls (e.g. ptrace)"
+msgstr ""
+"Quyi darajadagi tizim çaqiruvlarini (masalan, ptrace) amalga oşirişi mumkin"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:927
+#, kde-format
+msgid "Device Access"
+msgstr "Qurilmalarga kiriş"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:928
+#, kde-format
+msgid "Can communicate with and control built-in or connected hardware devices"
+msgstr ""
+"Örnatilgan yoki ulangan apparat qurilmalari bilan maʼlumot almaşişi va "
+"ularni boşqarişi mumkin"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:932
+#, kde-format
+msgid "Kernel-based Virtual Machine Access"
+msgstr "Yadroga asoslangan virtual maşinalarga (KVM) kiriş"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:933
+#, kde-format
+msgid "Allows running other operating systems as guests in virtual machines"
+msgstr ""
+"Virtual maşinalarda boşqa operatsion tizimlarni mehmon sifatida işga tuşiriş "
+"imkonini beradi"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:960
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:972
+#, kde-format
+msgid "%1 (read-only)"
+msgstr "%1 (faqat öqiş uçun)"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:963
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:975
+#, kde-format
+msgid "%1 (can create files)"
+msgstr "%1 (fayllar yarata oladi)"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:966
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:984
+#, kde-format
+msgid "%1 (read & write) "
+msgstr "%1 (öqiş va yoziş) "
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:993
+#, kde-format
+msgid "Home Folder Access"
+msgstr "Uy jildiga kiriş"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:996
+#, kde-format
+msgid ""
+"Can read, write, and create files in the following locations in your home "
+"folder without asking permission first: %1"
+msgstr ""
+"Uy jildingizdagi quyidagi joylaşuvlarda oldindan ruxsat söramasdan fayllarni "
+"öqişi, yozişi va yaratişi mumkin: %1"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:998
+#, kde-format
+msgid ""
+"Can read and write files in the following locations in your home folder "
+"without asking permission first: %1"
+msgstr ""
+"Uy jildingizdagi quyidagi joylaşuvlarda oldindan ruxsat söramasdan fayllarni "
+"öqişi va yozişi mumkin: %1"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1000
+#, kde-format
+msgid ""
+"Can read files in the following locations in your home folder without asking "
+"permission first: %1"
+msgstr ""
+"Uy jildingizdagi quyidagi joylaşuvlarda oldindan ruxsat söramasdan fayllarni "
+"öqişi mumkin: %1"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1002
+#, kde-format
+msgid ""
+"Can access files in the following locations in your home folder without "
+"asking permission first: %1"
+msgstr ""
+"Uy jildingizdagi quyidagi joylaşuvlarda oldindan ruxsat söramasdan fayllarga "
+"kirişi mumkin: %1"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1008
+#, kde-format
+msgid "System Folder Access"
+msgstr "Tizim jildlariga kiriş"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1010
+#, kde-format
+msgid ""
+"Can read, write, and create system files in the following locations without "
+"asking permission first: %1"
+msgstr ""
+"Quyidagi joylaşuvlarda oldindan ruxsat söramasdan tizim fayllarini öqişi, "
+"yozişi va yaratişi mumkin: %1"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1012
+#, kde-format
+msgid ""
+"Can read and write system files in the following locations without asking "
+"permission first: %1"
+msgstr ""
+"Quyidagi joylaşuvlarda oldindan ruxsat söramasdan tizim fayllarini öqişi va "
+"yozişi mumkin: %1"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1014
+#, kde-format
+msgid ""
+"Can read system files in the following locations without asking permission "
+"first: %1"
+msgstr ""
+"Quyidagi joylaşuvlarda oldindan ruxsat söramasdan tizim fayllarini öqişi "
+"mumkin: %1"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1016
+#, kde-format
+msgid ""
+"Can access system files in the following locations without asking permission "
+"first: %1"
+msgstr ""
+"Quyidagi joylaşuvlarda oldindan ruxsat söramasdan tizim fayllariga kirişi "
+"mumkin: %1"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1027
+#, kde-format
+msgid ""
+"Can communicate with other applications and processes in the same desktop "
+"session using the following communication protocols: %1"
+msgstr ""
+"Quyidagi aloqa protokollaridan foydalangan holda bir xil iş stoli seansidagi "
+"boşqa ilovalar va jarayonlar bilan maʼlumot almaşişi mumkin: %1"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1039
+#, kde-format
+msgid ""
+"Can communicate with all applications and system services using the "
+"following communication protocols: %1"
+msgstr ""
+"Quyidagi aloqa protokollaridan foydalangan holda barça ilovalar va tizim "
+"xizmatlari bilan maʼlumot almaşişi mumkin: %1"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1072
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Failed to move data for <application>%1</application> to the trash: %2"
+msgstr ""
+"<application>%1</application> maʼlumotlarini savatga köçirib bölmadi: %2"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1137
+#, kde-format
+msgid "App Verified on %1 as shipped by its author %2"
+msgstr "Ilova muallifi %2 tomonidan taqdim etilganidek %1 da tasdiqlangan"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:98
+#, kde-format
+msgid "Add Flathub"
+msgstr "Flathub repozitoriysini qöşiş"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:99
+#, kde-format
+msgid "Apply Changes"
+msgstr "Özgarişlarni qöllaş"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:103
+#, kde-format
+msgid ""
+"Changes to the priority of Flatpak sources must be applied before they will "
+"take effect."
+msgstr ""
+"Flatpak manbalari ustuvorligiga kiritilgan özgarişlar kuçga kirişi uçun ular "
+"qöllanilişi kerak."
+
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:107
+#, kde-format
+msgid ""
+"Makes it possible to easily install the applications listed in https://"
+"flathub.org"
+msgstr ""
+"https://flathub.org saytida keltirilgan ilovalarni oson örnatiş imkonini "
+"beradi"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:175
+#, kde-format
+msgid "Could not add the source %1"
+msgstr "%1 manbasini qöşib bölmadi"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:296
+#, kde-format
+msgid "Removing “%1”"
+msgstr "“%1” olib taşlanmoqda"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:297
+#, kde-format
+msgid ""
+"To remove this repository, the following applications must be uninstalled:"
+"<ul><li>%1</li></ul>"
+msgstr ""
+"Uşbu repozitoriyni olib taşlaş uçun quyidagi ilovalar öçirilişi kerak:"
+"<ul><li>%1</li></ul>"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:315
+#, kde-format
+msgid "Failed to remove %1 remote repository: %2"
+msgstr "%1 masofaviy repozitoriysini olib taşlab bölmadi: %2"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:319
+#, kde-format
+msgid "Could not find %1"
+msgstr "%1 topilmadi"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:353
+#, kde-format
+msgid "%1 (user)"
+msgstr "%1 (foydalanuvçi)"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:416
+#, kde-format
+msgid "Enter a Flatpak repository URI (*.flatpakrepo):"
+msgstr "Flatpak repozitoriysi URI manzilini (*.flatpakrepo) kiriting:"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:36
+#, kde-format
+msgid "Adding remote “%1” in %2 from %3"
+msgstr "%3 dan %2 içiga “%1” masofaviy manbasi qöşilmoqda"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:340
+#, kde-format
+msgctxt "@info:status"
+msgid ""
+"Cannot create transaction for “%1”:<nl/>%2<nl/><nl/>Please report this to <a "
+"href='%3'>%3</a>"
+msgstr ""
+"“%1” uçun amaliyot (tranzaksiya) yaratib bölmadi:<nl/>%2<nl/><nl/>Iltimos, "
+"bu haqda <a href='%3'>%3</a> manziliga xabar bering"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:426
+#, kde-format
+msgctxt "fallback error message"
+msgid ""
+"An internal error occurred. Please file a report at https://bugs.kde.org/"
+"enter_bug.cgi?product=Discover"
+msgstr ""
+"Içki xatolik yuz berdi. Iltimos, https://bugs.kde.org/enter_bug.cgi?"
+"product=Discover manzilida xato haqida hisobot qoldiring"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:464
+#, kde-format
+msgctxt "@title"
+msgid "Replacement Available"
+msgstr "Örnini bosuvçi paket mavjud"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:466
+#, kde-kuit-format
+msgctxt ""
+"@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
+"though)"
+msgid ""
+"<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace it "
+"with the supported version provided by <resource>%2</resource>?<nl/><nl/"
+">Your settings and data will be automatically transferred to the new "
+"application.<nl/><nl/>If the old application is in your panel or Application "
+"Launcher favorites, you will need to remove it and manually add the new one "
+"there."
+msgstr ""
+"<resource>%1</resource> endi yangilanişlarni qabul qilmayapti.<nl/><nl/>Uni "
+"<resource>%2</resource> tomonidan taqdim etilgan qöllab-quvvatlanadigan "
+"versiya bilan almaştiraylikmi?<nl/><nl/>Sozlamalaringiz va maʼlumotlaringiz "
+"avtomatik ravişda yangi ilovaga ötkaziladi.<nl/><nl/>Agar eski ilova "
+"panelingizda yoki Ilovalarni işga tuşiruvçi sevimlilarida bölsa, uni olib "
+"taşlab, yangisini qölda qöşişingiz kerak böladi."
+
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:474
+#, kde-format
+msgctxt "@title"
+msgid "Automatic Removal"
+msgstr "Avtomatik olib taşlaş"
+
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:476
+#, kde-kuit-format
+msgctxt ""
+"@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)"
+msgid ""
+"<resource>%1</resource> is no longer receiving updates.<nl/><p>The reason "
+"given is: <message>%2</message></p><nl/><p>Automatically remove it?</p>"
+msgstr ""
+"<resource>%1</resource> endi yangilanişlarni qabul qilmayapti.<nl/"
+"><p>Körsatilgan sabab: <message>%2</message></p><nl/><p>Uni avtomatik "
+"ravişda olib taşlaylikmi?</p>"
+
+#: libdiscover/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:30
+#, kde-format
+msgctxt "@label %1 is the name of an application"
+msgid ""
+"This development version of %1 is outdated. Using the stable version is "
+"highly recommended."
+msgstr ""
+"%1 ilovasining uşbu işlab çiqilayotgan versiyasi eskirgan. Barqaror "
+"versiyadan foydalaniş qatʼiy tavsiya etiladi."
+
+#: libdiscover/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:31
+#, kde-format
+msgctxt "@label %1 is the name of an application"
+msgid "A more stable version of %1 is available."
+msgstr "%1 ilovasining yanada barqaror versiyasi mavjud."
+
+#: libdiscover/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:50
+#, kde-format
+msgctxt "@action: button %1 is the name of a Flatpak repo"
+msgid "View Stable Version on %1"
+msgstr "%1 da barqaror versiyasini köriş"
+
+#: libdiscover/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:19
+#, kde-format
+msgid "%1 is not installed but it still has user data and settings present."
+msgstr ""
+"%1 örnatilmagan, ammo uning foydalanuvçi maʼlumotlari va sozlamalari hali "
+"ham mavjud."
+
+#: libdiscover/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:45
+#, kde-format
+msgid "Move to Trash"
+msgstr "Çiqindi qutisiga taşlaş"
+
+#: libdiscover/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:48
+#, kde-format
+msgid "Clearing settings and user data…"
+msgstr "Sozlamalar va foydalanuvçi maʼlumotlari tozalanmoqda…"
+
+#: libdiscover/backends/FlatpakBackend/qml/PermissionsList.qml:26
+#: libdiscover/backends/PackageKitBackend/qml/PackageKitPermissions.qml:23
+#, kde-format
+msgctxt "Permission to access system resources and hardware devices"
+msgid "Permissions"
+msgstr "Ruxsatlar"
+
+#: libdiscover/backends/FlatpakBackend/qml/PermissionsList.qml:76
+#: libdiscover/backends/SnapBackend/qml/PermissionsButton.qml:20
+#, kde-format
+msgid "Configure permissions…"
+msgstr "Ruxsatlarni sozlaş…"
+
+#: libdiscover/backends/FwupdBackend/FwupdBackend.cpp:145
+#, kde-format
+msgid "Version %1"
+msgstr "%1-versiya"
+
+#: libdiscover/backends/FwupdBackend/FwupdBackend.cpp:497
+#: libdiscover/backends/FwupdBackend/FwupdResource.cpp:116
+#, kde-format
+msgid "Firmware Updates"
+msgstr "Mikrodastur (proşivka) yangilanişlari"
+
+#: libdiscover/backends/FwupdBackend/FwupdSourcesBackend.cpp:38
+#, kde-format
+msgid ""
+"The remote %1 require that you accept their license:\n"
+" %2"
+msgstr ""
+"%1 masofaviy manbasi litsenziyasini qabul qilişingizni talab qiladi:\n"
+" %2"
+
+#: libdiscover/backends/FwupdBackend/FwupdSourcesBackend.cpp:41
+#, kde-format
+msgid "Review EULA"
+msgstr "Litsenziya şartnomasi (EULA) bilan tanişiş"
+
+#: libdiscover/backends/FwupdBackend/FwupdSourcesBackend.cpp:139
+#, kde-format
+msgid "Could not enable remote %1: %2"
+msgstr "%1 masofaviy manbasini yoqib bölmadi: %2"
+
+#: libdiscover/backends/HoloBackend/HoloBackend.cpp:71
+#, kde-format
+msgid "SteamOS"
+msgstr "SteamOS"
+
+#: libdiscover/backends/HoloBackend/HoloBackend.cpp:73
+#, kde-format
+msgid "Holo"
+msgstr "Holo"
+
+#: libdiscover/backends/HoloBackend/HoloBackend.cpp:113
+#, kde-format
+msgctxt "%1 is the pretty name of the distro e.g. Holo or SteamOS"
+msgid "Holo: Unable to query atomupd for %1 Updates..."
+msgstr "Holo: %1 yangilanişlari uçun atomupd sörovini bajarib bölmadi..."
+
+#: libdiscover/backends/KNSBackend/KNSBackend.cpp:65
+#, kde-format
+msgid ""
+"Unsupported question:\n"
+"%1"
+msgstr ""
+"Qöllab-quvvatlanmaydigan savol:\n"
+"%1"
+
+#: libdiscover/backends/KNSBackend/KNSBackend.cpp:217
+#, kde-format
+msgid "Backend %1 took too long to initialize"
+msgstr "%1 modulini (bekendini) işga tuşiriş juda uzoq vaqt oldi"
+
+#: libdiscover/backends/KNSBackend/KNSBackend.cpp:283
+#, kde-format
+msgid "Applications"
+msgstr "Ilovalar"
+
+#: libdiscover/backends/KNSBackend/KNSBackend.cpp:311
+#, kde-format
+msgid "Plasma Addons"
+msgstr "Plasma qöşimçalari"
+
+#: libdiscover/backends/KNSBackend/KNSBackend.cpp:311
+#, kde-format
+msgid "Application Addons"
+msgstr "Ilova qöşimçalari"
+
+#: libdiscover/backends/KNSBackend/KNSBackend.cpp:399
+#, kde-format
+msgid "Network error in backend %1: %2"
+msgstr "%1 modulida (bekendida) tarmoq xatosi: %2"
+
+#: libdiscover/backends/KNSBackend/KNSBackend.cpp:406
+#, kde-format
+msgid ""
+"Too many requests sent to the server for backend %1. Please try again in a "
+"few minutes."
+msgstr ""
+"%1 moduli uçun serverga juda köp sörov yuborildi. Iltimos, bir neça "
+"daqiqadan söng qaytadan urinib köring."
+
+#: libdiscover/backends/KNSBackend/KNSBackend.cpp:412
+#: libdiscover/backends/KNSBackend/KNSBackend.cpp:418
+#: libdiscover/backends/KNSBackend/KNSBackend.cpp:423
+#, kde-format
+msgid "Invalid %1 backend, contact your distributor."
+msgstr ""
+"Yaroqsiz %1 moduli (bekendi), distributivingiz taʼminotçilariga murojaat "
+"qiling."
+
+#: libdiscover/backends/KNSBackend/KNSBackend.cpp:442
+#, kde-format
+msgid ""
+"Unable to complete the update of %1. You can try and perform this action "
+"through the Get Hot New Stuff dialog, which grants tighter control. The "
+"reported error was:\n"
+"%2"
+msgstr ""
+"%1 yangilanişini yakunlab bölmadi. Bu amalni köproq nazorat beradigan 'Yangi "
+"narsalarni oliş' oynasi orqali bajarib körişingiz mumkin. Xabar qilingan "
+"xato:\n"
+"%2"
+
+#: libdiscover/backends/KNSBackend/KNSBackend.cpp:452
+#, kde-format
+msgid "Could not fetch screenshot for the entry %1 in backend %2"
+msgstr "%2 modulidagi %1 yozuvi uçun ekran rasmini olib bölmadi"
+
+#: libdiscover/backends/KNSBackend/KNSBackend.cpp:456
+#, kde-format
+msgid "Unhandled error in %1 backend. Contact your distributor."
+msgstr ""
+"%1 modulida (bekendida) qayta işlanmagan xato. Distributivingiz "
+"taʼminotçilariga murojaat qiling."
+
+#: libdiscover/backends/KNSBackend/KNSBackend.cpp:580
+#, kde-format
+msgid "Wrong KNewStuff URI: %1"
+msgstr "Notöğri KNewStuff URI manzili: %1"
+
+#: libdiscover/backends/KNSBackend/KNSResource.cpp:172
+#, kde-format
+msgctxt "The name of the KDE Store"
+msgid "KDE Store"
+msgstr "KDE dökoni"
+
+#: libdiscover/backends/KNSBackend/KNSReviews.cpp:146
+#, kde-format
+msgid "Log in information for %1"
+msgstr "%1 ga kiriş maʼlumotlari"
+
+#: libdiscover/backends/PackageKitBackend/AppPackageKitResource.cpp:263
+#, kde-format
+msgid "Cannot launch %1"
+msgstr "%1 ni işga tuşirib bölmadi"
+
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:575
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:621
+#, kde-format
+msgctxt "Category"
+msgid "Fonts"
+msgstr "Şriftlar"
+
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:586
+#, kde-format
+msgctxt "Category"
+msgid "Hardware Drivers"
+msgstr "Qurilma drayverlari"
+
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:597
+#, kde-format
+msgctxt "Category"
+msgid "Plasma Addons"
+msgstr "Plasma qöşimçalari"
+
+#: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:609
+#, kde-format
+msgctxt "Category"
+msgid "Plasma Widgets"
+msgstr "Plasma vidjetlari"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:327
+#, kde-format
+msgid "Please make sure that Appstream is properly set up on your system"
+msgstr "Tizimingizda AppStream töğri sozlanganligiga işonç hosil qiling"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:363
+#, kde-format
+msgctxt "%1 is the date as formatted by the locale"
+msgid ""
+"Your operating system ended support on %1. Consider upgrading to a supported "
+"version."
+msgstr ""
+"Operatsion tizimingizni qöllab-quvvatlaş muddati %1 da tugagan. Qöllab-"
+"quvvatlanadigan versiyaga yangilaşni maslahat beramiz."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:970
+#, kde-format
+msgid "Cannot install “%1”"
+msgstr "“%1” ni örnatib bölmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:980
+#, kde-format
+msgid "Cannot remove “%1”"
+msgstr "“%1” ni olib taşlab bölmaydi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1064
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:363
+#, kde-format
+msgctxt "@info:status %1 is a new major version of the user's distro"
+msgid ""
+"<b>%1 is now available.</b>\n"
+"To be able to upgrade to this new version, first apply all available "
+"updates, and then restart the system."
+msgstr ""
+"<b>%1 endi mavjud.</b>\n"
+"Uşbu yangi versiyaga yangilaş uçun avval barça mavjud yangilanişlarni "
+"örnating, söngra tizimni qayta işga tuşiring."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1073
+#, kde-format
+msgctxt "@action:button Upgrade to new distro release"
+msgid "Upgrade Now"
+msgstr "Hozir yangilaş"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1095
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:373
+#, kde-format
+msgctxt "@info:status %1 is a new major version of the user's distro"
+msgid "%1 is now available."
+msgstr "%1 endi mavjud."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1213
+#, kde-format
+msgctxt "@info %2 is the name of the operating system"
+msgid ""
+"The PackageKit background service stopped unexpectedly.<nl/></nl/>Please "
+"<link url='%1'>report this issue to %2</link>"
+msgstr ""
+"PackageKit orqa fon xizmati kutilmaganda töxtab qoldi.<nl/></nl/>Iltimos, "
+"<link url='%1'>uşbu muammo haqida %2 ga xabar bering</link>"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:18
+#, kde-format
+msgid "Out of memory"
+msgstr "Xotira yetarli emas"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:20
+#, kde-format
+msgid "No network connection available"
+msgstr "Tarmoq ulanişi mavjud emas"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:22
+#, kde-format
+msgid "Operation not supported"
+msgstr "Amal qöllab-quvvatlanmaydi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:25
+#, kde-format
+msgid "Internal error"
+msgstr "Içki xato"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:27
+#, kde-format
+msgid "Internal error: %1"
+msgstr "Içki xato: %1"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:31
+#, kde-format
+msgid "GPG failure"
+msgstr "GPG xatosi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:33
+#, kde-format
+msgid "PackageID invalid"
+msgstr "PackageID notöğri"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:35
+#, kde-format
+msgid "Package not installed"
+msgstr "Paket örnatilmagan"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:37
+#, kde-format
+msgid "Package not found"
+msgstr "Paket topilmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:39
+#, kde-format
+msgid "Package is already installed"
+msgstr "Paket allaqaçon örnatilgan"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:41
+#, kde-format
+msgid "Package download failed"
+msgstr "Paketni yuklab oliş muvaffaqiyatsiz tugadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:43
+#, kde-format
+msgid "Package group not found"
+msgstr "Paketlar guruhi topilmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:45
+#, kde-format
+msgid "Package group list invalid"
+msgstr "Paketlar guruhi röyxati notöğri"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:47
+#, kde-format
+msgid "Dependency resolution failed"
+msgstr "Boğliqliklarni hal qilib bölmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:49
+#, kde-format
+msgid "Filter invalid"
+msgstr "Filtr notöğri"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:51
+#, kde-format
+msgid "Failed while creating a thread"
+msgstr "Oqim (thread) yaratişda xatolik yuz berdi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:53
+#, kde-format
+msgid "Transaction failure"
+msgstr "Amaliyot (tranzaksiya) xatosi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:55
+#, kde-format
+msgid "Transaction canceled"
+msgstr "Amaliyot bekor qilindi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:57
+#, kde-format
+msgid "No Cache available"
+msgstr "Keş mavjud emas"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:59
+#, kde-format
+msgid "Cannot find repository"
+msgstr "Repozitoriy topilmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:61
+#, kde-format
+msgid "Cannot remove system package"
+msgstr "Tizim paketini olib taşlab bölmaydi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:63
+#, kde-format
+msgid "The PackageKit daemon has crashed"
+msgstr "PackageKit fon xizmati quladi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:65
+#, kde-format
+msgid "Initialization failure"
+msgstr "Işga tuşiriş (initsializatsiya) xatosi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:67
+#, kde-format
+msgid "Failed to finalize transaction"
+msgstr "Amaliyotni yakunlab bölmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:69
+#, kde-format
+msgid "Config parsing failed"
+msgstr "Sozlamalar faylini tahlil qilib bölmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:71
+#, kde-format
+msgid "Cannot cancel transaction"
+msgstr "Amaliyotni bekor qilib bölmaydi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:73
+#, kde-format
+msgid "Cannot obtain lock"
+msgstr "Blokirovkani olib bölmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:75
+#, kde-format
+msgid "No packages to update"
+msgstr "Yangilaş uçun paketlar yöq"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:77
+#, kde-format
+msgid "Cannot write repo config"
+msgstr "Repozitoriy sozlamalarini yozib bölmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:79
+#, kde-format
+msgid "Local install failed"
+msgstr "Mahalliy örnatiş muvaffaqiyatsiz tugadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:81
+#, kde-format
+msgid "Bad GPG signature found"
+msgstr "Yaroqsiz GPG imzosi topildi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:83
+#, kde-format
+msgid "No GPG signature found"
+msgstr "GPG imzosi topilmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:85
+#, kde-format
+msgid "Cannot install source package"
+msgstr "Manba kodli paketni örnatib bölmaydi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:87
+#, kde-format
+msgid "Repo configuration error"
+msgstr "Repozitoriyni sozlaş xatosi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:89
+#, kde-format
+msgid "No license agreement"
+msgstr "Litsenziya şartnomasi mavjud emas"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:91
+#, kde-format
+msgid "File conflicts found"
+msgstr "Fayllar ziddiyati (konflikti) aniqlandi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:93
+#, kde-format
+msgid "Package conflict found"
+msgstr "Paketlar ziddiyati (konflikti) aniqlandi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:95
+#, kde-format
+msgid "Repo not available"
+msgstr "Repozitoriy mavjud emas"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:97
+#, kde-format
+msgid "Invalid package file"
+msgstr "Yaroqsiz paket fayli"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:99
+#, kde-format
+msgid "Package install blocked"
+msgstr "Paketni örnatiş bloklandi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:101
+#, kde-format
+msgid "Corrupt package found"
+msgstr "Şikastlangan paket topildi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:103
+#, kde-format
+msgid "All packages already installed"
+msgstr "Barça paketlar allaqaçon örnatilgan"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:105
+#, kde-format
+msgid "File not found"
+msgstr "Fayl topilmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:107
+#, kde-format
+msgid "No more mirrors available"
+msgstr "Boşqa mavjud közgu serverlari (mirrors) qolmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:109
+#, kde-format
+msgid "No distro upgrade data"
+msgstr "Distributivni yangilaş maʼlumotlari yöq"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:111
+#, kde-format
+msgid "Incompatible architecture"
+msgstr "Mos kelmaydigan arxitektura"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:113
+#, kde-format
+msgid "No space on device left"
+msgstr "Qurilmada böş joy qolmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:115
+#, kde-format
+msgid "A media change is required"
+msgstr "Taşuvçi qurilmani (mediani) almaştiriş talab qilinadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:117
+#, kde-format
+msgid "You have no authorization to execute this operation"
+msgstr "Sizda uşbu amalni bajariş uçun ruxsat (avtorizatsiya) yöq"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:119
+#, kde-format
+msgid "Update not found"
+msgstr "Yangilaniş topilmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:121
+#, kde-format
+msgid "Cannot install from unsigned repo"
+msgstr "Imzolanmagan repozitoriydan örnatib bölmaydi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:123
+#, kde-format
+msgid "Cannot update from unsigned repo"
+msgstr "Imzolanmagan repozitoriydan yangilab bölmaydi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:125
+#, kde-format
+msgid "Cannot get file list"
+msgstr "Fayllar röyxatini olib bölmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:127
+#, kde-format
+msgid "Cannot get requires"
+msgstr "Talab qilinadigan paketlarni olib bölmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:129
+#, kde-format
+msgid "Cannot disable repository"
+msgstr "Repozitoriyni öçirib bölmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:131
+#, kde-format
+msgid "Restricted download detected"
+msgstr "Çeklangan yuklab oliş aniqlandi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:133
+#, kde-format
+msgid "Package failed to configure"
+msgstr "Paketni sozlab bölmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:135
+#, kde-format
+msgid "Package failed to build"
+msgstr "Paketni yiğib bölmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:137
+#, kde-format
+msgid "Package failed to install"
+msgstr "Paketni örnatib bölmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:139
+#, kde-format
+msgid "Package failed to remove"
+msgstr "Paketni olib taşlab bölmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:141
+#, kde-format
+msgid "Update failed due to running process"
+msgstr "Işlab turgan jarayon tufayli yangilaş muvaffaqiyatsiz tugadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:143
+#, kde-format
+msgid "The package database changed"
+msgstr "Paketlar maʼlumotlar bazasi özgardi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:145
+#, kde-format
+msgid "The provided type is not supported"
+msgstr "Taqdim etilgan tur qöllab-quvvatlanmaydi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:147
+#, kde-format
+msgid "Install root is invalid"
+msgstr "Örnatişning ildiz (root) jildi notöğri"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:149
+#, kde-format
+msgctxt ""
+"Failed to sync your Linux distro repositories or other sources of packages"
+msgid "Cannot fetch sources"
+msgstr "Dastur manbalarini olib bölmadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:151
+#, kde-format
+msgid "Canceled priority"
+msgstr "Ustuvorlik tufayli bekor qilindi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:153
+#, kde-format
+msgid "Unfinished transaction"
+msgstr "Yakunlanmagan amaliyot"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:155
+#, kde-format
+msgid "Lock required"
+msgstr "Blokirovka talab qilinadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:160
+#, kde-format
+msgid "Unknown error %1."
+msgstr "Nomaʼlum xato %1."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:169
+#, kde-format
+msgid "“%1” was changed and suggests to be restarted."
+msgstr "“%1” özgartirildi va uni qayta işga tuşiriş tavsiya etiladi."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:171
+#, kde-format
+msgid "A change by “%1” suggests your session to be restarted."
+msgstr ""
+"“%1” dagi özgariş tufayli seansingizni qayta işga tuşiriş tavsiya etiladi."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:173
+#, kde-format
+msgid ""
+"“%1” was updated for security reasons, a restart of the session is "
+"recommended."
+msgstr ""
+"“%1” xavfsizlik maqsadida yangilandi, seansni qayta işga tuşiriş tavsiya "
+"etiladi."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:175
+#, kde-format
+msgid ""
+"“%1” was updated for security reasons, a restart of the system is "
+"recommended."
+msgstr ""
+"“%1” xavfsizlik maqsadida yangilandi, tizimni qayta işga tuşiriş tavsiya "
+"etiladi."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:180
+#, kde-format
+msgid "A change by “%1” suggests your system to be restarted."
+msgstr ""
+"“%1” dagi özgariş tufayli tizimingizni qayta işga tuşiriş tavsiya etiladi."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:188
+#, kde-format
+msgid "The application will have to be restarted."
+msgstr "Ilovani qayta işga tuşiriş talab qilinadi."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:190
+#, kde-format
+msgid "The session will have to be restarted"
+msgstr "Seansni qayta işga tuşiriş talab qilinadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:192
+#, kde-format
+msgid "The system will have to be restarted."
+msgstr "Tizimni qayta işga tuşiriş talab qilinadi."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:194
+#, kde-format
+msgid "For security, the session will have to be restarted."
+msgstr "Xavfsizlik maqsadida seansni qayta işga tuşiriş talab qilinadi."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:196
+#, kde-format
+msgid "For security, the system will have to be restarted."
+msgstr "Xavfsizlik maqsadida tizimni qayta işga tuşiriş talab qilinadi."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:208
+#, kde-format
+msgid "Waiting…"
+msgstr "Kutilmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:210
+#, kde-format
+msgid "Refreshing Cache…"
+msgstr "Keş yangilanmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:212
+#, kde-format
+msgid "Setup…"
+msgstr "Sozlaş…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:214
+#, kde-format
+msgid "Processing…"
+msgstr "Qayta işlanmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:216
+#, kde-format
+msgid "Remove…"
+msgstr "Olib taşlaş…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:218
+#, kde-format
+msgid "Downloading…"
+msgstr "Yuklab olinmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:220
+#, kde-format
+msgid "Installing…"
+msgstr "Örnatilmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:222
+#, kde-format
+msgid "Updating…"
+msgstr "Yangilanmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:224
+#, kde-format
+msgid "Cleaning up…"
+msgstr "Tozalanmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:227
+#, kde-format
+msgid "Resolving dependencies…"
+msgstr "Boğliqliklar hal qilinmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:229
+#, kde-format
+msgid "Checking signatures…"
+msgstr "Imzolar tekşirilmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:231
+#, kde-format
+msgid "Test committing…"
+msgstr "Özgarişlarni saqlaş sinovdan ötkazilmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:233
+#, kde-format
+msgid "Committing…"
+msgstr "Özgarişlar saqlanmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:236
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:362
+#, kde-format
+msgid "Finished"
+msgstr "Tugadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:238
+#, kde-format
+msgid "Canceled"
+msgstr "Bekor qilindi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:240
+#, kde-format
+msgid "Waiting for lock…"
+msgstr "Blokirovka kutilmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:242
+#, kde-format
+msgid "Waiting for authorization…"
+msgstr "Avtorizatsiya kutilmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:247
+#, kde-format
+msgid "Copying files…"
+msgstr "Fayllar nusxalanmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:250
+#, kde-format
+msgid "Unknown Status"
+msgstr "Nomaʼlum holat"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:258
+#, kde-format
+msgid "We are waiting for something."
+msgstr "Hodisa kutilmoqda."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:260
+#, kde-format
+msgid "Setting up transaction…"
+msgstr "Amaliyot sozlanmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:262
+#, kde-format
+msgid "The transaction is currently working…"
+msgstr "Amaliyot bajarilmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:264
+#, kde-format
+msgid "The transaction is currently removing packages…"
+msgstr "Hozirda paketlar olib taşlanmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:266
+#, kde-format
+msgid "The transaction is currently downloading packages…"
+msgstr "Hozirda paketlar yuklab olinmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:268
+#, kde-format
+msgid "The transactions is currently installing packages…"
+msgstr "Hozirda paketlar örnatilmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:270
+#, kde-format
+msgid "The transaction is currently updating packages…"
+msgstr "Hozirda paketlar yangilanmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:272
+#, kde-format
+msgid "The transaction is currently cleaning up…"
+msgstr "Hozirda keraksiz maʼlumotlar tozalanmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:275
+#, kde-format
+msgid ""
+"The transaction is currently resolving the dependencies of the packages it "
+"will install…"
+msgstr "Hozirda örnatiladigan paketlarning boğliqliklari hal qilinmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:277
+#, kde-format
+msgid "The transaction is currently checking the signatures of the packages…"
+msgstr "Hozirda paketlarning imzolari tekşirilmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:279
+#, kde-format
+msgid ""
+"The transaction is currently testing the commit of this set of packages…"
+msgstr ""
+"Hozirda uşbu paketlar töplami özgarişlarini saqlaş sinovdan ötkazilmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:281
+#, kde-format
+msgid "The transaction is currently committing its set of packages…"
+msgstr "Hozirda paketlar töplami özgarişlari saqlanmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:284
+#, kde-format
+msgid "The transaction has finished!"
+msgstr "Amaliyot yakunlandi!"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:286
+#, kde-format
+msgid "The transaction was canceled"
+msgstr "Amaliyot bekor qilindi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:288
+#, kde-format
+msgid "The transaction is currently waiting for the lock…"
+msgstr "Hozirda blokirovka kutilmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:290
+#, kde-format
+msgid "Waiting for the user to authorize the transaction…"
+msgstr "Foydalanuvçi amaliyotni tasdiqlaşi (avtorizatsiya qilişi) kutilmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:295
+#, kde-format
+msgid "The transaction is currently copying files…"
+msgstr "Hozirda fayllar nusxalanmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:297
+#, kde-format
+msgid "Currently refreshing the repository cache…"
+msgstr "Hozirda repozitoriy keşi yangilanmoqda…"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:302
+#, kde-format
+msgid "Unknown status %1."
+msgstr "Nomaʼlum holat %1."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:313
+#, kde-format
+msgctxt "update state"
+msgid "Stable"
+msgstr "Barqaror"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:315
+#, kde-format
+msgctxt "update state"
+msgid "Unstable"
+msgstr "Beqaror"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:317
+#, kde-format
+msgctxt "update state"
+msgid "Testing"
+msgstr "Sinovdagi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:328
+#: libdiscover/resources/AbstractResource.cpp:117
+#, kde-format
+msgid "Installed"
+msgstr "Örnatilgan"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:330
+#, kde-format
+msgid "Not Installed"
+msgstr "Örnatilmagan"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:332
+#, kde-format
+msgid "Low"
+msgstr "Past"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:334
+#, kde-format
+msgid "Enhancement"
+msgstr "Yaxşilaş"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:336
+#, kde-format
+msgid "Normal"
+msgstr "Oddiy (Normal)"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:338
+#, kde-format
+msgid "Bugfix"
+msgstr "Xatolarni tuzatiş"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:340
+#, kde-format
+msgid "Important"
+msgstr "Muhim"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:342
+#, kde-format
+msgid "Security"
+msgstr "Xavfsizlik"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:344
+#, kde-format
+msgid "Blocked"
+msgstr "Bloklangan"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:346
+#, kde-format
+msgid "Downloading"
+msgstr "Yuklab olinmoqda"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:348
+#, kde-format
+msgid "Updating"
+msgstr "Yangilanmoqda"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:350
+#, kde-format
+msgid "Installing"
+msgstr "Örnatilmoqda"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:352
+#, kde-format
+msgid "Removing"
+msgstr "Olib taşlanmoqda"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:354
+#, kde-format
+msgid "Cleanup"
+msgstr "Tozalaş"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:356
+#, kde-format
+msgid "Obsoleting"
+msgstr "Eskirgan deb belgilaş (almaştiriş)"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:358
+#, kde-format
+msgid "Collection Installed"
+msgstr "Töplam örnatilgan"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:360
+#, kde-format
+msgid "Collection Available"
+msgstr "Töplam mavjud"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:364
+#, kde-format
+msgid "Reinstalling"
+msgstr "Qayta örnatilmoqda"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:366
+#, kde-format
+msgid "Downgrading"
+msgstr "Eski versiyaga qaytarilmoqda"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:368
+#, kde-format
+msgid "Preparing"
+msgstr "Tayyorlanmoqda"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:370
+#, kde-format
+msgid "Decompressing"
+msgstr "Arxivdan çiqarilmoqda"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:372
+#, kde-format
+msgid "Untrusted"
+msgstr "Işonçsiz"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:374
+#, kde-format
+msgid "Trusted"
+msgstr "Işonçli"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:376
+#, kde-format
+msgid "Unavailable"
+msgstr "Mavjud emas"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:378
+#, kde-format
+msgid "Critical"
+msgstr "Juda muhim (Kritik)"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:380
+#, kde-format
+msgid "Install"
+msgstr "Örnatiş"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:382
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:384
+#, kde-format
+msgid "Obsolete"
+msgstr "Eskirgan (almaştirilgan)"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:386
+#, kde-format
+msgid "Downgrade"
+msgstr "Eski versiyaga qaytariş"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitNotifier.cpp:113
+#, kde-format
+msgid "Failed Offline Update"
+msgstr "Oflayn yangilaniş muvaffaqiyatsiz tugadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitNotifier.cpp:114
+#, kde-format
+msgid ""
+"Failed to update %1 package\n"
+"%2"
+msgid_plural ""
+"Failed to update %1 packages\n"
+"%2"
+msgstr[0] ""
+"%1 ta paketni yangilab bölmadi\n"
+"%2"
+msgstr[1] ""
+"%1 ta paketni yangilab bölmadi\n"
+"%2"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitNotifier.cpp:117
+#: libdiscover/backends/PackageKitBackend/PackageKitNotifier.cpp:168
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Discover"
+msgstr "Discover ni oçiş"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitNotifier.cpp:122
+#, kde-format
+msgctxt "@action:button"
+msgid "Repair System"
+msgstr "Tizimni tiklaş (tuzatiş)"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitNotifier.cpp:127
+#, kde-format
+msgid "Repairing failed offline update"
+msgstr "Muvaffaqiyatsiz tugagan oflayn yangilaniş tuzatilmoqda"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitNotifier.cpp:134
+#, kde-format
+msgid "Repair Failed"
+msgstr "Tuzatiş muvaffaqiyatsiz tugadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitNotifier.cpp:136
+#, kde-kuit-format
+msgctxt ""
+"@info %1 is an error message and %3 is the name of the operating system"
+msgid "%1<nl/>Please <link url='%2'>report this error to %3</link>."
+msgstr ""
+"%1<nl/>Iltimos, <link url='%2'>uşbu xato haqida %3 ga xabar bering</link>."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitNotifier.cpp:149
+#, kde-format
+msgid "Repaired Successfully"
+msgstr "Muvaffaqiyatli tuzatildi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitNotifier.cpp:164
+#, kde-format
+msgid "Offline Updates"
+msgstr "Oflayn yangilanişlar"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitNotifier.cpp:165
+#, kde-format
+msgid "Successfully updated %1 package"
+msgid_plural "Successfully updated %1 packages"
+msgstr[0] "%1 ta paket muvaffaqiyatli yangilandi"
+msgstr[1] "%1 ta paket muvaffaqiyatli yangilandi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:192
+#, kde-format
+msgid "Unknown Source"
+msgstr "Nomaʼlum manba"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:343
+#, kde-format
+msgctxt "package-name (version)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:346
+#, kde-format
+msgctxt "comma separating package names"
+msgid ", "
+msgstr ", "
+
+#: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:361
+#, kde-format
+msgid "Software verified by %1"
+msgstr "Dasturiy taʼminot %1 tomonidan tasdiqlangan"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:389
+#, kde-format
+msgid "Obsoletes:"
+msgstr "Örnini bosadi:"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:390
+#, kde-format
+msgid "Release Notes:"
+msgstr "Naşr eslatmalari:"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:391
+#, kde-format
+msgid "Update State:"
+msgstr "Yangilaniş holati:"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:392
+#, kde-format
+msgid "Restart:"
+msgstr "Qayta işga tuşiriş:"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:395
+#, kde-format
+msgid "Vendor:"
+msgstr "Işlab çiqaruvçi:"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitSourcesBackend.cpp:105
+#, kde-format
+msgid "Repository URL:"
+msgstr "Repozitoriy URL manzili:"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:96
+#, kde-format
+msgctxt "distro upgrade: name version"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:98
+#, kde-format
+msgctxt "Major system upgrade upgrade, not a smaller security update"
+msgid "System upgrade"
+msgstr "Tizimni yangilaş"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:189
+#, kde-format
+msgid "1 package will be upgraded"
+msgid_plural "%1 packages will be upgraded"
+msgstr[0] "1 ta paket yangilanadi"
+msgstr[1] "%1 ta paket yangilanadi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:206
+#, kde-format
+msgid "<h3>%1</h3>%2"
+msgstr "<h3>%1</h3>%2"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:208
+#, kde-format
+msgid "<h3>%1</h3>%2<br/>Release notes:<blockquote>%3</blockquote>"
+msgstr "<h3>%1</h3>%2<br/>Naşr eslatmalari:<blockquote>%3</blockquote>"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:231
+#, kde-format
+msgid "Present"
+msgstr "Joriy"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:235
+#, kde-format
+msgid "Future"
+msgstr "Kelgusi"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:377
+#, kde-format
+msgctxt "@info:status %1 is a formatted disk space string e.g. '240 MiB'"
+msgid "Not enough space to perform the update; only %1 of space are available."
+msgstr ""
+"Yangilaşni amalga oşiriş uçun böş joy yetarli emas; faqat %1 joy mavjud."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:595
+#, kde-format
+msgid ""
+"This update cannot be completed as it would remove the following software "
+"which is critical to the system’s operation:<nl/><ul><li>%1</li></ul><nl/>If "
+"you believe this is an error, please report it as a bug to the packagers of "
+"your distribution."
+msgstr ""
+"Uşbu yangilaşni yakunlab bölmaydi, çunki u tizim işlaşi uçun juda muhim "
+"bölgan quyidagi dasturiy taʼminotni olib taşlaydi:<nl/><ul><li>%1</li></"
+"ul><nl/>Agar buni xato deb hisoblasangiz, iltimos, bu haqda distributivingiz "
+"paket yiğuvçilariga xabar bering."
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:602
+#, kde-format
+msgid "Confirm Changes"
+msgstr "Özgarişlarni tasdiqlaş"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:603
+#, kde-format
+msgid ""
+"The following packages will be removed by the update:<ul><li>%1</li></ul><br/"
+">in order to install:<ul><li>%2</li></ul>"
+msgstr ""
+"Quyidagi paketlarni örnatiş uçun:<br/><ul><li>%2</li></ul>yangilaş "
+"jarayonida quyidagi paketlar olib taşlanadi:<ul><li>%1</li></ul>"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:735
+#, kde-kuit-format
+msgctxt "@info"
+msgid "%1:<nl/><nl/>%2"
+msgstr "%1:<nl/><nl/>%2"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:743
+#: libdiscover/backends/PackageKitBackend/PKTransaction.cpp:327
+#, kde-format
+msgid ""
+"Media Change of type “%1” is requested.\n"
+"%2"
+msgstr ""
+"“%1” turidagi taşuvçini almaştiriş söralmoqda.\n"
+"%2"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:776
+#: libdiscover/backends/PackageKitBackend/PKTransaction.cpp:304
+#, kde-format
+msgid "Accept EULA"
+msgstr "Litsenziya şartnomasini (EULA) qabul qiliş"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:777
+#: libdiscover/backends/PackageKitBackend/PKTransaction.cpp:305
+#, kde-format
+msgid ""
+"The package %1 and its vendor %2 require that you accept their license:\n"
+" %3"
+msgstr ""
+"%1 paketi va uning işlab çiquvçisi %2 litsenziyasini qabul qilişingizni "
+"talab qiladi:\n"
+" %3"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:927
+#: libdiscover/backends/PackageKitBackend/PKTransaction.cpp:344
+#, kde-format
+msgid "Missing signature for %1 in %2"
+msgstr "%2 içidagi %1 uçun imzo mavjud emas"
+
+#: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:928
+#: libdiscover/backends/PackageKitBackend/PKTransaction.cpp:345
+#, kde-format
+msgid ""
+"Do you trust the following key?\n"
+"\n"
+"Url: %1\n"
+"User: %2\n"
+"Key: %3\n"
+"Fingerprint: %4\n"
+"Timestamp: %4\n"
+msgstr ""
+"Quyidagi kalitga işonasizmi?\n"
+"\n"
+"Manzil: %1\n"
+"Foydalanuvçi: %2\n"
+"Kalit: %3\n"
+"Barmoq izi: %4\n"
+"Vaqt belgisi: %4\n"
+
+#: libdiscover/backends/PackageKitBackend/PKTransaction.cpp:201
+#, kde-format
+msgid ""
+"This action cannot be completed as it would remove the following software "
+"which is critical to the system’s operation:<nl/><ul><li>%1</li></ul><nl/>If "
+"you believe this is an error, please report it as a bug to the packagers of "
+"your distribution."
+msgstr ""
+"Uşbu amalni yakunlab bölmaydi, çunki u tizim işlaşi uçun juda muhim bölgan "
+"quyidagi dasturiy taʼminotni olib taşlaydi:<nl/><ul><li>%1</li></ul><nl/"
+">Agar buni xato deb hisoblasangiz, iltimos, bu haqda distributivingiz paket "
+"yiğuvçilariga xabar bering."
+
+#: libdiscover/backends/PackageKitBackend/PKTransaction.cpp:214
+#, kde-format
+msgid "Confirm package removal"
+msgstr "Paketni olib taşlaşni tasdiqlaş"
+
+#: libdiscover/backends/PackageKitBackend/PKTransaction.cpp:215
+#, kde-format
+msgid ""
+"This action will also remove the following package:\n"
+"%2"
+msgid_plural ""
+"This action will also remove the following packages:\n"
+"%2"
+msgstr[0] ""
+"Bu amal quyidagi paketni ham olib taşlaydi:\n"
+"%2"
+msgstr[1] ""
+"Bu amal quyidagi paketlarni ham olib taşlaydi:\n"
+"%2"
+
+#: libdiscover/backends/PackageKitBackend/qml/DependenciesButton.qml:33
+#, kde-format
+msgid "Show Dependencies…"
+msgstr "Boğliqliklarni körsatiş…"
+
+#: libdiscover/backends/PackageKitBackend/qml/DependenciesButton.qml:43
+#, kde-format
+msgid "Dependencies for package: %1"
+msgstr "Paket boğliqliklari: %1"
+
+#: libdiscover/backends/PackageKitBackend/qml/PackageKitPermissions.qml:31
+#, kde-format
+msgid "Full Access"
+msgstr "Töliq huquq (kiriş)"
+
+#: libdiscover/backends/PackageKitBackend/qml/PackageKitPermissions.qml:32
+#, kde-format
+msgid "Can access everything on the system"
+msgstr "Tizimdagi barça narsaga kira oladi"
+
+#: libdiscover/backends/RpmOstreeBackend/rpm-ostree-backend-categories.xml:4
+#, kde-format
+msgctxt "Category"
+msgid "Operating System"
+msgstr "Operatsion tizim"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:172
+#, kde-format
+msgid ""
+"rpm-ostree backend: Multiple booted deployments found. Please file a bug."
+msgstr ""
+"rpm-ostree moduli: Bir neçta yuklangan joylanmalar (deployments) topildi. "
+"Iltimos, xato haqida xabar bering."
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:184
+#, kde-format
+msgid "rpm-ostree backend: No booted deployment found. Please file a bug."
+msgstr ""
+"rpm-ostree moduli: Yuklangan joylanma (deployment) topilmadi. Iltimos, xato "
+"haqida xabar bering."
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:371
+#, kde-format
+msgctxt "@action:button Perform a distro upgrade, not just a package update"
+msgid "Begin Upgrade…"
+msgstr "Yangilaşni boşlaş…"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:518
+#, kde-format
+msgid "You have pending updates for the current version. Proceeding anyway."
+msgstr ""
+"Joriy versiya uçun kutilayotgan yangilanişlar mavjud. Şunga qaramay davom "
+"etilmoqda."
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:521
+#, kde-format
+msgid "Please update to the latest version before rebasing to a major version"
+msgstr "Asosiy yangi versiyaga ötişdan oldin eng sönggi versiyagaça yangilang"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:529
+#, kde-format
+msgid "Missing remote ref for rebase operation. Please file a bug."
+msgstr ""
+"Asosni özgartiriş (rebase) amali uçun masofaviy havola (ref) topilmadi. "
+"Iltimos, xato haqida xabar bering."
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:547
+#, kde-format
+msgid "Operating System"
+msgstr "Operatsion tizim"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:299
+#, kde-format
+msgid "GPL and other licenses"
+msgstr "GPL va boşqa litsenziyalar"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:309
+#, kde-format
+msgid "Additional packages: "
+msgstr "Qöşimça paketlar: "
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:316
+#, kde-format
+msgid "Additional modules: "
+msgstr "Qöşimça modullar: "
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:323
+#, kde-format
+msgid "Local packages: "
+msgstr "Mahalliy paketlar: "
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:330
+#, kde-format
+msgid "Replaced packages:"
+msgstr "Almaştirilgan paketlar:"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:337
+#, kde-format
+msgid "Removed packages:"
+msgstr "Olib taşlangan paketlar:"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:344
+#, kde-format
+msgctxt "@label OS updater message"
+msgid ""
+"<br/>This version is pinned and won’t be automatically removed on updates."
+msgstr ""
+"<br/>Uşbu versiya mahkamlangan va yangilanişlar vaqtida avtomatik ravişda "
+"olib taşlanmaydi."
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:358
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:371
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:389
+#, kde-format
+msgctxt "@label OS vendor"
+msgid "Fedora Project"
+msgstr "Fedora loyihasi"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:398
+#, kde-format
+msgid "Currently booted version (pinned)"
+msgstr "Hozirda yuklangan versiya (mahkamlangan)"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:400
+#, kde-format
+msgid "Currently booted version"
+msgstr "Hozirda yuklangan versiya"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:403
+#, kde-format
+msgid "Version that will be used after reboot"
+msgstr "Qayta işga tuşirilgandan söng işlatiladigan versiya"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:405
+#, kde-format
+msgid "Fallback version (pinned)"
+msgstr "Zaxira versiya (mahkamlangan)"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:407
+#, kde-format
+msgid "Fallback version"
+msgstr "Zaxira versiya"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:36
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: No DBus interface provided. Please file a bug."
+msgstr ""
+"rpm-ostree moduli: Xato: DBus interfeysi taqdim etilmagan. Iltimos, xato "
+"haqida xabar bering."
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:56
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: Can not start a transaction for resource with an "
+"invalid format. Please file a bug."
+msgstr ""
+"rpm-ostree moduli: Xato: Notöğri formatdagi resurs uçun amaliyotni boşlab "
+"bölmaydi. Iltimos, xato haqida xabar bering."
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:76
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: Can not rebase to an empty ref. Please file a bug."
+msgstr ""
+"rpm-ostree moduli: Xato: Böş havolaga (ref) ötiş mumkin emas. Iltimos, xato "
+"haqida xabar bering."
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:94
+#, kde-format
+msgid ""
+"rpm-ostree backend: Error: Unknown operation requested. Please file a bug."
+msgstr ""
+"rpm-ostree moduli: Xato: Nomaʼlum amal söraldi. Iltimos, xato haqida xabar "
+"bering."
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:156
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:179
+#, kde-format
+msgid ""
+"rpm-ostree transaction failed with:\n"
+"%1"
+msgstr ""
+"rpm-ostree tranzaksiyasi xato bilan yakunlandi:\n"
+"%1"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:240
+#, kde-format
+msgid "rpm-ostree backend: Error: Unknown resource format. Please file a bug."
+msgstr ""
+"rpm-ostree moduli: Xato: Nomaʼlum resurs formati. Iltimos, xato haqida xabar "
+"bering."
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:362
+#, kde-format
+msgid "Canceling rpm-ostree transaction. This may take some time. Please wait."
+msgstr ""
+"rpm-ostree amaliyoti bekor qilinmoqda. Bu biroz vaqt olişi mumkin. Iltimos, "
+"kuting."
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:391
+#, kde-format
+msgid "Checking for a system update"
+msgstr "Tizim yangilanişi tekşirilmoqda"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:394
+#, kde-format
+msgid ""
+"Downloading system update. Please be patient as progress is not reported."
+msgstr ""
+"Tizim yangilanişi yuklab olinmoqda. Jarayon haqida maʼlumot berilmaydi, "
+"iltimos sabr qiling."
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:397
+#, kde-format
+msgid "Updating the system. Please be patient as progress is not reported."
+msgstr ""
+"Tizim yangilanmoqda. Jarayon haqida maʼlumot berilmaydi, iltimos sabr qiling."
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:400
+#, kde-format
+msgid ""
+"Updating to the next major version. Please be patient as progress is not "
+"reported."
+msgstr ""
+"Keyingi asosiy versiyaga yangilanmoqda. Jarayon haqida maʼlumot berilmaydi, "
+"iltimos sabr qiling."
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:403
+#, kde-format
+msgid "Operation in progress (started outside of Discover)"
+msgstr "Amal bajarilmoqda (Discover dan taşqarida boşlangan)"
+
+#: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:409
+#, kde-format
+msgid "Unknown transaction type"
+msgstr "Nomaʼlum amaliyot turi"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, SnapMacaroonDialog)
+#: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:14
+#, kde-format
+msgid "Dialog"
+msgstr "Muloqot oynasi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:22
+#, kde-format
+msgid "Log in to the <a href=\"https://login.ubuntu.com/\">Snap store</a>:"
+msgstr "<a href=\"https://login.ubuntu.com/\">Snap dökoniga</a> kiriş:"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:29
+#, kde-format
+msgid "Username:"
+msgstr "Foydalanuvçi nomi:"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, username)
+#: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:36
+#, kde-format
+msgid "Username"
+msgstr "Foydalanuvçi nomi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:43
+#, kde-format
+msgid "Password:"
+msgstr "Parol:"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, password)
+#: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:53
+#, kde-format
+msgid "Password"
+msgstr "Parol"
+
+#. i18n: ectx: property (text), widget (QLabel, otpLabel)
+#: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:60
+#, kde-format
+msgid "Two-Factor:"
+msgstr "Ikki bosqiçli tasdiq:"
+
+#: libdiscover/backends/SnapBackend/qml/ChannelsButton.qml:22
+#, kde-format
+msgid "Channel: %1"
+msgstr "Kanal: %1"
+
+#: libdiscover/backends/SnapBackend/qml/ChannelsButton.qml:31
+#, kde-format
+msgid "Channels for %1"
+msgstr "%1 uçun kanallar"
+
+#: libdiscover/backends/SnapBackend/qml/ChannelsButton.qml:45
+#: libdiscover/backends/SnapBackend/SnapResource.cpp:384
+#, kde-format
+msgid "%1 - %2"
+msgstr "%1 - %2"
+
+#: libdiscover/backends/SnapBackend/qml/ChannelsButton.qml:57
+#, kde-format
+msgid "Switch"
+msgstr "Almaştiriş"
+
+#: libdiscover/backends/SnapBackend/qml/PermissionsButton.qml:28
+#, kde-format
+msgid "Permissions for %1"
+msgstr "%1 uçun ruxsatlar"
+
+#: libdiscover/backends/SnapBackend/SnapBackend.cpp:42
+#, kde-format
+msgid "Snap"
+msgstr "Snap"
+
+#: libdiscover/backends/SnapBackend/SnapResource.cpp:580
+#, kde-format
+msgid "Verified Publisher on snapcraft.io"
+msgstr "snapcraft.io saytidagi tasdiqlangan noşir"
+
+#: libdiscover/backends/SnapBackend/SnapResource.cpp:582
+#, kde-format
+msgid "Starred Publisher on snapcraft.io"
+msgstr "snapcraft.io saytidagi yulduzçali noşir"
+
+#: libdiscover/backends/SnapBackend/SnapTransaction.cpp:57
+#, kde-format
+msgid ""
+"This Snap application is not compatible with security sandboxing and will "
+"have full access to this system. Install it anyway?"
+msgstr ""
+"Uşbu Snap ilovasi xavfsizlik qumloği (sandboxing) bilan mos kelmaydi va "
+"tizimga töliq kiriş huquqiga ega böladi. Baribir örnatilsinmi?"
+
+#: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:151
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Failed to get appstream data for “%1”.<nl/><nl/>Error message: %2"
+msgstr ""
+"“%1” uçun AppStream maʼlumotlarini olib bölmadi.<nl/><nl/>Xato xabari: %2"
+
+#: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:156
+#, kde-format
+msgctxt "@info:status"
+msgid "No appstream URLs found for target “%1”"
+msgstr "“%1” maqsadi uçun AppStream URL manzillari topilmadi"
+
+#: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:168
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid ""
+"Failed to fetch the updates from <a href='%1'>%1</a>.<nl/><nl/>Error "
+"message: %2"
+msgstr ""
+"<a href='%1'>%1</a> manzilidan yangilanişlarni olib bölmadi.<nl/><nl/>Xato "
+"xabari: %2"
+
+#: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:181
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Failed to parse update metadata.<nl/><nl/>Error message: %1"
+msgstr ""
+"Yangilaniş metamaʼlumotlarini tahlil qilib bölmadi.<nl/><nl/>Xato xabari: %1"
+
+#: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:190
+#, kde-format
+msgctxt "@info:status"
+msgid "No components found in appstream metadata for target “%1”"
+msgstr "“%1” maqsadi uçun AppStream metamaʼlumotlarida komponentlar topilmadi"
+
+#: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateResource.cpp:148
+#, kde-format
+msgctxt "Upgrade status: A system update that has to be downloaded again"
+msgid "Previous installation was incomplete, trying again"
+msgstr "Oldingi örnatiş tugallanmagan edi, qaytadan urinilmoqda"
+
+#: libdiscover/DiscoverBackendsFactory.cpp:128
+#, kde-format
+msgid ""
+"List all the backends we’ll want to have loaded, separated by comma “,”."
+msgstr ""
+"Yuklanişi kerak bölgan barça modullar (bekendlar) röyxatini “,” verguli "
+"bilan ajratib körsatiş."
+
+#: libdiscover/resources/AbstractResource.cpp:113
+#, kde-format
+msgid "Broken"
+msgstr "Buzilgan (şikastlangan)"
+
+#: libdiscover/resources/AbstractResource.cpp:115
+#, kde-format
+msgid "Available"
+msgstr "Mavjud"
+
+#: libdiscover/resources/AbstractResource.cpp:119
+#, kde-format
+msgid "Upgradeable"
+msgstr "Yangilaş mumkin"
+
+#: libdiscover/resources/AbstractResource.cpp:259
+#, kde-format
+msgid "Launch"
+msgstr "Işga tuşiriş"
+
+#: libdiscover/resources/AbstractResource.cpp:270
+#, kde-format
+msgctxt ""
+"@info 'Refresh' is used as a noun here. An app or runtime got updated "
+"without changing the user-facing version number %1"
+msgid "Refresh of version %1"
+msgstr "%1 versiyasini yangilaş"
+
+#: libdiscover/resources/AbstractResource.cpp:280
+#, kde-format
+msgctxt "Do not translate or alter \\u009C"
+msgid "%1 → %2%1 → %2%2"
+msgstr "%1 → %2%1 → %2%2"
+
+#: libdiscover/resources/AbstractResourcesBackend.cpp:160
+#, kde-format
+msgid "Please verify Internet connectivity"
+msgstr "Internet ulanişini tekşiring"
+
+#: libdiscover/resources/ResourcesModel.cpp:104
+#, kde-format
+msgid "Refresh"
+msgstr "Yangilaş"
+
+#: libdiscover/resources/ResourcesModel.cpp:392
+#, kde-format
+msgctxt "@info:status %1 is the name of a source of updates"
+msgid "Refreshing %1"
+msgstr "%1 yangilanmoqda"
+
+#: libdiscover/resources/ResourcesProxyModel.cpp:561
+#, kde-format
+msgctxt "@label"
+msgid "Applications"
+msgstr "Ilovalar"
+
+#: libdiscover/resources/ResourcesProxyModel.cpp:563
+#, kde-format
+msgctxt "@label"
+msgid "Addons"
+msgstr "Qöşimçalar"
+
+#: libdiscover/resources/ResourcesProxyModel.cpp:565
+#, kde-format
+msgctxt "@label"
+msgid "Application Support"
+msgstr "Ilovalarni qöllab-quvvatlaş"
+
+#: libdiscover/resources/ResourcesProxyModel.cpp:567
+#, kde-format
+msgctxt "@label"
+msgid "System"
+msgstr "Tizim"
+
+#: libdiscover/resources/ResourcesProxyModel.cpp:809
+#, kde-format
+msgctxt "an approximation number, like 3000+"
+msgid "%1+"
+msgstr "%1+"
+
+#: libdiscover/resources/ResourcesUpdatesModel.cpp:118
+#, kde-format
+msgid "Updates"
+msgstr "Yangilanişlar"
+
+#: libdiscover/Transaction/Transaction.cpp:126
+#, kde-format
+msgctxt "@label Download rate"
+msgid "%1/s"
+msgstr "%1/s"
+
+#: libdiscover/Transaction/TransactionModel.cpp:79
+#, kde-format
+msgctxt "@info:status"
+msgid "Waiting"
+msgstr "Kutilmoqda"
+
+#: libdiscover/Transaction/TransactionModel.cpp:81
+#, kde-format
+msgctxt "@info:status"
+msgid "Downloading"
+msgstr "Yuklab olinmoqda"
+
+#: libdiscover/Transaction/TransactionModel.cpp:85
+#, kde-format
+msgctxt "@info:status"
+msgid "Installing"
+msgstr "Örnatilmoqda"
+
+#: libdiscover/Transaction/TransactionModel.cpp:87
+#, kde-format
+msgctxt "@info:status"
+msgid "Removing"
+msgstr "Olib taşlanmoqda"
+
+#: libdiscover/Transaction/TransactionModel.cpp:89
+#, kde-format
+msgctxt "@info:status"
+msgid "Changing Addons"
+msgstr "Qöşimçalar özgartirilmoqda"
+
+#: libdiscover/Transaction/TransactionModel.cpp:93
+#, kde-format
+msgctxt "@info:status"
+msgid "Done"
+msgstr "Tayyor"
+
+#: libdiscover/Transaction/TransactionModel.cpp:95
+#, kde-format
+msgctxt "@info:status"
+msgid "Failed"
+msgstr "Xatolik yuz berdi"
+
+#: libdiscover/Transaction/TransactionModel.cpp:97
+#, kde-format
+msgctxt "@info:status"
+msgid "Canceled"
+msgstr "Bekor qilindi"
+
+#: libdiscover/UpdateModel/UpdateModel.cpp:140
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Applications"
+msgstr "Ilovalar"
+
+#: libdiscover/UpdateModel/UpdateModel.cpp:141
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Application Support"
+msgstr "Ilovalarni qöllab-quvvatlaş"
+
+#: libdiscover/UpdateModel/UpdateModel.cpp:142
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "System Software"
+msgstr "Tizim dasturiy taʼminoti"
+
+#: libdiscover/UpdateModel/UpdateModel.cpp:143
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Addons"
+msgstr "Qöşimçalar"

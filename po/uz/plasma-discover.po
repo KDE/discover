@@ -1,0 +1,2169 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-discover\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-30 23:31+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
+#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/DiscoverObject.cpp:517 discover/main.cpp:120
+#, kde-format
+msgid "Discover"
+msgstr "Discover"
+
+#: discover/bigscreen/main.cpp:59
+#, kde-format
+msgid "An application explorer for Plasma Bigscreen"
+msgstr "Plasma Bigscreen uçun ilova körüvçisi"
+
+#: discover/bigscreen/main.cpp:61 discover/main.cpp:124
+#, kde-format
+msgid "© 2010-2026 Plasma Development Team"
+msgstr "© 2010-2026 Plasma dasturçilar jamoasi"
+
+#: discover/bigscreen/main.cpp:62
+#, kde-format
+msgid "Devin Lin"
+msgstr "Devin Lin"
+
+#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: discover/bigscreen/qml/AppPage.qml:21
+#, kde-format
+msgid "Update available"
+msgstr "Yangilaniş mavjud"
+
+#: discover/bigscreen/qml/AppPage.qml:22
+#, kde-format
+msgid "Installed"
+msgstr "Örnatilgan"
+
+#: discover/bigscreen/qml/AppPage.qml:23
+#, kde-format
+msgctxt "@info minimum age to use an app"
+msgid "%1+"
+msgstr "%1+"
+
+#: discover/bigscreen/qml/AppPage.qml:27
+#, kde-format
+msgctxt "@label"
+msgid "Version"
+msgstr "Versiya"
+
+#: discover/bigscreen/qml/AppPage.qml:28
+#, kde-format
+msgctxt "@label"
+msgid "Size"
+msgstr "Ölçami"
+
+#: discover/bigscreen/qml/AppPage.qml:29
+#, kde-format
+msgctxt "@label"
+msgid "Source"
+msgstr "Manba"
+
+#: discover/bigscreen/qml/AppPage.qml:30
+#, kde-format
+msgctxt "@label"
+msgid "License"
+msgstr "Litsenziya"
+
+#: discover/bigscreen/qml/AppPage.qml:31
+#, kde-format
+msgctxt "@label"
+msgid "Released"
+msgstr "Çiqarilgan sana"
+
+#: discover/bigscreen/qml/AppPage.qml:105
+#, kde-format
+msgctxt "@title"
+msgid "Screenshots"
+msgstr "Ekran rasmlari"
+
+#: discover/bigscreen/qml/AppPage.qml:116
+#, kde-format
+msgctxt "@info"
+msgid "Screenshot %1 of %2"
+msgstr "%2 tadan %1-ekran rasmi"
+
+#: discover/bigscreen/qml/AppPage.qml:141
+#: discover/bigscreen/qml/SettingsPage.qml:61
+#, kde-format
+msgctxt "@title"
+msgid "About"
+msgstr "Haqida"
+
+#: discover/bigscreen/qml/AppPage.qml:183
+#, kde-format
+msgctxt "@action:button"
+msgid "Show more"
+msgstr "Köproq körsatiş"
+
+#: discover/bigscreen/qml/AppPage.qml:234
+#, kde-format
+msgctxt "@title:window"
+msgid "Remove %1?"
+msgstr "%1 olib taşlansinmi?"
+
+#: discover/bigscreen/qml/AppPage.qml:238
+#, kde-format
+msgid "You can install it again later."
+msgstr "Uni keyinroq yana örnatişingiz mumkin."
+
+#: discover/bigscreen/qml/AppPage.qml:243
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: discover/bigscreen/qml/HomePage.qml:42
+#, kde-format
+msgid "Unable to load apps"
+msgstr "Ilovalarni yuklab bölmadi"
+
+#: discover/bigscreen/qml/HomePage.qml:43
+#, kde-format
+msgid "Check your internet connection, or the sources in settings."
+msgstr "Internet ulanişingizni yoki sozlamalardagi manbalarni tekşiring."
+
+#: discover/bigscreen/qml/HomePage.qml:77
+#, kde-format
+msgctxt "@title"
+msgid "Featured"
+msgstr "Tavsiya etilgan"
+
+#: discover/bigscreen/qml/HomePage.qml:85
+#, kde-format
+msgctxt "@title"
+msgid "Most popular"
+msgstr "Eng ommabop"
+
+#: discover/bigscreen/qml/HomePage.qml:93
+#, kde-format
+msgctxt "@title"
+msgid "Watch"
+msgstr "Tomoşa qiliş"
+
+#: discover/bigscreen/qml/HomePage.qml:98
+#, kde-format
+msgctxt "@title"
+msgid "Listen"
+msgstr "Tinglaş"
+
+#: discover/bigscreen/qml/HomePage.qml:103
+#, kde-format
+msgctxt "@title"
+msgid "Games"
+msgstr "Öyinlar"
+
+#: discover/bigscreen/qml/HomePage.qml:108
+#, kde-format
+msgctxt "@title"
+msgid "Emulators"
+msgstr "Emulyatorlar"
+
+#: discover/bigscreen/qml/HomePage.qml:113
+#, kde-format
+msgctxt "@title"
+msgid "Recently updated"
+msgstr "Yaqinda yangilangan"
+
+#: discover/bigscreen/qml/InstallButton.qml:26
+#, kde-format
+msgctxt "%1 is a status such as Downloading, %2 is a percentage"
+msgid "%1 %2%"
+msgstr "%1 %2%"
+
+#: discover/bigscreen/qml/InstallButton.qml:30
+#, kde-format
+msgid "Loading…"
+msgstr "Yuklanmoqda…"
+
+#: discover/bigscreen/qml/InstallButton.qml:33
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: discover/bigscreen/qml/InstallButton.qml:35
+#, kde-format
+msgid "Install"
+msgstr "Örnatiş"
+
+#: discover/bigscreen/qml/Main.qml:19
+#, kde-format
+msgctxt "@title %1 is the number of updates"
+msgid "Updates (%1)"
+msgstr "Yangilanişlar (%1)"
+
+#: discover/bigscreen/qml/Main.qml:20
+#: discover/bigscreen/qml/SettingsPage.qml:27
+#, kde-format
+msgctxt "@title"
+msgid "Updates"
+msgstr "Yangilanişlar"
+
+#: discover/bigscreen/qml/Main.qml:28
+#, kde-format
+msgctxt "@title"
+msgid "Home"
+msgstr "Asosiy"
+
+#: discover/bigscreen/qml/Main.qml:33
+#, kde-format
+msgctxt "@title"
+msgid "Browse"
+msgstr "Köriş"
+
+#: discover/bigscreen/qml/Main.qml:37
+#, kde-format
+msgctxt "@title"
+msgid "Library"
+msgstr "Kutubxona"
+
+#: discover/bigscreen/qml/Main.qml:45
+#, kde-format
+msgctxt "@title"
+msgid "Search"
+msgstr "Qidiriş"
+
+#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/SettingsPage.qml:14
+#, kde-format
+msgctxt "@title"
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: discover/bigscreen/qml/ScreenshotPage.qml:83
+#, kde-format
+msgctxt "%1 is the current screenshot, %2 how many there are"
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
+#: discover/bigscreen/qml/SearchPage.qml:28
+#, kde-format
+msgid "Search for apps…"
+msgstr "Ilovalarni qidiriş…"
+
+#: discover/bigscreen/qml/SearchPage.qml:58
+#, kde-format
+msgid "No apps found for “%1”"
+msgstr "“%1” uçun ilovalar topilmadi"
+
+#: discover/bigscreen/qml/SearchPage.qml:59
+#, kde-format
+msgid "Search apps"
+msgstr "Ilovalarni qidiriş"
+
+#: discover/bigscreen/qml/SettingsPage.qml:35
+#, kde-format
+msgctxt "@action:button"
+msgid "Check for updates"
+msgstr "Yangilanişlarni tekşiriş"
+
+#: discover/bigscreen/qml/SettingsPage.qml:37
+#, kde-format
+msgid "1 update available"
+msgid_plural "%1 updates available"
+msgstr[0] "1 ta yangilaniş mavjud"
+msgstr[1] "%1 ta yangilaniş mavjud"
+
+#: discover/bigscreen/qml/SettingsPage.qml:38
+#, kde-format
+msgid "Look for new versions of your apps and system"
+msgstr "Ilovalaringiz va tizimning yangi versiyalarini qidiriş"
+
+#: discover/bigscreen/qml/SettingsPage.qml:48
+#, kde-format
+msgctxt "@title"
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#: discover/bigscreen/qml/StateBadge.qml:32
+#, kde-format
+msgctxt "@info:status the app has an update"
+msgid "Update"
+msgstr "Yangilaş"
+
+#: discover/bigscreen/qml/StateBadge.qml:50
+#, kde-format
+msgctxt "@info:status"
+msgid "Installed"
+msgstr "Örnatilgan"
+
+#: discover/DiscoverObject.cpp:197
+#, kde-format
+msgctxt "@title %1 is the name"
+msgid ""
+"%1 is not configured for installing apps through Discover—only app add-ons"
+msgstr ""
+"%1 distributivi Discover orqali ilovalarni örnatiş uçun sozlanmagan — faqat "
+"ilova qöşimçalarini örnatiş mumkin"
+
+#: discover/DiscoverObject.cpp:199
+#, kde-kuit-format
+msgctxt "@info:usagetip %2 is the name of the operating system"
+msgid ""
+"To use Discover for apps, install your preferred module on the "
+"<interface>Settings</interface> page, under <interface>Missing Backends</"
+"interface>.<nl/><nl/>Please <link url='%1'>report this issue to %2.</link>"
+msgstr ""
+"Ilovalar uçun Discover dan foydalaniş maqsadida <interface>Sozlamalar</"
+"interface> sahifasidagi <interface>Yetişmayotgan modullar (bekendlar)</"
+"interface> bölimidan maʼqul modulni örnating.<nl/><nl/>Iltimos, <link "
+"url='%1'>uşbu muammo haqida %2 ga xabar bering.</link>"
+
+#: discover/DiscoverObject.cpp:206
+#, kde-kuit-format
+msgctxt ""
+"@info:usagetip %1 is the distro name; in this case it always contains 'Arch "
+"Linux'"
+msgid ""
+"To use Discover for apps, install <link url='https://wiki.archlinux.org/"
+"title/Flatpak#Installation'>Flatpak</link> using the <command>pacman</"
+"command> package manager.<nl/><nl/> Review <link url='https://archlinux.org/"
+"packages/extra/x86_64/discover/'>%1's packaging for Discover</link>"
+msgstr ""
+"Ilovalar uçun Discover dan foydalaniş maqsadida <command>pacman</command> "
+"paketlar boşqaruvçisi yordamida <link url='https://wiki.archlinux.org/title/"
+"Flatpak#Installation'>Flatpak</link> dasturini örnating.<nl/><nl/> <link "
+"url='https://archlinux.org/packages/extra/x86_64/discover/'>Discover uçun %1 "
+"paketlaş maʼlumotlarini</link> körib çiqing"
+
+#: discover/DiscoverObject.cpp:216
+#, kde-kuit-format
+msgctxt "@info:usagetip %1 is the distro name"
+msgid ""
+"Support for managing packages from %1 is incomplete; you may experience any "
+"number of problems. Do not report bugs to KDE. It is highly recommended to "
+"uninstall the <resource>packagekit-qt6</resource> package and use Discover "
+"only to manage Flatpaks, Snaps, and Add-Ons.<para>%1 maintainers recommended "
+"instead using the <command>pacman</command> command-line tool to manage "
+"packages.</para>"
+msgstr ""
+"%1 paketlarini boşqarişni qöllab-quvvatlaş töliq emas; turli muammolarga duç "
+"kelişingiz mumkin. Xatolar haqida KDE ga xabar bermang. <resource>packagekit-"
+"qt6</resource> paketini öçiriş va Discover dan faqat Flatpak, Snap hamda "
+"qöşimçalarni boşqariş uçun foydalaniş qatʼiy tavsiya etiladi.<para>%1 "
+"taʼminotçilari paketlarni boşqariş uçun buning örniga <command>pacman</"
+"command> buyruq qatori vositasidan foydalanişni tavsiya qiladi.</para>"
+
+#: discover/DiscoverObject.cpp:305
+#, kde-format
+msgid "Could not find category '%1'"
+msgstr "'%1' turkumi topilmadi"
+
+#: discover/DiscoverObject.cpp:327
+#, kde-format
+msgid "Trying to open inexisting file '%1'"
+msgstr "Mavjud bölmagan '%1' faylini oçişga urinilmoqda"
+
+#: discover/DiscoverObject.cpp:349
+#, kde-format
+msgid ""
+"Cannot interact with flatpak resources without the flatpak backend %1. "
+"Please install it first."
+msgstr ""
+"%1 Flatpak moduli (bekendi) bölmasdan Flatpak resurslari bilan işlab "
+"bölmaydi. Iltimos, avval uni örnating."
+
+#: discover/DiscoverObject.cpp:353
+#, kde-format
+msgid "Could not open %1"
+msgstr "%1 ni oçib bölmadi"
+
+#: discover/DiscoverObject.cpp:418
+#, kde-format
+msgid "Please make sure Snap support is installed"
+msgstr "Snap qöllab-quvvatlaşi örnatilganligiga işonç hosil qiling"
+
+#: discover/DiscoverObject.cpp:421
+#, kde-format
+msgid ""
+"The requested application could not be found in any available software "
+"repositories"
+msgstr ""
+"Söralgan ilova mavjud dasturiy taʼminot repozitoriylarining heç biridan "
+"topilmadi"
+
+#: discover/DiscoverObject.cpp:424
+#, kde-kuit-format
+msgctxt ""
+"@info %1 is an additional error reference and %3 is the name of the "
+"operating system"
+msgid ""
+"(No entry for %1)<nl/><nl/>Please <link url='%2'>report this issue to %3.</"
+"link>"
+msgstr ""
+"(%1 uçun yozuv yöq)<nl/><nl/>Iltimos, <link url='%2'>uşbu muammo haqida %3 "
+"ga xabar bering.</link>"
+
+#: discover/DiscoverObject.cpp:518
+#, kde-format
+msgid ""
+"Discover was closed before certain tasks were done, waiting for it to finish."
+msgstr ""
+"Discover baʼzi vazifalar bajarilib bölmasidan oldin yopildi, ularning "
+"tugallaşi kutilmoqda."
+
+#: discover/main.cpp:34
+#, kde-format
+msgid "Directly open the specified application by its appstream:// URI."
+msgstr ""
+"Körsatilgan ilovani uning appstream:// URI manzili orqali töğridan-töğri "
+"oçiş."
+
+#: discover/main.cpp:35
+#, kde-format
+msgid "Open with a search for programs that can deal with the given mimetype."
+msgstr ""
+"Berilgan MIME turi bilan işlay oladigan dasturlarni qidiriş bilan oçiş."
+
+#: discover/main.cpp:36
+#, kde-format
+msgid "Display a list of entries with a category."
+msgstr "Turkumga tegişli yozuvlar röyxatini körsatiş."
+
+#: discover/main.cpp:37
+#, kde-format
+msgid "Open Discover in a said mode. Modes correspond to the toolbar buttons."
+msgstr ""
+"Discover ni aytilgan rejimda oçiş. Rejimlar asboblar panelidagi tugmalarga "
+"mos keladi."
+
+#: discover/main.cpp:38
+#, kde-format
+msgid "List all the available modes."
+msgstr "Barça mavjud rejimlar röyxatini çiqariş."
+
+#: discover/main.cpp:39
+#, kde-format
+msgid "Local package file to install"
+msgstr "Örnatiş uçun mahalliy paket fayli"
+
+#: discover/main.cpp:40
+#, kde-format
+msgid "List all the available backends."
+msgstr "Barça mavjud modullar (bekendlar) röyxatini çiqariş."
+
+#: discover/main.cpp:41
+#, kde-format
+msgid "Search string."
+msgstr "Qidiruv satri."
+
+#: discover/main.cpp:42
+#, kde-format
+msgid "Lists the available options for user feedback"
+msgstr "Foydalanuvçi fikr-mulohazasi uçun mavjud parametrlarni röyxatlaydi"
+
+#: discover/main.cpp:43
+#, kde-format
+msgid "Starts an update automatically, headless"
+msgstr "Grafik interfeyssiz (headless) yangilanişni avtomatik ravişda boşlaydi"
+
+#: discover/main.cpp:45
+#, kde-format
+msgid "Supports appstream: url scheme"
+msgstr "appstream: URL sxemasini qöllab-quvvatlaydi"
+
+#: discover/main.cpp:122
+#, kde-format
+msgid "An application explorer"
+msgstr "Ilovalar markazi"
+
+#: discover/main.cpp:125
+#, kde-format
+msgid "Aleix Pol Gonzalez"
+msgstr "Aleix Pol Gonzalez"
+
+#: discover/main.cpp:126
+#, kde-format
+msgid "Nate Graham"
+msgstr "Nate Graham"
+
+#: discover/main.cpp:127
+#, kde-format
+msgid "Quality Assurance, Design, and Usability"
+msgstr "Sifat nazorati, dizayn va foydalaniş qulayligi"
+
+#: discover/main.cpp:131
+#, kde-format
+msgid "Dan Leinir Turthra Jensen"
+msgstr "Dan Leinir Turthra Jensen"
+
+#: discover/main.cpp:132
+#, kde-format
+msgid "KNewStuff"
+msgstr "KNewStuff"
+
+#: discover/main.cpp:159
+#, kde-format
+msgid "Available backends:\n"
+msgstr "Mavjud orqa fonlar:\n"
+
+#: discover/main.cpp:212
+#, kde-format
+msgid "Available modes:\n"
+msgstr "Mavjud rejimlar:\n"
+
+#: discover/qml/AddonsView.qml:29
+#, kde-format
+msgctxt "@title:window page title, addons page, %1 is app name"
+msgid "Addons for %1"
+msgstr "%1 uçun qöşimçalar"
+
+#: discover/qml/AddonsView.qml:81
+#, kde-format
+msgctxt "@action:button show more"
+msgid "More…"
+msgstr "Yana…"
+
+#: discover/qml/AddonsView.qml:90
+#, kde-format
+msgctxt "@action:button install/remove addons"
+msgid "Apply Changes"
+msgstr "Özgarişlarni qöllaş"
+
+#: discover/qml/AddonsView.qml:98
+#, kde-format
+msgctxt "@action:button revert changes, don't install/remove addons"
+msgid "Reset"
+msgstr "Tiklaş"
+
+#: discover/qml/AddSourceDialog.qml:22
+#, kde-format
+msgctxt "@title:window page title %1 is display name e.g. Flatpak"
+msgid "Add New %1 Repository"
+msgstr "Yangi %1 omborini qöşiş"
+
+#: discover/qml/AddSourceDialog.qml:46
+#, kde-format
+msgctxt "@action:button add repository"
+msgid "Add"
+msgstr "Qöşiş"
+
+#: discover/qml/AddSourceDialog.qml:51
+#, kde-format
+msgctxt "@action:button cancel adding repository"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: discover/qml/ApplicationDelegate.qml:164
+#, kde-format
+msgctxt "@info %1 is number of ratings"
+msgid "(%1)"
+msgstr "(%1)"
+
+#: discover/qml/ApplicationDelegate.qml:165
+#, kde-format
+msgctxt "@info"
+msgid "No ratings"
+msgstr "Baholar yöq"
+
+#: discover/qml/ApplicationPage.qml:68
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Only install %1 if you fully trust its authors because it is <emphasis "
+"strong='true'>proprietary</emphasis>: Your freedom to use, modify, and "
+"redistribute this application is restricted, and its source code is "
+"partially or entirely closed to public inspection and improvement. This "
+"means third parties and users like you cannot verify its operation, "
+"security, and trustworthiness.<nl/><nl/>The application may be perfectly "
+"safe to use, or it may be acting against you in various ways — such as "
+"harvesting your personal information, tracking your location, or "
+"transmitting the contents of your data to someone else. Only use it if you "
+"fully trust its authors. More information may be available on <link "
+"url='%2'>the application’s website</link>.<nl/><nl/>Learn more at <link "
+"url='%3'>%3</link>."
+msgstr ""
+"%1 ilovasini faqat uning mualliflariga töliq işonsangizgina örnating, çunki "
+"u <emphasis strong='true'>mulkiy (yopiq kodli)</emphasis> hisoblanadi: Uşbu "
+"ilovadan foydalaniş, uni özgartiriş va qayta tarqatiş erkinligingiz "
+"çeklangan bölib, uning manba kodi ommaviy tekşiriş va yaxşilaş uçun qisman "
+"yoki butunlay yopiqdir. Bu şuni anglatadiki, uçinçi tomonlar va siz kabi "
+"foydalanuvçilar uning işlaşini, xavfsizligini va işonçliligini tekşira "
+"olmaydi.<nl/><nl/>Ilova foydalaniş uçun mutlaqo xavfsiz bölişi mumkin yoki u "
+"şaxsiy maʼlumotlaringizni yiğiş, joylaşuvingizni kuzatiş yoxud "
+"maʼlumotlaringiz tarkibini boşqa birovga uzatiş kabi turli yöllar bilan "
+"sizga qarşi harakat qilayotgan bölişi mumkin. Undan faqat mualliflariga "
+"töliq işonsangizgina foydalaning. Qöşimça maʼlumotlar <link "
+"url='%2'>ilovaning veb-saytida</link> mavjud bölişi mumkin.<nl/><nl/"
+">Batafsil maʼlumot: <link url='%3'>%3</link>."
+
+#: discover/qml/ApplicationPage.qml:73
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Only install %1 if you fully trust its authors because it is <emphasis "
+"strong='true'>proprietary</emphasis>: Your freedom to use, modify, and "
+"redistribute this application is restricted, and its source code is "
+"partially or entirely closed to public inspection and improvement. This "
+"means third parties and users like you cannot verify its operation, "
+"security, and trustworthiness.<nl/><nl/>The application may be perfectly "
+"safe to use, or it may be acting against you in various ways — such as "
+"harvesting your personal information, tracking your location, or "
+"transmitting the contents of your data to someone else. Only use it if you "
+"fully trust its authors. Learn more at <link url='%2'>%2</link>."
+msgstr ""
+"%1 ilovasini faqat uning mualliflariga töliq işonsangizgina örnating, çunki "
+"u <emphasis strong='true'>mulkiy (yopiq kodli)</emphasis> hisoblanadi: Uşbu "
+"ilovadan foydalaniş, uni özgartiriş va qayta tarqatiş erkinligingiz "
+"çeklangan bölib, uning manba kodi ommaviy tekşiriş va yaxşilaş uçun qisman "
+"yoki butunlay yopiqdir. Bu şuni anglatadiki, uçinçi tomonlar va siz kabi "
+"foydalanuvçilar uning işlaşini, xavfsizligini va işonçliligini tekşira "
+"olmaydi.<nl/><nl/>Ilova foydalaniş uçun mutlaqo xavfsiz bölişi mumkin yoki u "
+"şaxsiy maʼlumotlaringizni yiğiş, joylaşuvingizni kuzatiş yoxud "
+"maʼlumotlaringiz tarkibini boşqa birovga uzatiş kabi turli yöllar bilan "
+"sizga qarşi harakat qilayotgan bölişi mumkin. Undan faqat mualliflariga "
+"töliq işonsangizgina foydalaning. Batafsil maʼlumot: <link url='%2'>%2</"
+"link>."
+
+#: discover/qml/ApplicationPage.qml:80
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"%1 uses one or more licenses not certified as “Free Software” by either the "
+"<link url='%2'>Free Software Foundation</link> or the <link url='%3'>Open "
+"Source Initiative</link>. This means your freedom to use, study, modify, and "
+"share it may be restricted in some ways.<nl/><nl/>Make sure to read the "
+"license text and understand any restrictions before using the software.<nl/"
+"><nl/>If the license does not even grant access to read the source code, "
+"make sure you fully trust the authors, as no one else can verify the "
+"trustworthiness and security of its code to ensure that it is not acting "
+"against you in hidden ways. More information may be available on <link "
+"url='%4'>the application’s website</link>.<nl/><nl/>Learn more at <link "
+"url='%5'>%5</link>."
+msgstr ""
+"%1 <link url='%2'>Free Software Foundation</link> yoki <link url='%3'>Open "
+"Source Initiative</link> tomonidan “Erkin dasturiy taʼminot” (“Free "
+"Software”) sifatida tasdiqlanmagan bir yoki bir neçta litsenziyalardan "
+"foydalanadi. Bu şuni anglatadiki, undan foydalaniş, uni örganiş, özgartiriş "
+"va ulaşiş erkinligingiz maʼlum darajada çeklangan bölişi mumkin.<nl/><nl/"
+">Dasturiy taʼminotdan foydalanişdan oldin litsenziya matnini öqib çiqing va "
+"har qanday çeklovlarni tuşunib oling.<nl/><nl/>Agar litsenziya hatto manba "
+"kodini öqiş huquqini ham bermasa, mualliflarga töliq işonişingizga amin "
+"böling, çunki u sizga qarşi yaşirin tarzda harakat qilmayotganligiga işonç "
+"hosil qiliş uçun heç kim uning kodi işonçliligi va xavfsizligini tekşira "
+"olmaydi. Qöşimça maʼlumotlar <link url='%4'>ilovaning veb-saytida</link> "
+"mavjud bölişi mumkin.<nl/><nl/>Batafsil maʼlumot: <link url='%5'>%5</link>."
+
+#: discover/qml/ApplicationPage.qml:87
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"%1 uses one or more licenses not certified as “Free Software” by either the "
+"<link url='%2'>Free Software Foundation</link> or the <link url='%3'>Open "
+"Source Initiative</link>. This means your freedom to use, study, modify, and "
+"share it may be restricted in some ways.<nl/><nl/>Make sure to read the "
+"license text and understand any restrictions before using the software.<nl/"
+"><nl/>If the license does not even grant access to read the source code, "
+"make sure you fully trust the authors, as no one else can verify the "
+"trustworthiness and security of its code to ensure that it is not acting "
+"against you in hidden ways.<nl/><nl/>Learn more at <link url='%4'>%4</link>."
+msgstr ""
+"%1 <link url='%2'>Free Software Foundation</link> yoki <link url='%3'>Open "
+"Source Initiative</link> tomonidan “Erkin dasturiy taʼminot” (“Free "
+"Software”) sifatida tasdiqlanmagan bir yoki bir neçta litsenziyalardan "
+"foydalanadi. Bu şuni anglatadiki, undan foydalaniş, uni örganiş, özgartiriş "
+"va ulaşiş erkinligingiz maʼlum darajada çeklangan bölişi mumkin.<nl/><nl/"
+">Dasturiy taʼminotdan foydalanişdan oldin litsenziya matnini öqib çiqing va "
+"har qanday çeklovlarni tuşunib oling.<nl/><nl/>Agar litsenziya hatto manba "
+"kodini öqiş huquqini ham bermasa, mualliflarga töliq işonişingizga amin "
+"böling, çunki u sizga qarşi yaşirin tarzda harakat qilmayotganligiga işonç "
+"hosil qiliş uçun heç kim uning kodi işonçliligi va xavfsizligini tekşira "
+"olmaydi.<nl/><nl/>Batafsil maʼlumot: <link url='%4'>%4</link>."
+
+#: discover/qml/ApplicationPage.qml:96
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"%1 does not indicate under which license it is distributed. You may be able "
+"to determine this on <link url='%2'>the application’s website</link>. Find "
+"it there or contact the author if you want to use this application for "
+"anything other than private personal use."
+msgstr ""
+"%1 qaysi litsenziya ostida tarqatilişini körsatmagan. Buni <link "
+"url='%2'>ilovaning veb-saytidan</link> aniqlaşingiz mumkin. Agar uşbu "
+"ilovadan şaxsiy foydalanişdan taşqari boşqa maqsadlarda foydalanmoqçi "
+"bölsangiz, litsenziyani u yerdan toping yoki muallif bilan boğlaning."
+
+#: discover/qml/ApplicationPage.qml:100
+#, kde-format
+msgctxt "@info"
+msgid ""
+"%1 does not indicate under which license it is distributed. Contact the "
+"application’s author if you want to use it for anything other than private "
+"personal use."
+msgstr ""
+"%1 qaysi litsenziya ostida tarqatilişini körsatmagan. Agar uşbu ilovadan "
+"şaxsiy foydalanişdan taşqari boşqa maqsadlarda foydalanmoqçi bölsangiz, "
+"ilova muallifi bilan boğlaning."
+
+#: discover/qml/ApplicationPage.qml:139
+#, kde-format
+msgctxt "@action:button share a link to this app"
+msgid "Share"
+msgstr "Ulaşiş"
+
+#: discover/qml/ApplicationPage.qml:147
+#, kde-format
+msgctxt "@action:button"
+msgid "Add-ons"
+msgstr "Qöşimçalar"
+
+#: discover/qml/ApplicationPage.qml:163
+#, kde-format
+msgctxt ""
+"@item:inlistbox %1 is the name of an app source e.g. \"Flathub\" or \"Ubuntu"
+"\""
+msgid "From %1"
+msgstr "Manba: %1"
+
+#: discover/qml/ApplicationPage.qml:209
+#, kde-format
+msgctxt "@option:radio %1 is source, %2 is version"
+msgid "%1 - %2"
+msgstr "%1 - %2"
+
+#: discover/qml/ApplicationPage.qml:229
+#, kde-format
+msgctxt "@title:window"
+msgid "Share Link to Application"
+msgstr "Ilovaga havolani ulaşiş"
+
+#: discover/qml/ApplicationPage.qml:238
+#, kde-format
+msgctxt "The subject line for an email. %1 is the name of an application"
+msgid "Check out the %1 app!"
+msgstr "%1 ilovasini sinab köring!"
+
+#: discover/qml/ApplicationPage.qml:292
+#, kde-format
+msgctxt "@info placeholder message"
+msgid "Screenshots not available for %1"
+msgstr "%1 uçun ekran rasmlari mavjud emas"
+
+#: discover/qml/ApplicationPage.qml:436
+#, kde-format
+msgctxt "@title:group heading for changelog"
+msgid "What’s New"
+msgstr "Yangiliklar"
+
+#: discover/qml/ApplicationPage.qml:469
+#, kde-format
+msgctxt "@title:group heading for reviews"
+msgid "Reviews"
+msgstr "Şarhlar"
+
+#: discover/qml/ApplicationPage.qml:480
+#, kde-format
+msgctxt "@info:status %1 is app/addon name"
+msgid "Loading reviews for %1"
+msgstr "%1 uçun şarhlar yuklanmoqda"
+
+#: discover/qml/ApplicationPage.qml:489
+#, kde-format
+msgctxt "@info placeholder message"
+msgid "Reviews for %1 are temporarily unavailable"
+msgstr "%1 uçun şarhlar vaqtinça mavjud emas"
+
+#: discover/qml/ApplicationPage.qml:496
+#, kde-format
+msgctxt "@Info placeholder message"
+msgid "No reviews posted yet"
+msgstr "Hali heç qanday şarh qoldirilmagan"
+
+#: discover/qml/ApplicationPage.qml:497
+#, kde-format
+msgctxt "@info placeholder explanation"
+msgid "Install to write a review"
+msgstr "Şarh yoziş uçun örnating"
+
+#: discover/qml/ApplicationPage.qml:501
+#, kde-format
+msgctxt "@action:button placeholdermessage helpfulAction"
+msgid "Write a Review"
+msgstr "Şarh yoziş"
+
+#: discover/qml/ApplicationPage.qml:501
+#, kde-format
+msgctxt "@action:button placeholdermessage helpfulAction installs app"
+msgid "Install to Write a Review"
+msgstr "Şarh yoziş uçun örnatiş"
+
+#: discover/qml/ApplicationPage.qml:529
+#, kde-format
+msgctxt "@action:button"
+msgid "Show All Reviews"
+msgstr "Barça şarhlarni körsatiş"
+
+#: discover/qml/ApplicationPage.qml:545
+#, kde-format
+msgctxt "@action:button"
+msgid "Write a Review"
+msgstr "Şarh yoziş"
+
+#: discover/qml/ApplicationPage.qml:545
+#, kde-format
+msgctxt "@action:button installs app"
+msgid "Install to Write a Review"
+msgstr "Şarh yoziş uçun örnatiş"
+
+#: discover/qml/ApplicationPage.qml:571
+#, kde-format
+msgctxt "@title:group title for link section"
+msgid "External Links"
+msgstr "Taşqi havolalar"
+
+#: discover/qml/ApplicationPage.qml:589
+#, kde-format
+msgctxt "@info text of a web URL"
+msgid "Read the FAQ"
+msgstr "Köp söraladigan savollarni (FAQ) öqiş"
+
+#: discover/qml/ApplicationPage.qml:600
+#, kde-format
+msgctxt "@action:button open web URL"
+msgid "Read the full documentation"
+msgstr "Töliq hujjatlarni öqiş"
+
+#: discover/qml/ApplicationPage.qml:601
+#, kde-format
+msgctxt "@action:button open web URL"
+msgid "Read the documentation"
+msgstr "Hujjatlarni öqiş"
+
+#: discover/qml/ApplicationPage.qml:611
+#, kde-format
+msgctxt "@action:button open web URL"
+msgid "Visit the project’s website"
+msgstr "Loyiha veb-saytiga ötiş"
+
+#: discover/qml/ApplicationPage.qml:621
+#, kde-format
+msgctxt "@action:button open web URL"
+msgid "Donate to the project"
+msgstr "Loyihaga xayriya qiliş"
+
+#: discover/qml/ApplicationPage.qml:631
+#, kde-format
+msgctxt "@action:button open web URL"
+msgid "Report a bug"
+msgstr "Xatolik haqida xabar beriş"
+
+#: discover/qml/ApplicationPage.qml:641
+#, kde-format
+msgctxt "@action:button open web URL"
+msgid "Start contributing"
+msgstr "Hissa qöşişni boşlaş"
+
+#: discover/qml/ApplicationPage.qml:651
+#, kde-format
+msgctxt "@action:button open web URL"
+msgid "Help with translations"
+msgstr "Tarjimalarda yordam beriş"
+
+#: discover/qml/ApplicationPage.qml:661
+#, kde-format
+msgctxt "@action:button open web URL"
+msgid "Contact the developers"
+msgstr "Işlab çiquvçilar bilan boğlaniş"
+
+#: discover/qml/ApplicationPage.qml:671
+#, kde-format
+msgctxt "@action:button open web URL"
+msgid "Browse the source code"
+msgstr "Manba kodini köriş"
+
+#: discover/qml/ApplicationPage.qml:700
+#, kde-format
+msgctxt "title:window overlay title"
+msgid "All Licenses"
+msgstr "Barça litsenziyalar"
+
+#: discover/qml/ApplicationPage.qml:738
+#, kde-format
+msgctxt "@title:window dialog"
+msgid "Content Rating"
+msgstr "Kontent yoş çegarasi"
+
+#: discover/qml/ApplicationPage.qml:762
+#, kde-format
+msgctxt "@title:window"
+msgid "License Information"
+msgstr "Litsenziya haqida maʼlumot"
+
+#: discover/qml/ApplicationPageFullComponent.qml:115
+#: discover/qml/ApplicationPageStickyComponent.qml:47
+#, kde-format
+msgctxt "@info As in 'this app is made by an unknown author'"
+msgid "Unknown author"
+msgstr "Nomaʼlum muallif"
+
+#: discover/qml/ApplicationPageFullComponent.qml:149
+#, kde-format
+msgctxt "@info as in the number of ratings an application has"
+msgid "%1 rating"
+msgid_plural "%1 ratings"
+msgstr[0] "%1 ta baho"
+msgstr[1] "%1 ta baho"
+
+#: discover/qml/ApplicationPageFullComponent.qml:149
+#, kde-format
+msgctxt "@info"
+msgid "No ratings yet"
+msgstr "Hali baholar yöq"
+
+#: discover/qml/ApplicationPageFullComponent.qml:197
+#, kde-format
+msgctxt "@label"
+msgid "Version:"
+msgstr "Versiya:"
+
+#: discover/qml/ApplicationPageFullComponent.qml:215
+#, kde-format
+msgctxt "@label"
+msgid "Size:"
+msgstr "Ölçami:"
+
+#: discover/qml/ApplicationPageFullComponent.qml:243
+#, kde-format
+msgctxt "label"
+msgid "License:"
+msgid_plural "Licenses:"
+msgstr[0] "Litsenziya:"
+msgstr[1] "Litsenziyalar:"
+
+#: discover/qml/ApplicationPageFullComponent.qml:262
+#, kde-format
+msgctxt "@info"
+msgid "The app does not provide any licenses"
+msgstr "Ilova heç qanday litsenziya taqdim etmaydi"
+
+#: discover/qml/ApplicationPageFullComponent.qml:269
+#: discover/qml/ApplicationPageFullComponent.qml:326
+#, kde-format
+msgctxt "@info:tooltip for button opening license type description"
+msgid "What does this mean?"
+msgstr "Bu nimani anglatadi?"
+
+#: discover/qml/ApplicationPageFullComponent.qml:349
+#, kde-format
+msgctxt "@action:button Show all licenses of the package"
+msgid "All licenses…"
+msgstr "Barça litsenziyalar…"
+
+#: discover/qml/ApplicationPageFullComponent.qml:362
+#, kde-format
+msgctxt "@label The app is suitable for people of the following ages or older"
+msgid "Ages:"
+msgstr "Yoş:"
+
+#: discover/qml/ApplicationPageFullComponent.qml:381
+#, kde-format
+msgctxt "@info As in, the app is suitable for everyone"
+msgid "Everyone"
+msgstr "Hamma uçun"
+
+#: discover/qml/ApplicationPageFullComponent.qml:383
+#, kde-format
+msgctxt "@info %1 is a person's age in number of years"
+msgid "%1+"
+msgstr "%1+"
+
+#: discover/qml/ApplicationPageFullComponent.qml:392
+#, kde-format
+msgctxt "@action:button See content rating details"
+msgid "See details"
+msgstr "Tafsilotlarni köriş"
+
+#: discover/qml/ApplicationPageStickyComponent.qml:61
+#, kde-format
+msgctxt "@action:button"
+msgid "Scroll to top"
+msgstr "Yuqoriga aylanib çiqiş"
+
+#: discover/qml/ApplicationsListPage.qml:58
+#, kde-format
+msgctxt "@title:window page title %2 is search term %3 number of results"
+msgid "Search: %2 - %3 item"
+msgid_plural "Search: %2 - %3 items"
+msgstr[0] "Qidiruv: %2 — %3 ta element"
+msgstr[1] "Qidiruv: %2 — %3 ta element"
+
+#: discover/qml/ApplicationsListPage.qml:60
+#, kde-format
+msgctxt "@title:window page title %1 is search term"
+msgid "Search: %1"
+msgstr "Qidiruv: %1"
+
+#: discover/qml/ApplicationsListPage.qml:64
+#, kde-format
+msgctxt "@title:window page title %2 is name %1 number of results"
+msgid "%2 - %1 item"
+msgid_plural "%2 - %1 items"
+msgstr[0] "%2 — %1 ta element"
+msgstr[1] "%2 — %1 ta element"
+
+#: discover/qml/ApplicationsListPage.qml:70
+#, kde-format
+msgctxt "@title:window page title %1 is number of results"
+msgid "Search - %1 item"
+msgid_plural "Search - %1 items"
+msgstr[0] "Qidiruv — %1 ta element"
+msgstr[1] "Qidiruv — %1 ta element"
+
+#: discover/qml/ApplicationsListPage.qml:72
+#, kde-format
+msgctxt "@title:window page title"
+msgid "Search"
+msgstr "Qidiriş"
+
+#: discover/qml/ApplicationsListPage.qml:103
+#, kde-format
+msgctxt "@label listbox-like menu %1 is current value (e.g. Relevance)"
+msgid "Sort: %1"
+msgstr "Saralaş: %1"
+
+#: discover/qml/ApplicationsListPage.qml:108
+#, kde-format
+msgctxt "@item:inmenu Search results most relevant to the search query"
+msgid "Relevance"
+msgstr "Moslik böyiça"
+
+#: discover/qml/ApplicationsListPage.qml:119
+#, kde-format
+msgctxt "@item:inmenu sort by name"
+msgid "Name"
+msgstr "Nomi"
+
+#: discover/qml/ApplicationsListPage.qml:130
+#, kde-format
+msgctxt "@item:inmenu sort by number of reviews"
+msgid "Number of reviews"
+msgstr "Şarhlar soni"
+
+#: discover/qml/ApplicationsListPage.qml:141
+#, kde-format
+msgctxt "@item:inmenu sort by highest-rated apps"
+msgid "Rating"
+msgstr "Baho böyiça"
+
+#: discover/qml/ApplicationsListPage.qml:152
+#, kde-format
+msgctxt "@item:inmenu sort by size"
+msgid "Size"
+msgstr "Ölçami"
+
+#: discover/qml/ApplicationsListPage.qml:163
+#, kde-format
+msgctxt "@item:inmenu sort by release date"
+msgid "Release date"
+msgstr "Çiqarilgan sanasi"
+
+#: discover/qml/ApplicationsListPage.qml:179
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Group by Type"
+msgstr "Turi böyiça guruhlaş"
+
+#: discover/qml/ApplicationsListPage.qml:249
+#, kde-format
+msgctxt "@info:status placeholdermessage text"
+msgid "Nothing found"
+msgstr "Heç narsa topilmadi"
+
+#: discover/qml/ApplicationsListPage.qml:257
+#, kde-format
+msgctxt "@action:button"
+msgid "Search in All Categories"
+msgstr "Barça turkumlarda qidiriş"
+
+#: discover/qml/ApplicationsListPage.qml:267
+#, kde-format
+msgctxt "@action:button %1 is the name of an application"
+msgid "Search the Web for \"%1\""
+msgstr "Internetdan \"%1\" ni qidiriş"
+
+#: discover/qml/ApplicationsListPage.qml:282
+#, kde-format
+msgctxt ""
+"@info:placeholder %1 is the name of an application; %2 is the name of a "
+"category of apps or add-ons"
+msgid "\"%1\" was not found in the \"%2\" category"
+msgstr "\"%2\" turkumida \"%1\" topilmadi"
+
+#: discover/qml/ApplicationsListPage.qml:284
+#, kde-format
+msgctxt "@info:placeholder %1 is the name of an application"
+msgid "\"%1\" was not found in the available sources"
+msgstr "Mavjud manbalarda \"%1\" topilmadi"
+
+#: discover/qml/ApplicationsListPage.qml:285
+#, kde-format
+msgctxt "@info:placeholder %1 is the name of an application"
+msgid ""
+"\"%1\" may be available on the web. Software acquired from the web has not "
+"been reviewed by your distributor for functionality or stability. Use with "
+"caution."
+msgstr ""
+"\"%1\" internetda mavjud bölişi mumkin. Internetdan olingan dasturiy "
+"taʼminot distributivingiz tomonidan işlaşi yoki barqarorligi böyiça "
+"tekşirilmagan. Ehtiyotkorlik bilan foydalaning."
+
+#: discover/qml/ApplicationsListPage.qml:303
+#, kde-format
+msgctxt "@info placeholdermessage text"
+msgid "Search"
+msgstr "Qidiriş"
+
+#: discover/qml/ApplicationsListPage.qml:318
+#, kde-format
+msgctxt "@info:status"
+msgid "Still looking…"
+msgstr "Hali qidirilmoqda…"
+
+#: discover/qml/BrowsingPage.qml:21
+#, kde-format
+msgctxt "@title:window the name of a top-level 'home' page"
+msgid "Home"
+msgstr "Home"
+
+#: discover/qml/BrowsingPage.qml:55
+#, kde-format
+msgctxt "@info placeholdermessage text"
+msgid "Unable to load applications"
+msgstr "Ilovalarni yuklab bölmadi"
+
+#: discover/qml/BrowsingPage.qml:91
+#, kde-format
+msgctxt "@title:group"
+msgid "Most Popular"
+msgstr "Eng ommabop"
+
+#: discover/qml/BrowsingPage.qml:114 discover/qml/BrowsingPage.qml:246
+#: discover/qml/BrowsingPage.qml:303
+#, kde-format
+msgctxt "@action:button"
+msgid "See More"
+msgstr "Köproq köriş"
+
+#: discover/qml/BrowsingPage.qml:142
+#, kde-format
+msgctxt "@title:group"
+msgid "Editor’s Choice"
+msgstr "Muharrir tanlovi"
+
+#: discover/qml/BrowsingPage.qml:166
+#, kde-format
+msgctxt "@title:group"
+msgid "Newly Published & Recently Updated"
+msgstr "Yangi naşr etilgan va yaqinda yangilangan"
+
+#: discover/qml/BrowsingPage.qml:217
+#, kde-format
+msgctxt "@title:group"
+msgid "Highest-Rated Games"
+msgstr "Eng yuqori baholangan öyinlar"
+
+#: discover/qml/BrowsingPage.qml:272
+#, kde-format
+msgctxt "@title:group"
+msgid "Highest-Rated Developer Tools"
+msgstr "Dasturçilar uçun eng yuqori baholangan vositalar"
+
+#: discover/qml/CarouselDelegate.qml:214
+#, kde-format
+msgctxt "@action:button Start playing media"
+msgid "Play"
+msgstr "Ijro"
+
+#: discover/qml/CarouselDelegate.qml:216
+#, kde-format
+msgctxt "@action:button Pause any media that is playing"
+msgid "Pause"
+msgstr "Pauza"
+
+#: discover/qml/CarouselMaximizedViewContent.qml:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Switch to Overlay"
+msgstr "Ustma-ust (qoplama) rejimiga ötiş"
+
+#: discover/qml/CarouselMaximizedViewContent.qml:43
+#, kde-format
+msgctxt "@action:button"
+msgid "Switch to Full Screen"
+msgstr "Töliq ekran rejimiga ötiş"
+
+#: discover/qml/CarouselMaximizedViewContent.qml:76
+#, kde-format
+msgctxt ""
+"@action:button Close overlay/window/popup with carousel of screenshots"
+msgid "Close"
+msgstr "Yopiş"
+
+#: discover/qml/CarouselNavigationButton.qml:57
+#, kde-format
+msgctxt "@action:button"
+msgid "Previous Screenshot"
+msgstr "Oldingi ekran rasmi"
+
+#: discover/qml/CarouselNavigationButton.qml:57
+#, kde-format
+msgctxt "@action:button"
+msgid "Next Screenshot"
+msgstr "Keyingi ekran rasmi"
+
+#: discover/qml/DiscoverDrawer.qml:164
+#, kde-format
+msgctxt "@info:tooltip for badge with update counts"
+msgid "Security updates available"
+msgstr "Xavfsizlik yangilanişlari mavjud"
+
+#: discover/qml/DiscoverDrawer.qml:165
+#, kde-format
+msgctxt "@info:tooltip for badge with update counts"
+msgid "Updates available"
+msgstr "Yangilanişlar mavjud"
+
+#: discover/qml/DiscoverWindow.qml:52
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Running as <em>root</em> is discouraged and unnecessary."
+msgstr "<em>root</em> sifatida işga tuşiriş tavsiya etilmaydi va zarur emas."
+
+#: discover/qml/DiscoverWindow.qml:75
+#, kde-format
+msgctxt "@action in sidebar, opens featured page"
+msgid "&Home"
+msgstr "&Asosiy"
+
+#: discover/qml/DiscoverWindow.qml:85
+#, kde-format
+msgctxt "@info:placeholder for search field"
+msgid "&Search"
+msgstr "&Qidiriş"
+
+#: discover/qml/DiscoverWindow.qml:93
+#, kde-format
+msgctxt "@action in sidebar, opens page of installed apps"
+msgid "&Installed"
+msgstr "&Örnatilganlar"
+
+#: discover/qml/DiscoverWindow.qml:105
+#, kde-format
+msgctxt ""
+"@action and @info:status in sidebar, opens updates page, currently "
+"downloading things"
+msgid "&Updates (Fetching…)"
+msgstr "&Yangilanişlar (olinmoqda…)"
+
+#: discover/qml/DiscoverWindow.qml:106
+#, kde-format
+msgctxt "@action in sidebar, opens updates page"
+msgid "&Updates"
+msgstr "&Yangilanişlar"
+
+#: discover/qml/DiscoverWindow.qml:114
+#, kde-format
+msgctxt "@action opens about page"
+msgid "&About"
+msgstr "&Haqida"
+
+#: discover/qml/DiscoverWindow.qml:122
+#, kde-format
+msgctxt "@action opens settings page"
+msgid "S&ettings"
+msgstr "&Sozlamalar"
+
+#: discover/qml/DiscoverWindow.qml:175
+#, kde-format
+msgctxt "@title:window title for error page"
+msgid "Error"
+msgstr "Xato"
+
+#: discover/qml/DiscoverWindow.qml:179
+#, kde-format
+msgctxt "@info:status error message"
+msgid "Unable to find resource: %1"
+msgstr "Manba topilmadi: %1"
+
+#: discover/qml/DiscoverWindow.qml:277
+#, kde-format
+msgctxt ""
+"@action:button generic proceed dialog for various situations with custom "
+"message"
+msgid "Proceed"
+msgstr "Davom etiş"
+
+#: discover/qml/DiscoverWindow.qml:290
+#, kde-format
+msgctxt ""
+"@action:button generic proceed dialog for various situations with custom "
+"message"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: discover/qml/DiscoverWindow.qml:336
+#, kde-format
+msgctxt "@info %1 is the name of the operating system"
+msgid "Report this issue to %1"
+msgstr "Uşbu muammo haqida %1 ga xabar beriş"
+
+#: discover/qml/DiscoverWindow.qml:352
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Discover is Offline"
+msgstr "Discover oflayn rejimda"
+
+#: discover/qml/DiscoverWindow.qml:353
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Please connect to a network to install applications and update the system."
+msgstr "Ilovalarni örnatiş va tizimni yangilaş uçun tarmoqqa ulaning."
+
+#: discover/qml/DiscoverWindow.qml:373
+#, kde-format
+msgctxt ""
+"@title:window error message dialog with technical detail, %1 is total number "
+"of errors, %2 is current error"
+msgid "Error %2 of %1"
+msgstr "%1 tadan %2-xato"
+
+#: discover/qml/DiscoverWindow.qml:375
+#, kde-format
+msgctxt ""
+"@title:window error message dialog with technical detail, single error"
+msgid "Error"
+msgstr "Xato"
+
+#: discover/qml/DiscoverWindow.qml:378
+#, kde-format
+msgctxt "@title:window error message dialog without technical detail"
+msgid "Update Issue"
+msgstr "Yangilaş muammosi"
+
+#: discover/qml/DiscoverWindow.qml:391
+#, kde-format
+msgctxt "@info error message dialog content without technical detail"
+msgid ""
+"There was an issue during the update or installation process. Please try "
+"again later."
+msgstr ""
+"Yangilaş yoki örnatiş jarayonida muammo yuz berdi. Iltimos, keyinroq qayta "
+"urinib köring."
+
+#: discover/qml/DiscoverWindow.qml:427
+#, kde-format
+msgctxt "@action:button"
+msgid "Show Previous"
+msgstr "Oldingisini körsatiş"
+
+#: discover/qml/DiscoverWindow.qml:438
+#, kde-format
+msgctxt "@action:button next error if there are multiple"
+msgid "Show Next"
+msgstr "Keyingisini körsatiş"
+
+#: discover/qml/DiscoverWindow.qml:450
+#, kde-format
+msgctxt "@action:button switches technical details on"
+msgid "See Technical Details"
+msgstr "Texnik tafsilotlarni köriş"
+
+#: discover/qml/DiscoverWindow.qml:458
+#, kde-format
+msgctxt "@action:button copy error"
+msgid "Copy to Clipboard"
+msgstr "Almaşuv buferiga nusxalaş"
+
+#: discover/qml/DiscoverWindow.qml:492
+#, kde-format
+msgctxt "@title:window error dialog for distribution-related errors"
+msgid "Error"
+msgstr "Xato"
+
+#: discover/qml/Feedback.qml:15
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Submit Usage Information"
+msgstr "Foydalaniş maʼlumotlarini yuboriş"
+
+#: discover/qml/Feedback.qml:16
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Sends anonymized usage information to KDE so we can better understand our "
+"users. For more information see https://kde.org/privacypolicy-apps.php."
+msgstr ""
+"Foydalanuvçilarimizni yaxşiroq tuşunişimiz uçun KDE ga anonimlaştirilgan "
+"foydalaniş maʼlumotlarini yuboradi. Batafsil maʼlumot uçun https://kde.org/"
+"privacypolicy-apps.php sahifasiga qarang."
+
+#: discover/qml/Feedback.qml:21
+#, kde-format
+msgctxt "@info status passive notification"
+msgid "Submitting usage information…"
+msgstr "Foydalaniş maʼlumotlari yuborilmoqda…"
+
+#: discover/qml/Feedback.qml:23
+#, kde-format
+msgctxt "@action:button on passive notification, opens feedback kcm"
+msgid "Configure"
+msgstr "Sozlaş"
+
+#: discover/qml/Feedback.qml:28
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Configure Feedback…"
+msgstr "Fikr-mulohazani sozlaş…"
+
+#: discover/qml/Feedback.qml:35
+#, kde-format
+msgctxt "@action:button"
+msgid "Configure Updates…"
+msgstr "Yangilanişlarni sozlaş…"
+
+#: discover/qml/Feedback.qml:64
+#, kde-format
+msgctxt "@info:usagetip passive notification"
+msgid ""
+"You can help KDE improve Discover by sharing anonymous information on how "
+"you use it."
+msgstr ""
+"Discover dan qanday foydalanişingiz haqida anonim maʼlumotlarni ulaşib, KDE "
+"ga uni yaxşilaşda yordam berişingiz mumkin."
+
+#: discover/qml/Feedback.qml:66
+#, kde-format
+msgctxt "@action:button on passive notification, opens feedback kcm"
+msgid "Contribute…"
+msgstr "Hissa qöşiş…"
+
+#: discover/qml/Feedback.qml:72
+#, kde-format
+msgctxt "@info passive notification"
+msgid "We are looking for your feedback!"
+msgstr "Fikr-mulohazangizni kutib qolamiz!"
+
+#: discover/qml/Feedback.qml:74
+#, kde-format
+msgctxt "@action:button on passive notification, opens url in browser"
+msgid "Participate…"
+msgstr "Iştirok etiş…"
+
+#: discover/qml/InstallApplicationButton.qml:30
+#, kde-format
+msgctxt "State being fetched"
+msgid "Loading…"
+msgstr "Yuklanmoqda…"
+
+#: discover/qml/InstallApplicationButton.qml:34
+#, kde-format
+msgctxt "@action:button %1 is the name of a software repository"
+msgid "Install from %1"
+msgstr "%1 dan örnatiş"
+
+#: discover/qml/InstallApplicationButton.qml:36
+#, kde-format
+msgctxt "@action:button install application"
+msgid "Install"
+msgstr "Örnatiş"
+
+#: discover/qml/InstallApplicationButton.qml:38
+#, kde-format
+msgctxt "@action:button remove application"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: discover/qml/InstallApplicationButton.qml:52
+#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: discover/qml/InstalledPage.qml:15
+#, kde-format
+msgctxt "@title:window page title"
+msgid "Installed"
+msgstr "Örnatilganlar"
+
+#: discover/qml/Navigation.qml:37
+#, kde-format
+msgctxt "@title:window page title %1 is mimetype description"
+msgid "Resources for “%1”"
+msgstr "“%1” uçun manbalar"
+
+#: discover/qml/Navigation.qml:61
+#, kde-format
+msgctxt "@title:window page title %1 is app name"
+msgid "Addons for %1"
+msgstr "%1 uçun qöşimçalar"
+
+#: discover/qml/ProgressView.qml:30
+#, kde-format
+msgctxt ""
+"@action:button opens progress overlay sheet, %1 is percentage completion"
+msgid "Tasks (%1%)"
+msgstr "Vazifalar (%1%)"
+
+#: discover/qml/ProgressView.qml:31
+#, kde-format
+msgctxt "@action:button opens progress overlay sheet"
+msgid "Tasks"
+msgstr "Vazifalar"
+
+#: discover/qml/ProgressView.qml:61
+#, kde-format
+msgctxt "@title:window overlay sheet title"
+msgid "Tasks"
+msgstr "Vazifalar"
+
+#: discover/qml/ProgressView.qml:146
+#, kde-format
+msgctxt "@info TransactioName - TransactionStatus: speed, remaining time"
+msgid "%1: %2, %3 remaining"
+msgstr "%1: %2, %3 qoldi"
+
+#: discover/qml/ProgressView.qml:153
+#, kde-format
+msgctxt "@info TransactioName - TransactionStatus: speed"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: discover/qml/ProgressView.qml:164
+#, kde-format
+msgctxt "@action:button stop in-progress transaction"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: discover/qml/Rating.qml:120
+#, kde-format
+msgctxt "@label;slider accessible description"
+msgid "Rating"
+msgstr "Baho"
+
+#: discover/qml/ReviewDelegate.qml:59
+#, kde-format
+msgctxt "@info reviewer name not given"
+msgid "unknown reviewer"
+msgstr "nomaʼlum şarhçi"
+
+#: discover/qml/ReviewDelegate.qml:61
+#, kde-format
+msgctxt "@info %1 is summary, %2 is author name"
+msgid "<b>%1</b> by %2"
+msgstr "<b>%1</b> — %2"
+
+#: discover/qml/ReviewDelegate.qml:62
+#, kde-format
+msgctxt "@info % is comment author name"
+msgid "Comment by %1"
+msgstr "%1 ning şarhi"
+
+#: discover/qml/ReviewDelegate.qml:76
+#, kde-format
+msgctxt "@info %1 is version number of reviewed app"
+msgid "Version: %1"
+msgstr "Versiya: %1"
+
+#: discover/qml/ReviewDelegate.qml:76
+#, kde-format
+msgctxt "@info version number of reviewed app unknown"
+msgid "Version: unknown"
+msgstr "Versiya: nomaʼlum"
+
+#: discover/qml/ReviewDelegate.qml:90
+#, kde-format
+msgctxt "@info %1 of %2 total voters consider this review useful"
+msgid "Votes: %1 out of %2"
+msgstr "Ovozlar: %2 tadan %1 tasi"
+
+#: discover/qml/ReviewDelegate.qml:97
+#, kde-format
+msgctxt "@label:group for pair of buttons Yes/No"
+msgid "Was this review useful?"
+msgstr "Bu şarh foydali böldimi?"
+
+#: discover/qml/ReviewDelegate.qml:109
+#, kde-format
+msgctxt ""
+"@action:button useful review Keep this string as short as humanly possible"
+msgid "Yes"
+msgstr "Ha"
+
+#: discover/qml/ReviewDelegate.qml:126
+#, kde-format
+msgctxt ""
+"@action:button review not useful Keep this string as short as humanly "
+"possible"
+msgid "No"
+msgstr "Yöq"
+
+#: discover/qml/ReviewDialog.qml:27
+#, kde-format
+msgctxt "@title:window page title, %1 ia app name"
+msgid "Reviewing %1"
+msgstr "%1 ni baholaş"
+
+#: discover/qml/ReviewDialog.qml:34
+#, kde-format
+msgctxt "@action:button"
+msgid "Submit review"
+msgstr "Şarhni yuboriş"
+
+#: discover/qml/ReviewDialog.qml:49
+#, kde-format
+msgctxt "@info:usagetip %1 is app name"
+msgid ""
+"If you love %1, tell people what’s great about it! Focus on functionality, "
+"usability, and appearance. If the app didn’t meet your needs, explain why."
+msgstr ""
+"Agar %1 sizga yoqqan bölsa, uning qanday ajoyib jihatlari borligini "
+"boşqalarga ayting! Funksionalligi, qulayligi va taşqi körinişiga eʼtibor "
+"bering. Agar ilova ehtiyojlaringizga javob bermagan bölsa, sababini "
+"tuşuntiring."
+
+#: discover/qml/ReviewDialog.qml:73
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"If %1 isn’t launching, consider reporting this to its packagers in %2 at "
+"<link url='%3'>%3</link> instead, as it may be an easily fixable packaging "
+"issue rather than a flaw in the app itself."
+msgstr ""
+"Agar %1 işga tuşmayotgan bölsa, bu haqda <link url='%3'>%3</link> "
+"manzilidagi %2 paket yiğuvçilariga xabar bering, çunki bu ilovaning özidagi "
+"nuqson emas, balki oson tuzatiladigan paketlaş muammosi bölişi mumkin."
+
+#: discover/qml/ReviewDialog.qml:78
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"If %1 isn’t launching, consider reporting this to its developers at <link "
+"url='%2'>%2</link> instead, as it may be an easily fixable packaging issue "
+"rather than a flaw in the app itself."
+msgstr ""
+"Agar %1 işga tuşmayotgan bölsa, bu haqda <link url='%2'>%2</link> "
+"manzilidagi dasturçilarga xabar bering, çunki bu ilovaning özidagi nuqson "
+"emas, balki oson tuzatiladigan paketlaş muammosi bölişi mumkin."
+
+#: discover/qml/ReviewDialog.qml:83
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"If the app is crashing a lot, consider reporting this to its developers at "
+"<link url='%1'>%1</link> instead."
+msgstr ""
+"Agar ilova tez-tez qulayotgan bölsa, bu haqda <link url='%1'>%1</link> "
+"manzilidagi dasturçilarga xabar bering."
+
+#: discover/qml/ReviewDialog.qml:86
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"If you’re having a problem with the app, consider reporting this to its "
+"developers at <link url='%1'>%1</link> instead, or else describe the problem "
+"here in greater detail."
+msgstr ""
+"Agar ilova bilan boğliq muammoga duç kelsangiz, bu haqda <link url='%1'>%1</"
+"link> manzilidagi dasturçilarga xabar bering yoki muammoni bu yerda "
+"batafsilroq tasvirlab bering."
+
+#: discover/qml/ReviewDialog.qml:121
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Rating:"
+msgstr "Baho:"
+
+#: discover/qml/ReviewDialog.qml:126
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Ism:"
+
+#: discover/qml/ReviewDialog.qml:134
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Title:"
+msgstr "Sarlavha:"
+
+#: discover/qml/ReviewDialog.qml:158
+#, kde-format
+msgctxt ""
+"Words the user might use in an unhelpful sentence saying an app is not "
+"launching. Preserve the commas. If necessary, add more words used for this "
+"in your language and/or shorten to common stems contained by multiple forms "
+"of the words."
+msgid "launch,run,start"
+msgstr "launch,run,start,işga tuşiriş,bajariş,boşlaş"
+
+#: discover/qml/ReviewDialog.qml:165
+#, kde-format
+msgctxt ""
+"Words the user might use in an unhelpful sentence saying an app crashes. "
+"Preserve the commas. If necessary, add more words used for this in your "
+"language and/or shorten to common stems contained by multiple forms of the "
+"words"
+msgid "crash,segfault"
+msgstr "crash,segfault,qulaş,nosozlik,xatolik"
+
+#: discover/qml/ReviewDialog.qml:172
+#, kde-format
+msgctxt ""
+"Words the user might use in an unhelpful sentence saying an app isn't very "
+"good. Preserve the commas. If necessary, add more words used for this in "
+"your language and/or shorten to common stems contained by multiple forms of "
+"the words,"
+msgid "doesn't work,dumb,stupid,crap,junk,suck,terrible,hate"
+msgstr ""
+"doesn't work,dumb,stupid,crap,junk,suck,terrible,hate,işlamaydi,ahmoqona,"
+"yomon,rasvo,nafratlanaman"
+
+#: discover/qml/ReviewDialog.qml:194
+#, kde-format
+msgctxt "@info:usagetip rating not set yet"
+msgid "Enter a rating"
+msgstr "Baho qöying"
+
+#: discover/qml/ReviewDialog.qml:197
+#, kde-format
+msgctxt "@info:usagetip title not set yet"
+msgid "Write the title"
+msgstr "Sarlavha yozing"
+
+#: discover/qml/ReviewDialog.qml:200
+#, kde-format
+msgctxt "@info:usagetip no review text"
+msgid "Write the review"
+msgstr "Şarh yozing"
+
+#: discover/qml/ReviewDialog.qml:203
+#, kde-format
+msgctxt "@info:usagetip review text too short"
+msgid "Keep writing…"
+msgstr "Yozişda davom eting…"
+
+#: discover/qml/ReviewDialog.qml:206
+#, kde-format
+msgctxt "@info:usagetip review text too long"
+msgid "Too long!"
+msgstr "Juda uzun!"
+
+#: discover/qml/ReviewDialog.qml:209
+#, kde-format
+msgctxt "@info:usagetip name not set yet"
+msgid "Insert a name"
+msgstr "Ism kiriting"
+
+#: discover/qml/ReviewsPage.qml:44
+#, kde-format
+msgctxt "@title window page title %1 is app name"
+msgid "Reviews for %1"
+msgstr "%1 haqida şarhlar"
+
+#: discover/qml/ReviewsPage.qml:106
+#, kde-format
+msgctxt "@action:button"
+msgid "Write a Review…"
+msgstr "Şarh yoziş…"
+
+#: discover/qml/ReviewsPage.qml:119
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Install this app to write a review"
+msgstr "Şarh yoziş uçun uşbu ilovani örnating"
+
+#: discover/qml/ReviewsPage.qml:142
+#, kde-format
+msgctxt "@label for listbox-like menu %1 is sort criterion e.g. most relevant"
+msgid "Sort: %1"
+msgstr "Saralaş: %1"
+
+#: discover/qml/ReviewsPage.qml:146
+#, kde-format
+msgctxt "@label:listbox Most relevant reviews"
+msgid "Most Relevant"
+msgstr "Eng moslari"
+
+#: discover/qml/ReviewsPage.qml:153
+#, kde-format
+msgctxt "@label:listbox Most recent reviews"
+msgid "Most Recent"
+msgstr "Eng yangilari"
+
+#: discover/qml/ReviewsPage.qml:160
+#, kde-format
+msgctxt "@label:listbox Reviews with the highest ratings"
+msgid "Highest Ratings"
+msgstr "Eng yuqori baholar"
+
+#: discover/qml/ReviewsStats.qml:54
+#, kde-format
+msgctxt "@info how many reviews"
+msgid "%1 reviews"
+msgstr "%1 ta şarh"
+
+#: discover/qml/ReviewsStats.qml:77
+#, kde-format
+msgctxt "widest character in the language, just for metrics, not used in UI"
+msgid "M"
+msgstr "M"
+
+#: discover/qml/ReviewsStats.qml:168
+#, kde-format
+msgctxt "@info"
+msgid "Unknown reviewer"
+msgstr "Nomaʼlum şarhçi"
+
+#: discover/qml/ReviewsStats.qml:189
+#, kde-format
+msgctxt "Opening upper air quote"
+msgid "“"
+msgstr "“"
+
+#: discover/qml/ReviewsStats.qml:204
+#, kde-format
+msgctxt "Closing lower air quote"
+msgid "„"
+msgstr "”"
+
+#: discover/qml/SearchField.qml:28
+#, kde-format
+msgctxt "@info:placeholder for search field"
+msgid "Search…"
+msgstr "Qidiriş…"
+
+#: discover/qml/SearchField.qml:29
+#, kde-format
+msgctxt "@info:placeholder for search field, %1 is category"
+msgid "Search in “%1”…"
+msgstr "“%1” içidan qidiriş…"
+
+#: discover/qml/SourcesPage.qml:20
+#, kde-format
+msgctxt "@title:window page title"
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: discover/qml/SourcesPage.qml:24
+#, kde-format
+msgctxt "@action:inmenu opens updates kcm"
+msgid "Configure Updates…"
+msgstr "Yangilanişlarni sozlaş…"
+
+#: discover/qml/SourcesPage.qml:117
+#, kde-format
+msgctxt "@info this source is the default"
+msgid "Default Source"
+msgstr "Standart manba"
+
+#: discover/qml/SourcesPage.qml:125
+#, kde-format
+msgctxt "@action:button add new package repository"
+msgid "Add Source…"
+msgstr "Manba qöşiş…"
+
+#: discover/qml/SourcesPage.qml:152
+#, kde-format
+msgctxt "@action:button mark source as default"
+msgid "Make Default"
+msgstr "Standart qiliş"
+
+#: discover/qml/SourcesPage.qml:202
+#, kde-format
+msgctxt "@action:button"
+msgid "Proceed"
+msgstr "Davom etiş"
+
+#: discover/qml/SourcesPage.qml:253
+#, kde-format
+msgctxt "@info:tooltip rank repository higher"
+msgid "Increase priority"
+msgstr "Ustuvorlikni oşiriş"
+
+#: discover/qml/SourcesPage.qml:261
+#, kde-format
+msgctxt "@info:status in passive notification %1, is repository name"
+msgid "Failed to increase “%1” preference"
+msgstr "“%1” ustuvorligini oşirib bölmadi"
+
+#: discover/qml/SourcesPage.qml:268
+#, kde-format
+msgctxt "@info:tooltip rank repository lower"
+msgid "Decrease priority"
+msgstr "Ustuvorlikni pasaytiriş"
+
+#: discover/qml/SourcesPage.qml:276
+#, kde-format
+msgctxt "@info:status in passive notification, %1 is repository name"
+msgid "Failed to decrease “%1” preference"
+msgstr "“%1” ustuvorligini pasaytirib bölmadi"
+
+#: discover/qml/SourcesPage.qml:283
+#, kde-format
+msgctxt "@info;tooltip for button"
+msgid "Remove repository"
+msgstr "Omborni olib taşlaş"
+
+#: discover/qml/SourcesPage.qml:294
+#, kde-format
+msgctxt "@action:button show packages in repository"
+msgid "Show contents"
+msgstr "Tarkibini körsatiş"
+
+#: discover/qml/SourcesPage.qml:317
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Enable this source"
+msgstr "Uşbu manbani yoqiş"
+
+#: discover/qml/SourcesPage.qml:337
+#, kde-format
+msgctxt "@title:group for list of missing backends"
+msgid "Missing Backends"
+msgstr "Yetişmayotgan tizimlar"
+
+#: discover/qml/UpdatesPage.qml:15
+#, kde-format
+msgctxt "@title:window page title"
+msgid "Updates"
+msgstr "Yangilanişlar"
+
+#: discover/qml/UpdatesPage.qml:49
+#, kde-format
+msgctxt "@title:window overlay"
+msgid "Update Issue"
+msgstr "Yangilaş muammosi"
+
+#: discover/qml/UpdatesPage.qml:50
+#, kde-format
+msgctxt "@title:window overlay"
+msgid "Technical details"
+msgstr "Texnik tafsilotlar"
+
+#: discover/qml/UpdatesPage.qml:66
+#, kde-format
+msgctxt "@info non-technical update error message"
+msgid "There was an issue installing this update. Please try again later."
+msgstr ""
+"Uşbu yangilanişni örnatişda muammo yuz berdi. Iltimos, keyinroq qayta urinib "
+"köring."
+
+#: discover/qml/UpdatesPage.qml:72
+#, kde-format
+msgctxt "@action:button switches to technical detail view"
+msgid "See Technical Details"
+msgstr "Texnik tafsilotlarni köriş"
+
+#: discover/qml/UpdatesPage.qml:99
+#, kde-format
+msgctxt "@info %1 is the name of the user's distro/OS"
+msgid ""
+"If the error indicated above looks like a real issue and not a temporary "
+"network error, please report it to %1, not KDE."
+msgstr ""
+"Agar yuqorida körsatilgan xato vaqtinçalik tarmoq xatosi emas, balki haqiqiy "
+"muammoga öxşasa, iltimos, bu haqda KDE ga emas, balki %1 ga xabar bering."
+
+#: discover/qml/UpdatesPage.qml:107
+#, kde-format
+msgctxt "@action:button copy text to clipboard"
+msgid "Copy Text"
+msgstr "Matnni nusxalaş"
+
+#: discover/qml/UpdatesPage.qml:111
+#, kde-format
+msgctxt "@info %1 is the name of the user's distro/OS"
+msgid "Error message copied. Remember to report it to %1, not KDE!"
+msgstr ""
+"Xato xabari nusxalandi. Uşbu xato haqida KDE ga emas, balki %1 ga xabar "
+"berişni unutmang!"
+
+#: discover/qml/UpdatesPage.qml:118
+#, kde-format
+msgctxt "@action:button %1 is the name of the user's distro/OS"
+msgid "Report Issue to %1"
+msgstr "Muammo haqida %1 ga xabar beriş"
+
+#: discover/qml/UpdatesPage.qml:166
+#, kde-format
+msgctxt "@action:button as in, 'update the selected items' "
+msgid "Update Selected"
+msgstr "Tanlanganlarni yangilaş"
+
+#: discover/qml/UpdatesPage.qml:166
+#, kde-format
+msgctxt "@action:button as in, 'update all items'"
+msgid "Update All"
+msgstr "Barçasini yangilaş"
+
+#: discover/qml/UpdatesPage.qml:193
+#, kde-format
+msgctxt "@info"
+msgid "A pending update will be installed when restarting the system."
+msgstr "Kutilayotgan yangilaniş tizim qayta işga tuşirilganda örnatiladi."
+
+#: discover/qml/UpdatesPage.qml:214
+#, kde-format
+msgctxt "@action:button ignore inline error message"
+msgid "Ignore"
+msgstr "Eʼtiborsiz qoldiriş"
+
+#: discover/qml/UpdatesPage.qml:264
+#, kde-format
+msgctxt "@action:button select all updates"
+msgid "Select All"
+msgstr "Barçasini tanlaş"
+
+#: discover/qml/UpdatesPage.qml:272
+#, kde-format
+msgctxt "@action:button deselect all updates"
+msgid "Select None"
+msgstr "Tanlovni bekor qiliş"
+
+#: discover/qml/UpdatesPage.qml:291
+#, kde-format
+msgctxt "@info After updates complete, shut down/restart/quit"
+msgid "After updates complete:"
+msgstr "Yangilanişlar yakunlangandan söng:"
+
+#: discover/qml/UpdatesPage.qml:297
+#, kde-format
+msgctxt "@item:inlistbox after updates complete, do nothing"
+msgid "Do nothing"
+msgstr "Heç narsa qilmaslik"
+
+#: discover/qml/UpdatesPage.qml:298
+#, kde-format
+msgctxt "@item:inlistbox after updates complete, restart"
+msgid "Restart"
+msgstr "Qayta işga tuşiriş"
+
+#: discover/qml/UpdatesPage.qml:299
+#, kde-format
+msgctxt "@item:inlistbox after updates complete, shut down"
+msgid "Shut down"
+msgstr "Öçiriş"
+
+#: discover/qml/UpdatesPage.qml:300
+#, kde-format
+msgctxt "@item:inlistbox after updates complete, quit Discover"
+msgid "Quit Discover"
+msgstr "Discover dan çiqiş"
+
+#: discover/qml/UpdatesPage.qml:310
+#, kde-format
+msgctxt "@info:status total update side"
+msgid "Total size: %1"
+msgstr "Umumiy ölçam: %1"
+
+#: discover/qml/UpdatesPage.qml:340
+#, kde-format
+msgctxt "@action:button"
+msgid "Restart and Install Updates"
+msgstr "Qayta işga tuşiriş va yangilanişlarni örnatiş"
+
+#: discover/qml/UpdatesPage.qml:532
+#, kde-format
+msgctxt "@info:status progress indicator, updates are being installed"
+msgid "Installing"
+msgstr "Örnatilmoqda"
+
+#: discover/qml/UpdatesPage.qml:548
+#, kde-format
+msgctxt "@info This update is from the following source"
+msgid "From:"
+msgstr "Dan:"
+
+#: discover/qml/UpdatesPage.qml:565
+#, kde-format
+msgctxt ""
+"%1 is the backend that provides this app, %2 is the specific repository or "
+"address within that backend"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: discover/qml/UpdatesPage.qml:577
+#, kde-format
+msgctxt "@action:button minimize the length of this label"
+msgid "More Info…"
+msgstr "Batafsil maʼlumot…"
+
+#: discover/qml/UpdatesPage.qml:649
+#, kde-format
+msgctxt "@info"
+msgid "Fetching updates…"
+msgstr "Yangilanişlar tekşirilmoqda…"
+
+#: discover/qml/UpdatesPage.qml:664
+#, kde-format
+msgctxt "@info"
+msgid "Updates"
+msgstr "Yangilanişlar"
+
+#: discover/qml/UpdatesPage.qml:674
+#, kde-format
+msgctxt "@info"
+msgid "Updates will be installed after the system is restarted"
+msgstr "Yangilanişlar tizim qayta işga tuşirilgandan söng örnatiladi"
+
+#: discover/qml/UpdatesPage.qml:676
+#, kde-format
+msgctxt "@info"
+msgid "You can keep using the system if you’re not ready to restart yet."
+msgstr ""
+"Agar hali qayta işga tuşirişga tayyor bölmasangiz, tizimdan foydalanişda "
+"davom etişingiz mumkin."
+
+#: discover/qml/UpdatesPage.qml:681 discover/qml/UpdatesPage.qml:688
+#: discover/qml/UpdatesPage.qml:695
+#, kde-format
+msgctxt "@info"
+msgid "Up to date"
+msgstr "Yangilanişlar yöq (eng sönggi holatda)"
+
+#: discover/qml/UpdatesPage.qml:702
+#, kde-format
+msgctxt "@info"
+msgid "Should check for updates"
+msgstr "Yangilanişlarni tekşiriş lozim"
+
+#: discover/qml/UpdatesPage.qml:709
+#, kde-format
+msgctxt "@info"
+msgid "Time of last update unknown"
+msgstr "Oxirgi yangilaniş vaqti nomaʼlum"
+
+#: discover/qml/WebflowDialog.qml:42
+#, kde-format
+msgctxt "@action:button cancel Flatpak webflow"
+msgid "Cancel"
+msgstr "Bekor qiliş"
