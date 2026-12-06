@@ -37,6 +37,7 @@
   <name xml:lang="tr">AppStream Ön İzleme Arka Ucu</name>
   <name xml:lang="ug">AppStream ئالدىن كۆزىتىش ئارقا ئۇچى</name>
   <name xml:lang="uk">Модуль попереднього перегляду AppStream</name>
+  <name xml:lang="uz">AppStream oldindan köriş bekendi</name>
   <name xml:lang="zh-CN">AppStream 预览后端程序</name>
   <name xml:lang="zh-TW">AppStream 預覽後端介面</name>
   <developer id="org.kde">
@@ -75,6 +76,7 @@
   <summary xml:lang="tr">AppStream dosyalarını Keşfet ile ön izleyin</summary>
   <summary xml:lang="ug">Discover دا AppStream ھۆججىتىنى ئالدىن كۆزىتىدۇ</summary>
   <summary xml:lang="uk">Попередній перегляд файлів AppStream у Discover</summary>
+  <summary xml:lang="uz">Discover-da AppStream fayllarini oldindan köriş</summary>
   <summary xml:lang="zh-CN">在 Discover 中预览 AppStream 文件</summary>
   <summary xml:lang="zh-TW">在 Discover 預覽 AppStream 檔案</summary>
   <url type="homepage">https://apps.kde.org/discover</url>

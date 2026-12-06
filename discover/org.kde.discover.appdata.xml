@@ -64,6 +64,7 @@
   <name xml:lang="tr">Keşfet</name>
   <name xml:lang="ug">Discover</name>
   <name xml:lang="uk">Discover</name>
+  <name xml:lang="uz">Discover</name>
   <name xml:lang="zh-CN">Discover 软件管理中心</name>
   <name xml:lang="zh-TW">Discover</name>
   <summary>Install and remove apps and add-ons</summary>
@@ -111,6 +112,7 @@
   <summary xml:lang="tr">Uygulamalar ve eklentiler kurun veya kaldırın</summary>
   <summary xml:lang="ug">پىروگرامما ۋە قوشۇلما ئورنىتىپ ۋە چىقىرىۋېتىدۇ</summary>
   <summary xml:lang="uk">Встановлення і вилучення програм і додатків</summary>
+  <summary xml:lang="uz">Ilovalar va qöşimçalarni örnatiş hamda öçiriş</summary>
   <summary xml:lang="zh-CN">安装、移除应用程序和附加组件</summary>
   <summary xml:lang="zh-TW">安裝或移除應用程式與附加功能</summary>
   <description>
@@ -170,6 +172,7 @@
     <p xml:lang="tr">Keşfet; uygulamaları, oyunları ve araçları bulmanıza ve kurmanıza yardımcı olur. Kategoriye göre arama yapabilir veya göz atabilirsiniz. Mükemmel uygulamayı seçmenize yardımcı olacak ekran görüntülerine de bakabilir ve yorumları okuyabilirsiniz.</p>
     <p xml:lang="ug">Discover پىروگرامما، ئويۇن ۋە قورال ئىزدەپ ۋە ئورنىتىشىڭىزغا ياردەم بېرىدۇ. سىز ئىزدەپ ياكى تۈر بويىچە كۆز يۈگۈرتۈپ ۋە ئېكران كەسمىسى ۋە باھالىنىشىنى كۆرۈپ ياخشى ئەپ تاللىيالايسىز.</p>
     <p xml:lang="uk">Discover допоможе вам знайти і встановити програми, ігри та інструменти. Ви можете виконувати пошук або навігацію за категоріями, переглядати знімки вікон і читати рецензії, щоб вибрати ту програму, яка пасує вам найкраще.</p>
+    <p xml:lang="uz">Discover ilovalar, öyinlar va foydali vositalarni topişingiz hamda örnatişingizga yordam beradi. Siz toifalar böyiça qidirişingiz yoki varaqlab körişingiz, mos keluvçi eng maqbul ilovani tanlaş uçun skrinşotlar va fikr-mulohazalarni öqib çiqişingiz mumkin.</p>
     <p xml:lang="zh-CN">Discover 是 KDE 的软件管理中心，它能帮助您查找并安装所需的应用程序、游戏和工具。您可以通过关键词查找程序，也可以按分类浏览程序。您还可以查看屏幕截图，阅读用户评价，选出最适合自己的应用程序。</p>
     <p xml:lang="zh-TW">利用 Discover 來尋找及安裝應用程式、遊戲及工具。您可以直接搜尋，或者從分類目錄開始瀏覽，預覽螢幕截圖和閱讀評論，以發現最佳的 App。</p>
     <p>With Discover, you can manage software from multiple sources, including your operating system's software repository, Flatpak repos, the Snap store, or even AppImages from store.kde.org.</p>
@@ -226,6 +229,7 @@
     <p xml:lang="tr">Keşfet ile işletim sisteminizin yazılım deposu, Flatpak depoları, Snap mağazası ve hatta store.kde.org’dan AppImages dahil olmak üzere birden çok kaynaktan gelen yazılımı yönetebilirsiniz.</p>
     <p xml:lang="ug">Discover كۆپ مەنبەدىن كەلگەن يۇمشاق دېتال يەنى مەشغۇلات سىستېمىڭىزنىڭ يۇمشاق دېتال خەزىنىسى، Flatpak خەزىنىسى، Snap دۇكىنى ياكى store.kde.org تەمىنلىگەن AppImages يۇمشاق دېتال بوغچىسىنىمۇ باشقۇرالايسىز.</p>
     <p xml:lang="uk">За допомогою Discover ви можете керувати програмним забезпеченням із багатьох джерел, зокрема зі сховищ програмного забезпечення вашої операційної системи, зі сховищ Flatpak, із крамниці Snap або навіть із образів AppImage з store.kde.org.</p>
+    <p xml:lang="uz">Discover yordamida dasturlarni bir neçta manbalardan, jumladan operatsion tizimingizning dasturiy omborlaridan, Flatpak omborlaridan, Snap dökoni yoki hatto store.kde.org saytidagi AppImage fayllaridan boşqarişingiz mumkin.</p>
     <p xml:lang="zh-CN">您可以在 Discover 中管理多个软件来源，包括本机操作系统的软件仓库、Flatpak 软件仓库、Snap 软件商店、store.kde.org 提供的 AppImage 软件包等。</p>
     <p xml:lang="zh-TW">Discover 能幫助您管理各色來源的軟體，無論是系統內建的軟體庫、Flatpak 軟體庫、Snap 商店，甚或是來自 store.kde.org 的 AppImage。</p>
     <p>Finally, Discover also allows you to find, install, and manage add-ons for Plasma and all your favorite KDE apps!</p>
@@ -284,6 +288,7 @@
     <p xml:lang="tr">Son olarak Keşfet; Plasma ve tüm favori KDE uygulamalarınız için eklentiler bulmanıza, kurmanıza ve yönetmenize de olanak tanır!</p>
     <p xml:lang="ug">ئاخىرىدا، Discover يەنە Plasma نىڭ قوشۇلمىسى ۋە سىز ياقتۇرىدىغان KDE ئەپلىرىنى ئىزدەپ، ئورنىتىپ ۋە باشقۇرالايدۇ!</p>
     <p xml:lang="uk">Нарешті, Discover надає вам змогу шукати, встановлювати додатки до Плазми та усі ваші улюблені програми KDE та керувати ними!</p>
+    <p xml:lang="uz">Şuningdek, Discover sizga Plasma va barça sevimli KDE ilovalaringiz uçun kengaytmalar va qöşimçalarni topiş, örnatiş va boşqariş imkonini beradi!</p>
     <p xml:lang="zh-CN">不仅如此，Discover 还能查找、安装和管理 Plasma 附加组件以及您喜爱的 KDE 应用程序！</p>
     <p xml:lang="zh-TW">最後，Discover 也能協助您搜尋、安裝與管理 Plasma 的外掛程式及你所有喜歡的 KDE 應用程式！</p>
   </description>
@@ -349,6 +354,7 @@
       <caption xml:lang="tr">Plasma Keşfet</caption>
       <caption xml:lang="ug">Plasma Discover</caption>
       <caption xml:lang="uk">Discover у Плазмі</caption>
+      <caption xml:lang="uz">Plasma Discover</caption>
       <caption xml:lang="zh-CN">Plasma Discover</caption>
       <caption xml:lang="zh-TW">Plasma Discover</caption>
       <image>https://cdn.kde.org/screenshots/plasma-discover/plasma-discover.png</image>
