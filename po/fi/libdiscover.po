@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: libmuon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-01 01:01+0000\n"
-"PO-Revision-Date: 2026-10-05 11:46+0300\n"
+"PO-Revision-Date: 2026-11-05 16:55+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -655,8 +655,7 @@ msgid "All Files"
 msgstr "Kaikki tiedostot"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:767
-#, fuzzy, kde-format
-#| msgid "Home"
+#, kde-format
 msgctxt "the user's home directory"
 msgid "Home"
 msgstr "Koti"
@@ -1326,9 +1325,7 @@ msgstr ""
 "käynnistä järjestelmä uudelleen."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1073
-#, fuzzy, kde-format
-#| msgctxt "@action: button"
-#| msgid "Upgrade Now"
+#, kde-format
 msgctxt "@action:button Upgrade to new distro release"
 msgid "Upgrade Now"
 msgstr "Päivitä nyt"
@@ -2239,8 +2236,7 @@ msgid "%1 %2"
 msgstr "%1 %2"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:98
-#, fuzzy, kde-format
-#| msgid "System upgrade"
+#, kde-format
 msgctxt "Major system upgrade upgrade, not a smaller security update"
 msgid "System upgrade"
 msgstr "Järjestelmäpäivitys"
@@ -2255,17 +2251,12 @@ msgstr[1] "%1 pakettia päivitetään"
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:206
 #, kde-format
 msgid "<h3>%1</h3>%2"
-msgstr ""
+msgstr "<h3>%1</h3>%2"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:208
-#, fuzzy, kde-format
-#| msgid ""
-#| "<h3>%1</h3>Upgrade to new version %2<br/>Release notes:<blockquote>%3</"
-#| "blockquote>"
+#, kde-format
 msgid "<h3>%1</h3>%2<br/>Release notes:<blockquote>%3</blockquote>"
-msgstr ""
-"<h3>%1</h3>Päivitä uuteen versioon %2<br/>Julkaisutiedot:<blockquote>%3</"
-"blockquote>"
+msgstr "<h3>%1</h3>%2<br/>Julkaisutiedot:<blockquote>%3</blockquote>"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:231
 #, kde-format
@@ -2445,9 +2436,7 @@ msgstr ""
 "ohjelmavirheestä."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:371
-#, fuzzy, kde-format
-#| msgctxt "@action: button"
-#| msgid "Begin Upgrade…"
+#, kde-format
 msgctxt "@action:button Perform a distro upgrade, not just a package update"
 msgid "Begin Upgrade…"
 msgstr "Aloita päivitys…"
@@ -2772,7 +2761,7 @@ msgstr "Kohteelle ”%1” ei löytynyt osia sovellusvirran metatiedoista"
 #, kde-format
 msgctxt "Upgrade status: A system update that has to be downloaded again"
 msgid "Previous installation was incomplete, trying again"
-msgstr ""
+msgstr "Aiempi asennus jäi kesken, yritetään uudelleen"
 
 #: libdiscover/DiscoverBackendsFactory.cpp:128
 #, kde-format
