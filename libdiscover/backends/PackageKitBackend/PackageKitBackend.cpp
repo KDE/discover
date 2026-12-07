@@ -312,6 +312,11 @@ void PackageKitBackend::acquireFetching(bool f)
         Q_EMIT available();
         Q_EMIT updatesCountChanged();
     }
+
+    // Notify the updater last, so models are up to date when it reports being ready
+    if ((f && m_isFetching == 1) || (!f && m_isFetching == 0)) {
+        Q_EMIT m_updater->fetchingChanged();
+    }
     Q_ASSERT(m_isFetching >= 0);
 }
 

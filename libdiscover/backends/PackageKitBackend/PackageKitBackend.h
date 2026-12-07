@@ -140,6 +140,10 @@ public:
     {
         return m_refresher;
     }
+    bool isLoading() const
+    {
+        return m_isFetching > 0;
+    }
 
 public Q_SLOTS:
     void reloadPackageList();

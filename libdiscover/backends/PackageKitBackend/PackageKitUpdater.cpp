@@ -969,7 +969,7 @@ void PackageKitUpdater::setOfflineUpdateAction(PackageKit::Offline::Action actio
 
 bool PackageKitUpdater::isFetchingUpdates() const
 {
-    return m_backend->refresher() != nullptr;
+    return m_backend->refresher() != nullptr || m_backend->isLoading();
 }
 
 #include "PackageKitUpdater.moc"
