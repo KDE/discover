@@ -140,6 +140,10 @@ public:
     {
         return m_refresher;
     }
+    bool hasCheckedUpdates() const
+    {
+        return m_updatesChecked;
+    }
 
 public Q_SLOTS:
     void reloadPackageList();
@@ -179,6 +183,7 @@ private:
     void updateProxy();
     void foundNewMajorVersion(const AppStream::Release &release);
     void setRefresher(PackageKit::Transaction *refresh);
+    void setUpdatesChecked();
 
     QScopedPointer<AppStream::ConcurrentPool> m_appdata;
     bool m_appdataLoaded = false;
@@ -187,6 +192,7 @@ private:
     int m_isFetching;
     QSet<QString> m_updatesPackageId;
     bool m_hasSecurityUpdates = false;
+    bool m_updatesChecked = false;
     mutable QHash<PackageOrAppId, PackageKitResource *> m_packagesToAdd;
     QSet<PackageKitResource *> m_packagesToDelete;
     bool m_appstreamInitialized = false;

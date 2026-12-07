@@ -217,6 +217,9 @@ PackageKitBackend::PackageKitBackend(QObject *parent)
             } else if (!PackageKit::Daemon::global()->offline()->upgradeTriggered()) {
                 fetchUpdates();
             }
+            if (!m_refresher) {
+                setUpdatesChecked();
+            }
             acquireFetching(false);
         },
         this);
@@ -444,6 +447,15 @@ void PackageKitBackend::setRefresher(PackageKit::Transaction *refresh)
     Q_EMIT fetchingUpdatesProgressChanged();
 }
 
+void PackageKitBackend::setUpdatesChecked()
+{
+    if (m_updatesChecked) {
+        return;
+    }
+    m_updatesChecked = true;
+    Q_EMIT m_updater->fetchingChanged();
+}
+
 void PackageKitBackend::fetchUpdates()
 {
     if (m_updater->isProgressing()) {
@@ -609,6 +621,9 @@ void PackageKitBackend::checkForUpdates()
         connect(refresh, &PackageKit::Transaction::errorCode, this, &PackageKitBackend::transactionError);
         connect(refresh, &PackageKit::Transaction::finished, this, [this]() {
             fetchUpdates();
+            if (!m_refresher) {
+                setUpdatesChecked();
+            }
             acquireFetching(false);
         });
     } else {
@@ -1047,6 +1062,8 @@ void PackageKitBackend::getUpdatesFinished(PackageKit::Transaction::Exit, uint)
             connect(m_appdata.get(), &AppStream::ConcurrentPool::loadFinished, this, loadDone);
         }
     }
+
+    setUpdatesChecked();
 }
 
 void PackageKitBackend::foundNewMajorVersion(const AppStream::Release &release)
