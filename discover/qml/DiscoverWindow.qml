@@ -99,7 +99,7 @@ Kirigami.ApplicationWindow {
 
         icon.name: Discover.ResourcesModel.updatesCount <= 0
             ? "update-none"
-            : (Discover.ResourcesModel.hasSecurityUpdates ? "update-high" : "update-low")
+            : (Discover.ResourcesModel.hasSecurityUpdates ? "update-medium" : "update-low")
 
         text: Discover.ResourcesModel.fetchingUpdatesProgress !== 100
             ? KI18n.i18nc("@action and @info:status in sidebar, opens updates page, currently downloading things", "&Updates (Fetching…)")

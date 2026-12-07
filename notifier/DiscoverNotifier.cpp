@@ -341,7 +341,7 @@ QString DiscoverNotifier::iconName() const
 {
     switch (state()) {
     case SecurityUpdates:
-        return QStringLiteral("update-high");
+        return QStringLiteral("update-medium");
     case NormalUpdates:
         return QStringLiteral("update-low");
     case NoUpdates:
