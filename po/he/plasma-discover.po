@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 23:31+0000\n"
+"POT-Creation-Date: 2026-12-07 03:56+0000\n"
 "PO-Revision-Date: 2026-11-19 10:31+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "X-Generator: Lokalize 26.08.3\n"
 
 #: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
-#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/bigscreen/qml/Main.qml:82 discover/DiscoverObject.cpp:515
 #: discover/DiscoverObject.cpp:517 discover/main.cpp:120
 #, kde-format
 msgid "Discover"
@@ -252,6 +252,23 @@ msgstr "הסרה"
 msgid "Install"
 msgstr "התקנה"
 
+#: discover/bigscreen/qml/InstalledPage.qml:14
+#: discover/bigscreen/qml/Main.qml:33
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Installed"
+msgctxt "@title"
+msgid "Installed"
+msgstr "מותקן"
+
+#: discover/bigscreen/qml/InstalledPage.qml:31
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "No ratings yet"
+msgctxt "@info"
+msgid "No apps installed yet"
+msgstr "אין דירוגים עדיין"
+
 #: discover/bigscreen/qml/Main.qml:19
 #, fuzzy, kde-format
 #| msgid "&Updates (%1)"
@@ -261,6 +278,7 @@ msgstr "&עדכונים (%1)"
 
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
+#: discover/bigscreen/qml/UpdatesPage.qml:16
 #, fuzzy, kde-format
 #| msgctxt "@title:window page title"
 #| msgid "Updates"
@@ -276,19 +294,7 @@ msgctxt "@title"
 msgid "Home"
 msgstr "דף הבית"
 
-#: discover/bigscreen/qml/Main.qml:33
-#, kde-format
-msgctxt "@title"
-msgid "Browse"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:37
-#, kde-format
-msgctxt "@title"
-msgid "Library"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:45
+#: discover/bigscreen/qml/Main.qml:44
 #, fuzzy, kde-format
 #| msgctxt "@title:window page title"
 #| msgid "Search"
@@ -296,7 +302,7 @@ msgctxt "@title"
 msgid "Search"
 msgstr "חיפוש"
 
-#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/Main.qml:100
 #: discover/bigscreen/qml/SettingsPage.qml:14
 #, fuzzy, kde-format
 #| msgctxt "@title:window page title"
@@ -333,6 +339,7 @@ msgid "Search apps"
 msgstr "חיפוש"
 
 #: discover/bigscreen/qml/SettingsPage.qml:35
+#: discover/bigscreen/qml/UpdatesPage.qml:178
 #, fuzzy, kde-format
 msgctxt "@action:button"
 msgid "Check for updates"
@@ -375,6 +382,80 @@ msgstr "עדכונים"
 msgctxt "@info:status"
 msgid "Installed"
 msgstr "מותקן"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:61
+#, fuzzy, kde-format
+#| msgctxt "@action:button as in, 'update all items'"
+#| msgid "Update All"
+msgctxt "@action:button"
+msgid "Update all"
+msgstr "עדכון הכול"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:71
+#: discover/qml/InstallApplicationButton.qml:52
+#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "ביטול"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:88
+#, fuzzy, kde-format
+msgctxt "@info:status"
+msgid "Checking for updates…"
+msgstr "אין עדכונים"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:92
+#, kde-format
+msgctxt "@info:status %1 is a time"
+msgid "%1 left"
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:93
+#, fuzzy, kde-format
+msgctxt "@info:status"
+msgid "Updating…"
+msgstr "טוען..."
+
+#: discover/bigscreen/qml/UpdatesPage.qml:96
+#, kde-format
+msgctxt "@info %2 is a size like 20 MB"
+msgid "1 update · %2"
+msgid_plural "%1 updates · %2"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:108
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Restart and Install Updates"
+msgctxt "@info"
+msgid "Restart to finish installing updates."
+msgstr "הפעלה מחדש והתקנת עדכונים"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:155
+#, fuzzy, kde-format
+#| msgctxt "@info %1 is a person's age in number of years"
+#| msgid "%1+"
+msgctxt "@info a percentage"
+msgid "%1%"
+msgstr "%1+"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:175
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Fetching updates…"
+msgctxt "@info"
+msgid "Everything is up to date"
+msgstr "העדכונים מתקבלים…"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:176
+#, kde-format
+msgctxt "@info %1 is a date"
+msgid "Last checked %1"
+msgstr ""
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -1541,13 +1622,6 @@ msgctxt "@action:button remove application"
 msgid "Remove"
 msgstr "הסרה"
 
-#: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
-#, kde-format
-msgctxt "@action:button"
-msgid "Cancel"
-msgstr "ביטול"
-
 #: discover/qml/InstalledPage.qml:15
 #, kde-format
 msgctxt "@title:window page title"
@@ -2057,10 +2131,13 @@ msgid "Update All"
 msgstr "עדכון הכול"
 
 #: discover/qml/UpdatesPage.qml:193
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Updates will be installed after the system is restarted"
 msgctxt "@info"
-msgid "A pending update will be installed when restarting the system."
-msgstr "עדכון שממתין יותקן עם הפעלת המערכת מחדש."
+msgid ""
+"Some of these updates will be installed next time the system is restarted."
+msgstr "עדכונים יותקנו לאחר הפעלת המחשב מחדש"
 
 #: discover/qml/UpdatesPage.qml:214
 #, kde-format
@@ -2196,6 +2273,10 @@ msgstr "מועד העדכון האחרון לא ידוע"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "ביטול"
+
+#~ msgctxt "@info"
+#~ msgid "A pending update will be installed when restarting the system."
+#~ msgstr "עדכון שממתין יותקן עם הפעלת המערכת מחדש."
 
 #~ msgctxt "The app does not provide any licenses"
 #~ msgid "Unknown"
@@ -2521,16 +2602,6 @@ msgstr "ביטול"
 #, fuzzy
 #~ msgctxt "@info"
 #~ msgid "Fetching..."
-#~ msgstr "טוען..."
-
-#, fuzzy
-#~ msgctxt "@info"
-#~ msgid "Checking for updates..."
-#~ msgstr "אין עדכונים"
-
-#, fuzzy
-#~ msgctxt "@info"
-#~ msgid "Updating..."
 #~ msgstr "טוען..."
 
 #, fuzzy

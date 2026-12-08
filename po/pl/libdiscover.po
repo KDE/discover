@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:01+0000\n"
+"POT-Creation-Date: 2026-12-08 01:02+0000\n"
 "PO-Revision-Date: 2026-09-27 20:20+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -66,70 +66,6 @@ msgstr "Błąd przy wysyłaniu oceny: %1"
 #, kde-format
 msgid "Technical error message: %1"
 msgstr "Wiadomość błędu technicznego: %1"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkAuthActionFactory.cpp:26
-#, kde-format
-msgid "Package management"
-msgstr "Zarządzanie pakietami"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:203
-#, kde-format
-msgid "Loading, please wait..."
-msgstr "Wczytywanie, proszę czekać..."
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:289
-#, kde-format
-msgctxt "Root category name"
-msgid "Alpine Linux packages"
-msgstr "Pakiety na Alpine Linux"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:458
-#, kde-format
-msgctxt "Backend plugin display name"
-msgid "Alpine APK"
-msgstr "Alpine APK"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:98
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:280
-#, kde-format
-msgid "Authorization denied"
-msgstr "Nie udało się uwierzytelnić"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:100
-#, kde-format
-msgid "Error: "
-msgstr "Błąd: "
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:133
-#, kde-format
-msgctxt "Adding repo"
-msgid ""
-"Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
-"alpine/edge/testing/"
-msgstr ""
-"Wpisz adres URL repozytorium Alpine, na przykład: http://dl-cdn.alpinelinux."
-"org/alpine/edge/testing/"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:77
-#, kde-format
-msgid "Error: Authorization denied"
-msgstr "Błąd: Odmówiono uwierzytelnienia"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:123
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:291
-#, kde-format
-msgid "Error"
-msgstr "Błąd"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:39
-#, kde-format
-msgid "Failed to open APK database!"
-msgstr "Nie udało się otworzyć bazy danych APK!"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:44
-#, kde-format
-msgid "Failed to get a list of packages to upgrade!"
-msgstr "Nie udało się uzyskać listy pakietów do uaktualnienia!"
 
 #: libdiscover/backends/AppStreamPreviewBackend/qml/AppStreamPreviewMessage.qml:16
 #, kde-format
@@ -2876,7 +2812,7 @@ msgctxt "an approximation number, like 3000+"
 msgid "%1+"
 msgstr "%1+"
 
-#: libdiscover/resources/ResourcesUpdatesModel.cpp:118
+#: libdiscover/resources/ResourcesUpdatesModel.cpp:122
 #, kde-format
 msgid "Updates"
 msgstr "Uaktualnienia"
@@ -2958,6 +2894,46 @@ msgstr "Oprogramowanie systemowe"
 msgctxt "@item:inlistbox"
 msgid "Addons"
 msgstr "Dodatki"
+
+#~ msgid "Package management"
+#~ msgstr "Zarządzanie pakietami"
+
+#~ msgid "Loading, please wait..."
+#~ msgstr "Wczytywanie, proszę czekać..."
+
+#~ msgctxt "Root category name"
+#~ msgid "Alpine Linux packages"
+#~ msgstr "Pakiety na Alpine Linux"
+
+#~ msgctxt "Backend plugin display name"
+#~ msgid "Alpine APK"
+#~ msgstr "Alpine APK"
+
+#~ msgid "Authorization denied"
+#~ msgstr "Nie udało się uwierzytelnić"
+
+#~ msgid "Error: "
+#~ msgstr "Błąd: "
+
+#~ msgctxt "Adding repo"
+#~ msgid ""
+#~ "Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
+#~ "alpine/edge/testing/"
+#~ msgstr ""
+#~ "Wpisz adres URL repozytorium Alpine, na przykład: http://dl-cdn."
+#~ "alpinelinux.org/alpine/edge/testing/"
+
+#~ msgid "Error: Authorization denied"
+#~ msgstr "Błąd: Odmówiono uwierzytelnienia"
+
+#~ msgid "Error"
+#~ msgstr "Błąd"
+
+#~ msgid "Failed to open APK database!"
+#~ msgstr "Nie udało się otworzyć bazy danych APK!"
+
+#~ msgid "Failed to get a list of packages to upgrade!"
+#~ msgstr "Nie udało się uzyskać listy pakietów do uaktualnienia!"
 
 #~ msgid "<h3>%1</h3>Upgrade to new version %2<br/>No release notes provided"
 #~ msgstr ""

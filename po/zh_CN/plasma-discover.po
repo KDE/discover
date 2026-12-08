@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 23:31+0000\n"
+"POT-Creation-Date: 2026-12-07 03:56+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -18,7 +18,7 @@ msgstr ""
 "X-Crowdin-File-ID: 43165\n"
 
 #: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
-#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/bigscreen/qml/Main.qml:82 discover/DiscoverObject.cpp:515
 #: discover/DiscoverObject.cpp:517 discover/main.cpp:120
 #, kde-format
 msgid "Discover"
@@ -215,6 +215,22 @@ msgstr "移除"
 msgid "Install"
 msgstr "安装"
 
+#: discover/bigscreen/qml/InstalledPage.qml:14
+#: discover/bigscreen/qml/Main.qml:33
+#, fuzzy, kde-format
+#| msgid "Installed"
+msgctxt "@title"
+msgid "Installed"
+msgstr "已安装的软件包"
+
+#: discover/bigscreen/qml/InstalledPage.qml:31
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "No ratings yet"
+msgctxt "@info"
+msgid "No apps installed yet"
+msgstr "暂无评分"
+
 #: discover/bigscreen/qml/Main.qml:19
 #, kde-format
 msgctxt "@title %1 is the number of updates"
@@ -223,6 +239,7 @@ msgstr ""
 
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
+#: discover/bigscreen/qml/UpdatesPage.qml:16
 #, kde-format
 msgctxt "@title"
 msgid "Updates"
@@ -234,25 +251,13 @@ msgctxt "@title"
 msgid "Home"
 msgstr ""
 
-#: discover/bigscreen/qml/Main.qml:33
-#, kde-format
-msgctxt "@title"
-msgid "Browse"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:37
-#, kde-format
-msgctxt "@title"
-msgid "Library"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:45
+#: discover/bigscreen/qml/Main.qml:44
 #, kde-format
 msgctxt "@title"
 msgid "Search"
 msgstr "搜索"
 
-#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/Main.qml:100
 #: discover/bigscreen/qml/SettingsPage.qml:14
 #, kde-format
 msgctxt "@title"
@@ -281,6 +286,7 @@ msgid "Search apps"
 msgstr ""
 
 #: discover/bigscreen/qml/SettingsPage.qml:35
+#: discover/bigscreen/qml/UpdatesPage.qml:178
 #, kde-format
 msgctxt "@action:button"
 msgid "Check for updates"
@@ -314,6 +320,83 @@ msgstr ""
 msgctxt "@info:status"
 msgid "Installed"
 msgstr "已安装的软件包"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:61
+#, fuzzy, kde-format
+#| msgctxt "@action:button as in, 'update all items'"
+#| msgid "Update All"
+msgctxt "@action:button"
+msgid "Update all"
+msgstr "全部更新"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:71
+#: discover/qml/InstallApplicationButton.qml:52
+#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "取消"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:88
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Fetching updates…"
+msgctxt "@info:status"
+msgid "Checking for updates…"
+msgstr "正在获取更新…"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:92
+#, kde-format
+msgctxt "@info:status %1 is a time"
+msgid "%1 left"
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:93
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action and @info:status in sidebar, opens updates page, currently "
+#| "downloading things"
+#| msgid "&Updates (Fetching…)"
+msgctxt "@info:status"
+msgid "Updating…"
+msgstr "更新(&U) (正在获取…)"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:96
+#, kde-format
+msgctxt "@info %2 is a size like 20 MB"
+msgid "1 update · %2"
+msgid_plural "%1 updates · %2"
+msgstr[0] ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:108
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Restart and Install Updates"
+msgctxt "@info"
+msgid "Restart to finish installing updates."
+msgstr "重启并安装更新"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:155
+#, fuzzy, kde-format
+#| msgctxt "@info minimum age to use an app"
+#| msgid "%1+"
+msgctxt "@info a percentage"
+msgid "%1%"
+msgstr "%1 岁以上"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:175
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Fetching updates…"
+msgctxt "@info"
+msgid "Everything is up to date"
+msgstr "正在获取更新…"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:176
+#, kde-format
+msgctxt "@info %1 is a date"
+msgid "Last checked %1"
+msgstr ""
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -1454,13 +1537,6 @@ msgctxt "@action:button remove application"
 msgid "Remove"
 msgstr "移除"
 
-#: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
-#, kde-format
-msgctxt "@action:button"
-msgid "Cancel"
-msgstr "取消"
-
 #: discover/qml/InstalledPage.qml:15
 #, kde-format
 msgctxt "@title:window page title"
@@ -1967,10 +2043,13 @@ msgid "Update All"
 msgstr "全部更新"
 
 #: discover/qml/UpdatesPage.qml:193
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Updates will be installed after the system is restarted"
 msgctxt "@info"
-msgid "A pending update will be installed when restarting the system."
-msgstr "系统重启时将安装更新。"
+msgid ""
+"Some of these updates will be installed next time the system is restarted."
+msgstr "更新将在下次系统重启时安装"
 
 #: discover/qml/UpdatesPage.qml:214
 #, kde-format
@@ -2106,3 +2185,7 @@ msgstr "上次更新时间未知"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "取消"
+
+#~ msgctxt "@info"
+#~ msgid "A pending update will be installed when restarting the system."
+#~ msgstr "系统重启时将安装更新。"

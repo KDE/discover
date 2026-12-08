@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:01+0000\n"
+"POT-Creation-Date: 2026-12-08 01:02+0000\n"
 "PO-Revision-Date: 2026-06-18 22:23+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -65,70 +65,6 @@ msgstr "Hiba történt az értékelés elküldésekor: %1"
 #, kde-format
 msgid "Technical error message: %1"
 msgstr "Technikai hibaüzenet: %1"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkAuthActionFactory.cpp:26
-#, kde-format
-msgid "Package management"
-msgstr "Csomagkezelés"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:203
-#, kde-format
-msgid "Loading, please wait..."
-msgstr "Betöltés, kis türelmet…"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:289
-#, kde-format
-msgctxt "Root category name"
-msgid "Alpine Linux packages"
-msgstr "Alpine Linux csomagok"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:458
-#, kde-format
-msgctxt "Backend plugin display name"
-msgid "Alpine APK"
-msgstr "Alpine APK"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:98
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:280
-#, kde-format
-msgid "Authorization denied"
-msgstr "Felhatalmazás megtagadva"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:100
-#, kde-format
-msgid "Error: "
-msgstr "Hiba: "
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:133
-#, kde-format
-msgctxt "Adding repo"
-msgid ""
-"Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
-"alpine/edge/testing/"
-msgstr ""
-"Adja meg az Alpine tároló URL-jét, például: http://dl-cdn.alpinelinux.org/"
-"alpine/edge/testing/"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:77
-#, kde-format
-msgid "Error: Authorization denied"
-msgstr "Hiba: felhatalmazás megtagadva"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:123
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:291
-#, kde-format
-msgid "Error"
-msgstr "Hiba"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:39
-#, kde-format
-msgid "Failed to open APK database!"
-msgstr "Nem sikerült megnyitni az APK adatbázist."
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:44
-#, kde-format
-msgid "Failed to get a list of packages to upgrade!"
-msgstr "Nem sikerült megszerezni a frissítendő csomagok listáját."
 
 #: libdiscover/backends/AppStreamPreviewBackend/qml/AppStreamPreviewMessage.qml:16
 #, kde-format
@@ -2919,7 +2855,7 @@ msgctxt "an approximation number, like 3000+"
 msgid "%1+"
 msgstr "%1+"
 
-#: libdiscover/resources/ResourcesUpdatesModel.cpp:118
+#: libdiscover/resources/ResourcesUpdatesModel.cpp:122
 #, kde-format
 msgid "Updates"
 msgstr "Frissítések"
@@ -3002,6 +2938,46 @@ msgstr "Rendszerszoftver"
 msgctxt "@item:inlistbox"
 msgid "Addons"
 msgstr "Bővítmények"
+
+#~ msgid "Package management"
+#~ msgstr "Csomagkezelés"
+
+#~ msgid "Loading, please wait..."
+#~ msgstr "Betöltés, kis türelmet…"
+
+#~ msgctxt "Root category name"
+#~ msgid "Alpine Linux packages"
+#~ msgstr "Alpine Linux csomagok"
+
+#~ msgctxt "Backend plugin display name"
+#~ msgid "Alpine APK"
+#~ msgstr "Alpine APK"
+
+#~ msgid "Authorization denied"
+#~ msgstr "Felhatalmazás megtagadva"
+
+#~ msgid "Error: "
+#~ msgstr "Hiba: "
+
+#~ msgctxt "Adding repo"
+#~ msgid ""
+#~ "Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
+#~ "alpine/edge/testing/"
+#~ msgstr ""
+#~ "Adja meg az Alpine tároló URL-jét, például: http://dl-cdn.alpinelinux.org/"
+#~ "alpine/edge/testing/"
+
+#~ msgid "Error: Authorization denied"
+#~ msgstr "Hiba: felhatalmazás megtagadva"
+
+#~ msgid "Error"
+#~ msgstr "Hiba"
+
+#~ msgid "Failed to open APK database!"
+#~ msgstr "Nem sikerült megnyitni az APK adatbázist."
+
+#~ msgid "Failed to get a list of packages to upgrade!"
+#~ msgstr "Nem sikerült megszerezni a frissítendő csomagok listáját."
 
 #~ msgid "<h3>%1</h3>Upgrade to new version %2<br/>No release notes provided"
 #~ msgstr ""

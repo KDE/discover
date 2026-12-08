@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 23:31+0000\n"
+"POT-Creation-Date: 2026-12-07 03:56+0000\n"
 "PO-Revision-Date: 2025-05-22 13:02+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -21,7 +21,7 @@ msgstr ""
 "X-Generator: Lokalize 25.04.1\n"
 
 #: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
-#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/bigscreen/qml/Main.qml:82 discover/DiscoverObject.cpp:515
 #: discover/DiscoverObject.cpp:517 discover/main.cpp:120
 #, kde-format
 msgid "Discover"
@@ -247,6 +247,21 @@ msgstr "Retirar"
 msgid "Install"
 msgstr "Instalar"
 
+#: discover/bigscreen/qml/InstalledPage.qml:14
+#: discover/bigscreen/qml/Main.qml:33
+#, fuzzy, kde-format
+#| msgid "Installed"
+msgctxt "@title"
+msgid "Installed"
+msgstr "Instalado"
+
+#: discover/bigscreen/qml/InstalledPage.qml:31
+#, fuzzy, kde-format
+#| msgid "No ratings yet"
+msgctxt "@info"
+msgid "No apps installed yet"
+msgstr "Aínda non ten valoracións."
+
 #: discover/bigscreen/qml/Main.qml:19
 #, fuzzy, kde-format
 #| msgid "&Updates (%1)"
@@ -256,6 +271,7 @@ msgstr "&Actualizacións (%1)"
 
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
+#: discover/bigscreen/qml/UpdatesPage.qml:16
 #, fuzzy, kde-format
 #| msgid "Updates"
 msgctxt "@title"
@@ -270,27 +286,14 @@ msgctxt "@title"
 msgid "Home"
 msgstr "Inicio"
 
-#: discover/bigscreen/qml/Main.qml:33
-#, kde-format
-msgctxt "@title"
-msgid "Browse"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:37
-#, fuzzy, kde-format
-#| msgid "Libraries"
-msgctxt "@title"
-msgid "Library"
-msgstr "Bibliotecas"
-
-#: discover/bigscreen/qml/Main.qml:45
+#: discover/bigscreen/qml/Main.qml:44
 #, fuzzy, kde-format
 #| msgid "Search"
 msgctxt "@title"
 msgid "Search"
 msgstr "Buscar"
 
-#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/Main.qml:100
 #: discover/bigscreen/qml/SettingsPage.qml:14
 #, fuzzy, kde-format
 #| msgid "Settings"
@@ -323,6 +326,7 @@ msgid "Search apps"
 msgstr "Buscar"
 
 #: discover/bigscreen/qml/SettingsPage.qml:35
+#: discover/bigscreen/qml/UpdatesPage.qml:178
 #, fuzzy, kde-format
 #| msgid "Checking for updates..."
 msgctxt "@action:button"
@@ -362,6 +366,84 @@ msgstr "Actualizacións"
 msgctxt "@info:status"
 msgid "Installed"
 msgstr "Instalado"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:61
+#, fuzzy, kde-format
+#| msgctxt "@action:button as in, 'update all items'"
+#| msgid "Update All"
+msgctxt "@action:button"
+msgid "Update all"
+msgstr "Actualizalo todo"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:71
+#: discover/qml/InstallApplicationButton.qml:52
+#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
+#, fuzzy, kde-format
+#| msgid "Cancel"
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:88
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Checking for updates..."
+msgctxt "@info:status"
+msgid "Checking for updates…"
+msgstr "Comprobando se hai actualizacións…"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:92
+#, kde-format
+msgctxt "@info:status %1 is a time"
+msgid "%1 left"
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:93
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Updating..."
+msgctxt "@info:status"
+msgid "Updating…"
+msgstr "Actualizando…"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:96
+#, kde-format
+msgctxt "@info %2 is a size like 20 MB"
+msgid "1 update · %2"
+msgid_plural "%1 updates · %2"
+msgstr[0] ""
+msgstr[1] ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:108
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Restart and Install Updates"
+msgctxt "@info"
+msgid "Restart to finish installing updates."
+msgstr "Reiniciar e instalar as actualizacións"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:155
+#, fuzzy, kde-format
+#| msgid "%1. %2"
+msgctxt "@info a percentage"
+msgid "%1%"
+msgstr "%1. %2"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:175
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "The system is up to date"
+msgctxt "@info"
+msgid "Everything is up to date"
+msgstr "O sistema está ao día"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:176
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Last checked %1 ago."
+msgctxt "@info %1 is a date"
+msgid "Last checked %1"
+msgstr "Comprobouse hai %1."
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -1702,14 +1784,6 @@ msgctxt "@action:button remove application"
 msgid "Remove"
 msgstr "Retirar"
 
-#: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
-#, fuzzy, kde-format
-#| msgid "Cancel"
-msgctxt "@action:button"
-msgid "Cancel"
-msgstr "Cancelar"
-
 #: discover/qml/InstalledPage.qml:15
 #, fuzzy, kde-format
 #| msgid "Installed"
@@ -2321,7 +2395,8 @@ msgstr "Actualizalo todo"
 #| msgctxt "@info"
 #| msgid "Updates will be installed after the system is restarted"
 msgctxt "@info"
-msgid "A pending update will be installed when restarting the system."
+msgid ""
+"Some of these updates will be installed next time the system is restarted."
 msgstr "As actualizacións instalaranse tras reiniciar o sistema."
 
 #: discover/qml/UpdatesPage.qml:214
@@ -2473,6 +2548,19 @@ msgstr "Descoñécese a hora da última actualización"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Cancelar"
+
+#, fuzzy
+#~| msgid "Libraries"
+#~ msgctxt "@title"
+#~ msgid "Library"
+#~ msgstr "Bibliotecas"
+
+#, fuzzy
+#~| msgctxt "@info"
+#~| msgid "Updates will be installed after the system is restarted"
+#~ msgctxt "@info"
+#~ msgid "A pending update will be installed when restarting the system."
+#~ msgstr "As actualizacións instalaranse tras reiniciar o sistema."
 
 #~ msgctxt "The app does not provide any licenses"
 #~ msgid "Unknown"
@@ -2854,18 +2942,6 @@ msgstr "Cancelar"
 #~ msgstr "Obtendo…"
 
 #~ msgctxt "@info"
-#~ msgid "Checking for updates..."
-#~ msgstr "Comprobando se hai actualizacións…"
-
-#~ msgctxt "@info"
-#~ msgid "Updating..."
-#~ msgstr "Actualizando…"
-
-#~ msgctxt "@info"
-#~ msgid "The system is up to date"
-#~ msgstr "O sistema está ao día"
-
-#~ msgctxt "@info"
 #~ msgid "No updates"
 #~ msgstr "Non hai actualizacións"
 
@@ -2996,10 +3072,6 @@ msgstr "Cancelar"
 #~ msgstr "Actualización do sistema"
 
 #~ msgctxt "@info"
-#~ msgid "Last checked %1 ago."
-#~ msgstr "Comprobouse hai %1."
-
-#~ msgctxt "@info"
 #~ msgid "The last check for updates was over a week ago."
 #~ msgstr ""
 #~ "A última comprobación de actualizacións fíxose hai máis dunha semana."
@@ -3066,9 +3138,6 @@ msgstr "Cancelar"
 
 #~ msgid "%1 (Binary)"
 #~ msgstr "%1 (Binario)"
-
-#~ msgid "%1. %2"
-#~ msgstr "%1. %2"
 
 #~ msgid "Popularity Contest"
 #~ msgstr "Concurso de popularidade"

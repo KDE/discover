@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 23:31+0000\n"
+"POT-Creation-Date: 2026-12-07 03:56+0000\n"
 "PO-Revision-Date: 2026-06-18 21:46+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -21,7 +21,7 @@ msgstr ""
 "X-Generator: Lokalize 26.04.2\n"
 
 #: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
-#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/bigscreen/qml/Main.qml:82 discover/DiscoverObject.cpp:515
 #: discover/DiscoverObject.cpp:517 discover/main.cpp:120
 #, kde-format
 msgid "Discover"
@@ -242,6 +242,22 @@ msgstr "Eltávolítás"
 msgid "Install"
 msgstr "Telepítés"
 
+#: discover/bigscreen/qml/InstalledPage.qml:14
+#: discover/bigscreen/qml/Main.qml:33
+#, fuzzy, kde-format
+#| msgid "Installed"
+msgctxt "@title"
+msgid "Installed"
+msgstr "Telepített"
+
+#: discover/bigscreen/qml/InstalledPage.qml:31
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "No ratings yet"
+msgctxt "@info"
+msgid "No apps installed yet"
+msgstr "Nincsenek értékelések"
+
 #: discover/bigscreen/qml/Main.qml:19
 #, fuzzy, kde-format
 #| msgid "&Updates (%1)"
@@ -251,6 +267,7 @@ msgstr "F&rissítések (%1)"
 
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
+#: discover/bigscreen/qml/UpdatesPage.qml:16
 #, fuzzy, kde-format
 #| msgid "Updates"
 msgctxt "@title"
@@ -265,26 +282,14 @@ msgctxt "@title"
 msgid "Home"
 msgstr "Kezdőlap"
 
-#: discover/bigscreen/qml/Main.qml:33
-#, kde-format
-msgctxt "@title"
-msgid "Browse"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:37
-#, kde-format
-msgctxt "@title"
-msgid "Library"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:45
+#: discover/bigscreen/qml/Main.qml:44
 #, fuzzy, kde-format
 #| msgid "Search"
 msgctxt "@title"
 msgid "Search"
 msgstr "Keresés"
 
-#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/Main.qml:100
 #: discover/bigscreen/qml/SettingsPage.qml:14
 #, fuzzy, kde-format
 #| msgid "Settings"
@@ -317,6 +322,7 @@ msgid "Search apps"
 msgstr "Keresés"
 
 #: discover/bigscreen/qml/SettingsPage.qml:35
+#: discover/bigscreen/qml/UpdatesPage.qml:178
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid "Should check for updates"
@@ -356,6 +362,82 @@ msgstr "Frissítések"
 msgctxt "@info:status"
 msgid "Installed"
 msgstr "Telepített"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:61
+#, fuzzy, kde-format
+#| msgctxt "@action:button as in, 'update all items'"
+#| msgid "Update All"
+msgctxt "@action:button"
+msgid "Update all"
+msgstr "Összes frissítése"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:71
+#: discover/qml/InstallApplicationButton.qml:52
+#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
+#, fuzzy, kde-format
+#| msgid "Cancel"
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Mégse"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:88
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Should check for updates"
+msgctxt "@info:status"
+msgid "Checking for updates…"
+msgstr "Frissítések keresése szükséges"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:92
+#, kde-format
+msgctxt "@info:status %1 is a time"
+msgid "%1 left"
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:93
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Updating..."
+msgctxt "@info:status"
+msgid "Updating…"
+msgstr "Frissítés…"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:96
+#, kde-format
+msgctxt "@info %2 is a size like 20 MB"
+msgid "1 update · %2"
+msgid_plural "%1 updates · %2"
+msgstr[0] ""
+msgstr[1] ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:108
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Restart and Install Updates"
+msgctxt "@info"
+msgid "Restart to finish installing updates."
+msgstr "Újraindítás és a frissítések telepítése"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:155
+#, fuzzy, kde-format
+#| msgid "%1. %2"
+msgctxt "@info a percentage"
+msgid "%1%"
+msgstr "%1. %2"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:175
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "The system is up to date"
+msgctxt "@info"
+msgid "Everything is up to date"
+msgstr "A rendszer naprakész"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:176
+#, kde-format
+msgctxt "@info %1 is a date"
+msgid "Last checked %1"
+msgstr ""
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -1694,14 +1776,6 @@ msgctxt "@action:button remove application"
 msgid "Remove"
 msgstr "Eltávolítás"
 
-#: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
-#, fuzzy, kde-format
-#| msgid "Cancel"
-msgctxt "@action:button"
-msgid "Cancel"
-msgstr "Mégse"
-
 #: discover/qml/InstalledPage.qml:15
 #, fuzzy, kde-format
 #| msgid "Installed"
@@ -2306,12 +2380,13 @@ msgid "Update All"
 msgstr "Összes frissítése"
 
 #: discover/qml/UpdatesPage.qml:193
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Updates will be installed after the system is restarted"
 msgctxt "@info"
-msgid "A pending update will be installed when restarting the system."
-msgstr ""
-"A függőben lévő frissítések a rendszer újraindítása után kerülnek "
-"telepítésre."
+msgid ""
+"Some of these updates will be installed next time the system is restarted."
+msgstr "A frissítések a rendszer újraindítása után kerülnek telepítésre"
 
 #: discover/qml/UpdatesPage.qml:214
 #, fuzzy, kde-format
@@ -2457,6 +2532,12 @@ msgstr "Az utolsó frissítés időpontja ismeretlen"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Mégse"
+
+#~ msgctxt "@info"
+#~ msgid "A pending update will be installed when restarting the system."
+#~ msgstr ""
+#~ "A függőben lévő frissítések a rendszer újraindítása után kerülnek "
+#~ "telepítésre."
 
 #~ msgctxt "The app does not provide any licenses"
 #~ msgid "Unknown"
@@ -2852,21 +2933,6 @@ msgstr "Mégse"
 #~ msgid "Fetching..."
 #~ msgstr "Frissítés…"
 
-#, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Should check for updates"
-#~ msgctxt "@info"
-#~ msgid "Checking for updates..."
-#~ msgstr "Frissítések keresése szükséges"
-
-#~ msgctxt "@info"
-#~ msgid "Updating..."
-#~ msgstr "Frissítés…"
-
-#~ msgctxt "@info"
-#~ msgid "The system is up to date"
-#~ msgstr "A rendszer naprakész"
-
 #~ msgctxt "@info"
 #~ msgid "No updates"
 #~ msgstr "Nincsenek frissítések"
@@ -3002,9 +3068,6 @@ msgstr "Mégse"
 
 #~ msgid "%1 (Binary)"
 #~ msgstr "%1 (bináris)"
-
-#~ msgid "%1. %2"
-#~ msgstr "%1. %2"
 
 #~ msgid "Popularity Contest"
 #~ msgstr "Népszerűségi felmérés"

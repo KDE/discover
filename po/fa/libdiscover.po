@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:01+0000\n"
+"POT-Creation-Date: 2026-12-08 01:02+0000\n"
 "PO-Revision-Date: 2026-06-29 12:05+0330\n"
 "Last-Translator: Sohrab Behdani <behdanisohrab@proton.me>\n"
 "Language-Team: fa\n"
@@ -62,70 +62,6 @@ msgstr "خطا در فرستادن بررسی: %1"
 #, kde-format
 msgid "Technical error message: %1"
 msgstr "پیام خطای فنی: %1"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkAuthActionFactory.cpp:26
-#, kde-format
-msgid "Package management"
-msgstr "مدیریت بسته"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:203
-#, kde-format
-msgid "Loading, please wait..."
-msgstr "در حال بارگذاری، لطفاً صبر کنید..."
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:289
-#, kde-format
-msgctxt "Root category name"
-msgid "Alpine Linux packages"
-msgstr "بسته‌های Alpine Linux"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:458
-#, kde-format
-msgctxt "Backend plugin display name"
-msgid "Alpine APK"
-msgstr "Alpine APK"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:98
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:280
-#, kde-format
-msgid "Authorization denied"
-msgstr "مجوز رد شد"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:100
-#, kde-format
-msgid "Error: "
-msgstr "خطا: "
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:133
-#, kde-format
-msgctxt "Adding repo"
-msgid ""
-"Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
-"alpine/edge/testing/"
-msgstr ""
-"نشانی مخزن Alpine را وارد کنید، مانند: http://dl-cdn.alpinelinux.org/alpine/"
-"edge/testing/"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:77
-#, kde-format
-msgid "Error: Authorization denied"
-msgstr "خطا: مجوز رد شد"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:123
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:291
-#, kde-format
-msgid "Error"
-msgstr "خطا"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:39
-#, kde-format
-msgid "Failed to open APK database!"
-msgstr "بازکردن پایگاه‌داده APK شکست خورد!"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:44
-#, kde-format
-msgid "Failed to get a list of packages to upgrade!"
-msgstr "دریافت فهرست بسته‌های به‌روزرسانی شکست خورد!"
 
 #: libdiscover/backends/AppStreamPreviewBackend/qml/AppStreamPreviewMessage.qml:16
 #, kde-format
@@ -2870,7 +2806,7 @@ msgctxt "an approximation number, like 3000+"
 msgid "%1+"
 msgstr "%1+"
 
-#: libdiscover/resources/ResourcesUpdatesModel.cpp:118
+#: libdiscover/resources/ResourcesUpdatesModel.cpp:122
 #, kde-format
 msgid "Updates"
 msgstr "به‌روزرسانی‌ها"
@@ -2953,6 +2889,46 @@ msgstr "نرم‌افزار سامانه"
 msgctxt "@item:inlistbox"
 msgid "Addons"
 msgstr "افزونه‌ها"
+
+#~ msgid "Package management"
+#~ msgstr "مدیریت بسته"
+
+#~ msgid "Loading, please wait..."
+#~ msgstr "در حال بارگذاری، لطفاً صبر کنید..."
+
+#~ msgctxt "Root category name"
+#~ msgid "Alpine Linux packages"
+#~ msgstr "بسته‌های Alpine Linux"
+
+#~ msgctxt "Backend plugin display name"
+#~ msgid "Alpine APK"
+#~ msgstr "Alpine APK"
+
+#~ msgid "Authorization denied"
+#~ msgstr "مجوز رد شد"
+
+#~ msgid "Error: "
+#~ msgstr "خطا: "
+
+#~ msgctxt "Adding repo"
+#~ msgid ""
+#~ "Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
+#~ "alpine/edge/testing/"
+#~ msgstr ""
+#~ "نشانی مخزن Alpine را وارد کنید، مانند: http://dl-cdn.alpinelinux.org/"
+#~ "alpine/edge/testing/"
+
+#~ msgid "Error: Authorization denied"
+#~ msgstr "خطا: مجوز رد شد"
+
+#~ msgid "Error"
+#~ msgstr "خطا"
+
+#~ msgid "Failed to open APK database!"
+#~ msgstr "بازکردن پایگاه‌داده APK شکست خورد!"
+
+#~ msgid "Failed to get a list of packages to upgrade!"
+#~ msgstr "دریافت فهرست بسته‌های به‌روزرسانی شکست خورد!"
 
 #~ msgid "<h3>%1</h3>Upgrade to new version %2<br/>No release notes provided"
 #~ msgstr ""

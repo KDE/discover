@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:01+0000\n"
+"POT-Creation-Date: 2026-12-08 01:02+0000\n"
 "PO-Revision-Date: 2026-02-01 19:00+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -62,70 +62,6 @@ msgstr "விமர்சனத்தை சமர்ப்பிப்பத�
 #, kde-format
 msgid "Technical error message: %1"
 msgstr "சிக்கலைக்குறித்த விரிவான தகவல்: %1"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkAuthActionFactory.cpp:26
-#, kde-format
-msgid "Package management"
-msgstr "தொகுப்பு மேலாண்மை"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:203
-#, kde-format
-msgid "Loading, please wait..."
-msgstr "ஏற்றப்படுகிறது, காத்திருக்கவும்…"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:289
-#, kde-format
-msgctxt "Root category name"
-msgid "Alpine Linux packages"
-msgstr "Alpine லினக்ஸ் தொகுப்புகள்"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:458
-#, kde-format
-msgctxt "Backend plugin display name"
-msgid "Alpine APK"
-msgstr ""
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:98
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:280
-#, kde-format
-msgid "Authorization denied"
-msgstr "உரிமை மறுக்கப்பட்டது"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:100
-#, kde-format
-msgid "Error: "
-msgstr "சிக்கல்: "
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:133
-#, kde-format
-msgctxt "Adding repo"
-msgid ""
-"Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
-"alpine/edge/testing/"
-msgstr ""
-"Alpine களஞ்சியத்தின் முகவரியை உள்ளிடவும், எடுத்துக்காட்டாக: http://dl-cdn."
-"alpinelinux.org/alpine/edge/testing/"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:77
-#, kde-format
-msgid "Error: Authorization denied"
-msgstr "சிக்கல்: உரிமை மறுக்கப்பட்டது"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:123
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:291
-#, kde-format
-msgid "Error"
-msgstr "சிக்கல்"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:39
-#, kde-format
-msgid "Failed to open APK database!"
-msgstr "APK தரவுதளத்தைத் திறக்க முடியவில்லை."
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:44
-#, kde-format
-msgid "Failed to get a list of packages to upgrade!"
-msgstr "புதுப்பிக்க வேண்டிய தொகுப்புகளின் பட்டியலைப் பெற முடியவில்லை."
 
 #: libdiscover/backends/AppStreamPreviewBackend/qml/AppStreamPreviewMessage.qml:16
 #, kde-format
@@ -2846,7 +2782,7 @@ msgctxt "an approximation number, like 3000+"
 msgid "%1+"
 msgstr "%1+"
 
-#: libdiscover/resources/ResourcesUpdatesModel.cpp:118
+#: libdiscover/resources/ResourcesUpdatesModel.cpp:122
 #, kde-format
 msgid "Updates"
 msgstr "புதுப்பிப்புகள்"
@@ -2929,6 +2865,42 @@ msgstr "இயங்குதள நிரல்கள்"
 msgctxt "@item:inlistbox"
 msgid "Addons"
 msgstr "துணை நிரல்கள்"
+
+#~ msgid "Package management"
+#~ msgstr "தொகுப்பு மேலாண்மை"
+
+#~ msgid "Loading, please wait..."
+#~ msgstr "ஏற்றப்படுகிறது, காத்திருக்கவும்…"
+
+#~ msgctxt "Root category name"
+#~ msgid "Alpine Linux packages"
+#~ msgstr "Alpine லினக்ஸ் தொகுப்புகள்"
+
+#~ msgid "Authorization denied"
+#~ msgstr "உரிமை மறுக்கப்பட்டது"
+
+#~ msgid "Error: "
+#~ msgstr "சிக்கல்: "
+
+#~ msgctxt "Adding repo"
+#~ msgid ""
+#~ "Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
+#~ "alpine/edge/testing/"
+#~ msgstr ""
+#~ "Alpine களஞ்சியத்தின் முகவரியை உள்ளிடவும், எடுத்துக்காட்டாக: http://dl-cdn."
+#~ "alpinelinux.org/alpine/edge/testing/"
+
+#~ msgid "Error: Authorization denied"
+#~ msgstr "சிக்கல்: உரிமை மறுக்கப்பட்டது"
+
+#~ msgid "Error"
+#~ msgstr "சிக்கல்"
+
+#~ msgid "Failed to open APK database!"
+#~ msgstr "APK தரவுதளத்தைத் திறக்க முடியவில்லை."
+
+#~ msgid "Failed to get a list of packages to upgrade!"
+#~ msgstr "புதுப்பிக்க வேண்டிய தொகுப்புகளின் பட்டியலைப் பெற முடியவில்லை."
 
 #~ msgid "<h3>%1</h3>Upgrade to new version %2<br/>No release notes provided"
 #~ msgstr "<h3>%1</h3>புதிய பதிப்பான %2<br/>வெளியீட்டுக் குறிப்புகள் இல்லை"

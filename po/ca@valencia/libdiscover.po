@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:01+0000\n"
+"POT-Creation-Date: 2026-12-08 01:02+0000\n"
 "PO-Revision-Date: 2026-11-25 10:41+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -66,70 +66,6 @@ msgstr "S'ha produït un error mentre s'enviava la revisió: %1"
 #, kde-format
 msgid "Technical error message: %1"
 msgstr "Missatge tècnic d'error: %1"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkAuthActionFactory.cpp:26
-#, kde-format
-msgid "Package management"
-msgstr "Gestió de paquets"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:203
-#, kde-format
-msgid "Loading, please wait..."
-msgstr "S'està carregant, espereu…"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:289
-#, kde-format
-msgctxt "Root category name"
-msgid "Alpine Linux packages"
-msgstr "Paquets d'Alpine Linux"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:458
-#, kde-format
-msgctxt "Backend plugin display name"
-msgid "Alpine APK"
-msgstr "APK d'Alpine"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:98
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:280
-#, kde-format
-msgid "Authorization denied"
-msgstr "S'ha denegat l'autorització"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:100
-#, kde-format
-msgid "Error: "
-msgstr "S'ha produït un error: "
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:133
-#, kde-format
-msgctxt "Adding repo"
-msgid ""
-"Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
-"alpine/edge/testing/"
-msgstr ""
-"Introduïu l'URL del repositori d'Alpine, per exemple: http://dl-cdn."
-"alpinelinux.org/alpine/edge/testing/"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:77
-#, kde-format
-msgid "Error: Authorization denied"
-msgstr "S'ha produït un error: S'ha denegat l'autorització"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:123
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:291
-#, kde-format
-msgid "Error"
-msgstr "S'ha produït un error"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:39
-#, kde-format
-msgid "Failed to open APK database!"
-msgstr "Ha fallat mentre s'obria la base de dades d'APK!"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:44
-#, kde-format
-msgid "Failed to get a list of packages to upgrade!"
-msgstr "Ha fallat mentre s'obtenia la llista dels paquets a actualitzar!"
 
 #: libdiscover/backends/AppStreamPreviewBackend/qml/AppStreamPreviewMessage.qml:16
 #, kde-format
@@ -2873,7 +2809,7 @@ msgctxt "an approximation number, like 3000+"
 msgid "%1+"
 msgstr "~%1"
 
-#: libdiscover/resources/ResourcesUpdatesModel.cpp:118
+#: libdiscover/resources/ResourcesUpdatesModel.cpp:122
 #, kde-format
 msgid "Updates"
 msgstr "Actualitzacions"
@@ -2955,3 +2891,43 @@ msgstr "Programari del sistema"
 msgctxt "@item:inlistbox"
 msgid "Addons"
 msgstr "Complements"
+
+#~ msgid "Package management"
+#~ msgstr "Gestió de paquets"
+
+#~ msgid "Loading, please wait..."
+#~ msgstr "S'està carregant, espereu…"
+
+#~ msgctxt "Root category name"
+#~ msgid "Alpine Linux packages"
+#~ msgstr "Paquets d'Alpine Linux"
+
+#~ msgctxt "Backend plugin display name"
+#~ msgid "Alpine APK"
+#~ msgstr "APK d'Alpine"
+
+#~ msgid "Authorization denied"
+#~ msgstr "S'ha denegat l'autorització"
+
+#~ msgid "Error: "
+#~ msgstr "S'ha produït un error: "
+
+#~ msgctxt "Adding repo"
+#~ msgid ""
+#~ "Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
+#~ "alpine/edge/testing/"
+#~ msgstr ""
+#~ "Introduïu l'URL del repositori d'Alpine, per exemple: http://dl-cdn."
+#~ "alpinelinux.org/alpine/edge/testing/"
+
+#~ msgid "Error: Authorization denied"
+#~ msgstr "S'ha produït un error: S'ha denegat l'autorització"
+
+#~ msgid "Error"
+#~ msgstr "S'ha produït un error"
+
+#~ msgid "Failed to open APK database!"
+#~ msgstr "Ha fallat mentre s'obria la base de dades d'APK!"
+
+#~ msgid "Failed to get a list of packages to upgrade!"
+#~ msgstr "Ha fallat mentre s'obtenia la llista dels paquets a actualitzar!"

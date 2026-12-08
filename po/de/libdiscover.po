@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libdiscover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:01+0000\n"
+"POT-Creation-Date: 2026-12-08 01:02+0000\n"
 "PO-Revision-Date: 2026-11-16 23:49+0100\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -68,70 +68,6 @@ msgstr "Rezension kann nicht gesendet werden: %1"
 #, kde-format
 msgid "Technical error message: %1"
 msgstr "Technische Fehlermeldung: %1"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkAuthActionFactory.cpp:26
-#, kde-format
-msgid "Package management"
-msgstr "Paketverwaltung"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:203
-#, kde-format
-msgid "Loading, please wait..."
-msgstr "Wird geladen, bitte warten …"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:289
-#, kde-format
-msgctxt "Root category name"
-msgid "Alpine Linux packages"
-msgstr "Alpine Linux Pakete"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:458
-#, kde-format
-msgctxt "Backend plugin display name"
-msgid "Alpine APK"
-msgstr "Alpine-APK"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:98
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:280
-#, kde-format
-msgid "Authorization denied"
-msgstr "Die Autorisierung wurde abgelehnt"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:100
-#, kde-format
-msgid "Error: "
-msgstr "Fehler:"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:133
-#, kde-format
-msgctxt "Adding repo"
-msgid ""
-"Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
-"alpine/edge/testing/"
-msgstr ""
-"Bitte geben Sie die Adresse der Alpine-Paketquelle ein (z. B. http://dl-cdn."
-"alpinelinux.org/alpine/edge/testing/)"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:77
-#, kde-format
-msgid "Error: Authorization denied"
-msgstr "Fehler: Die Autorisierung wurde abgelehnt"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:123
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:291
-#, kde-format
-msgid "Error"
-msgstr "Fehler"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:39
-#, kde-format
-msgid "Failed to open APK database!"
-msgstr "Die APK-Datenbank kann nicht geöffnet werden."
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:44
-#, kde-format
-msgid "Failed to get a list of packages to upgrade!"
-msgstr "Die Liste mit den zu aktualisierenden Paketen ist nicht abrufbar."
 
 #: libdiscover/backends/AppStreamPreviewBackend/qml/AppStreamPreviewMessage.qml:16
 #, kde-format
@@ -2886,7 +2822,7 @@ msgctxt "an approximation number, like 3000+"
 msgid "%1+"
 msgstr "%1+"
 
-#: libdiscover/resources/ResourcesUpdatesModel.cpp:118
+#: libdiscover/resources/ResourcesUpdatesModel.cpp:122
 #, kde-format
 msgid "Updates"
 msgstr "Aktualisierungen"
@@ -2968,6 +2904,46 @@ msgstr "System-Software"
 msgctxt "@item:inlistbox"
 msgid "Addons"
 msgstr "Erweiterungen"
+
+#~ msgid "Package management"
+#~ msgstr "Paketverwaltung"
+
+#~ msgid "Loading, please wait..."
+#~ msgstr "Wird geladen, bitte warten …"
+
+#~ msgctxt "Root category name"
+#~ msgid "Alpine Linux packages"
+#~ msgstr "Alpine Linux Pakete"
+
+#~ msgctxt "Backend plugin display name"
+#~ msgid "Alpine APK"
+#~ msgstr "Alpine-APK"
+
+#~ msgid "Authorization denied"
+#~ msgstr "Die Autorisierung wurde abgelehnt"
+
+#~ msgid "Error: "
+#~ msgstr "Fehler:"
+
+#~ msgctxt "Adding repo"
+#~ msgid ""
+#~ "Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
+#~ "alpine/edge/testing/"
+#~ msgstr ""
+#~ "Bitte geben Sie die Adresse der Alpine-Paketquelle ein (z. B. http://dl-"
+#~ "cdn.alpinelinux.org/alpine/edge/testing/)"
+
+#~ msgid "Error: Authorization denied"
+#~ msgstr "Fehler: Die Autorisierung wurde abgelehnt"
+
+#~ msgid "Error"
+#~ msgstr "Fehler"
+
+#~ msgid "Failed to open APK database!"
+#~ msgstr "Die APK-Datenbank kann nicht geöffnet werden."
+
+#~ msgid "Failed to get a list of packages to upgrade!"
+#~ msgstr "Die Liste mit den zu aktualisierenden Paketen ist nicht abrufbar."
 
 #~ msgid "<h3>%1</h3>Upgrade to new version %2<br/>No release notes provided"
 #~ msgstr ""

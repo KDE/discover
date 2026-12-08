@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 23:31+0000\n"
+"POT-Creation-Date: 2026-12-07 03:56+0000\n"
 "PO-Revision-Date: 2026-08-23 08:31+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "X-Generator: Lokalize 26.04.3\n"
 
 #: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
-#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/bigscreen/qml/Main.qml:82 discover/DiscoverObject.cpp:515
 #: discover/DiscoverObject.cpp:517 discover/main.cpp:120
 #, kde-format
 msgid "Discover"
@@ -241,6 +241,22 @@ msgstr "Ta bort"
 msgid "Install"
 msgstr "Installera"
 
+#: discover/bigscreen/qml/InstalledPage.qml:14
+#: discover/bigscreen/qml/Main.qml:33
+#, fuzzy, kde-format
+#| msgid "Installed"
+msgctxt "@title"
+msgid "Installed"
+msgstr "Installerat"
+
+#: discover/bigscreen/qml/InstalledPage.qml:31
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "No ratings yet"
+msgctxt "@info"
+msgid "No apps installed yet"
+msgstr "Inga betyg ännu"
+
 #: discover/bigscreen/qml/Main.qml:19
 #, fuzzy, kde-format
 #| msgid "&Updates (%1)"
@@ -250,6 +266,7 @@ msgstr "&Uppdateringar (%1)"
 
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
+#: discover/bigscreen/qml/UpdatesPage.qml:16
 #, fuzzy, kde-format
 #| msgid "Updates"
 msgctxt "@title"
@@ -264,27 +281,14 @@ msgctxt "@title"
 msgid "Home"
 msgstr "Hem"
 
-#: discover/bigscreen/qml/Main.qml:33
-#, kde-format
-msgctxt "@title"
-msgid "Browse"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:37
-#, fuzzy, kde-format
-#| msgid "Libraries"
-msgctxt "@title"
-msgid "Library"
-msgstr "Bibliotek"
-
-#: discover/bigscreen/qml/Main.qml:45
+#: discover/bigscreen/qml/Main.qml:44
 #, fuzzy, kde-format
 #| msgid "Search"
 msgctxt "@title"
 msgid "Search"
 msgstr "Sök"
 
-#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/Main.qml:100
 #: discover/bigscreen/qml/SettingsPage.qml:14
 #, fuzzy, kde-format
 #| msgid "Settings"
@@ -317,6 +321,7 @@ msgid "Search apps"
 msgstr "Sök"
 
 #: discover/bigscreen/qml/SettingsPage.qml:35
+#: discover/bigscreen/qml/UpdatesPage.qml:178
 #, fuzzy, kde-format
 #| msgid "Checking for updates..."
 msgctxt "@action:button"
@@ -355,6 +360,84 @@ msgstr "Uppdateringar"
 msgctxt "@info:status"
 msgid "Installed"
 msgstr "Installerat"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:61
+#, fuzzy, kde-format
+#| msgctxt "@action:button as in, 'update all items'"
+#| msgid "Update All"
+msgctxt "@action:button"
+msgid "Update all"
+msgstr "Uppdatera alla"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:71
+#: discover/qml/InstallApplicationButton.qml:52
+#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
+#, fuzzy, kde-format
+#| msgid "Cancel"
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Avbryt"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:88
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Checking for updates..."
+msgctxt "@info:status"
+msgid "Checking for updates…"
+msgstr "Söker efter uppdateringar..."
+
+#: discover/bigscreen/qml/UpdatesPage.qml:92
+#, kde-format
+msgctxt "@info:status %1 is a time"
+msgid "%1 left"
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:93
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Updating..."
+msgctxt "@info:status"
+msgid "Updating…"
+msgstr "Uppdaterar..."
+
+#: discover/bigscreen/qml/UpdatesPage.qml:96
+#, kde-format
+msgctxt "@info %2 is a size like 20 MB"
+msgid "1 update · %2"
+msgid_plural "%1 updates · %2"
+msgstr[0] ""
+msgstr[1] ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:108
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Restart and Install Updates"
+msgctxt "@info"
+msgid "Restart to finish installing updates."
+msgstr "Starta om och installera uppdateringar"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:155
+#, fuzzy, kde-format
+#| msgid "%1. %2"
+msgctxt "@info a percentage"
+msgid "%1%"
+msgstr "%1. %2"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:175
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "The system is up to date"
+msgctxt "@info"
+msgid "Everything is up to date"
+msgstr "Systemet är aktuellt"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:176
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Last checked %1 ago."
+msgctxt "@info %1 is a date"
+msgid "Last checked %1"
+msgstr "Senast kontrollerad för %1 sedan."
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -1654,14 +1737,6 @@ msgctxt "@action:button remove application"
 msgid "Remove"
 msgstr "Ta bort"
 
-#: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
-#, fuzzy, kde-format
-#| msgid "Cancel"
-msgctxt "@action:button"
-msgid "Cancel"
-msgstr "Avbryt"
-
 #: discover/qml/InstalledPage.qml:15
 #, fuzzy, kde-format
 #| msgid "Installed"
@@ -2244,10 +2319,13 @@ msgid "Update All"
 msgstr "Uppdatera alla"
 
 #: discover/qml/UpdatesPage.qml:193
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Updates will be installed after the system is restarted"
 msgctxt "@info"
-msgid "A pending update will be installed when restarting the system."
-msgstr "En väntande uppdatering installeras efter systemet har startats om."
+msgid ""
+"Some of these updates will be installed next time the system is restarted."
+msgstr "Uppdateringarna installeras efter systemet har startats om"
 
 #: discover/qml/UpdatesPage.qml:214
 #, fuzzy, kde-format
@@ -2390,6 +2468,16 @@ msgstr "Tid för senaste uppdatering okänd"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Avbryt"
+
+#, fuzzy
+#~| msgid "Libraries"
+#~ msgctxt "@title"
+#~ msgid "Library"
+#~ msgstr "Bibliotek"
+
+#~ msgctxt "@info"
+#~ msgid "A pending update will be installed when restarting the system."
+#~ msgstr "En väntande uppdatering installeras efter systemet har startats om."
 
 #~ msgctxt "The app does not provide any licenses"
 #~ msgid "Unknown"
@@ -2804,18 +2892,6 @@ msgstr "Avbryt"
 #~ msgstr "Hämtar..."
 
 #~ msgctxt "@info"
-#~ msgid "Checking for updates..."
-#~ msgstr "Söker efter uppdateringar..."
-
-#~ msgctxt "@info"
-#~ msgid "Updating..."
-#~ msgstr "Uppdaterar..."
-
-#~ msgctxt "@info"
-#~ msgid "The system is up to date"
-#~ msgstr "Systemet är aktuellt"
-
-#~ msgctxt "@info"
 #~ msgid "No updates"
 #~ msgstr "Inga uppdateringar"
 
@@ -2950,10 +3026,6 @@ msgstr "Avbryt"
 #~ msgstr "Systemuppdatering"
 
 #~ msgctxt "@info"
-#~ msgid "Last checked %1 ago."
-#~ msgstr "Senast kontrollerad för %1 sedan."
-
-#~ msgctxt "@info"
 #~ msgid "The last check for updates was over a week ago."
 #~ msgstr ""
 #~ "Den senaste kontrollen av uppdateringar utfördes för över en vecka sedan."
@@ -3016,9 +3088,6 @@ msgstr "Avbryt"
 
 #~ msgid "%1 (Binary)"
 #~ msgstr "%1 (binär)"
-
-#~ msgid "%1. %2"
-#~ msgstr "%1. %2"
 
 #~ msgid "Popularity Contest"
 #~ msgstr "Popularitetstävling"

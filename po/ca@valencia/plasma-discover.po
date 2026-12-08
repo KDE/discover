@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 23:31+0000\n"
+"POT-Creation-Date: 2026-12-07 03:56+0000\n"
 "PO-Revision-Date: 2026-11-18 15:24+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 
 #: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
-#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/bigscreen/qml/Main.qml:82 discover/DiscoverObject.cpp:515
 #: discover/DiscoverObject.cpp:517 discover/main.cpp:120
 #, kde-format
 msgid "Discover"
@@ -254,6 +254,23 @@ msgstr "Elimina"
 msgid "Install"
 msgstr "Instal·la"
 
+#: discover/bigscreen/qml/InstalledPage.qml:14
+#: discover/bigscreen/qml/Main.qml:33
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title"
+#| msgid "Installed"
+msgctxt "@title"
+msgid "Installed"
+msgstr "Instal·lat"
+
+#: discover/bigscreen/qml/InstalledPage.qml:31
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "No ratings yet"
+msgctxt "@info"
+msgid "No apps installed yet"
+msgstr "Encara no hi ha cap valoració"
+
 #: discover/bigscreen/qml/Main.qml:19
 #, fuzzy, kde-format
 #| msgctxt "@title:window page title"
@@ -264,6 +281,7 @@ msgstr "Actualitzacions"
 
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
+#: discover/bigscreen/qml/UpdatesPage.qml:16
 #, fuzzy, kde-format
 #| msgctxt "@title:window page title"
 #| msgid "Updates"
@@ -279,19 +297,7 @@ msgctxt "@title"
 msgid "Home"
 msgstr "Inici"
 
-#: discover/bigscreen/qml/Main.qml:33
-#, kde-format
-msgctxt "@title"
-msgid "Browse"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:37
-#, kde-format
-msgctxt "@title"
-msgid "Library"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:45
+#: discover/bigscreen/qml/Main.qml:44
 #, fuzzy, kde-format
 #| msgctxt "@title:window page title"
 #| msgid "Search"
@@ -299,7 +305,7 @@ msgctxt "@title"
 msgid "Search"
 msgstr "Busca"
 
-#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/Main.qml:100
 #: discover/bigscreen/qml/SettingsPage.qml:14
 #, fuzzy, kde-format
 #| msgctxt "@title:window page title"
@@ -336,6 +342,7 @@ msgid "Search apps"
 msgstr "Busca"
 
 #: discover/bigscreen/qml/SettingsPage.qml:35
+#: discover/bigscreen/qml/UpdatesPage.qml:178
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid "Should check for updates"
@@ -378,6 +385,82 @@ msgstr "Actualitzacions"
 msgctxt "@info:status"
 msgid "Installed"
 msgstr "Instal·lat"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:61
+#, fuzzy, kde-format
+#| msgctxt "@action:button as in, 'update all items'"
+#| msgid "Update All"
+msgctxt "@action:button"
+msgid "Update all"
+msgstr "Actualitza-ho tot"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:71
+#: discover/qml/InstallApplicationButton.qml:52
+#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Cancel·la"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:88
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Should check for updates"
+msgctxt "@info:status"
+msgid "Checking for updates…"
+msgstr "Cal comprovar si hi ha actualitzacions"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:92
+#, kde-format
+msgctxt "@info:status %1 is a time"
+msgid "%1 left"
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:93
+#, fuzzy, kde-format
+#| msgctxt "State being fetched"
+#| msgid "Loading…"
+msgctxt "@info:status"
+msgid "Updating…"
+msgstr "S'està carregant…"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:96
+#, kde-format
+msgctxt "@info %2 is a size like 20 MB"
+msgid "1 update · %2"
+msgid_plural "%1 updates · %2"
+msgstr[0] ""
+msgstr[1] ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:108
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Restart and Install Updates"
+msgctxt "@info"
+msgid "Restart to finish installing updates."
+msgstr "Reinicia i instal·la les actualitzacions"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:155
+#, fuzzy, kde-format
+#| msgctxt "@info %1 is a person's age in number of years"
+#| msgid "%1+"
+msgctxt "@info a percentage"
+msgid "%1%"
+msgstr "%1+"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:175
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Fetching updates…"
+msgctxt "@info"
+msgid "Everything is up to date"
+msgstr "S'estan recuperant les actualitzacions…"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:176
+#, kde-format
+msgctxt "@info %1 is a date"
+msgid "Last checked %1"
+msgstr ""
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -1567,13 +1650,6 @@ msgctxt "@action:button remove application"
 msgid "Remove"
 msgstr "Elimina"
 
-#: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
-#, kde-format
-msgctxt "@action:button"
-msgid "Cancel"
-msgstr "Cancel·la"
-
 #: discover/qml/InstalledPage.qml:15
 #, kde-format
 msgctxt "@title:window page title"
@@ -2087,11 +2163,13 @@ msgid "Update All"
 msgstr "Actualitza-ho tot"
 
 #: discover/qml/UpdatesPage.qml:193
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Updates will be installed after the system is restarted"
 msgctxt "@info"
-msgid "A pending update will be installed when restarting the system."
-msgstr ""
-"S'instal·larà una actualització pendent després de reiniciar el sistema."
+msgid ""
+"Some of these updates will be installed next time the system is restarted."
+msgstr "Les actualitzacions s'instal·laran després de reiniciar el sistema"
 
 #: discover/qml/UpdatesPage.qml:214
 #, kde-format
@@ -2229,3 +2307,8 @@ msgstr "Es desconeix l'hora de l'última actualització"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Cancel·la"
+
+#~ msgctxt "@info"
+#~ msgid "A pending update will be installed when restarting the system."
+#~ msgstr ""
+#~ "S'instal·larà una actualització pendent després de reiniciar el sistema."

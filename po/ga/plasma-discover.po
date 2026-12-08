@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: muon-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 23:31+0000\n"
+"POT-Creation-Date: 2026-12-07 03:56+0000\n"
 "PO-Revision-Date: 2025-12-25 01:32+0000\n"
 "Last-Translator: Charlotte <altronic25@protonmail.com>\n"
 "Language-Team: Irish\n"
@@ -19,7 +19,7 @@ msgstr ""
 "3 : 4\n"
 
 #: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
-#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/bigscreen/qml/Main.qml:82 discover/DiscoverObject.cpp:515
 #: discover/DiscoverObject.cpp:517 discover/main.cpp:120
 #, kde-format
 msgid "Discover"
@@ -219,6 +219,21 @@ msgstr "Bain"
 msgid "Install"
 msgstr "Suiteáilte"
 
+#: discover/bigscreen/qml/InstalledPage.qml:14
+#: discover/bigscreen/qml/Main.qml:33
+#, fuzzy, kde-format
+#| msgid "Installed"
+msgctxt "@title"
+msgid "Installed"
+msgstr "Suiteáilte"
+
+#: discover/bigscreen/qml/InstalledPage.qml:31
+#, fuzzy, kde-format
+#| msgid "Rating"
+msgctxt "@info"
+msgid "No apps installed yet"
+msgstr "Rátáil"
+
 #: discover/bigscreen/qml/Main.qml:19
 #, kde-format
 msgctxt "@title %1 is the number of updates"
@@ -227,6 +242,7 @@ msgstr ""
 
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
+#: discover/bigscreen/qml/UpdatesPage.qml:16
 #, kde-format
 msgctxt "@title"
 msgid "Updates"
@@ -238,26 +254,14 @@ msgctxt "@title"
 msgid "Home"
 msgstr ""
 
-#: discover/bigscreen/qml/Main.qml:33
-#, kde-format
-msgctxt "@title"
-msgid "Browse"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:37
-#, kde-format
-msgctxt "@title"
-msgid "Library"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:45
+#: discover/bigscreen/qml/Main.qml:44
 #, fuzzy, kde-format
 #| msgid "Search…"
 msgctxt "@title"
 msgid "Search"
 msgstr "Cuardaigh..."
 
-#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/Main.qml:100
 #: discover/bigscreen/qml/SettingsPage.qml:14
 #, kde-format
 msgctxt "@title"
@@ -289,6 +293,7 @@ msgid "Search apps"
 msgstr "Cuardaigh..."
 
 #: discover/bigscreen/qml/SettingsPage.qml:35
+#: discover/bigscreen/qml/UpdatesPage.qml:178
 #, kde-format
 msgctxt "@action:button"
 msgid "Check for updates"
@@ -327,6 +332,74 @@ msgstr ""
 msgctxt "@info:status"
 msgid "Installed"
 msgstr "Suiteáilte"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:61
+#, kde-format
+msgctxt "@action:button"
+msgid "Update all"
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:71
+#: discover/qml/InstallApplicationButton.qml:52
+#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
+#, fuzzy, kde-format
+#| msgid "Cancel"
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Cealaigh"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:88
+#, kde-format
+msgctxt "@info:status"
+msgid "Checking for updates…"
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:92
+#, kde-format
+msgctxt "@info:status %1 is a time"
+msgid "%1 left"
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:93
+#, kde-format
+msgctxt "@info:status"
+msgid "Updating…"
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:96
+#, kde-format
+msgctxt "@info %2 is a size like 20 MB"
+msgid "1 update · %2"
+msgid_plural "%1 updates · %2"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+msgstr[4] ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:108
+#, kde-format
+msgctxt "@info"
+msgid "Restart to finish installing updates."
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:155
+#, kde-format
+msgctxt "@info a percentage"
+msgid "%1%"
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:175
+#, kde-format
+msgctxt "@info"
+msgid "Everything is up to date"
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:176
+#, kde-format
+msgctxt "@info %1 is a date"
+msgid "Last checked %1"
+msgstr ""
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -1459,14 +1532,6 @@ msgctxt "@action:button remove application"
 msgid "Remove"
 msgstr "Bain"
 
-#: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
-#, fuzzy, kde-format
-#| msgid "Cancel"
-msgctxt "@action:button"
-msgid "Cancel"
-msgstr "Cealaigh"
-
 #: discover/qml/InstalledPage.qml:15
 #, fuzzy, kde-format
 #| msgid "Installed"
@@ -1983,7 +2048,8 @@ msgstr ""
 #: discover/qml/UpdatesPage.qml:193
 #, kde-format
 msgctxt "@info"
-msgid "A pending update will be installed when restarting the system."
+msgid ""
+"Some of these updates will be installed next time the system is restarted."
 msgstr ""
 
 #: discover/qml/UpdatesPage.qml:214

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 23:31+0000\n"
+"POT-Creation-Date: 2026-12-07 03:56+0000\n"
 "PO-Revision-Date: 2021-09-19 20:01+0630\n"
 "Last-Translator: ဇေယျာလွင် <lw1nzayar@yandex.com>\n"
 "Language-Team: Burmese <kde-i18n-doc@kde.org>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "X-Generator: Poedit 3.0\n"
 
 #: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
-#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/bigscreen/qml/Main.qml:82 discover/DiscoverObject.cpp:515
 #: discover/DiscoverObject.cpp:517 discover/main.cpp:120
 #, kde-format
 msgid "Discover"
@@ -231,6 +231,21 @@ msgstr "ဖယ်ရှားမည်"
 msgid "Install"
 msgstr "တပ်ဆင်မည်"
 
+#: discover/bigscreen/qml/InstalledPage.qml:14
+#: discover/bigscreen/qml/Main.qml:33
+#, fuzzy, kde-format
+#| msgid "Installed"
+msgctxt "@title"
+msgid "Installed"
+msgstr "တပ်ဆင်ပြီး"
+
+#: discover/bigscreen/qml/InstalledPage.qml:31
+#, fuzzy, kde-format
+#| msgid "No ratings yet"
+msgctxt "@info"
+msgid "No apps installed yet"
+msgstr "အကဲဖြတ်ချက်မရှိသေးပါ"
+
 #: discover/bigscreen/qml/Main.qml:19
 #, fuzzy, kde-format
 #| msgid "Updates"
@@ -240,6 +255,7 @@ msgstr "အပ်ဒိတ်များ"
 
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
+#: discover/bigscreen/qml/UpdatesPage.qml:16
 #, fuzzy, kde-format
 #| msgid "Updates"
 msgctxt "@title"
@@ -253,26 +269,14 @@ msgctxt "@title"
 msgid "Home"
 msgstr "&Hအိမ်"
 
-#: discover/bigscreen/qml/Main.qml:33
-#, kde-format
-msgctxt "@title"
-msgid "Browse"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:37
-#, kde-format
-msgctxt "@title"
-msgid "Library"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:45
+#: discover/bigscreen/qml/Main.qml:44
 #, fuzzy, kde-format
 #| msgid "Search"
 msgctxt "@title"
 msgid "Search"
 msgstr "ရှာဖွေမည်"
 
-#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/Main.qml:100
 #: discover/bigscreen/qml/SettingsPage.qml:14
 #, fuzzy, kde-format
 #| msgid "Settings"
@@ -305,6 +309,7 @@ msgid "Search apps"
 msgstr "ရှာဖွေမည်"
 
 #: discover/bigscreen/qml/SettingsPage.qml:35
+#: discover/bigscreen/qml/UpdatesPage.qml:178
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid "Should check for updates"
@@ -343,6 +348,77 @@ msgstr "အပ်ဒိတ်များ"
 msgctxt "@info:status"
 msgid "Installed"
 msgstr "တပ်ဆင်ပြီး"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:61
+#, fuzzy, kde-format
+#| msgid "Update All"
+msgctxt "@action:button"
+msgid "Update all"
+msgstr "အကုန်အပ်ဒိတ်တင်မည်"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:71
+#: discover/qml/InstallApplicationButton.qml:52
+#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
+#, fuzzy, kde-format
+#| msgid "Cancel"
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "ပယ်ဖျက်မည်"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:88
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Should check for updates"
+msgctxt "@info:status"
+msgid "Checking for updates…"
+msgstr "အပ်ဒိတ်ရှိ၊မရှိ စစ်ဆေးသင့်"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:92
+#, kde-format
+msgctxt "@info:status %1 is a time"
+msgid "%1 left"
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:93
+#, fuzzy, kde-format
+#| msgid "Loading…"
+msgctxt "@info:status"
+msgid "Updating…"
+msgstr "တင်သွင်းနေသည်…"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:96
+#, kde-format
+msgctxt "@info %2 is a size like 20 MB"
+msgid "1 update · %2"
+msgid_plural "%1 updates · %2"
+msgstr[0] ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:108
+#, kde-format
+msgctxt "@info"
+msgid "Restart to finish installing updates."
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:155
+#, fuzzy, kde-format
+#| msgid "%1"
+msgctxt "@info a percentage"
+msgid "%1%"
+msgstr "%1"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:175
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Fetching updates…"
+msgctxt "@info"
+msgid "Everything is up to date"
+msgstr "အပ်ဒိတ်များရယူနေသည်…"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:176
+#, kde-format
+msgctxt "@info %1 is a date"
+msgid "Last checked %1"
+msgstr ""
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -1528,14 +1604,6 @@ msgctxt "@action:button remove application"
 msgid "Remove"
 msgstr "ဖယ်ရှားမည်"
 
-#: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
-#, fuzzy, kde-format
-#| msgid "Cancel"
-msgctxt "@action:button"
-msgid "Cancel"
-msgstr "ပယ်ဖျက်မည်"
-
 #: discover/qml/InstalledPage.qml:15
 #, fuzzy, kde-format
 #| msgid "Installed"
@@ -2093,7 +2161,8 @@ msgstr "အကုန်အပ်ဒိတ်တင်မည်"
 #| msgctxt "@info"
 #| msgid "The updates will be installed the next time the system is restarted"
 msgctxt "@info"
-msgid "A pending update will be installed when restarting the system."
+msgid ""
+"Some of these updates will be installed next time the system is restarted."
 msgstr "စစ်စတမ်နောက်အခါပြန်စတင်သည့်အခါ အပ်ဒိတ်များကို တပ်ဆင်သွားမည်"
 
 #: discover/qml/UpdatesPage.qml:214
@@ -2237,6 +2306,13 @@ msgstr "နောက်ဆုံးအကြိမ်အပ်ဒိတ်တင
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "ပယ်ဖျက်မည်"
+
+#, fuzzy
+#~| msgctxt "@info"
+#~| msgid "The updates will be installed the next time the system is restarted"
+#~ msgctxt "@info"
+#~ msgid "A pending update will be installed when restarting the system."
+#~ msgstr "စစ်စတမ်နောက်အခါပြန်စတင်သည့်အခါ အပ်ဒိတ်များကို တပ်ဆင်သွားမည်"
 
 #~ msgctxt "TransactioName - TransactionStatus: speed"
 #~ msgid "%1 - %2: %3"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmuon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 01:01+0000\n"
+"POT-Creation-Date: 2026-12-08 01:02+0000\n"
 "PO-Revision-Date: 2026-11-02 09:20-0500\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur Computer Science Association <UKIJ@yahoogroups.com>\n"
@@ -63,70 +63,6 @@ msgstr "تەكشۈرۈشنى تاپشۇرۇۋاتقاندا خاتالىق كۆ�
 #, kde-format
 msgid "Technical error message: %1"
 msgstr "تېخنىكىلىق خاتالىق ئۇچۇرى: %1"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkAuthActionFactory.cpp:26
-#, kde-format
-msgid "Package management"
-msgstr "بوغچا باشقۇرغۇچ"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:203
-#, kde-format
-msgid "Loading, please wait..."
-msgstr "يۈكلەۋاتىدۇ، سەل كۈتۈڭ…"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:289
-#, kde-format
-msgctxt "Root category name"
-msgid "Alpine Linux packages"
-msgstr "Alpine Linux بوغچىسى"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkBackend.cpp:458
-#, kde-format
-msgctxt "Backend plugin display name"
-msgid "Alpine APK"
-msgstr "Alpine APK"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:98
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:280
-#, kde-format
-msgid "Authorization denied"
-msgstr "دەلىللەش رەت قىلىندى"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:100
-#, kde-format
-msgid "Error: "
-msgstr "خاتالىق: "
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkSourcesBackend.cpp:133
-#, kde-format
-msgctxt "Adding repo"
-msgid ""
-"Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
-"alpine/edge/testing/"
-msgstr ""
-"Alpine خەزىنە تور ئادرېسى كىرگۈزۈلىدۇ، مەسىلەن، http://dl-cdn.alpinelinux."
-"org/alpine/edge/testing/"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:77
-#, kde-format
-msgid "Error: Authorization denied"
-msgstr "خاتالىق: دەلىللەش رەت قىلىندى"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkTransaction.cpp:123
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:291
-#, kde-format
-msgid "Error"
-msgstr "خاتالىق"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:39
-#, kde-format
-msgid "Failed to open APK database!"
-msgstr "APK سانداننى ئاچالمىدى!"
-
-#: libdiscover/backends/AlpineApkBackend/AlpineApkUpdater.cpp:44
-#, kde-format
-msgid "Failed to get a list of packages to upgrade!"
-msgstr "يۈكسەلدۈرىدىغان بوغچا تىزىمىغا ئېرىشەلمىدى!"
 
 #: libdiscover/backends/AppStreamPreviewBackend/qml/AppStreamPreviewMessage.qml:16
 #, kde-format
@@ -2834,7 +2770,7 @@ msgctxt "an approximation number, like 3000+"
 msgid "%1+"
 msgstr "%1+"
 
-#: libdiscover/resources/ResourcesUpdatesModel.cpp:118
+#: libdiscover/resources/ResourcesUpdatesModel.cpp:122
 #, kde-format
 msgid "Updates"
 msgstr "يېڭىلانما"
@@ -2916,6 +2852,46 @@ msgstr "سىستېما يۇمشاق دېتالى"
 msgctxt "@item:inlistbox"
 msgid "Addons"
 msgstr "قوشۇلما"
+
+#~ msgid "Package management"
+#~ msgstr "بوغچا باشقۇرغۇچ"
+
+#~ msgid "Loading, please wait..."
+#~ msgstr "يۈكلەۋاتىدۇ، سەل كۈتۈڭ…"
+
+#~ msgctxt "Root category name"
+#~ msgid "Alpine Linux packages"
+#~ msgstr "Alpine Linux بوغچىسى"
+
+#~ msgctxt "Backend plugin display name"
+#~ msgid "Alpine APK"
+#~ msgstr "Alpine APK"
+
+#~ msgid "Authorization denied"
+#~ msgstr "دەلىللەش رەت قىلىندى"
+
+#~ msgid "Error: "
+#~ msgstr "خاتالىق: "
+
+#~ msgctxt "Adding repo"
+#~ msgid ""
+#~ "Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
+#~ "alpine/edge/testing/"
+#~ msgstr ""
+#~ "Alpine خەزىنە تور ئادرېسى كىرگۈزۈلىدۇ، مەسىلەن، http://dl-cdn.alpinelinux."
+#~ "org/alpine/edge/testing/"
+
+#~ msgid "Error: Authorization denied"
+#~ msgstr "خاتالىق: دەلىللەش رەت قىلىندى"
+
+#~ msgid "Error"
+#~ msgstr "خاتالىق"
+
+#~ msgid "Failed to open APK database!"
+#~ msgstr "APK سانداننى ئاچالمىدى!"
+
+#~ msgid "Failed to get a list of packages to upgrade!"
+#~ msgstr "يۈكسەلدۈرىدىغان بوغچا تىزىمىغا ئېرىشەلمىدى!"
 
 #~ msgid "<h3>%1</h3>Upgrade to new version %2<br/>No release notes provided"
 #~ msgstr ""

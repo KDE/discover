@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 23:31+0000\n"
+"POT-Creation-Date: 2026-12-07 03:56+0000\n"
 "PO-Revision-Date: 2013-04-01 10:16+0530\n"
 "Last-Translator: Chetan Khona <chetan@kompkin.com>\n"
 "Language-Team: Marathi <kde-i18n-doc@kde.org>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "X-Generator: Lokalize 1.5\n"
 
 #: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
-#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/bigscreen/qml/Main.qml:82 discover/DiscoverObject.cpp:515
 #: discover/DiscoverObject.cpp:517 discover/main.cpp:120
 #, kde-format
 msgid "Discover"
@@ -225,6 +225,21 @@ msgstr "काढून टाका"
 msgid "Install"
 msgstr "प्रतिष्ठापीत करा"
 
+#: discover/bigscreen/qml/InstalledPage.qml:14
+#: discover/bigscreen/qml/Main.qml:33
+#, fuzzy, kde-format
+#| msgid "Installed"
+msgctxt "@title"
+msgid "Installed"
+msgstr "प्रतिष्ठापीत केलेले"
+
+#: discover/bigscreen/qml/InstalledPage.qml:31
+#, fuzzy, kde-format
+#| msgid "Rating"
+msgctxt "@info"
+msgid "No apps installed yet"
+msgstr "गुणवत्ताश्रेणी"
+
 #: discover/bigscreen/qml/Main.qml:19
 #, fuzzy, kde-format
 #| msgid "Update"
@@ -234,6 +249,7 @@ msgstr "अद्ययावत करा"
 
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
+#: discover/bigscreen/qml/UpdatesPage.qml:16
 #, fuzzy, kde-format
 #| msgid "Update"
 msgctxt "@title"
@@ -247,26 +263,14 @@ msgctxt "@title"
 msgid "Home"
 msgstr "मुख्यपान"
 
-#: discover/bigscreen/qml/Main.qml:33
-#, kde-format
-msgctxt "@title"
-msgid "Browse"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:37
-#, kde-format
-msgctxt "@title"
-msgid "Library"
-msgstr ""
-
-#: discover/bigscreen/qml/Main.qml:45
+#: discover/bigscreen/qml/Main.qml:44
 #, fuzzy, kde-format
 #| msgid "Search..."
 msgctxt "@title"
 msgid "Search"
 msgstr "शोधा..."
 
-#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/Main.qml:100
 #: discover/bigscreen/qml/SettingsPage.qml:14
 #, fuzzy, kde-format
 #| msgid "Best Ratings"
@@ -299,6 +303,7 @@ msgid "Search apps"
 msgstr "शोधा..."
 
 #: discover/bigscreen/qml/SettingsPage.qml:35
+#: discover/bigscreen/qml/UpdatesPage.qml:178
 #, fuzzy, kde-format
 #| msgid "Update"
 msgctxt "@action:button"
@@ -337,6 +342,76 @@ msgstr "अद्ययावत करा"
 msgctxt "@info:status"
 msgid "Installed"
 msgstr "प्रतिष्ठापीत केलेले"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:61
+#, fuzzy, kde-format
+#| msgid "Update All"
+msgctxt "@action:button"
+msgid "Update all"
+msgstr "सर्व अद्ययावत करा"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:71
+#: discover/qml/InstallApplicationButton.qml:52
+#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
+#, fuzzy, kde-format
+#| msgid "Cancel"
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "रद्द करा"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:88
+#, fuzzy, kde-format
+#| msgid "Update"
+msgctxt "@info:status"
+msgid "Checking for updates…"
+msgstr "अद्ययावत करा"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:92
+#, kde-format
+msgctxt "@info:status %1 is a time"
+msgid "%1 left"
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:93
+#, fuzzy, kde-format
+#| msgid "Loading..."
+msgctxt "@info:status"
+msgid "Updating…"
+msgstr "दाखल करत आहे..."
+
+#: discover/bigscreen/qml/UpdatesPage.qml:96
+#, kde-format
+msgctxt "@info %2 is a size like 20 MB"
+msgid "1 update · %2"
+msgid_plural "%1 updates · %2"
+msgstr[0] ""
+msgstr[1] ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:108
+#, kde-format
+msgctxt "@info"
+msgid "Restart to finish installing updates."
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:155
+#, fuzzy, kde-format
+#| msgid "%1. %2"
+msgctxt "@info a percentage"
+msgid "%1%"
+msgstr "%1. %2"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:175
+#, fuzzy, kde-format
+#| msgid "Update"
+msgctxt "@info"
+msgid "Everything is up to date"
+msgstr "अद्ययावत करा"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:176
+#, kde-format
+msgctxt "@info %1 is a date"
+msgid "Last checked %1"
+msgstr ""
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -1492,14 +1567,6 @@ msgctxt "@action:button remove application"
 msgid "Remove"
 msgstr "काढून टाका"
 
-#: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
-#, fuzzy, kde-format
-#| msgid "Cancel"
-msgctxt "@action:button"
-msgid "Cancel"
-msgstr "रद्द करा"
-
 #: discover/qml/InstalledPage.qml:15
 #, fuzzy, kde-format
 #| msgid "Installed"
@@ -2028,7 +2095,8 @@ msgstr "सर्व अद्ययावत करा"
 #: discover/qml/UpdatesPage.qml:193
 #, kde-format
 msgctxt "@info"
-msgid "A pending update will be installed when restarting the system."
+msgid ""
+"Some of these updates will be installed next time the system is restarted."
 msgstr ""
 
 #: discover/qml/UpdatesPage.qml:214
@@ -2302,18 +2370,6 @@ msgstr "रद्द करा"
 #, fuzzy
 #~| msgid "Update"
 #~ msgctxt "@info"
-#~ msgid "Checking for updates..."
-#~ msgstr "अद्ययावत करा"
-
-#, fuzzy
-#~| msgid "Loading..."
-#~ msgctxt "@info"
-#~ msgid "Updating..."
-#~ msgstr "दाखल करत आहे..."
-
-#, fuzzy
-#~| msgid "Update"
-#~ msgctxt "@info"
 #~ msgid "No updates"
 #~ msgstr "अद्ययावत करा"
 
@@ -2413,9 +2469,6 @@ msgstr "रद्द करा"
 
 #~ msgid "%1 (Binary)"
 #~ msgstr "%1 (बायनरी)"
-
-#~ msgid "%1. %2"
-#~ msgstr "%1. %2"
 
 #~ msgid "Popularity Contest"
 #~ msgstr "लोकप्रियता प्रतियोगिता"

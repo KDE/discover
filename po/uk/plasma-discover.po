@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 23:31+0000\n"
+"POT-Creation-Date: 2026-12-07 03:56+0000\n"
 "PO-Revision-Date: 2026-12-01 13:20+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -21,7 +21,7 @@ msgstr ""
 "X-Generator: Lokalize 25.12.1\n"
 
 #: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
-#: discover/bigscreen/qml/Main.qml:83 discover/DiscoverObject.cpp:515
+#: discover/bigscreen/qml/Main.qml:82 discover/DiscoverObject.cpp:515
 #: discover/DiscoverObject.cpp:517 discover/main.cpp:120
 #, kde-format
 msgid "Discover"
@@ -215,6 +215,22 @@ msgstr "Вилучити"
 msgid "Install"
 msgstr "Встановити"
 
+#: discover/bigscreen/qml/InstalledPage.qml:14
+#: discover/bigscreen/qml/Main.qml:33
+#, fuzzy, kde-format
+#| msgid "Installed"
+msgctxt "@title"
+msgid "Installed"
+msgstr "Встановлено"
+
+#: discover/bigscreen/qml/InstalledPage.qml:31
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "No ratings yet"
+msgctxt "@info"
+msgid "No apps installed yet"
+msgstr "Оцінок ще немає"
+
 #: discover/bigscreen/qml/Main.qml:19
 #, kde-format
 msgctxt "@title %1 is the number of updates"
@@ -223,6 +239,7 @@ msgstr "Оновлення (%1)"
 
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
+#: discover/bigscreen/qml/UpdatesPage.qml:16
 #, kde-format
 msgctxt "@title"
 msgid "Updates"
@@ -234,25 +251,13 @@ msgctxt "@title"
 msgid "Home"
 msgstr "Домівка"
 
-#: discover/bigscreen/qml/Main.qml:33
-#, kde-format
-msgctxt "@title"
-msgid "Browse"
-msgstr "Навігація"
-
-#: discover/bigscreen/qml/Main.qml:37
-#, kde-format
-msgctxt "@title"
-msgid "Library"
-msgstr "Бібліотека"
-
-#: discover/bigscreen/qml/Main.qml:45
+#: discover/bigscreen/qml/Main.qml:44
 #, kde-format
 msgctxt "@title"
 msgid "Search"
 msgstr "Пошук"
 
-#: discover/bigscreen/qml/Main.qml:101
+#: discover/bigscreen/qml/Main.qml:100
 #: discover/bigscreen/qml/SettingsPage.qml:14
 #, kde-format
 msgctxt "@title"
@@ -281,6 +286,7 @@ msgid "Search apps"
 msgstr "Шукати серед програм"
 
 #: discover/bigscreen/qml/SettingsPage.qml:35
+#: discover/bigscreen/qml/UpdatesPage.qml:178
 #, kde-format
 msgctxt "@action:button"
 msgid "Check for updates"
@@ -317,6 +323,85 @@ msgstr "Оновлення"
 msgctxt "@info:status"
 msgid "Installed"
 msgstr "Встановлено"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:61
+#, fuzzy, kde-format
+#| msgctxt "@action:button as in, 'update all items'"
+#| msgid "Update All"
+msgctxt "@action:button"
+msgid "Update all"
+msgstr "Оновити всі"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:71
+#: discover/qml/InstallApplicationButton.qml:52
+#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:88
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Checking for updates..."
+msgctxt "@info:status"
+msgid "Checking for updates…"
+msgstr "Шукаємо оновлення…"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:92
+#, kde-format
+msgctxt "@info:status %1 is a time"
+msgid "%1 left"
+msgstr ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:93
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Updating..."
+msgctxt "@info:status"
+msgid "Updating…"
+msgstr "Оновлюємо…"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:96
+#, kde-format
+msgctxt "@info %2 is a size like 20 MB"
+msgid "1 update · %2"
+msgid_plural "%1 updates · %2"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: discover/bigscreen/qml/UpdatesPage.qml:108
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Restart and Install Updates"
+msgctxt "@info"
+msgid "Restart to finish installing updates."
+msgstr "Перезапустити і встановити оновлення"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:155
+#, fuzzy, kde-format
+#| msgid "%1. %2"
+msgctxt "@info a percentage"
+msgid "%1%"
+msgstr "%1. %2"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:175
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "The system is up to date"
+msgctxt "@info"
+msgid "Everything is up to date"
+msgstr "Система не потребує оновлення"
+
+#: discover/bigscreen/qml/UpdatesPage.qml:176
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Last checked %1 ago."
+msgctxt "@info %1 is a date"
+msgid "Last checked %1"
+msgstr "Останню перевірку було здійснено %1 тому."
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -1517,13 +1602,6 @@ msgctxt "@action:button remove application"
 msgid "Remove"
 msgstr "Вилучити"
 
-#: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
-#, kde-format
-msgctxt "@action:button"
-msgid "Cancel"
-msgstr "Скасувати"
-
 #: discover/qml/InstalledPage.qml:15
 #, kde-format
 msgctxt "@title:window page title"
@@ -2040,10 +2118,13 @@ msgid "Update All"
 msgstr "Оновити всі"
 
 #: discover/qml/UpdatesPage.qml:193
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Updates will be installed after the system is restarted"
 msgctxt "@info"
-msgid "A pending update will be installed when restarting the system."
-msgstr "Оновлення з черги буде встановлено після перезавантаження системи."
+msgid ""
+"Some of these updates will be installed next time the system is restarted."
+msgstr "Оновлення буде встановлено після перезапуску системи"
 
 #: discover/qml/UpdatesPage.qml:214
 #, kde-format
@@ -2180,6 +2261,18 @@ msgstr "Момент останнього оновлення є невідоми
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Скасувати"
+
+#~ msgctxt "@title"
+#~ msgid "Browse"
+#~ msgstr "Навігація"
+
+#~ msgctxt "@title"
+#~ msgid "Library"
+#~ msgstr "Бібліотека"
+
+#~ msgctxt "@info"
+#~ msgid "A pending update will be installed when restarting the system."
+#~ msgstr "Оновлення з черги буде встановлено після перезавантаження системи."
 
 #~ msgctxt "The app does not provide any licenses"
 #~ msgid "Unknown"
@@ -2604,18 +2697,6 @@ msgstr "Скасувати"
 #~ msgstr "Отримуємо…"
 
 #~ msgctxt "@info"
-#~ msgid "Checking for updates..."
-#~ msgstr "Шукаємо оновлення…"
-
-#~ msgctxt "@info"
-#~ msgid "Updating..."
-#~ msgstr "Оновлюємо…"
-
-#~ msgctxt "@info"
-#~ msgid "The system is up to date"
-#~ msgstr "Система не потребує оновлення"
-
-#~ msgctxt "@info"
 #~ msgid "No updates"
 #~ msgstr "Немає оновлень"
 
@@ -2761,10 +2842,6 @@ msgstr "Скасувати"
 #~ msgstr "Оновлення системи"
 
 #~ msgctxt "@info"
-#~ msgid "Last checked %1 ago."
-#~ msgstr "Останню перевірку було здійснено %1 тому."
-
-#~ msgctxt "@info"
 #~ msgid "The last check for updates was over a week ago."
 #~ msgstr "Останній пошук оновлень було виконано понад тиждень тому."
 
@@ -2831,9 +2908,6 @@ msgstr "Скасувати"
 
 #~ msgid "%1 (Binary)"
 #~ msgstr "%1 (бінарне)"
-
-#~ msgid "%1. %2"
-#~ msgstr "%1. %2"
 
 #~ msgid "Popularity Contest"
 #~ msgstr "Рейтинг популярності"
