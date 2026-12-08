@@ -485,7 +485,7 @@ void PackageKitBackend::addPackage(PackageKit::Transaction::Info info, const QSt
         m_packagesToAdd.insert(makePackageId(packageName), pk);
     }
     for (auto resource : std::as_const(r)) {
-        static_cast<PackageKitResource *>(resource)->addPackageId(info, packageId, arch);
+        resource->addPackageId(info, packageId, arch);
     }
 }
 
@@ -566,7 +566,7 @@ T PackageKitBackend::resourcesByPackageNames(const W &pkgnames) const
         const QStringList app_names = m_packages.packageToApp.value(pkg_name, QStringList());
         if (app_names.isEmpty()) {
             auto pkgId = makePackageId(pkg_name);
-            auto resource = qobject_cast<PackageKitResource *>(m_packages.packages.value(pkgId));
+            auto resource = m_packages.packages.value(pkgId);
             if (!resource) {
                 resource = m_packagesToAdd.value(pkgId);
             }
@@ -752,20 +752,20 @@ ResultsStream *PackageKitBackend::search(const AbstractResourcesBackend::Filters
                                  kTransform<QVector<StreamResult>>(upgradeablePackages())); // No need for it to be a PKResultsStream
     } else if (filter.state == AbstractResource::Installed) {
         return processAllPackages(u"PackageKitStream-installed"_s, [this, filter = filter](PKResultsStream *stream) {
-            const auto toResolve = kFilter<QVector<AbstractResource *>>(m_packages.packages, needsResolveFilter);
+            const auto toResolve = kFilter<QVector<PackageKitResource *>>(m_packages.packages, needsResolveFilter);
 
-            auto installedAndNameFilter = [filter](AbstractResource *resource) {
-                return resource->state() >= AbstractResource::Installed && !qobject_cast<PackageKitResource *>(resource)->isCritical()
+            auto installedAndNameFilter = [filter](PackageKitResource *resource) {
+                return resource->state() >= AbstractResource::Installed && !resource->isCritical()
                     && (resource->name().contains(filter.search, Qt::CaseInsensitive)
                         || resource->packageName().compare(filter.search, Qt::CaseInsensitive) == 0);
             };
             bool furtherSearch = false;
             if (!toResolve.isEmpty()) {
-                resolvePackages(kTransform<QStringList>(toResolve, [](AbstractResource *resource) {
+                resolvePackages(kTransform<QStringList>(toResolve, [](PackageKitResource *resource) {
                     return resource->packageName();
                 }));
                 connect(m_resolveTransaction, &PKResolveTransaction::allFinished, this, [stream, toResolve, installedAndNameFilter] {
-                    const auto resolved = kFilter<QVector<AbstractResource *>>(toResolve, installedAndNameFilter);
+                    const auto resolved = kFilter<QVector<PackageKitResource *>>(toResolve, installedAndNameFilter);
                     if (!resolved.isEmpty()) {
                         Q_EMIT stream->resourcesFound(kTransform<QVector<StreamResult>>(resolved, [](auto resource) {
                             return StreamResult(resource, 0);
@@ -798,10 +798,8 @@ ResultsStream *PackageKitBackend::search(const AbstractResourcesBackend::Filters
         });
     } else if (filter.search.isEmpty() && !filter.category) {
         return processAllPackages(u"PackageKitStream-all"_s, [this](PKResultsStream *stream) {
-            auto resources = kFilter<QVector<AbstractResource *>>(m_packages.packages, [](AbstractResource *resource) {
-                auto pkResource = qobject_cast<PackageKitResource *>(resource);
-                // Neither PackageKitResource or its subclass AppPackageKitResource can have type == ApplicationSupport
-                return resource->type() != AbstractResource::System && pkResource && !pkResource->isCritical() && !pkResource->extendsItself();
+            auto resources = kFilter<QVector<PackageKitResource *>>(m_packages.packages, [](PackageKitResource *pkResource) {
+                return pkResource->type() != AbstractResource::System && !pkResource->isCritical() && !pkResource->extendsItself();
             });
             stream->sendResources(kTransform<QVector<StreamResult>>(resources, [](auto resource) {
                 return StreamResult(resource, 0);
