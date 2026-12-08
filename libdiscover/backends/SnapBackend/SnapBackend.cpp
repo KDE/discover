@@ -261,8 +261,11 @@ void SnapBackend::checkForUpdates()
                 res->updateSizes();
             }
         }
+        // The stream deletes itself after this callback. Report completion now.
+        m_updatesFetcher.clear();
         Q_EMIT contentsChanged();
     });
+    Q_EMIT fetchingUpdatesProgressChanged();
 }
 
 QString SnapBackend::displayName() const
