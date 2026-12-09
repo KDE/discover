@@ -826,8 +826,8 @@ ResultsStream *PackageKitBackend::search(const AbstractResourcesBackend::Filters
             connect(watcher, &QFutureWatcher<AppStream::ComponentBox>::finished, stream, [this, stream, filter, futureComponents]() {
                 QSet<QString> ids;
                 AppStream::ComponentBox components = futureComponents.result();
-                kFilterInPlace<AppStream::ComponentBox>(components, [&ids](const AppStream::Component &component) {
-                    if (ids.contains(component.id())) {
+                kFilterInPlace<AppStream::ComponentBox>(components, [&ids, filterPlatform = filter.filterPlatform](const AppStream::Component &component) {
+                    if (ids.contains(component.id()) || (filterPlatform && !AppStreamUtils::supportsPlatform(component))) {
                         return false;
                     }
                     ids.insert(component.id());

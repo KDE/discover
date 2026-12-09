@@ -55,6 +55,7 @@ class DISCOVERCOMMON_EXPORT ResourcesProxyModel : public QAbstractListModel, pub
     Q_PROPERTY(QString originFilter READ originFilter WRITE setOriginFilter)
     Q_PROPERTY(AbstractResource::State stateFilter READ stateFilter WRITE setStateFilter NOTIFY stateFilterChanged)
     Q_PROPERTY(bool filterMinimumState READ filterMinimumState WRITE setFilterMinimumState NOTIFY filterMinimumStateChanged)
+    Q_PROPERTY(bool filterPlatform READ filterPlatform WRITE setFilterPlatform NOTIFY filterPlatformChanged)
     Q_PROPERTY(QString mimeTypeFilter READ mimeTypeFilter WRITE setMimeTypeFilter)
     Q_PROPERTY(AbstractResourcesBackend *backendFilter READ backendFilter WRITE setBackendFilter)
     Q_PROPERTY(QString search READ lastSearch WRITE setSearch NOTIFY searchChanged)
@@ -117,6 +118,8 @@ public:
     }
     void setFilterMinimumState(bool filterMinimumState);
     bool filterMinimumState() const;
+    void setFilterPlatform(bool filterPlatform);
+    bool filterPlatform() const;
 
     std::shared_ptr<Category> filteredCategory() const;
     QString filteredCategoryName() const;
@@ -210,5 +213,6 @@ Q_SIGNALS:
     void resourcesUrlChanged(const QUrl &url);
     void countChanged();
     void filterMinimumStateChanged(bool filterMinimumState);
+    void filterPlatformChanged(bool filterPlatform);
     void categorizeChanged();
 };

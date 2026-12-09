@@ -203,6 +203,7 @@ DiscoverPage {
                     backendFilter: Discover.ResourcesModel.currentApplicationBackend
                     sortRole: Discover.ResourcesProxyModel.ReleaseDateRole
                     sortOrder: Qt.DescendingOrder
+                    filterPlatform: true
                 }
             }
         }
@@ -228,6 +229,7 @@ DiscoverPage {
                     backendFilter: Discover.ResourcesModel.currentApplicationBackend
                     sortRole: Discover.ResourcesProxyModel.SortableRatingRole
                     sortOrder: Qt.DescendingOrder
+                    filterPlatform: true
                 }
             }
             delegate: GridApplicationDelegate {
@@ -283,6 +285,7 @@ DiscoverPage {
                     backendFilter: Discover.ResourcesModel.currentApplicationBackend
                     sortRole: Discover.ResourcesProxyModel.SortableRatingRole
                     sortOrder: Qt.DescendingOrder
+                    filterPlatform: true
                 }
             }
             delegate: GridApplicationDelegate {
