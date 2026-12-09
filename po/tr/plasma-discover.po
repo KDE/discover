@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: extragear-sysadmin-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-13 20:52+0000\n"
-"PO-Revision-Date: 2026-12-03 20:50+0300\n"
+"PO-Revision-Date: 2026-12-08 17:03+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -254,32 +254,44 @@ msgid "Available modes:\n"
 msgstr "Kullanılabilir kipler:\n"
 
 #: discover/qml/AddonsView.qml:28 discover/qml/Navigation.qml:60
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title, addons page, %1 is app name"
+#| msgid "Addons for %1"
 msgid "Addons for %1"
-msgstr "%1 için eklentiler"
+msgstr "%1 için Eklentiler"
 
 #: discover/qml/AddonsView.qml:80
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button show more"
+#| msgid "More…"
 msgid "More…"
 msgstr "Daha Fazla…"
 
 #: discover/qml/AddonsView.qml:89
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button install/remove addons"
+#| msgid "Apply Changes"
 msgid "Apply Changes"
 msgstr "Değişiklikleri Uygula"
 
 #: discover/qml/AddonsView.qml:97
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button revert changes, don't install/remove addons"
+#| msgid "Reset"
 msgid "Reset"
 msgstr "Sıfırla"
 
 #: discover/qml/AddSourceDialog.qml:21
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title %1 is display name e.g. Flatpak"
+#| msgid "Add New %1 Repository"
 msgid "Add New %1 Repository"
 msgstr "Yeni %1 Deposu Ekle"
 
 #: discover/qml/AddSourceDialog.qml:45
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button add repository"
+#| msgid "Add"
 msgid "Add"
 msgstr "Ekle"
 
@@ -287,12 +299,16 @@ msgstr "Ekle"
 #: discover/qml/InstallApplicationButton.qml:51
 #: discover/qml/ProgressView.qml:163 discover/qml/SourcesPage.qml:207
 #: discover/qml/UpdatesPage.qml:317 discover/qml/WebflowDialog.qml:41
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Cancel"
 msgid "Cancel"
 msgstr "İptal"
 
 #: discover/qml/ApplicationDelegate.qml:162
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "No ratings"
 msgid "No ratings"
 msgstr "Derecelendirme yok"
 
@@ -457,7 +473,9 @@ msgid "From %1"
 msgstr "Kaynak: %1"
 
 #: discover/qml/ApplicationPage.qml:208
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@option:radio %1 is source, %2 is version"
+#| msgid "%1 - %2"
 msgid "%1 - %2"
 msgstr "%1 — %2"
 
@@ -480,19 +498,25 @@ msgid "Screenshots not available for %1"
 msgstr "%1 için ekran görüntüleri kullanılamıyor"
 
 #: discover/qml/ApplicationPage.qml:436
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group heading for changelog"
+#| msgid "What’s New"
 msgid "What’s New"
 msgstr "Neler Yeni"
 
 #: discover/qml/ApplicationPage.qml:469
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group heading for reviews"
+#| msgid "Reviews"
 msgid "Reviews"
 msgstr "İncelemeler"
 
 #: discover/qml/ApplicationPage.qml:480
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:status %1 is app/addon name"
+#| msgid "Loading reviews for %1"
 msgid "Loading reviews for %1"
-msgstr "%1 incelemeleri yükleniyor"
+msgstr "%1 incelemeleri yükleniyor…"
 
 #: discover/qml/ApplicationPage.qml:489
 #, kde-format
@@ -513,12 +537,16 @@ msgid "Install to write a review"
 msgstr "İnceleme yazmak için uygulamayı kurun"
 
 #: discover/qml/ApplicationPage.qml:501 discover/qml/ApplicationPage.qml:545
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button placeholdermessage helpfulAction"
+#| msgid "Write a Review"
 msgid "Write a Review"
 msgstr "İnceleme Yaz"
 
 #: discover/qml/ApplicationPage.qml:501 discover/qml/ApplicationPage.qml:545
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button placeholdermessage helpfulAction installs app"
+#| msgid "Install to Write a Review"
 msgid "Install to Write a Review"
 msgstr "İnceleme Yazmak için Kur"
 
@@ -529,7 +557,9 @@ msgid "Show All Reviews"
 msgstr "Tüm İncelemeleri Göster"
 
 #: discover/qml/ApplicationPage.qml:571
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group title for link section"
+#| msgid "External Links"
 msgctxt "@title"
 msgid "External Links"
 msgstr "Dış Bağlantılar"
@@ -541,60 +571,80 @@ msgid "Read the FAQ"
 msgstr "Sıkça sorulan soruları oku"
 
 #: discover/qml/ApplicationPage.qml:600
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button open web URL"
+#| msgid "Read the full documentation"
 msgctxt "@info text of a web URL"
 msgid "Read the full documentation"
 msgstr "Belgelendirmeyi oku"
 
 #: discover/qml/ApplicationPage.qml:611
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button open web URL"
+#| msgid "Visit the project’s website"
 msgctxt "@info text of a web URL"
 msgid "Visit the project’s website"
 msgstr "Projenin web sitesini ziyaret et"
 
 #: discover/qml/ApplicationPage.qml:621
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button open web URL"
+#| msgid "Donate to the project"
 msgctxt "@info text of a web URL"
 msgid "Donate to the project"
 msgstr "Projeye bağış yap"
 
 #: discover/qml/ApplicationPage.qml:631
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button open web URL"
+#| msgid "Report a bug"
 msgctxt "@info text of a web URL"
 msgid "Report a bug"
 msgstr "Hata bildir"
 
 #: discover/qml/ApplicationPage.qml:641
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button open web URL"
+#| msgid "Start contributing"
 msgctxt "@info text of a web URL"
 msgid "Start contributing"
 msgstr "Katkıda bulunmaya başla"
 
 #: discover/qml/ApplicationPage.qml:651
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button open web URL"
+#| msgid "Help with translations"
 msgctxt "@info text of a web URL"
 msgid "Help with translations"
 msgstr "Çevirilere yardım et"
 
 #: discover/qml/ApplicationPage.qml:661
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button open web URL"
+#| msgid "Contact the developers"
 msgctxt "@info text of a web URL"
 msgid "Contact the developers"
 msgstr "Geliştiricilerle iletişime geç"
 
 #: discover/qml/ApplicationPage.qml:671
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button open web URL"
+#| msgid "Browse the source code"
 msgctxt "@info text of a web URL"
 msgid "Browse the source code"
 msgstr "Kaynak koduna bak"
 
 #: discover/qml/ApplicationPage.qml:700
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "title:window overlay title"
+#| msgid "All Licenses"
 msgid "All Licenses"
 msgstr "Tüm Lisanslar"
 
 #: discover/qml/ApplicationPage.qml:738
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window dialog"
+#| msgid "Content Rating"
 msgid "Content Rating"
 msgstr "İçerik Derecelendirmesi"
 
@@ -606,7 +656,9 @@ msgstr "Lisans Bilgisi"
 
 #: discover/qml/ApplicationPageFullComponent.qml:114
 #: discover/qml/ApplicationPageStickyComponent.qml:46
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info As in 'this app is made by an unknown author'"
+#| msgid "Unknown author"
 msgctxt "As in 'this app is made by an unknown author'"
 msgid "Unknown author"
 msgstr "Bilinmeyen yazar"
@@ -626,18 +678,25 @@ msgid "No ratings yet"
 msgstr "Henüz derecelendirme yok"
 
 #: discover/qml/ApplicationPageFullComponent.qml:196
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label"
+#| msgid "Version:"
 msgctxt "@info"
 msgid "Version:"
 msgstr "Sürüm:"
 
 #: discover/qml/ApplicationPageFullComponent.qml:214
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label"
+#| msgid "Size:"
 msgid "Size:"
 msgstr "Boyut:"
 
 #: discover/qml/ApplicationPageFullComponent.qml:242
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "label"
+#| msgid "License:"
+#| msgid_plural "Licenses:"
 msgctxt "@info"
 msgid "License:"
 msgid_plural "Licenses:"
@@ -658,25 +717,34 @@ msgid "What does this mean?"
 msgstr "Bu ne anlama gelir?"
 
 #: discover/qml/ApplicationPageFullComponent.qml:348
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button Show all licenses of the package"
+#| msgid "All licenses…"
 msgctxt "Show all licenses of the package"
 msgid "All licenses…"
-msgstr "Tüm lisanslar…"
+msgstr "Tüm Lisanslar…"
 
 #: discover/qml/ApplicationPageFullComponent.qml:361
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@label The app is suitable for people of the following ages or older"
+#| msgid "Ages:"
 msgctxt "@info The app is suitable for people of the following ages or older"
 msgid "Ages:"
 msgstr "Yaş:"
 
 #: discover/qml/ApplicationPageFullComponent.qml:380
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info As in, the app is suitable for everyone"
+#| msgid "Everyone"
 msgctxt "@item As in, the app is suitable for everyone"
 msgid "Everyone"
 msgstr "Herkes"
 
 #: discover/qml/ApplicationPageFullComponent.qml:382
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info minimum age to use an app"
+#| msgid "%1+"
 msgctxt "@item %1 is a person's age in number of years"
 msgid "%1+"
 msgstr "+%1"
@@ -694,26 +762,37 @@ msgid "Scroll to top"
 msgstr "Yukarı sar"
 
 #: discover/qml/ApplicationsListPage.qml:57
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title %2 is search term %3 number of results"
+#| msgid "Search: %2 - %3 item"
+#| msgid_plural "Search: %2 - %3 items"
 msgid "Search: %2 - %3 item"
 msgid_plural "Search: %2 - %3 items"
 msgstr[0] "Ara: %2 — %3 Öge"
 msgstr[1] "Ara: %2 — %3 Öge"
 
 #: discover/qml/ApplicationsListPage.qml:59
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title %1 is search term"
+#| msgid "Search: %1"
 msgid "Search: %1"
 msgstr "Ara: %1"
 
 #: discover/qml/ApplicationsListPage.qml:63
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title %2 is name %1 number of results"
+#| msgid "%2 - %1 item"
+#| msgid_plural "%2 - %1 items"
 msgid "%2 - %1 item"
 msgid_plural "%2 - %1 items"
 msgstr[0] "%2 — %1 Öge"
 msgstr[1] "%2 — %1 Öge"
 
 #: discover/qml/ApplicationsListPage.qml:69
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title %1 is number of results"
+#| msgid "Search - %1 item"
+#| msgid_plural "Search - %1 items"
 msgid "Search - %1 item"
 msgid_plural "Search - %1 items"
 msgstr[0] "Ara — %1 Öge"
@@ -721,28 +800,38 @@ msgstr[1] "Ara — %1 Öge"
 
 #: discover/qml/ApplicationsListPage.qml:71
 #: discover/qml/ApplicationsListPage.qml:302
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Search"
 msgid "Search"
 msgstr "Ara"
 
 #: discover/qml/ApplicationsListPage.qml:102 discover/qml/ReviewsPage.qml:141
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label listbox-like menu %1 is current value (e.g. Relevance)"
+#| msgid "Sort: %1"
 msgid "Sort: %1"
 msgstr "Sırala: %1"
 
 #: discover/qml/ApplicationsListPage.qml:107
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inmenu Search results most relevant to the search query"
+#| msgid "Relevance"
 msgctxt "Search results most relevant to the search query"
 msgid "Relevance"
 msgstr "Uygunluk"
 
 #: discover/qml/ApplicationsListPage.qml:118
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inmenu sort by name"
+#| msgid "Name"
 msgid "Name"
 msgstr "Ad"
 
 #: discover/qml/ApplicationsListPage.qml:129
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inmenu sort by number of reviews"
+#| msgid "Number of reviews"
 msgid "Number of reviews"
 msgstr "İnceleme sayısı"
 
@@ -753,25 +842,33 @@ msgid "Rating"
 msgstr "Derecelendirme"
 
 #: discover/qml/ApplicationsListPage.qml:151
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label"
+#| msgid "Size"
 msgid "Size"
 msgstr "Boyut"
 
 #: discover/qml/ApplicationsListPage.qml:162
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inmenu sort by release date"
+#| msgid "Release date"
 msgid "Release date"
 msgstr "Yayım tarihi"
 
 #: discover/qml/ApplicationsListPage.qml:178
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inmenu"
+#| msgid "Group by Type"
 msgctxt "@info"
 msgid "Group by Type"
 msgstr "Türe Göre Grupla"
 
 #: discover/qml/ApplicationsListPage.qml:248
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:status placeholdermessage text"
+#| msgid "Nothing found"
 msgid "Nothing found"
-msgstr "Hiçbir şey bulunamadı"
+msgstr "Bulunan bir şey yok"
 
 #: discover/qml/ApplicationsListPage.qml:256
 #, kde-format
@@ -812,7 +909,9 @@ msgstr ""
 "incelenmemiştir. Dikkatli kullanın."
 
 #: discover/qml/ApplicationsListPage.qml:317
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:status"
+#| msgid "Still looking…"
 msgid "Still looking…"
 msgstr "Aranıyor…"
 
@@ -823,7 +922,9 @@ msgid "Home"
 msgstr "Başlangıç"
 
 #: discover/qml/BrowsingPage.qml:54
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info placeholdermessage text"
+#| msgid "Unable to load applications"
 msgid "Unable to load applications"
 msgstr "Uygulamalar yüklenemiyor"
 
@@ -908,68 +1009,98 @@ msgid "Next Screenshot"
 msgstr "Sonraki Ekran Görüntüsü"
 
 #: discover/qml/DiscoverDrawer.qml:163
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip for badge with update counts"
+#| msgid "Security updates available"
 msgid "Security updates available"
-msgstr "Güvenlik güncellemeleri kullanılabilir"
+msgstr "Kullanılabilir güvenlik güncellemeleri var"
 
 #: discover/qml/DiscoverDrawer.qml:164
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip for badge with update counts"
+#| msgid "Updates available"
 msgid "Updates available"
 msgstr "Kullanılabilir güncelleştirmeler var"
 
 #: discover/qml/DiscoverWindow.qml:51
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:usagetip"
+#| msgid "Running as <em>root</em> is discouraged and unnecessary."
 msgid "Running as <em>root</em> is discouraged and unnecessary."
-msgstr "<em>kök</em> olarak çalışmak tavsiye edilmez ve gereksizdir."
+msgstr "<em>Kök</em> olarak çalışmak tavsiye edilmez ve gereksizdir."
 
 #: discover/qml/DiscoverWindow.qml:74
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action in sidebar, opens featured page"
+#| msgid "&Home"
 msgid "&Home"
-msgstr "&Başlangıç"
+msgstr "Ana &Sayfa"
 
 #: discover/qml/DiscoverWindow.qml:84
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:placeholder for search field"
+#| msgid "&Search"
 msgid "&Search"
 msgstr "&Ara"
 
 #: discover/qml/DiscoverWindow.qml:92
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action in sidebar, opens page of installed apps"
+#| msgid "&Installed"
 msgid "&Installed"
 msgstr "&Kurulu"
 
 #: discover/qml/DiscoverWindow.qml:104
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action and @info:status in sidebar, opens updates page, currently "
+#| "downloading things"
+#| msgid "&Updates (Fetching…)"
 msgid "&Updates (Fetching…)"
 msgstr "&Güncellemeler (Getiriliyor…)"
 
 #: discover/qml/DiscoverWindow.qml:105
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action in sidebar, opens updates page"
+#| msgid "&Updates"
 msgid "&Updates"
 msgstr "&Güncellemeler"
 
 #: discover/qml/DiscoverWindow.qml:113
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action opens about page"
+#| msgid "&About"
 msgid "&About"
 msgstr "&Hakkında"
 
 #: discover/qml/DiscoverWindow.qml:121
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action opens settings page"
+#| msgid "S&ettings"
 msgid "S&ettings"
-msgstr "A&yarlar"
+msgstr "Ayar&lar"
 
 #: discover/qml/DiscoverWindow.qml:174 discover/qml/DiscoverWindow.qml:369
 #: discover/qml/DiscoverWindow.qml:481
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window title for error page"
+#| msgid "Error"
 msgid "Error"
 msgstr "Hata"
 
 #: discover/qml/DiscoverWindow.qml:178
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:status error message"
+#| msgid "Unable to find resource: %1"
 msgid "Unable to find resource: %1"
-msgstr "Kaynak bulunamadı: %1"
+msgstr "Özkaynak bulunamadı: %1"
 
 #: discover/qml/DiscoverWindow.qml:276 discover/qml/SourcesPage.qml:201
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:button generic proceed dialog for various situations with custom "
+#| "message"
+#| msgid "Proceed"
 msgid "Proceed"
 msgstr "Sürdür"
 
@@ -993,17 +1124,27 @@ msgid ""
 msgstr "Uygulamalar kurmak ve sistemi güncellemek için bir ağa bağlanın."
 
 #: discover/qml/DiscoverWindow.qml:369
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@title:window error message dialog with technical detail, %1 is total "
+#| "number of errors, %2 is current error"
+#| msgid "Error %2 of %1"
 msgid "Error %1 of %2"
-msgstr "Hata %1/%2"
+msgstr "Hata %2/%1"
 
 #: discover/qml/DiscoverWindow.qml:369 discover/qml/UpdatesPage.qml:47
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window error message dialog without technical detail"
+#| msgid "Update Issue"
 msgid "Update Issue"
 msgstr "Güncelleme Sorunu"
 
 #: discover/qml/DiscoverWindow.qml:380
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info error message dialog content without technical detail"
+#| msgid ""
+#| "There was an issue during the update or installation process. Please try "
+#| "again later."
 msgid ""
 "There was an issue during the update or installation process. Please try "
 "again later."
@@ -1018,28 +1159,40 @@ msgid "Show Previous"
 msgstr "Öncekini Göster"
 
 #: discover/qml/DiscoverWindow.qml:427
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button next error if there are multiple"
+#| msgid "Show Next"
 msgctxt "@action:button"
 msgid "Show Next"
 msgstr "Sonrakini Göster"
 
 #: discover/qml/DiscoverWindow.qml:439 discover/qml/UpdatesPage.qml:69
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button switches technical details on"
+#| msgid "See Technical Details"
 msgid "See Technical Details"
 msgstr "Teknik Ayrıntıları Gör"
 
 #: discover/qml/DiscoverWindow.qml:447
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button copy error"
+#| msgid "Copy to Clipboard"
 msgid "Copy to Clipboard"
 msgstr "Panoya Kopyala"
 
 #: discover/qml/Feedback.qml:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Submit Usage Information"
 msgid "Submit Usage Information"
 msgstr "Kullanım Bilgisini Gönder"
 
 #: discover/qml/Feedback.qml:15
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip"
+#| msgid ""
+#| "Sends anonymized usage information to KDE so we can better understand our "
+#| "users. For more information see https://kde.org/privacypolicy-apps.php."
 msgid ""
 "Sends anonymized usage information to KDE so we can better understand our "
 "users. For more information see https://kde.org/privacypolicy-apps.php."
@@ -1049,27 +1202,39 @@ msgstr ""
 "apps.php."
 
 #: discover/qml/Feedback.qml:20
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info status passive notification"
+#| msgid "Submitting usage information…"
 msgid "Submitting usage information…"
 msgstr "Kullanım bilgileri gönderiliyor…"
 
 #: discover/qml/Feedback.qml:20
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button on passive notification, opens feedback kcm"
+#| msgid "Configure"
 msgid "Configure"
 msgstr "Yapılandır"
 
 #: discover/qml/Feedback.qml:24
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Configure Feedback…"
 msgid "Configure Feedback…"
 msgstr "Geri Bildirimi Yapılandır…"
 
 #: discover/qml/Feedback.qml:31 discover/qml/SourcesPage.qml:23
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Configure Updates…"
 msgid "Configure Updates…"
 msgstr "Güncellemeleri Yapılandır…"
 
 #: discover/qml/Feedback.qml:60
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:usagetip passive notification"
+#| msgid ""
+#| "You can help KDE improve Discover by sharing anonymous information on how "
+#| "you use it."
 msgid ""
 "You can help KDE improve Discover by sharing anonymous information on how "
 "you use it."
@@ -1078,17 +1243,23 @@ msgstr ""
 "Keşfet’i geliştirmesine yardımcı olabilirsiniz."
 
 #: discover/qml/Feedback.qml:60
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button on passive notification, opens feedback kcm"
+#| msgid "Contribute…"
 msgid "Contribute…"
 msgstr "Katkıda Bulun…"
 
 #: discover/qml/Feedback.qml:65
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info passive notification"
+#| msgid "We are looking for your feedback!"
 msgid "We are looking for your feedback!"
 msgstr "Geri bildiriminizi bekliyoruz!"
 
 #: discover/qml/Feedback.qml:65
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button on passive notification, opens url in browser"
+#| msgid "Participate…"
 msgid "Participate…"
 msgstr "Katıl…"
 
@@ -1105,7 +1276,8 @@ msgid "Install from %1"
 msgstr "%1 Konumundan Kur"
 
 #: discover/qml/InstallApplicationButton.qml:35
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Install"
 msgctxt "@action:button"
 msgid "Install"
 msgstr "Kur"
@@ -1121,96 +1293,139 @@ msgid "Installed"
 msgstr "Kurulu"
 
 #: discover/qml/Navigation.qml:36
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title %1 is mimetype description"
+#| msgid "Resources for “%1”"
 msgid "Resources for “%1”"
-msgstr "“%1” için özkaynaklar"
+msgstr "“%1” için Özkaynaklar"
 
 #: discover/qml/ProgressView.qml:29
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:button opens progress overlay sheet, %1 is percentage completion"
+#| msgid "Tasks (%1%)"
 msgid "Tasks (%1%)"
-msgstr "Görevler (%​%1)"
+msgstr "Görevler (%%1)"
 
 #: discover/qml/ProgressView.qml:30 discover/qml/ProgressView.qml:60
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button opens progress overlay sheet"
+#| msgid "Tasks"
 msgid "Tasks"
 msgstr "Görevler"
 
 #: discover/qml/ProgressView.qml:145
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info TransactioName - TransactionStatus: speed, remaining time"
+#| msgid "%1: %2, %3 remaining"
 msgctxt "TransactioName - TransactionStatus: speed, remaining time"
 msgid "%1: %2, %3 remaining"
 msgstr "%1: %2, %3 kaldı"
 
 #: discover/qml/ProgressView.qml:152
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info TransactioName - TransactionStatus: speed"
+#| msgid "%1: %2"
 msgctxt "TransactioName - TransactionStatus: speed"
 msgid "%1: %2"
 msgstr "%1: %2"
 
 #: discover/qml/Rating.qml:119
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@item:inmenu sort by highest-rated apps"
+#| msgid "Rating"
 msgid "Rating"
 msgstr "Derecelendirme"
 
 #: discover/qml/ReviewDelegate.qml:58
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info reviewer name not given"
+#| msgid "unknown reviewer"
 msgid "unknown reviewer"
 msgstr "bilinmeyen değerlendirici"
 
 #: discover/qml/ReviewDelegate.qml:59
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info %1 is summary, %2 is author name"
+#| msgid "<b>%1</b> by %2"
 msgid "<b>%1</b> by %2"
-msgstr "<b>%1</b>, %2"
+msgstr "<b>%1</b>, %2 tarafından"
 
 #: discover/qml/ReviewDelegate.qml:59
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info % is comment author name"
+#| msgid "Comment by %1"
 msgid "Comment by %1"
 msgstr "%1 yorumu"
 
 #: discover/qml/ReviewDelegate.qml:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info %1 is version number of reviewed app"
+#| msgid "Version: %1"
 msgid "Version: %1"
 msgstr "Sürüm: %1"
 
 #: discover/qml/ReviewDelegate.qml:73
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info version number of reviewed app unknown"
+#| msgid "Version: unknown"
 msgid "Version: unknown"
 msgstr "Sürüm: Bilinmiyor"
 
 #: discover/qml/ReviewDelegate.qml:87
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info %1 of %2 total voters consider this review useful"
+#| msgid "Votes: %1 out of %2"
 msgid "Votes: %1 out of %2"
 msgstr "Oylar: %1/%2"
 
 #: discover/qml/ReviewDelegate.qml:94
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label:group for pair of buttons Yes/No"
+#| msgid "Was this review useful?"
 msgid "Was this review useful?"
 msgstr "Bu inceleme yararlı oldu mu?"
 
 #: discover/qml/ReviewDelegate.qml:106
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:button useful review Keep this string as short as humanly possible"
+#| msgid "Yes"
 msgctxt "Keep this string as short as humanly possible"
 msgid "Yes"
 msgstr "Evet"
 
 #: discover/qml/ReviewDelegate.qml:123
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:button review not useful Keep this string as short as humanly "
+#| "possible"
+#| msgid "No"
 msgctxt "Keep this string as short as humanly possible"
 msgid "No"
 msgstr "Hayır"
 
 #: discover/qml/ReviewDialog.qml:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window page title, %1 ia app name"
+#| msgid "Reviewing %1"
 msgid "Reviewing %1"
-msgstr "%1 inceleniyor"
+msgstr "%1 İnceleniyor"
 
 #: discover/qml/ReviewDialog.qml:33
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Submit review"
 msgid "Submit review"
-msgstr "İnceleme gönder"
+msgstr "İnceleme Gönder"
 
 #: discover/qml/ReviewDialog.qml:48
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:usagetip %1 is app name"
+#| msgid ""
+#| "If you love %1, tell people what’s great about it! Focus on "
+#| "functionality, usability, and appearance. If the app didn’t meet your "
+#| "needs, explain why."
 msgid ""
 "If you love %1, tell people what’s great about it! Focus on functionality, "
 "usability, and appearance. If the app didn’t meet your needs, explain why."
@@ -1266,17 +1481,23 @@ msgstr ""
 "açıklayın."
 
 #: discover/qml/ReviewDialog.qml:120
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Rating:"
 msgid "Rating:"
 msgstr "Derecelendirme:"
 
 #: discover/qml/ReviewDialog.qml:125
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Name:"
 msgid "Name:"
 msgstr "Ad:"
 
 #: discover/qml/ReviewDialog.qml:133
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Title:"
 msgid "Title:"
 msgstr "Başlık:"
 
@@ -1313,48 +1534,66 @@ msgstr ""
 "sikim,çöküyor,çalışmıyor"
 
 #: discover/qml/ReviewDialog.qml:193
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:usagetip rating not set yet"
+#| msgid "Enter a rating"
 msgid "Enter a rating"
 msgstr "Bir derecelendirme girin"
 
 #: discover/qml/ReviewDialog.qml:196
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:usagetip title not set yet"
+#| msgid "Write the title"
 msgid "Write the title"
 msgstr "Başlığı yazın"
 
 #: discover/qml/ReviewDialog.qml:199
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:usagetip no review text"
+#| msgid "Write the review"
 msgid "Write the review"
 msgstr "Bir inceleme yazın"
 
 #: discover/qml/ReviewDialog.qml:202
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:usagetip review text too short"
+#| msgid "Keep writing…"
 msgid "Keep writing…"
 msgstr "Yazmayı sürdürün…"
 
 #: discover/qml/ReviewDialog.qml:205
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:usagetip review text too long"
+#| msgid "Too long!"
 msgid "Too long!"
-msgstr "Çok uzun!"
+msgstr "Pek uzun!"
 
 #: discover/qml/ReviewDialog.qml:208
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:usagetip name not set yet"
+#| msgid "Insert a name"
 msgctxt "@info:usagetip"
 msgid "Insert a name"
 msgstr "Bir ad ekleyin"
 
 #: discover/qml/ReviewsPage.qml:43
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title window page title %1 is app name"
+#| msgid "Reviews for %1"
 msgid "Reviews for %1"
 msgstr "%1 İncelemeleri"
 
 #: discover/qml/ReviewsPage.qml:105
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Write a Review…"
 msgid "Write a Review…"
 msgstr "İnceleme Yaz…"
 
 #: discover/qml/ReviewsPage.qml:118
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:usagetip"
+#| msgid "Install this app to write a review"
 msgid "Install this app to write a review"
 msgstr "İnceleme yazmak için bu uygulamayı sisteminize kurun"
 
@@ -1377,19 +1616,25 @@ msgid "Highest Ratings"
 msgstr "En Yüksek Dereceli"
 
 #: discover/qml/ReviewsStats.qml:53
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info how many reviews"
+#| msgid "%1 reviews"
 msgctxt "how many reviews"
 msgid "%1 reviews"
 msgstr "%1 inceleme"
 
 #: discover/qml/ReviewsStats.qml:76
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "widest character in the language, just for metrics, not used in UI"
+#| msgid "M"
 msgctxt "widest character in the language"
 msgid "M"
 msgstr "M"
 
 #: discover/qml/ReviewsStats.qml:167
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid "Unknown reviewer"
 msgid "Unknown reviewer"
 msgstr "Bilinmeyen değerlendirici"
 
@@ -1406,62 +1651,86 @@ msgid "„"
 msgstr "„"
 
 #: discover/qml/SearchField.qml:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:placeholder for search field"
+#| msgid "Search…"
 msgid "Search…"
 msgstr "Ara…"
 
 #: discover/qml/SearchField.qml:26
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:placeholder for search field, %1 is category"
+#| msgid "Search in “%1”…"
 msgid "Search in “%1”…"
 msgstr "“%1” içinde ara…"
 
 #: discover/qml/SourcesPage.qml:19
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Settings"
 msgid "Settings"
 msgstr "Ayarlar"
 
 #: discover/qml/SourcesPage.qml:116
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info this source is the default"
+#| msgid "Default Source"
 msgid "Default Source"
-msgstr "Öntanımlı Kaynak"
+msgstr "Varsayılan Kaynak"
 
 #: discover/qml/SourcesPage.qml:124
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button add new package repository"
+#| msgid "Add Source…"
 msgid "Add Source…"
 msgstr "Kaynak Ekle…"
 
 #: discover/qml/SourcesPage.qml:151
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button mark source as default"
+#| msgid "Make Default"
 msgid "Make Default"
-msgstr "Öntanımlı Yap"
+msgstr "Varsayılan Yap"
 
 #: discover/qml/SourcesPage.qml:252
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip rank repository higher"
+#| msgid "Increase priority"
 msgid "Increase priority"
 msgstr "Önceliği artırın"
 
 #: discover/qml/SourcesPage.qml:258
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:status in passive notification %1, is repository name"
+#| msgid "Failed to increase “%1” preference"
 msgid "Failed to increase “%1” preference"
 msgstr "“%1” tercihi artırılamadı"
 
 #: discover/qml/SourcesPage.qml:264
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip rank repository lower"
+#| msgid "Decrease priority"
 msgid "Decrease priority"
 msgstr "Önceliği azaltın"
 
 #: discover/qml/SourcesPage.qml:270
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:status in passive notification, %1 is repository name"
+#| msgid "Failed to decrease “%1” preference"
 msgid "Failed to decrease “%1” preference"
 msgstr "“%1” tercihi azaltılamadı"
 
 #: discover/qml/SourcesPage.qml:276
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info;tooltip for button"
+#| msgid "Remove repository"
 msgid "Remove repository"
 msgstr "Depoyu kaldır"
 
 #: discover/qml/SourcesPage.qml:287
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button show packages in repository"
+#| msgid "Show contents"
 msgid "Show contents"
 msgstr "İçeriği göster"
 
@@ -1472,22 +1741,30 @@ msgid "Enable this source"
 msgstr "Bu kaynağı etkinleştir"
 
 #: discover/qml/SourcesPage.qml:330
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group for list of missing backends"
+#| msgid "Missing Backends"
 msgid "Missing Backends"
 msgstr "Eksik Arka Uçlar"
 
 #: discover/qml/UpdatesPage.qml:14
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Updates"
 msgid "Updates"
 msgstr "Güncellemeler"
 
 #: discover/qml/UpdatesPage.qml:47
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:window overlay"
+#| msgid "Technical details"
 msgid "Technical details"
-msgstr "Teknik ayrıntılar"
+msgstr "Teknik Ayrıntılar"
 
 #: discover/qml/UpdatesPage.qml:63
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info non-technical update error message"
+#| msgid "There was an issue installing this update. Please try again later."
 msgid "There was an issue installing this update. Please try again later."
 msgstr ""
 "Bu güncellemeyi kurarken bir sorun oluştu. Lütfen daha sonra yeniden deneyin."
@@ -1503,7 +1780,9 @@ msgstr ""
 "görünüyorsa lütfen bunu KDE’ye değil de %1 topluluğuna bildirin."
 
 #: discover/qml/UpdatesPage.qml:104
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button copy text to clipboard"
+#| msgid "Copy Text"
 msgid "Copy Text"
 msgstr "Metni Kopyala"
 
@@ -1542,17 +1821,23 @@ msgstr ""
 "kurulacak."
 
 #: discover/qml/UpdatesPage.qml:211
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button ignore inline error message"
+#| msgid "Ignore"
 msgid "Ignore"
 msgstr "Yok Say"
 
 #: discover/qml/UpdatesPage.qml:261
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button select all updates"
+#| msgid "Select All"
 msgid "Select All"
 msgstr "Tümünü Seç"
 
 #: discover/qml/UpdatesPage.qml:269
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@action:button deselect all updates"
+#| msgid "Select None"
 msgid "Select None"
 msgstr "Seçimleri Kaldır"
 
@@ -1587,7 +1872,9 @@ msgid "Quit Discover"
 msgstr "Keşfet’ten çık"
 
 #: discover/qml/UpdatesPage.qml:307
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:status total update side"
+#| msgid "Total size: %1"
 msgid "Total size: %1"
 msgstr "Toplam boyut: %1"
 
@@ -1598,7 +1885,9 @@ msgid "Restart and Install Updates"
 msgstr "Yeniden Başlat ve Kur"
 
 #: discover/qml/UpdatesPage.qml:529
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@info:status progress indicator, updates are being installed"
+#| msgid "Installing"
 msgid "Installing"
 msgstr "Kuruluyor"
 
@@ -1666,6 +1955,331 @@ msgstr "Güncellemeler denetlenmeli"
 msgctxt "@info"
 msgid "Time of last update unknown"
 msgstr "Son güncelleme zamanı bilinmiyor"
+
+#~ msgid "An application explorer for Plasma Bigscreen"
+#~ msgstr "Plasma Büyükekran için bir uygulama kâşifi"
+
+#~ msgid "Devin Lin"
+#~ msgstr "Devin Lin"
+
+#~ msgid "Update available"
+#~ msgstr "Kullanılabilir güncelleştirmeler var"
+
+#~ msgctxt "@label"
+#~ msgid "Version"
+#~ msgstr "Sürüm"
+
+#~ msgctxt "@label"
+#~ msgid "Source"
+#~ msgstr "Kaynak"
+
+#~ msgctxt "@label"
+#~ msgid "License"
+#~ msgstr "Lisans"
+
+#~ msgctxt "@label"
+#~ msgid "Released"
+#~ msgstr "Yayım tarihi"
+
+#~ msgctxt "@title"
+#~ msgid "Screenshots"
+#~ msgstr "Ekran Görüntüleri"
+
+#~ msgctxt "@info"
+#~ msgid "Screenshot %1 of %2"
+#~ msgstr "Ekran görüntüsü %1/%2"
+
+#~ msgctxt "@title"
+#~ msgid "About"
+#~ msgstr "Hakkında"
+
+#~ msgctxt "@action:button"
+#~ msgid "Show more"
+#~ msgstr "Daha Fazla Göster"
+
+#~ msgctxt "@title:window"
+#~ msgid "Remove %1?"
+#~ msgstr "Kaldır: %1?"
+
+#~ msgid "You can install it again later."
+#~ msgstr "Bunu daha sonra yeniden kurabilirsiniz."
+
+#~ msgctxt "@action:button"
+#~ msgid "Remove"
+#~ msgstr "Kaldır"
+
+#~ msgid "Unable to load apps"
+#~ msgstr "Uygulamalar yüklenemiyor"
+
+#~ msgid "Check your internet connection, or the sources in settings."
+#~ msgstr "İnternet bağlantınızı veya ayarlardan kaynakları denetleyin."
+
+#~ msgctxt "@title"
+#~ msgid "Featured"
+#~ msgstr "Öne Çıkan"
+
+#~ msgctxt "@title"
+#~ msgid "Most popular"
+#~ msgstr "En Popüler"
+
+#~ msgctxt "@title"
+#~ msgid "Watch"
+#~ msgstr "İzle"
+
+#~ msgctxt "@title"
+#~ msgid "Listen"
+#~ msgstr "Dinle"
+
+#~ msgctxt "@title"
+#~ msgid "Games"
+#~ msgstr "Oyunlar"
+
+#~ msgctxt "@title"
+#~ msgid "Emulators"
+#~ msgstr "Öykünücüler"
+
+#~ msgctxt "@title"
+#~ msgid "Recently updated"
+#~ msgstr "Son Güncellenen"
+
+#~ msgctxt "%1 is a status such as Downloading, %2 is a percentage"
+#~ msgid "%1 %2%"
+#~ msgstr "%1 %%2"
+
+#~ msgid "Loading…"
+#~ msgstr "Yükleniyor…"
+
+#~| msgid "Installed"
+#~ msgctxt "@title"
+#~ msgid "Installed"
+#~ msgstr "Kurulu"
+
+#~| msgctxt "@info"
+#~| msgid "No ratings yet"
+#~ msgctxt "@info"
+#~ msgid "No apps installed yet"
+#~ msgstr "Henüz kurulu uygulama yok"
+
+#~ msgctxt "@title %1 is the number of updates"
+#~ msgid "Updates (%1)"
+#~ msgstr "Güncellemeler (%1)"
+
+#~ msgctxt "@title"
+#~ msgid "Home"
+#~ msgstr "Ana Sayfa"
+
+#~ msgctxt "%1 is the current screenshot, %2 how many there are"
+#~ msgid "%1 / %2"
+#~ msgstr "%1 / %2"
+
+#~ msgid "Search for apps…"
+#~ msgstr "Uygulamalar ara…"
+
+#~ msgid "No apps found for “%1”"
+#~ msgstr "“%1” için bulunan uygulama yok"
+
+#~ msgid "Search apps"
+#~ msgstr "Uygulamaları ara"
+
+#~ msgctxt "@action:button"
+#~ msgid "Check for updates"
+#~ msgstr "Güncellemeleri Denetle"
+
+#~ msgid "1 update available"
+#~ msgid_plural "%1 updates available"
+#~ msgstr[0] "1 güncelleştirme var"
+#~ msgstr[1] "%1 güncelleştirme var"
+
+#~ msgid "Look for new versions of your apps and system"
+#~ msgstr "Sisteminizin ve kurulu uygulamalarınızın yeni sürümlerini alın"
+
+#~ msgctxt "@title"
+#~ msgid "Appearance"
+#~ msgstr "Görünüş"
+
+#~ msgctxt "@info:status the app has an update"
+#~ msgid "Update"
+#~ msgstr "Güncelleme"
+
+#~ msgctxt "@info:status"
+#~ msgid "Installed"
+#~ msgstr "Kurulu"
+
+#~| msgctxt "@action:button as in, 'update all items'"
+#~| msgid "Update All"
+#~ msgctxt "@action:button"
+#~ msgid "Update all"
+#~ msgstr "Tümünü Güncelle"
+
+#~| msgctxt "@action:button"
+#~| msgid "Check for updates"
+#~ msgctxt "@info:status"
+#~ msgid "Checking for updates…"
+#~ msgstr "Güncellemeler denetleniyor…"
+
+#~ msgctxt "@info:status %1 is a time"
+#~ msgid "%1 left"
+#~ msgstr "%1 kaldı"
+
+#~| msgid "Loading…"
+#~ msgctxt "@info:status"
+#~ msgid "Updating…"
+#~ msgstr "Güncelleniyor…"
+
+#~ msgctxt "@info %2 is a size like 20 MB"
+#~ msgid "1 update · %2"
+#~ msgid_plural "%1 updates · %2"
+#~ msgstr[0] "1 güncelleme · %2"
+#~ msgstr[1] "%1 güncelleme · %2"
+
+#~ msgctxt "@info"
+#~ msgid "Restart to finish installing updates."
+#~ msgstr "Güncellemeleri kurmayı bitirmek için yeniden başlatın."
+
+#~ msgctxt "@info a percentage"
+#~ msgid "%1%"
+#~ msgstr "%%1"
+
+#~ msgctxt "@info"
+#~ msgid "Everything is up to date"
+#~ msgstr "Her şey güncel"
+
+#~ msgctxt "@info %1 is a date"
+#~ msgid "Last checked %1"
+#~ msgstr "En son %1 tarihinde denetlendi"
+
+#~ msgctxt "@action:button cancel adding repository"
+#~ msgid "Cancel"
+#~ msgstr "İptal"
+
+#~ msgctxt "@info %1 is number of ratings"
+#~ msgid "(%1)"
+#~ msgstr "(%1)"
+
+#~ msgctxt "@action:button"
+#~ msgid "Write a Review"
+#~ msgstr "İnceleme Yaz"
+
+#~ msgctxt "@action:button installs app"
+#~ msgid "Install to Write a Review"
+#~ msgstr "İnceleme Yazmak için Kur"
+
+#~ msgctxt "@action:button open web URL"
+#~ msgid "Read the documentation"
+#~ msgstr "Belgelendirmeyi oku"
+
+#~ msgctxt "@info"
+#~ msgid "The app does not provide any licenses"
+#~ msgstr "Bu uygulama, herhangi bir lisans sağlamıyor"
+
+#~ msgctxt "@info %1 is a person's age in number of years"
+#~ msgid "%1+"
+#~ msgstr "+%1"
+
+#~ msgctxt "@title:window page title"
+#~ msgid "Search"
+#~ msgstr "Ara"
+
+#~ msgctxt "@item:inmenu sort by size"
+#~ msgid "Size"
+#~ msgstr "Boyut"
+
+#~ msgctxt "@info placeholdermessage text"
+#~ msgid "Search"
+#~ msgstr "Ara…"
+
+#~ msgctxt ""
+#~ "@action:button generic proceed dialog for various situations with custom "
+#~ "message"
+#~ msgid "Cancel"
+#~ msgstr "İptal"
+
+#~ msgctxt ""
+#~ "@title:window error message dialog with technical detail, single error"
+#~ msgid "Error"
+#~ msgstr "Hata"
+
+#~ msgctxt "@title:window error dialog for distribution-related errors"
+#~ msgid "Error"
+#~ msgstr "Hata"
+
+#~ msgctxt "@action:button install application"
+#~ msgid "Install"
+#~ msgstr "Kur"
+
+#~ msgctxt "@action:button remove application"
+#~ msgid "Remove"
+#~ msgstr "Kaldır"
+
+#~ msgctxt "@title:window page title"
+#~ msgid "Installed"
+#~ msgstr "Kurulu"
+
+#~ msgctxt "@title:window page title %1 is app name"
+#~ msgid "Addons for %1"
+#~ msgstr "%1 için Eklentiler"
+
+#~ msgctxt "@title:window overlay sheet title"
+#~ msgid "Tasks"
+#~ msgstr "Görevler"
+
+#~ msgctxt "@action:button stop in-progress transaction"
+#~ msgid "Cancel"
+#~ msgstr "İptal"
+
+#~ msgctxt "@label;slider accessible description"
+#~ msgid "Rating"
+#~ msgstr "Derecelendirme"
+
+#~ msgctxt ""
+#~ "@label for listbox-like menu %1 is sort criterion e.g. most relevant"
+#~ msgid "Sort: %1"
+#~ msgstr "Sırala: %1"
+
+#~ msgctxt "@title:window page title"
+#~ msgid "Settings"
+#~ msgstr "Ayarlar"
+
+#~ msgctxt "@action:inmenu opens updates kcm"
+#~ msgid "Configure Updates…"
+#~ msgstr "Güncellemeleri Yapılandır…"
+
+#~ msgctxt "@action:button"
+#~ msgid "Proceed"
+#~ msgstr "Sürdür"
+
+#~ msgctxt "@title:window page title"
+#~ msgid "Updates"
+#~ msgstr "Güncellemeler"
+
+#~ msgctxt "@title:window overlay"
+#~ msgid "Update Issue"
+#~ msgstr "Güncelleme Sorunu"
+
+#~ msgctxt "@action:button switches to technical detail view"
+#~ msgid "See Technical Details"
+#~ msgstr "Teknik Ayrıntıları Gör"
+
+#~| msgctxt "@info"
+#~| msgid "Updates will be installed after the system is restarted"
+#~ msgctxt "@info"
+#~ msgid ""
+#~ "Some of these updates will be installed next time the system is restarted."
+#~ msgstr ""
+#~ "Bu güncellemelerden bazıları, sistemin bir sonraki yeniden başlatılışında "
+#~ "kurulacak."
+
+#~ msgctxt "@action:button cancel Flatpak webflow"
+#~ msgid "Cancel"
+#~ msgstr "İptal"
+
+#~ msgctxt "@title"
+#~ msgid "Browse"
+#~ msgstr "Göz At"
+
+#~ msgctxt "@title"
+#~ msgid "Library"
+#~ msgstr "Kitaplık"
 
 #~ msgctxt "@item:inlistbox after updates complete, quit"
 #~ msgid "Quit"
