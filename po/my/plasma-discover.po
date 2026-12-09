@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 03:56+0000\n"
+"POT-Creation-Date: 2026-12-08 01:05+0000\n"
 "PO-Revision-Date: 2021-09-19 20:01+0630\n"
 "Last-Translator: ဇေယျာလွင် <lw1nzayar@yandex.com>\n"
 "Language-Team: Burmese <kde-i18n-doc@kde.org>\n"
@@ -358,7 +358,7 @@ msgstr "အကုန်အပ်ဒိတ်တင်မည်"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:71
 #: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
+#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:324
 #, fuzzy, kde-format
 #| msgid "Cancel"
 msgctxt "@action:button"
@@ -2183,64 +2183,64 @@ msgctxt "@action:button deselect all updates"
 msgid "Select None"
 msgstr ""
 
-#: discover/qml/UpdatesPage.qml:291
+#: discover/qml/UpdatesPage.qml:295
 #, kde-format
 msgctxt "@info After updates complete, shut down/restart/quit"
 msgid "After updates complete:"
 msgstr ""
 
-#: discover/qml/UpdatesPage.qml:297
+#: discover/qml/UpdatesPage.qml:301
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, do nothing"
 msgid "Do nothing"
 msgstr ""
 
-#: discover/qml/UpdatesPage.qml:298
+#: discover/qml/UpdatesPage.qml:302
 #, fuzzy, kde-format
 #| msgid "Restart Now"
 msgctxt "@item:inlistbox after updates complete, restart"
 msgid "Restart"
 msgstr "ယခုချက်ချင်းပြန်စတင်မည်"
 
-#: discover/qml/UpdatesPage.qml:299
+#: discover/qml/UpdatesPage.qml:303
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, shut down"
 msgid "Shut down"
 msgstr ""
 
-#: discover/qml/UpdatesPage.qml:300
+#: discover/qml/UpdatesPage.qml:304
 #, fuzzy, kde-format
 #| msgid "Discover"
 msgctxt "@item:inlistbox after updates complete, quit Discover"
 msgid "Quit Discover"
 msgstr "ဒစ်(စ)ကာဗာ"
 
-#: discover/qml/UpdatesPage.qml:310
+#: discover/qml/UpdatesPage.qml:314
 #, kde-format
 msgctxt "@info:status total update side"
 msgid "Total size: %1"
 msgstr ""
 
-#: discover/qml/UpdatesPage.qml:340
+#: discover/qml/UpdatesPage.qml:344
 #, kde-format
 msgctxt "@action:button"
 msgid "Restart and Install Updates"
 msgstr ""
 
-#: discover/qml/UpdatesPage.qml:532
+#: discover/qml/UpdatesPage.qml:536
 #, fuzzy, kde-format
 #| msgid "Installing"
 msgctxt "@info:status progress indicator, updates are being installed"
 msgid "Installing"
 msgstr "တပ်ဆင်နေသည်"
 
-#: discover/qml/UpdatesPage.qml:548
+#: discover/qml/UpdatesPage.qml:552
 #, kde-format
 msgctxt "@info This update is from the following source"
 msgid "From:"
 msgstr ""
 
-#: discover/qml/UpdatesPage.qml:565
+#: discover/qml/UpdatesPage.qml:569
 #, kde-format
 msgctxt ""
 "%1 is the backend that provides this app, %2 is the specific repository or "
@@ -2248,26 +2248,26 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr ""
 
-#: discover/qml/UpdatesPage.qml:577
+#: discover/qml/UpdatesPage.qml:581
 #, fuzzy, kde-format
 #| msgid "More Information…"
 msgctxt "@action:button minimize the length of this label"
 msgid "More Info…"
 msgstr "နောက်ထပ်အချက်အလက်များ…"
 
-#: discover/qml/UpdatesPage.qml:649
+#: discover/qml/UpdatesPage.qml:653
 #, kde-format
 msgctxt "@info"
 msgid "Fetching updates…"
 msgstr "အပ်ဒိတ်များရယူနေသည်…"
 
-#: discover/qml/UpdatesPage.qml:664
+#: discover/qml/UpdatesPage.qml:668
 #, kde-format
 msgctxt "@info"
 msgid "Updates"
 msgstr "အပ်ဒိတ်များ"
 
-#: discover/qml/UpdatesPage.qml:674
+#: discover/qml/UpdatesPage.qml:678
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid "The updates will be installed the next time the system is restarted"
@@ -2275,26 +2275,26 @@ msgctxt "@info"
 msgid "Updates will be installed after the system is restarted"
 msgstr "စစ်စတမ်နောက်အခါပြန်စတင်သည့်အခါ အပ်ဒိတ်များကို တပ်ဆင်သွားမည်"
 
-#: discover/qml/UpdatesPage.qml:676
+#: discover/qml/UpdatesPage.qml:680
 #, kde-format
 msgctxt "@info"
 msgid "You can keep using the system if you’re not ready to restart yet."
 msgstr ""
 
-#: discover/qml/UpdatesPage.qml:681 discover/qml/UpdatesPage.qml:688
-#: discover/qml/UpdatesPage.qml:695
+#: discover/qml/UpdatesPage.qml:685 discover/qml/UpdatesPage.qml:692
+#: discover/qml/UpdatesPage.qml:699
 #, kde-format
 msgctxt "@info"
 msgid "Up to date"
 msgstr "နောက်ဆုံးပေါ်"
 
-#: discover/qml/UpdatesPage.qml:702
+#: discover/qml/UpdatesPage.qml:706
 #, kde-format
 msgctxt "@info"
 msgid "Should check for updates"
 msgstr "အပ်ဒိတ်ရှိ၊မရှိ စစ်ဆေးသင့်"
 
-#: discover/qml/UpdatesPage.qml:709
+#: discover/qml/UpdatesPage.qml:713
 #, kde-format
 msgctxt "@info"
 msgid "Time of last update unknown"

@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 03:56+0000\n"
-"PO-Revision-Date: 2026-12-02 00:03+0100\n"
+"POT-Creation-Date: 2026-12-08 01:05+0000\n"
+"PO-Revision-Date: 2026-12-08 13:11+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -217,19 +217,16 @@ msgstr "Instalar"
 
 #: discover/bigscreen/qml/InstalledPage.qml:14
 #: discover/bigscreen/qml/Main.qml:33
-#, fuzzy, kde-format
-#| msgid "Installed"
+#, kde-format
 msgctxt "@title"
 msgid "Installed"
-msgstr "Instalado"
+msgstr "Instalada"
 
 #: discover/bigscreen/qml/InstalledPage.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "No ratings yet"
+#, kde-format
 msgctxt "@info"
 msgid "No apps installed yet"
-msgstr "Todavía sin evaluaciones"
+msgstr "No ha instalado ninguna aplicación"
 
 #: discover/bigscreen/qml/Main.qml:19
 #, kde-format
@@ -323,79 +320,68 @@ msgid "Installed"
 msgstr "Instalada"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action:button as in, 'update all items'"
-#| msgid "Update All"
+#, kde-format
 msgctxt "@action:button"
 msgid "Update all"
 msgstr "Actualizar todo"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:71
 #: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
+#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:324
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "Cancelar"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:88
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Check for updates"
+#, kde-format
 msgctxt "@info:status"
 msgid "Checking for updates…"
-msgstr "Comprobar actualizaciones"
+msgstr "Comprobando actualizaciones…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:92
 #, kde-format
 msgctxt "@info:status %1 is a time"
 msgid "%1 left"
-msgstr ""
+msgstr "Queda %1"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:93
-#, fuzzy, kde-format
-#| msgid "Loading…"
+#, kde-format
 msgctxt "@info:status"
 msgid "Updating…"
-msgstr "Cargando…"
+msgstr "Actualizando…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:96
 #, kde-format
 msgctxt "@info %2 is a size like 20 MB"
 msgid "1 update · %2"
 msgid_plural "%1 updates · %2"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "1 actualización · %2"
+msgstr[1] "%1 actualizaciones · %2"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:108
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Restart and Install Updates"
+#, kde-format
 msgctxt "@info"
 msgid "Restart to finish installing updates."
-msgstr "Reiniciar e instalar las actualizaciones"
+msgstr "Reinicie para terminar de instalar las actualizaciones."
 
 #: discover/bigscreen/qml/UpdatesPage.qml:155
-#, fuzzy, kde-format
-#| msgctxt "@info minimum age to use an app"
-#| msgid "%1+"
+#, kde-format
 msgctxt "@info a percentage"
 msgid "%1%"
-msgstr "%1+"
+msgstr "%1 %"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:175
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Fetching updates…"
+#, kde-format
 msgctxt "@info"
 msgid "Everything is up to date"
-msgstr "Obteniendo actualizaciones…"
+msgstr "Todo está actualizado"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:176
 #, kde-format
 msgctxt "@info %1 is a date"
 msgid "Last checked %1"
-msgstr ""
+msgstr "Última comprobación: %1"
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -2095,13 +2081,13 @@ msgid "Update All"
 msgstr "Actualizar todo"
 
 #: discover/qml/UpdatesPage.qml:193
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Updates will be installed after the system is restarted"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Some of these updates will be installed next time the system is restarted."
-msgstr "Las actualizaciones se instalarán tras reiniciar el sistema"
+msgstr ""
+"Algunas de estas actualizaciones se instalarán la próxima vez que reinicie "
+"el sistema."
 
 #: discover/qml/UpdatesPage.qml:214
 #, kde-format
@@ -2121,61 +2107,61 @@ msgctxt "@action:button deselect all updates"
 msgid "Select None"
 msgstr "No seleccionar nada"
 
-#: discover/qml/UpdatesPage.qml:291
+#: discover/qml/UpdatesPage.qml:295
 #, kde-format
 msgctxt "@info After updates complete, shut down/restart/quit"
 msgid "After updates complete:"
 msgstr "Tras completar las actualizaciones:"
 
-#: discover/qml/UpdatesPage.qml:297
+#: discover/qml/UpdatesPage.qml:301
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, do nothing"
 msgid "Do nothing"
 msgstr "No hacer nada"
 
-#: discover/qml/UpdatesPage.qml:298
+#: discover/qml/UpdatesPage.qml:302
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, restart"
 msgid "Restart"
 msgstr "Reiniciar"
 
-#: discover/qml/UpdatesPage.qml:299
+#: discover/qml/UpdatesPage.qml:303
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, shut down"
 msgid "Shut down"
 msgstr "Apagar"
 
-#: discover/qml/UpdatesPage.qml:300
+#: discover/qml/UpdatesPage.qml:304
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, quit Discover"
 msgid "Quit Discover"
 msgstr "Salir de Discover"
 
-#: discover/qml/UpdatesPage.qml:310
+#: discover/qml/UpdatesPage.qml:314
 #, kde-format
 msgctxt "@info:status total update side"
 msgid "Total size: %1"
 msgstr "Tamaño total: %1"
 
-#: discover/qml/UpdatesPage.qml:340
+#: discover/qml/UpdatesPage.qml:344
 #, kde-format
 msgctxt "@action:button"
 msgid "Restart and Install Updates"
 msgstr "Reiniciar e instalar las actualizaciones"
 
-#: discover/qml/UpdatesPage.qml:532
+#: discover/qml/UpdatesPage.qml:536
 #, kde-format
 msgctxt "@info:status progress indicator, updates are being installed"
 msgid "Installing"
 msgstr "Instalando"
 
-#: discover/qml/UpdatesPage.qml:548
+#: discover/qml/UpdatesPage.qml:552
 #, kde-format
 msgctxt "@info This update is from the following source"
 msgid "From:"
 msgstr "De:"
 
-#: discover/qml/UpdatesPage.qml:565
+#: discover/qml/UpdatesPage.qml:569
 #, kde-format
 msgctxt ""
 "%1 is the backend that provides this app, %2 is the specific repository or "
@@ -2183,51 +2169,51 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: discover/qml/UpdatesPage.qml:577
+#: discover/qml/UpdatesPage.qml:581
 #, kde-format
 msgctxt "@action:button minimize the length of this label"
 msgid "More Info…"
 msgstr "Más información…"
 
-#: discover/qml/UpdatesPage.qml:649
+#: discover/qml/UpdatesPage.qml:653
 #, kde-format
 msgctxt "@info"
 msgid "Fetching updates…"
 msgstr "Obteniendo actualizaciones…"
 
-#: discover/qml/UpdatesPage.qml:664
+#: discover/qml/UpdatesPage.qml:668
 #, kde-format
 msgctxt "@info"
 msgid "Updates"
 msgstr "Actualizaciones"
 
-#: discover/qml/UpdatesPage.qml:674
+#: discover/qml/UpdatesPage.qml:678
 #, kde-format
 msgctxt "@info"
 msgid "Updates will be installed after the system is restarted"
 msgstr "Las actualizaciones se instalarán tras reiniciar el sistema"
 
-#: discover/qml/UpdatesPage.qml:676
+#: discover/qml/UpdatesPage.qml:680
 #, kde-format
 msgctxt "@info"
 msgid "You can keep using the system if you’re not ready to restart yet."
 msgstr ""
 "Puede seguir usando el sistema si todavía no está preparado para reiniciar."
 
-#: discover/qml/UpdatesPage.qml:681 discover/qml/UpdatesPage.qml:688
-#: discover/qml/UpdatesPage.qml:695
+#: discover/qml/UpdatesPage.qml:685 discover/qml/UpdatesPage.qml:692
+#: discover/qml/UpdatesPage.qml:699
 #, kde-format
 msgctxt "@info"
 msgid "Up to date"
 msgstr "Actualizado"
 
-#: discover/qml/UpdatesPage.qml:702
+#: discover/qml/UpdatesPage.qml:706
 #, kde-format
 msgctxt "@info"
 msgid "Should check for updates"
 msgstr "Se deben comprobar las actualizaciones"
 
-#: discover/qml/UpdatesPage.qml:709
+#: discover/qml/UpdatesPage.qml:713
 #, kde-format
 msgctxt "@info"
 msgid "Time of last update unknown"
@@ -2238,15 +2224,3 @@ msgstr "Tiempo desconocido desde la última actualización"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Cancelar"
-
-#~ msgctxt "@title"
-#~ msgid "Browse"
-#~ msgstr "Explorar"
-
-#~ msgctxt "@title"
-#~ msgid "Library"
-#~ msgstr "Biblioteca"
-
-#~ msgctxt "@info"
-#~ msgid "A pending update will be installed when restarting the system."
-#~ msgstr "Una actualización pendiente se instalará al reiniciar el sistema."

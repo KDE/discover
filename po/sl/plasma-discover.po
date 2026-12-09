@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 03:56+0000\n"
-"PO-Revision-Date: 2026-12-02 11:29+0100\n"
+"POT-Creation-Date: 2026-12-08 01:05+0000\n"
+"PO-Revision-Date: 2026-12-08 07:24+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -218,19 +218,16 @@ msgstr "Namesti"
 
 #: discover/bigscreen/qml/InstalledPage.qml:14
 #: discover/bigscreen/qml/Main.qml:33
-#, fuzzy, kde-format
-#| msgid "Installed"
+#, kde-format
 msgctxt "@title"
 msgid "Installed"
 msgstr "Nameščeno"
 
 #: discover/bigscreen/qml/InstalledPage.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "No ratings yet"
+#, kde-format
 msgctxt "@info"
 msgid "No apps installed yet"
-msgstr "Ni še ocen"
+msgstr "Še ni nameščenih aplikacij"
 
 #: discover/bigscreen/qml/Main.qml:19
 #, kde-format
@@ -326,81 +323,70 @@ msgid "Installed"
 msgstr "Nameščeno"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action:button as in, 'update all items'"
-#| msgid "Update All"
+#, kde-format
 msgctxt "@action:button"
 msgid "Update all"
 msgstr "Posodobi vse"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:71
 #: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
+#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:324
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "Prekliči"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:88
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Check for updates"
+#, kde-format
 msgctxt "@info:status"
 msgid "Checking for updates…"
-msgstr "Preveri posodobitve"
+msgstr "Preverjanje za posodobitvami..."
 
 #: discover/bigscreen/qml/UpdatesPage.qml:92
 #, kde-format
 msgctxt "@info:status %1 is a time"
 msgid "%1 left"
-msgstr ""
+msgstr "%1 preostala"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:93
-#, fuzzy, kde-format
-#| msgid "Loading…"
+#, kde-format
 msgctxt "@info:status"
 msgid "Updating…"
-msgstr "Nalaganje…"
+msgstr "Posodabljanje…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:96
 #, kde-format
 msgctxt "@info %2 is a size like 20 MB"
 msgid "1 update · %2"
 msgid_plural "%1 updates · %2"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%1 posodobitev · %2"
+msgstr[1] "%1 posodobitev · %2"
+msgstr[2] "%1 posodobitvi · %2"
+msgstr[3] "%1 posodobitve · %2"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:108
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Restart and Install Updates"
+#, kde-format
 msgctxt "@info"
 msgid "Restart to finish installing updates."
-msgstr "Ponovno zaženi in namesti posodobitve"
+msgstr "Znova zaženite napravo za dokončanje namestitve posodobitev"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:155
-#, fuzzy, kde-format
-#| msgctxt "@info minimum age to use an app"
-#| msgid "%1+"
+#, kde-format
 msgctxt "@info a percentage"
 msgid "%1%"
-msgstr "%1+"
+msgstr "%1%"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:175
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Fetching updates…"
+#, kde-format
 msgctxt "@info"
 msgid "Everything is up to date"
-msgstr "Pridobivanje posodobitev …"
+msgstr "Vse je posodobljeno"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:176
 #, kde-format
 msgctxt "@info %1 is a date"
 msgid "Last checked %1"
-msgstr ""
+msgstr "Nazadnje preverjeno %1"
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -2100,13 +2086,13 @@ msgid "Update All"
 msgstr "Posodobi vse"
 
 #: discover/qml/UpdatesPage.qml:193
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Updates will be installed after the system is restarted"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Some of these updates will be installed next time the system is restarted."
-msgstr "Posodobitve bodo nameščene po ponovnem zagonu sistema"
+msgstr ""
+"Nekatere od teh posodobitev bodo nameščene ob naslednjem ponovnem zagonu "
+"sistema."
 
 #: discover/qml/UpdatesPage.qml:214
 #, kde-format
@@ -2126,61 +2112,61 @@ msgctxt "@action:button deselect all updates"
 msgid "Select None"
 msgstr "Ne izberi ničesar"
 
-#: discover/qml/UpdatesPage.qml:291
+#: discover/qml/UpdatesPage.qml:295
 #, kde-format
 msgctxt "@info After updates complete, shut down/restart/quit"
 msgid "After updates complete:"
 msgstr "Po dokončanju posodabljanja:"
 
-#: discover/qml/UpdatesPage.qml:297
+#: discover/qml/UpdatesPage.qml:301
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, do nothing"
 msgid "Do nothing"
 msgstr "Ne naredi ničesar"
 
-#: discover/qml/UpdatesPage.qml:298
+#: discover/qml/UpdatesPage.qml:302
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, restart"
 msgid "Restart"
 msgstr "Ponovno zaženi tačunalnik"
 
-#: discover/qml/UpdatesPage.qml:299
+#: discover/qml/UpdatesPage.qml:303
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, shut down"
 msgid "Shut down"
 msgstr "Izklopi računalnik"
 
-#: discover/qml/UpdatesPage.qml:300
+#: discover/qml/UpdatesPage.qml:304
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, quit Discover"
 msgid "Quit Discover"
 msgstr "Zapusti Discover"
 
-#: discover/qml/UpdatesPage.qml:310
+#: discover/qml/UpdatesPage.qml:314
 #, kde-format
 msgctxt "@info:status total update side"
 msgid "Total size: %1"
 msgstr "Skupna velikost: %1"
 
-#: discover/qml/UpdatesPage.qml:340
+#: discover/qml/UpdatesPage.qml:344
 #, kde-format
 msgctxt "@action:button"
 msgid "Restart and Install Updates"
 msgstr "Ponovno zaženi in namesti posodobitve"
 
-#: discover/qml/UpdatesPage.qml:532
+#: discover/qml/UpdatesPage.qml:536
 #, kde-format
 msgctxt "@info:status progress indicator, updates are being installed"
 msgid "Installing"
 msgstr "Nameščanje"
 
-#: discover/qml/UpdatesPage.qml:548
+#: discover/qml/UpdatesPage.qml:552
 #, kde-format
 msgctxt "@info This update is from the following source"
 msgid "From:"
 msgstr "Iz:"
 
-#: discover/qml/UpdatesPage.qml:565
+#: discover/qml/UpdatesPage.qml:569
 #, kde-format
 msgctxt ""
 "%1 is the backend that provides this app, %2 is the specific repository or "
@@ -2188,31 +2174,31 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: discover/qml/UpdatesPage.qml:577
+#: discover/qml/UpdatesPage.qml:581
 #, kde-format
 msgctxt "@action:button minimize the length of this label"
 msgid "More Info…"
 msgstr "Več informacij…"
 
-#: discover/qml/UpdatesPage.qml:649
+#: discover/qml/UpdatesPage.qml:653
 #, kde-format
 msgctxt "@info"
 msgid "Fetching updates…"
 msgstr "Pridobivanje posodobitev …"
 
-#: discover/qml/UpdatesPage.qml:664
+#: discover/qml/UpdatesPage.qml:668
 #, kde-format
 msgctxt "@info"
 msgid "Updates"
 msgstr "Posodobitve"
 
-#: discover/qml/UpdatesPage.qml:674
+#: discover/qml/UpdatesPage.qml:678
 #, kde-format
 msgctxt "@info"
 msgid "Updates will be installed after the system is restarted"
 msgstr "Posodobitve bodo nameščene po ponovnem zagonu sistema"
 
-#: discover/qml/UpdatesPage.qml:676
+#: discover/qml/UpdatesPage.qml:680
 #, kde-format
 msgctxt "@info"
 msgid "You can keep using the system if you’re not ready to restart yet."
@@ -2220,20 +2206,20 @@ msgstr ""
 "Sistem lahko še naprej uporabljate, če še niste pripravljeni na ponovni "
 "zagon."
 
-#: discover/qml/UpdatesPage.qml:681 discover/qml/UpdatesPage.qml:688
-#: discover/qml/UpdatesPage.qml:695
+#: discover/qml/UpdatesPage.qml:685 discover/qml/UpdatesPage.qml:692
+#: discover/qml/UpdatesPage.qml:699
 #, kde-format
 msgctxt "@info"
 msgid "Up to date"
 msgstr "Posodobljeno"
 
-#: discover/qml/UpdatesPage.qml:702
+#: discover/qml/UpdatesPage.qml:706
 #, kde-format
 msgctxt "@info"
 msgid "Should check for updates"
 msgstr "Preveriti bi morali za posodobitvami"
 
-#: discover/qml/UpdatesPage.qml:709
+#: discover/qml/UpdatesPage.qml:713
 #, kde-format
 msgctxt "@info"
 msgid "Time of last update unknown"

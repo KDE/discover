@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-07 03:56+0000\n"
+"POT-Creation-Date: 2026-12-08 01:05+0000\n"
 "PO-Revision-Date: 2026-06-27 13:14+0330\n"
 "Last-Translator: Sohrab Behdani <behdanisohrab@proton.me>\n"
 "Language-Team: Persian < kde-i18n-fa@kde.org>\n"
@@ -372,7 +372,7 @@ msgstr "به‌روزرسانی همه"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:71
 #: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:320
+#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:324
 #, fuzzy, kde-format
 #| msgid "Cancel"
 msgctxt "@action:button"
@@ -2388,64 +2388,64 @@ msgctxt "@action:button deselect all updates"
 msgid "Select None"
 msgstr "انتخاب هیچ"
 
-#: discover/qml/UpdatesPage.qml:291
+#: discover/qml/UpdatesPage.qml:295
 #, kde-format
 msgctxt "@info After updates complete, shut down/restart/quit"
 msgid "After updates complete:"
 msgstr "بعد از تکمیل به‌روزرسانی:"
 
-#: discover/qml/UpdatesPage.qml:297
+#: discover/qml/UpdatesPage.qml:301
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, do nothing"
 msgid "Do nothing"
 msgstr "هیچ کاری نکن"
 
-#: discover/qml/UpdatesPage.qml:298
+#: discover/qml/UpdatesPage.qml:302
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, restart"
 msgid "Restart"
 msgstr "باز راه‌اندازی"
 
-#: discover/qml/UpdatesPage.qml:299
+#: discover/qml/UpdatesPage.qml:303
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, shut down"
 msgid "Shut down"
 msgstr "خاموش کردن"
 
-#: discover/qml/UpdatesPage.qml:300
+#: discover/qml/UpdatesPage.qml:304
 #, fuzzy, kde-format
 #| msgid "Discover"
 msgctxt "@item:inlistbox after updates complete, quit Discover"
 msgid "Quit Discover"
 msgstr "فروشگاه نرم‌افزار"
 
-#: discover/qml/UpdatesPage.qml:310
+#: discover/qml/UpdatesPage.qml:314
 #, fuzzy, kde-format
 #| msgid "Total size: %1"
 msgctxt "@info:status total update side"
 msgid "Total size: %1"
 msgstr "اندازه کل: %1"
 
-#: discover/qml/UpdatesPage.qml:340
+#: discover/qml/UpdatesPage.qml:344
 #, kde-format
 msgctxt "@action:button"
 msgid "Restart and Install Updates"
 msgstr "باز راه‌اندازی و نصب به‌روزرسانی‌ها"
 
-#: discover/qml/UpdatesPage.qml:532
+#: discover/qml/UpdatesPage.qml:536
 #, fuzzy, kde-format
 #| msgid "Installing"
 msgctxt "@info:status progress indicator, updates are being installed"
 msgid "Installing"
 msgstr "در حال نصب"
 
-#: discover/qml/UpdatesPage.qml:548
+#: discover/qml/UpdatesPage.qml:552
 #, kde-format
 msgctxt "@info This update is from the following source"
 msgid "From:"
 msgstr "از:"
 
-#: discover/qml/UpdatesPage.qml:565
+#: discover/qml/UpdatesPage.qml:569
 #, kde-format
 msgctxt ""
 "%1 is the backend that provides this app, %2 is the specific repository or "
@@ -2453,31 +2453,31 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: discover/qml/UpdatesPage.qml:577
+#: discover/qml/UpdatesPage.qml:581
 #, kde-format
 msgctxt "@action:button minimize the length of this label"
 msgid "More Info…"
 msgstr "اطلاعات بیشتر:"
 
-#: discover/qml/UpdatesPage.qml:649
+#: discover/qml/UpdatesPage.qml:653
 #, kde-format
 msgctxt "@info"
 msgid "Fetching updates…"
 msgstr "دریافت به‌روزرسانی‌ها…"
 
-#: discover/qml/UpdatesPage.qml:664
+#: discover/qml/UpdatesPage.qml:668
 #, kde-format
 msgctxt "@info"
 msgid "Updates"
 msgstr "به‌روزرسانی‌ها"
 
-#: discover/qml/UpdatesPage.qml:674
+#: discover/qml/UpdatesPage.qml:678
 #, kde-format
 msgctxt "@info"
 msgid "Updates will be installed after the system is restarted"
 msgstr "به‌روزرسانی‌ها پس از باز راه‌اندازی سامانه نصب خواهند شد"
 
-#: discover/qml/UpdatesPage.qml:676
+#: discover/qml/UpdatesPage.qml:680
 #, fuzzy, kde-format
 #| msgctxt "@info"
 #| msgid "You can keep using the system if you're not ready to restart yet."
@@ -2486,20 +2486,20 @@ msgid "You can keep using the system if you’re not ready to restart yet."
 msgstr ""
 "اگر هنوز آماده باز راه‌اندازی نیستید، می‌توانید به کار با سامانه ادامه دهید."
 
-#: discover/qml/UpdatesPage.qml:681 discover/qml/UpdatesPage.qml:688
-#: discover/qml/UpdatesPage.qml:695
+#: discover/qml/UpdatesPage.qml:685 discover/qml/UpdatesPage.qml:692
+#: discover/qml/UpdatesPage.qml:699
 #, kde-format
 msgctxt "@info"
 msgid "Up to date"
 msgstr "به‌روز"
 
-#: discover/qml/UpdatesPage.qml:702
+#: discover/qml/UpdatesPage.qml:706
 #, kde-format
 msgctxt "@info"
 msgid "Should check for updates"
 msgstr "باید برای به‌روزرسانی‌ها بررسی شود"
 
-#: discover/qml/UpdatesPage.qml:709
+#: discover/qml/UpdatesPage.qml:713
 #, kde-format
 msgctxt "@info"
 msgid "Time of last update unknown"
