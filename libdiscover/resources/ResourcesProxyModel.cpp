@@ -495,6 +495,20 @@ bool ResourcesProxyModel::filterMinimumState() const
     return m_filters.filterMinimumState;
 }
 
+void ResourcesProxyModel::setFilterPlatform(bool filterPlatform)
+{
+    if (filterPlatform != m_filters.filterPlatform) {
+        m_filters.filterPlatform = filterPlatform;
+        invalidateFilter();
+        Q_EMIT filterPlatformChanged(m_filters.filterPlatform);
+    }
+}
+
+bool ResourcesProxyModel::filterPlatform() const
+{
+    return m_filters.filterPlatform;
+}
+
 QUrl ResourcesProxyModel::resourcesUrl() const
 {
     return m_filters.resourceUrl;
