@@ -18,10 +18,12 @@
 
 #include <QFile>
 #include <QProcess>
+#include <QScopeGuard>
 #include <QSettings>
 #include <QSignalSpy>
 #include <QStandardPaths>
 #include <QTest>
+#include <algorithm>
 #include <flatpak.h>
 
 // Should make sure it's available on all tested architectures
@@ -30,6 +32,18 @@ constexpr QLatin1StringView s_testId("com.github.xournalpp.xournalpp");
 class FlatpakTest : public QObject
 {
     Q_OBJECT
+
+    static auto restorePlatformOnExit()
+    {
+        return qScopeGuard([platform = qgetenv("PLASMA_PLATFORM")] {
+            if (platform.isNull()) {
+                qunsetenv("PLASMA_PLATFORM");
+            } else {
+                qputenv("PLASMA_PLATFORM", platform);
+            }
+        });
+    }
+
 public:
     AbstractResourcesBackend *backendByName(ResourcesModel *m, const QString &name)
     {
@@ -83,6 +97,26 @@ private Q_SLOTS:
         f.origin = QStringLiteral("flathub");
         auto resources = getResources(m_appBackend->search(f), true);
         QVERIFY(resources.count() > 0);
+    }
+
+    void testLibreOfficeFilteredOnMobile()
+    {
+        const auto restorePlatform = restorePlatformOnExit();
+
+        const auto isLibreOffice = [](const AbstractResource *resource) {
+            return resource->appstreamId() == QLatin1StringView("org.libreoffice.LibreOffice");
+        };
+
+        QVERIFY(qputenv("PLASMA_PLATFORM", "phone:handset"));
+        AbstractResourcesBackend::Filters filter;
+        filter.search = QStringLiteral("LibreOffice");
+        QVERIFY2(std::ranges::any_of(getResources(m_appBackend->search(filter)), isLibreOffice), "LibreOffice is missing from the unfiltered results");
+
+        filter.filterPlatform = true;
+        QVERIFY(!std::ranges::any_of(getResources(m_appBackend->search(filter)), isLibreOffice));
+
+        QVERIFY(qputenv("PLASMA_PLATFORM", "desktop"));
+        QVERIFY2(std::ranges::any_of(getResources(m_appBackend->search(filter)), isLibreOffice), "LibreOffice is missing from the filtered desktop results");
     }
 
     void testFlatpakrefWithoutExistingRemote()

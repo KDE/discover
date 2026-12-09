@@ -1619,6 +1619,10 @@ void triage(FlatpakResource *resource,
         return;
     }
 
+    if (filter.filterPlatform && !AppStreamUtils::supportsPlatform(resource->appstreamComponent())) {
+        return;
+    }
+
     if (filter.search.isEmpty() || matchById) {
         rest += resource;
     } else if (resource->name().contains(filter.search, Qt::CaseInsensitive)) {
@@ -1635,6 +1639,16 @@ void triage(FlatpakResource *resource,
 int FlatpakBackend::fetchingUpdatesProgress() const
 {
     return m_collector->progress();
+}
+
+static bool resourceFilterPlatform(FlatpakResource *r, const AbstractResourcesBackend::Filters &filter)
+{
+    return r && (!filter.filterPlatform || AppStreamUtils::supportsPlatform(r->appstreamComponent()));
+}
+
+static bool resourceFilterPlatform(FlatpakResource *r, bool filterPlatform)
+{
+    return r && (!filterPlatform || AppStreamUtils::supportsPlatform(r->appstreamComponent()));
 }
 
 ResultsStream *FlatpakBackend::search(const AbstractResourcesBackend::Filters &filter)
@@ -1679,7 +1693,7 @@ ResultsStream *FlatpakBackend::search(const AbstractResourcesBackend::Filters &f
                         flatpak_installation_get_installed_ref(installation, refKind, refName, refArch, refBranch, cancellable, &localError);
                     FLATPAK_BACKEND_YIELD
                     const auto resource = self->getAppForInstalledRef(installation, installedRef);
-                    if (resource) {
+                    if (resourceFilterPlatform(resource, filter)) {
                         resources.append(StreamResult(resource));
                     }
                 }
@@ -1687,6 +1701,11 @@ ResultsStream *FlatpakBackend::search(const AbstractResourcesBackend::Filters &f
                     for (const auto &source : std::as_const(self->m_flatpakSources)) {
                         if (source->m_pool) {
                             auto components = source->componentsByFlatpakId(filter.resourceUrl.path());
+                            if (filter.filterPlatform) {
+                                kFilterInPlace<AppStream::ComponentBox>(components, [](const auto &c) {
+                                    return AppStreamUtils::supportsPlatform(c);
+                                });
+                            }
                             resources.append(kTransform<QVector<StreamResult>>(components, [self, source](const AppStream::Component &comp) {
                                 return StreamResult(self->resourceForComponent(comp, source), comp.sortScore());
                             }));
@@ -1708,8 +1727,8 @@ ResultsStream *FlatpakBackend::search(const AbstractResourcesBackend::Filters &f
     } else if (!filter.resourceUrl.isEmpty()) {
         return new ResultsStream(QStringLiteral("FlatpakStream-void"), {});
     } else if (filter.state == AbstractResource::Upgradeable) {
-        return deferredResultStream(u"FlatpakStream-upgradeable"_s, [this](ResultsStream *stream) -> QCoro::Task<> {
-            return [](FlatpakBackend *self, ResultsStream *stream) -> QCoro::Task<> {
+        return deferredResultStream(u"FlatpakStream-upgradeable"_s, [this, filterPlatform = filter.filterPlatform](ResultsStream *stream) -> QCoro::Task<> {
+            return [](FlatpakBackend *self, ResultsStream *stream, bool filterPlatform) -> QCoro::Task<> {
                 FLATPAK_BACKEND_GUARD
 
                 const auto ret = co_await self->listInstalledRefsForUpdate();
@@ -1752,7 +1771,9 @@ ResultsStream *FlatpakBackend::search(const AbstractResourcesBackend::Filters &f
                                     if (!std::ranges::any_of(refs, [&parentId](auto ref) {
                                             return parentId == flatpak_ref_get_name(FLATPAK_REF(ref));
                                         })) {
-                                        resources.append(resource);
+                                        if (resourceFilterPlatform(resource, filterPlatform)) {
+                                            resources.append(resource);
+                                        }
                                     }
                                     continue;
                                 }
@@ -1766,6 +1787,8 @@ ResultsStream *FlatpakBackend::search(const AbstractResourcesBackend::Filters &f
                         if (resource) {
                             resource->setState(AbstractResource::Upgradeable, !fresh);
                             self->updateAppSize(resource);
+                        }
+                        if (resourceFilterPlatform(resource, filterPlatform)) {
                             if (resource->resourceType() == FlatpakResource::Runtime) {
                                 resources.prepend(resource);
                             } else {
@@ -1787,7 +1810,7 @@ ResultsStream *FlatpakBackend::search(const AbstractResourcesBackend::Filters &f
                 if (!resources.isEmpty()) {
                     Q_EMIT stream->resourcesFound(resources);
                 }
-            }(this, stream);
+            }(this, stream, filterPlatform);
         });
     } else if (filter.state == AbstractResource::Installed) {
         return deferredResultStream(u"FlatpakStream-installed"_s, [this, filter](ResultsStream *stream) -> QCoro::Task<> {
@@ -1822,6 +1845,9 @@ ResultsStream *FlatpakBackend::search(const AbstractResourcesBackend::Filters &f
                         }
                         if (!filter.search.isEmpty() && !resource->name().contains(filter.search, Qt::CaseInsensitive)
                             && !resource->appstreamId().contains(filter.search, Qt::CaseInsensitive)) {
+                            continue;
+                        }
+                        if (filter.filterPlatform && !AppStreamUtils::supportsPlatform(resource->appstreamComponent())) {
                             continue;
                         }
                         if (resource->resourceType() == FlatpakResource::Runtime) {

@@ -153,6 +153,7 @@ public:
         QString origin;
         bool allBackends = false;
         bool filterMinimumState = true;
+        bool filterPlatform = false;
         AbstractResourcesBackend *backend = nullptr;
 
         bool isEmpty() const

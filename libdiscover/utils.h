@@ -90,7 +90,7 @@ static T kFilter(const Q &input, _UnaryOperation op)
     return ret;
 }
 
-template<typename T, typename Q, typename _UnaryOperation>
+template<typename Q, typename _UnaryOperation>
 static void kFilterInPlace(Q &input, _UnaryOperation op)
 {
     for (auto it = input.begin(); it != input.end();) {

@@ -19,6 +19,7 @@
 #include <Category/Category.h>
 #include <KIconLoader>
 #include <KLocalizedString>
+#include <KRuntimePlatform>
 #include <QCoroTimer>
 #include <QDebug>
 #include <QDir>
@@ -28,6 +29,8 @@
 #include <QMetaEnum>
 #include <QUrlQuery>
 #include <QtConcurrentRun>
+#include <algorithm>
+#include <libdiscover_debug.h>
 
 using namespace std::chrono_literals;
 using namespace Qt::StringLiterals;
@@ -288,4 +291,49 @@ QIcon AppStreamUtils::iconForComponent(const AppStream::Component &component, co
     }
 
     return ret;
+}
+
+bool AppStreamUtils::supportsPlatform(const AppStream::Component &component)
+{
+    static const QHash<QString, QSet<AppStream::Relation::ControlKind>> s_controls = {
+        {u"desktop"_s, {AppStream::Relation::ControlKindPointing, AppStream::Relation::ControlKindKeyboard}},
+        {u"handset"_s, {AppStream::Relation::ControlKindTouch}},
+        {u"phone"_s, {AppStream::Relation::ControlKindTouch}},
+        {u"mediacenter"_s, {AppStream::Relation::ControlKindGamepad, AppStream::Relation::ControlKindVoice, AppStream::Relation::ControlKindTvRemote}},
+    };
+    const QStringList currentPlatforms = KRuntimePlatform::runtimePlatform();
+    if (currentPlatforms.isEmpty()) {
+        return true; // When we are not providing a platform, match all
+    }
+
+    const auto supports = component.supports();
+    const auto requirements = component.requirements();
+    const auto recommends = component.recommends();
+    const auto isControl = [](const AppStream::Relation &relation) {
+        return relation.itemKind() == AppStream::Relation::ItemKindControl;
+    };
+    const auto kind = component.kind();
+    const bool obeyImplicitDesktopControls = currentPlatforms.contains(u"desktop")
+        && (kind == AppStream::Component::KindDesktopApp || kind == AppStream::Component::KindWebApp) && std::ranges::none_of(supports, isControl)
+        && std::ranges::none_of(recommends, isControl) && std::ranges::none_of(requirements, isControl);
+    if (obeyImplicitDesktopControls) {
+        return true;
+    }
+
+    for (const auto &platform : currentPlatforms) {
+        const auto controls = s_controls.constFind(platform);
+        if (controls == s_controls.constEnd()) {
+            qCDebug(LIBDISCOVER_LOG) << "Unsupported platform" << platform;
+            return true; // When the platform is unsupported, match all
+        }
+
+        const auto matchesControl = [&](const AppStream::Relation &relation) {
+            return isControl(relation) && controls->contains(relation.valueControlKind());
+        };
+        if (std::ranges::any_of(supports, matchesControl) || std::ranges::any_of(recommends, matchesControl)
+            || std::ranges::any_of(requirements, matchesControl)) {
+            return true;
+        }
+    }
+    return false;
 }

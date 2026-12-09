@@ -32,6 +32,7 @@
 #include <QNetworkRequest>
 #include <QStandardPaths>
 
+#include "AppStreamUtils.h"
 #include <QFutureWatcher>
 #include <QtConcurrentRun>
 
@@ -312,6 +313,10 @@ void OdrsReviewsBackend::parseRatings()
         state.top.removeIf([&appstreamData](const Rating &rating) {
             const auto components = appstreamData.componentsById(rating.packageName());
             for (const auto &component : components) {
+                if (!AppStreamUtils::supportsPlatform(component)) {
+                    return true;
+                }
+
                 const bool isDesktopApp = component.kind() == AppStream::Component::KindDesktopApp;
                 const bool isLaunchable = component.launchable(AppStream::Launchable::KindDesktopId).entries().count() > 0;
                 if (isDesktopApp && isLaunchable) {
