@@ -46,4 +46,6 @@ componentsByCategoriesTask(AppStream::ConcurrentPool *pool, const std::shared_pt
 DISCOVERCOMMON_EXPORT bool kIconLoaderHasIcon(const QString &name);
 
 DISCOVERCOMMON_EXPORT QIcon iconForComponent(const AppStream::Component &component, const QString &iconPath = {});
+
+DISCOVERCOMMON_EXPORT bool supportsPlatform(const AppStream::Component &component);
 }

@@ -33,14 +33,14 @@ QtObject {
 
         const mimeTypeComment = app.mimeTypeComment(mime);
         openApplicationList({
-            mimeTypeFilter: mime,
+            mimeTypeFilter: mime, filterPlatform: true,
             title: KI18n.i18nc("@title:window page title %1 is mimetype description", "Resources for “%1”", mimeTypeComment),
         });
     }
 
     function openCategory(category: string, search = "") {
         clearStack()
-        openApplicationList({ category, search })
+        openApplicationList({ category, search, filterPlatform: true })
     }
 
     function openApplicationList(props) {

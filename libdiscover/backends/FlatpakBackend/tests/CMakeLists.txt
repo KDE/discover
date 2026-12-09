@@ -1,4 +1,5 @@
 set(EXTRA_LIBS
+    AppStreamQt
     PkgConfig::Flatpak
     KF6::ConfigCore
     libdiscover-backend-flatpak-logging-category
