@@ -176,7 +176,7 @@ void PKTransaction::cleanup(PackageKit::Transaction::Exit exit, uint runtime)
     if (!cancel && !failed && simulate) {
         auto packagesToRemove = m_newPackageStates.value(PackageKit::Transaction::InfoRemoving);
         QSet<PackageKitResource *> removedResources;
-        for (auto it = packagesToRemove.begin(), itEnd = packagesToRemove.end(); it != itEnd;) {
+        for (auto it = packagesToRemove.begin(); it != packagesToRemove.end();) {
             const auto pkgname = PackageKit::Daemon::packageName(*it);
             removedResources.unite(backend->resourcesByPackageName(pkgname));
 
