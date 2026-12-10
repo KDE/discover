@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:02+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2026-12-08 23:29+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -529,7 +529,7 @@ msgid "Local bundle"
 msgstr "本機 Bundle"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1971
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:866
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:864
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "不正確的 appstream 網址 “%1”"
@@ -1197,17 +1197,17 @@ msgid ""
 "version."
 msgstr "您的作業系統自 %1 起已不再受支援。請考慮更新到受支援的版本。"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:970
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:968
 #, kde-format
 msgid "Cannot install “%1”"
 msgstr "無法安裝「%1」"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:980
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:978
 #, kde-format
 msgid "Cannot remove “%1”"
 msgstr "無法移除「%1」"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1064
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1062
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:363
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
@@ -1219,20 +1219,20 @@ msgstr ""
 "<b>%1 現在已可使用。</b>\n"
 "要能更新到這個新版本，請先套用所有待處理更新並重新啟動。"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1073
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1071
 #, kde-format
 msgctxt "@action:button Upgrade to new distro release"
 msgid "Upgrade Now"
 msgstr "現在更新"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1095
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1093
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:373
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
 msgid "%1 is now available."
 msgstr "%1 現在已可使用。"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1213
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1211
 #, kde-format
 msgctxt "@info %2 is the name of the operating system"
 msgid ""

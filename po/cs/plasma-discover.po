@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 01:05+0000\n"
-"PO-Revision-Date: 2026-12-01 13:34+0100\n"
+"PO-Revision-Date: 2026-12-08 14:59+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -215,19 +215,16 @@ msgstr "Instalovat"
 
 #: discover/bigscreen/qml/InstalledPage.qml:14
 #: discover/bigscreen/qml/Main.qml:33
-#, fuzzy, kde-format
-#| msgid "Installed"
+#, kde-format
 msgctxt "@title"
 msgid "Installed"
 msgstr "Nainstalováno"
 
 #: discover/bigscreen/qml/InstalledPage.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "No ratings yet"
+#, kde-format
 msgctxt "@info"
 msgid "No apps installed yet"
-msgstr "Zatím žádná hodnocení"
+msgstr "Zatím nejsou nainstalovány žádné aplikace"
 
 #: discover/bigscreen/qml/Main.qml:19
 #, kde-format
@@ -323,9 +320,7 @@ msgid "Installed"
 msgstr "Nainstalováno"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action:button as in, 'update all items'"
-#| msgid "Update All"
+#, kde-format
 msgctxt "@action:button"
 msgid "Update all"
 msgstr "Aktualizovat vše"
@@ -339,64 +334,55 @@ msgid "Cancel"
 msgstr "Zrušit"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:88
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Check for updates"
+#, kde-format
 msgctxt "@info:status"
 msgid "Checking for updates…"
-msgstr "Zkontrolovat aktualizace"
+msgstr "Kontrola dostupnosti aktualizací…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:92
 #, kde-format
 msgctxt "@info:status %1 is a time"
 msgid "%1 left"
-msgstr ""
+msgstr "zbývá %1"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:93
-#, fuzzy, kde-format
-#| msgid "Loading…"
+#, kde-format
 msgctxt "@info:status"
 msgid "Updating…"
-msgstr "Probíhá načítání…"
+msgstr "Aktualizace…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:96
 #, kde-format
 msgctxt "@info %2 is a size like 20 MB"
 msgid "1 update · %2"
 msgid_plural "%1 updates · %2"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "1 aktualizace · %2"
+msgstr[1] "%1 aktualizace · %2"
+msgstr[2] "%1 aktualizací · %2"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:108
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Restart and Install Updates"
+#, kde-format
 msgctxt "@info"
 msgid "Restart to finish installing updates."
-msgstr "Restartovat a nainstalovat aktualizace"
+msgstr "Restartujte, abyste dokončili instalaci aktualizací."
 
 #: discover/bigscreen/qml/UpdatesPage.qml:155
-#, fuzzy, kde-format
-#| msgctxt "@info minimum age to use an app"
-#| msgid "%1+"
+#, kde-format
 msgctxt "@info a percentage"
 msgid "%1%"
-msgstr "%1+"
+msgstr "%1%"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:175
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Fetching updates…"
+#, kde-format
 msgctxt "@info"
 msgid "Everything is up to date"
-msgstr "Získávají se aktualizace…"
+msgstr "Všechno je aktuální"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:176
 #, kde-format
 msgctxt "@info %1 is a date"
 msgid "Last checked %1"
-msgstr ""
+msgstr "Naposledy zkontrolováno %1"
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -2098,13 +2084,13 @@ msgid "Update All"
 msgstr "Aktualizovat vše"
 
 #: discover/qml/UpdatesPage.qml:193
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Updates will be installed after the system is restarted"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Some of these updates will be installed next time the system is restarted."
-msgstr "Aktualizace budou nainstalovány po restartu systému"
+msgstr ""
+"Některé z těchto aktualizací budou nainstalovány při příštím restartování "
+"systému."
 
 #: discover/qml/UpdatesPage.qml:214
 #, kde-format

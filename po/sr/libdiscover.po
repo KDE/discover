@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libdiscover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:02+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2026-11-14 16:15+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -527,7 +527,7 @@ msgid "Local bundle"
 msgstr "Локална свеза"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1971
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:866
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:864
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "Лош апстрим УРЛ „%1“"
@@ -1243,18 +1243,18 @@ msgstr ""
 "Подршка за ваш оперативни систем је истекла %1. Размотрите надоградњу на "
 "подржано издање."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:970
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:968
 #, fuzzy, kde-format
 #| msgid "Cannot remove “%1”"
 msgid "Cannot install “%1”"
 msgstr "Не могу да уклоним „%1“"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:980
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:978
 #, kde-format
 msgid "Cannot remove “%1”"
 msgstr "Не могу да уклоним „%1“"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1064
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1062
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:363
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
@@ -1267,20 +1267,20 @@ msgstr ""
 "Да бисте могли да надоградите на ово ново издање, прво примените све "
 "доступне допуне, па поново покрените систем."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1073
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1071
 #, kde-format
 msgctxt "@action:button Upgrade to new distro release"
 msgid "Upgrade Now"
 msgstr "Надогради сада"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1095
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1093
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:373
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
 msgid "%1 is now available."
 msgstr "Доступно је ново издање: %1."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1213
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1211
 #, kde-format
 msgctxt "@info %2 is the name of the operating system"
 msgid ""

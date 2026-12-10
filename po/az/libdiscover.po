@@ -33,7 +33,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:02+0000\n"
+"POT-Creation-Date: 2026-12-10 01:04+0000\n"
 "PO-Revision-Date: 2025-06-03 14:12+0400\n"
 "Last-Translator: linux <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -549,7 +549,7 @@ msgid "Local bundle"
 msgstr "Yerli paketlər"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1971
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:866
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:864
 #, fuzzy, kde-format
 #| msgid "Malformed appstream url '%1'"
 msgid "Malformed appstream url “%1”"
@@ -1275,19 +1275,19 @@ msgstr ""
 "%1 tarixində sizin əməliyyat sisteminin dəstəklənməsi dayandırılıb. "
 "Dəstəklənən versiyaya yeniləməyi gözdən keçirin."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:970
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:968
 #, fuzzy, kde-format
 #| msgid "Cannot remove '%1'"
 msgid "Cannot install “%1”"
 msgstr "\"%1\" silinə bilmir"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:980
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:978
 #, fuzzy, kde-format
 #| msgid "Cannot remove '%1'"
 msgid "Cannot remove “%1”"
 msgstr "\"%1\" silinə bilmir"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1064
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1062
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:363
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
@@ -1300,7 +1300,7 @@ msgstr ""
 "Bu ən yeni versiyaya yeniləmək üçün, öncə bütün mövcud yenilənmələri tətbiq "
 "edin və sonra sistemi yenidən başladın."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1073
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1071
 #, fuzzy, kde-format
 #| msgctxt "@action: button"
 #| msgid "Upgrade Now"
@@ -1308,14 +1308,14 @@ msgctxt "@action:button Upgrade to new distro release"
 msgid "Upgrade Now"
 msgstr "Yenilənməni indi başladın"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1095
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1093
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:373
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
 msgid "%1 is now available."
 msgstr "%1 əlçatan deyil."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1213
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1211
 #, kde-format
 msgctxt "@info %2 is the name of the operating system"
 msgid ""
