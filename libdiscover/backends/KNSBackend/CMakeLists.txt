@@ -18,5 +18,4 @@ target_link_libraries(kns-backend
     KF6::NewStuffCore
     KF6::WidgetsAddons
     KF6::WindowSystem
-    Qt::Xml
 )

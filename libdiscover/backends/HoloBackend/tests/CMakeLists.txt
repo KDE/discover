@@ -8,7 +8,5 @@ target_link_libraries(holotest
     Qt::Core
     Qt::Widgets
     Qt::DBus
-    KF6::CoreAddons
-    KF6::ConfigCore
     Discover::Common
 )

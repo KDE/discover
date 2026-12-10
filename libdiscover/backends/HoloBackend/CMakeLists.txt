@@ -43,7 +43,6 @@ endif()
 
 target_link_libraries(holo-backend
     Qt::Core
-    Qt::Widgets
     Qt::DBus
     KF6::CoreAddons
     KF6::ConfigCore

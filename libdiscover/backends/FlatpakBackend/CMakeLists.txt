@@ -38,7 +38,6 @@ kde_target_enable_exceptions(flatpak-backend PRIVATE)
 target_link_libraries(flatpak-backend
     PRIVATE
         Qt::Core
-        Qt::Widgets
         Qt::Concurrent
         KF6::CoreAddons
         KF6::ConfigCore
