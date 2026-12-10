@@ -42,10 +42,8 @@ target_link_libraries(packagekit-backend
         Qt::Core
         Qt::Concurrent
         PK::packagekitqt6
-        KF6::ConfigGui
         KF6::KIOCore
         KF6::KIOGui
-        KF6::Archive
         AppStreamQt
         libdiscover-backend-packagekit-logging-category
 )

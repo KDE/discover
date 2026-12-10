@@ -6,7 +6,6 @@ add_executable(SnapMacaroonDialog
     ${SnapMacaroonDialog_SRCS}
 )
 target_link_libraries(SnapMacaroonDialog
-    Qt::Network
     Qt::Widgets
     KF6::AuthCore
     KF6::I18n
@@ -17,7 +16,6 @@ add_executable(libsnap_helper
     SnapAuthHelper.cpp
 )
 target_link_libraries(libsnap_helper
-    Qt::Network
     KF6::AuthCore
     Snapd::Core
 )

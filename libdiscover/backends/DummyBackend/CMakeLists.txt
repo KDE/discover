@@ -14,7 +14,6 @@ set(dummy-backend_SRCS
 kcoreaddons_add_plugin(dummy-backend SOURCES ${dummy-backend_SRCS} INSTALL_NAMESPACE "discover")
 target_link_libraries(dummy-backend
     Qt::Core
-    Qt::Widgets
     KF6::CoreAddons
     KF6::ConfigCore
     Discover::Common

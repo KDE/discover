@@ -8,6 +8,5 @@ target_link_libraries(knsbackendtest
         Discover::Common
         Qt::Core
         Qt::Test
-        KF6::Attica
         KF6::NewStuffCore
 )

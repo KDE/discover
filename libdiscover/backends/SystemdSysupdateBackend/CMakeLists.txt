@@ -33,7 +33,6 @@ target_link_libraries(systemdsysupdate-backend
     Qt::Core
     Qt::DBus
     KF6::CoreAddons
-    KF6::ConfigCore
     Discover::Common
     AppStreamQt
     QCoro::Core
