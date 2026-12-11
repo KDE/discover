@@ -12,7 +12,7 @@ StoredResultsStream::StoredResultsStream(const QSet<ResultsStream *> &streams)
     connect(this, &ResultsStream::resourcesFound, this, [this](const QVector<StreamResult> &resources) {
         for (auto r : resources)
             connect(r.resource, &QObject::destroyed, this, [this, r]() {
-                for (auto it = m_results.begin(); it != m_results.end(); ++it) {
+                for (auto it = m_results.begin(); it != m_results.end();) {
                     if (r.resource == it->resource)
                         it = m_results.erase(it);
                     else
