@@ -79,6 +79,7 @@ Q_SIGNALS:
     void preferredSortRoleChanged();
 
 private:
+    void clearResource();
     void setReviewsJob(ReviewsJob *job);
 
     AbstractResource *m_app = nullptr;

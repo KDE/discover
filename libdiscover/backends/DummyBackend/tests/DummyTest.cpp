@@ -286,4 +286,25 @@ void DummyTest::testScreenshotsModel()
 
 // TODO test cancel transaction
 
+void DummyTest::testReviewsModelBackendInvalidation()
+{
+    AbstractResourcesBackend::Filters filter;
+    filter.resourceUrl = QUrl(QStringLiteral("dummy://Dummy.1"));
+    const auto resources = fetchResources(m_appBackend->search(filter));
+    QCOMPARE(resources.count(), 1);
+    QPointer<AbstractResource> resource = resources.first().resource;
+
+    ReviewsModel model;
+    model.setResource(resource);
+    QVERIFY(model.backend());
+
+    connect(resource, &QObject::destroyed, &model, [&model] {
+        model.setResource(nullptr);
+    });
+    Q_EMIT m_appBackend->invalidated();
+    QCOMPARE(model.resource(), nullptr);
+    QCOMPARE(model.backend(), nullptr);
+    QTRY_VERIFY(resource.isNull());
+}
+
 #include "moc_DummyTest.cpp"

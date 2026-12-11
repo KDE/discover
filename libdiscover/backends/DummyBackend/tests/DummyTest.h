@@ -29,6 +29,7 @@ private Q_SLOTS:
     void testReviewsModel();
     void testUpdateModel();
     void testScreenshotsModel();
+    void testReviewsModelBackendInvalidation();
 
 private:
     AbstractResourcesBackend *m_appBackend;
