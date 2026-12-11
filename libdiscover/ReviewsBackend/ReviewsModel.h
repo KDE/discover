@@ -80,6 +80,7 @@ Q_SIGNALS:
     void preferredSortRoleChanged();
 
 private:
+    void clearResource();
     void setReviewsJob(ReviewsJob *job);
     void persistVote(quint64 reviewId, UserChoice choice);
 
