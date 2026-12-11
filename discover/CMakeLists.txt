@@ -18,51 +18,43 @@ endif()
 # https://bugs.kde.org/show_bug.cgi?id=513676
 set_source_files_properties(DiscoverObject.cpp PROPERTIES COMPILE_OPTIONS "-Wsign-conversion")
 
-add_library(discover-ui-common STATIC
-    DiscoverDeclarativePlugin.cpp
-    ReadFile.cpp
-    AbstractAppsModel.cpp
-    OdrsAppsModel.cpp
-    FeaturedModel.cpp
-    LimitedRowCountProxyModel.cpp
-
-    DiscoverDeclarativePlugin.h
-    ReadFile.h
-    AbstractAppsModel.h
-    OdrsAppsModel.h
-    FeaturedModel.h
-    LimitedRowCountProxyModel.h
-)
-ecm_qt_declare_logging_category(discover-ui-common HEADER discover_debug.h IDENTIFIER DISCOVER_LOG CATEGORY_NAME org.kde.plasma.discover DESCRIPTION "discover" EXPORT DISCOVER)
-target_include_directories(discover-ui-common PUBLIC ${CMAKE_CURRENT_SOURCE_DIR} ${CMAKE_CURRENT_BINARY_DIR})
-target_link_libraries(discover-ui-common PUBLIC
-    KF6::ConfigCore
-    KF6::KIOCore
-    Qt::Qml
-    Qt::Quick
-    Discover::Common
-)
+ecm_qt_declare_logging_category(plasma_discover_SRCS HEADER discover_debug.h IDENTIFIER DISCOVER_LOG CATEGORY_NAME org.kde.plasma.discover DESCRIPTION "discover" EXPORT DISCOVER)
 
 add_executable(plasma-discover ${plasma_discover_SRCS}
     main.cpp
     DiscoverObject.cpp
+    DiscoverDeclarativePlugin.cpp
 
+    AbstractAppsModel.cpp
+    OdrsAppsModel.cpp
+    FeaturedModel.cpp
+    LimitedRowCountProxyModel.cpp
     UnityLauncher.cpp
+    ReadFile.cpp
     PowerManagementInterface.cpp
+    RefreshNotifier.cpp
+
+    bigscreen/BigscreenApp.cpp
 
     DiscoverObject.h
+    DiscoverDeclarativePlugin.h
 
+    AbstractAppsModel.h
+    OdrsAppsModel.h
+    FeaturedModel.h
+    LimitedRowCountProxyModel.h
     UnityLauncher.h
+    ReadFile.h
 
+    bigscreen/BigscreenApp.h
 
     resources.qrc
-    RefreshNotifier.cpp
 )
 add_executable(Plasma::Discover ALIAS plasma-discover)
 set_target_properties(plasma-discover PROPERTIES INSTALL_RPATH ${CMAKE_INSTALL_FULL_LIBDIR}/plasma-discover)
 
 target_link_libraries(plasma-discover PUBLIC
-                                     discover-ui-common
+                                     KF6::CoreAddons
                                      KF6::Crash
                                      KF6::DBusAddons
                                      KF6::I18n
@@ -95,7 +87,46 @@ endif()
 
 install(TARGETS plasma-discover ${KDE_INSTALL_TARGETS_DEFAULT_ARGS})
 
-add_subdirectory(bigscreen)
+ecm_find_qmlmodule(org.kde.bigscreen.ui 1.0)
+set_package_properties(org.kde.bigscreen.ui-QMLModule PROPERTIES
+    TYPE OPTIONAL
+    PURPOSE "Used at runtime by Discover when used on Plasma Bigscreen"
+)
+
+ecm_add_qml_module(plasma-discover
+    URI org.kde.discover.bigscreen
+    GENERATE_PLUGIN_SOURCE
+    NO_IMPORT_SCAN
+    NO_CACHEGEN
+    DEPENDENCIES
+        QtQuick
+        org.kde.kirigami
+)
+
+set(bigscreen_QML
+    bigscreen/qml/AppBackdrop.qml
+    bigscreen/qml/AppCard.qml
+    bigscreen/qml/AppGrid.qml
+    bigscreen/qml/AppPage.qml
+    bigscreen/qml/AppRail.qml
+    bigscreen/qml/AppTile.qml
+    bigscreen/qml/DescriptionPage.qml
+    bigscreen/qml/HomePage.qml
+    bigscreen/qml/InstallButton.qml
+    bigscreen/qml/InstalledPage.qml
+    bigscreen/qml/Main.qml
+    bigscreen/qml/ScreenshotPage.qml
+    bigscreen/qml/SearchPage.qml
+    bigscreen/qml/SettingsPage.qml
+    bigscreen/qml/StateBadge.qml
+    bigscreen/qml/UpdatesPage.qml
+)
+foreach(file IN LISTS bigscreen_QML)
+    get_filename_component(alias ${file} NAME)
+    set_source_files_properties(${file} PROPERTIES QT_RESOURCE_ALIAS ${alias})
+endforeach()
+
+ecm_target_qml_sources(plasma-discover SOURCES ${bigscreen_QML})
 
 # if (BUILD_DummyBackend)
 #     target_compile_definitions(plasma-discover PRIVATE $<$<CONFIG:Debug>:QT_QML_DEBUG=1>)

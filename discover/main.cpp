@@ -8,6 +8,7 @@
 
 #include "DiscoverObject.h"
 #include "DiscoverVersion.h"
+#include "bigscreen/BigscreenApp.h"
 #include <DiscoverBackendsFactory.h>
 #include <KAboutData>
 #include <KConfig>
@@ -42,6 +43,7 @@ std::unique_ptr<QCommandLineParser> createParser()
     parser->addOption(QCommandLineOption(QStringLiteral("feedback"), i18n("Lists the available options for user feedback")));
     parser->addOption(QCommandLineOption(QStringLiteral("headless-update"), i18n("Starts an update automatically, headless")));
     parser->addOption(QCommandLineOption(QStringLiteral("test"), QStringLiteral("Test file"), QStringLiteral("file.qml")));
+    parser->addOption(QCommandLineOption(QStringLiteral("ui"), i18n("Interface to show: \"desktop\" or \"bigscreen\""), QStringLiteral("interface")));
     parser->addPositionalArgument(QStringLiteral("urls"), i18n("Supports appstream: url scheme"));
     // clang-format on
     DiscoverBackendsFactory::setupCommandLine(parser.get());
@@ -155,6 +157,19 @@ int main(int argc, char **argv)
         const bool feedback = parser->isSet(QStringLiteral("feedback"));
         const bool headlessUpdate = parser->isSet(QStringLiteral("headless-update"));
 
+        bool showBigscreen = isBigscreenPlatform();
+        if (parser->isSet(QStringLiteral("ui"))) {
+            QString ui = parser->value(QStringLiteral("ui"));
+            if (ui == QLatin1String("bigscreen")) {
+                showBigscreen = true;
+            } else if (ui == QLatin1String("desktop")) {
+                showBigscreen = false;
+            } else {
+                QTextStream(stderr) << i18n("Unknown interface \"%1\", expected \"desktop\" or \"bigscreen\".", ui) << '\n';
+                return 1;
+            }
+        }
+
         if (parser->isSet(QStringLiteral("listbackends"))) {
             QTextStream(stdout) << i18n("Available backends:\n");
             DiscoverBackendsFactory f;
@@ -170,10 +185,16 @@ int main(int argc, char **argv)
 
         KDBusService *service = !feedback ? new KDBusService(KDBusService::Unique, &app) : nullptr;
 
+        // Start bigscreen interface for supported modes
+        if (showBigscreen && !feedback && !headlessUpdate && !parser->isSet(QStringLiteral("listmodes")) && !parser->isSet(QStringLiteral("test"))) {
+            return runBigscreen(app, service);
+        }
+
         {
             auto options = parser->optionNames();
             options.removeAll(QStringLiteral("backends"));
             options.removeAll(QStringLiteral("test"));
+            options.removeAll(QStringLiteral("ui"));
             QVariantMap initialProperties;
             if (!options.isEmpty() || !parser->positionalArguments().isEmpty())
                 initialProperties = {{QStringLiteral("currentTopLevel"), QStringLiteral(DISCOVER_BASE_URL "/LoadingPage.qml")}};
