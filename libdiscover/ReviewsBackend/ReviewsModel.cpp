@@ -139,6 +139,9 @@ void ReviewsModel::setResource(AbstractResource *app)
         m_reviews.clear();
         m_lastPage = 0;
 
+        if (m_app) {
+            disconnect(m_app->backend(), &AbstractResourcesBackend::invalidated, this, &ReviewsModel::clearResource);
+        }
         if (m_backend) {
             disconnect(m_backend, &AbstractReviewsBackend::errorMessageChanged, this, &ReviewsModel::restartFetching);
             disconnect(m_backend, &AbstractReviewsBackend::fetchingChanged, this, &ReviewsModel::fetchingChanged);
@@ -146,6 +149,9 @@ void ReviewsModel::setResource(AbstractResource *app)
         }
         m_app = app;
         m_backend = app ? app->backend()->reviewsBackend() : nullptr;
+        if (app) {
+            connect(app->backend(), &AbstractResourcesBackend::invalidated, this, &ReviewsModel::clearResource);
+        }
         if (m_backend) {
             connect(m_backend, &AbstractReviewsBackend::errorMessageChanged, this, &ReviewsModel::restartFetching);
             connect(m_backend, &AbstractReviewsBackend::fetchingChanged, this, &ReviewsModel::fetchingChanged);
@@ -154,9 +160,15 @@ void ReviewsModel::setResource(AbstractResource *app)
             QMetaObject::invokeMethod(this, &ReviewsModel::restartFetching, Qt::QueuedConnection);
         }
         endResetModel();
+        setReviewsJob(nullptr);
         Q_EMIT rowsChanged();
         Q_EMIT resourceChanged();
     }
+}
+
+void ReviewsModel::clearResource()
+{
+    setResource(nullptr);
 }
 
 void ReviewsModel::restartFetching()
@@ -264,15 +276,16 @@ void ReviewsModel::setReviewsJob(ReviewsJob *job)
     }
 
     if (m_job) {
-        disconnect(m_job, &QObject::destroyed, this, nullptr);
+        disconnect(m_job, nullptr, this, nullptr);
     }
-    Q_ASSERT(job);
-    connect(job, &ReviewsJob::reviewsReady, this, &ReviewsModel::addReviews);
-    connect(job, &QObject::destroyed, this, [this] {
-        Q_EMIT fetchingChanged(false);
-    });
+    if (job) {
+        connect(job, &ReviewsJob::reviewsReady, this, &ReviewsModel::addReviews);
+        connect(job, &QObject::destroyed, this, [this] {
+            Q_EMIT fetchingChanged(false);
+        });
+    }
     m_job = job;
-    Q_EMIT fetchingChanged(true);
+    Q_EMIT fetchingChanged(m_job);
 }
 
 #include "moc_ReviewsModel.cpp"
