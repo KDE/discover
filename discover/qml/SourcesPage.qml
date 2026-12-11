@@ -19,16 +19,162 @@ DiscoverPage {
     clip: true
     title: KI18n.i18nc("@title:window page title", "Settings")
 
-    Kirigami.Action {
-        id: configureUpdatesAction
-        text: KI18n.i18nc("@action:inmenu opens updates kcm", "Configure Updates…")
-        displayHint: Kirigami.DisplayHint.AlwaysHide
-        onTriggered: {
-            KCMUtils.KCMLauncher.openSystemSettings("kcm_updates");
-        }
+    actions: feedbackLoader.item?.actions ?? [configureUpdatesAction]
+
+    Kirigami.Theme.colorSet: Kirigami.Theme.Window
+    Kirigami.Theme.inherit: false
+
+    component Anim: NumberAnimation {
+        duration: Kirigami.Units.longDuration
+        easing.type: Easing.InOutCubic
     }
 
-    actions: feedbackLoader.item?.actions ?? [configureUpdatesAction]
+    component BackendGroup: ColumnLayout {
+        id: backendItem
+
+        required property Discover.AbstractSourcesBackend modelData
+        required property KItemModels.KSortFilterProxyModel filteredSources
+        required property Component proceedDialog
+        required property bool reorderable
+
+        readonly property Discover.AbstractSourcesBackend backend: modelData
+        readonly property Discover.AbstractResourcesBackend resourcesBackend: backend.resourcesBackend
+        readonly property bool isDefault: Discover.ResourcesModel.currentApplicationBackend === resourcesBackend
+
+        Layout.fillWidth: true
+        spacing: Kirigami.Units.smallSpacing
+        visible: sourcesModel.count > 0 || backend.supportsAdding
+
+        KItemModels.KSortFilterProxyModel {
+            id: sourcesModel
+            sourceModel: backendItem.filteredSources
+            filterRowCallback: (row, parent) => backendItem.filteredSources.data(backendItem.filteredSources.index(row, 0, parent), Discover.SourcesModelClass.SourcesBackend) === backendItem.backend
+        }
+
+        Connections {
+            target: backendItem.backend
+            function onPassiveMessage(message) {
+                window.showPassiveNotification(message)
+            }
+            function onProceedRequest(title, description) {
+                const dialog = backendItem.proceedDialog.createObject(window, {
+                    sourcesBackend: backendItem.backend,
+                    title,
+                    description,
+                })
+                dialog.open()
+            }
+        }
+
+        RowLayout {
+            Layout.rightMargin: Kirigami.Units.cornerRadius
+            spacing: Kirigami.Units.smallSpacing
+
+            Kirigami.Heading {
+                text: resourcesBackend.displayName
+                level: 5
+                leftPadding: Kirigami.Units.cornerRadius
+                font.weight: Font.DemiBold
+            }
+
+            // Keeps the header the same height whether or not the toolbar shows any action
+            QQC2.ToolButton {
+                id: buttonMetrics
+                visible: false
+                action: makeDefaultAction
+            }
+
+            Kirigami.ActionToolBar {
+                Layout.fillWidth: true
+                Layout.minimumHeight: buttonMetrics.implicitHeight
+                alignment: Qt.AlignRight
+
+                Kirigami.Action {
+                    id: isDefaultbackendLabelAction
+
+                    visible: backendItem.isDefault
+                    displayHint: Kirigami.DisplayHint.KeepVisible
+                    displayComponent: QQC2.Label {
+                        text: KI18n.i18nc("@info:status this software backend is the default one", "Default")
+                        font.weight: Font.DemiBold
+                    }
+                }
+
+                Component {
+                    id: dialogComponent
+                    AddSourceDialog {
+                        source: backendItem.backend
+
+                        onClosed: {
+                            destroy();
+                        }
+                    }
+                }
+
+                Kirigami.Action {
+                    id: makeDefaultAction
+                    visible: resourcesBackend && resourcesBackend.hasApplications && !backendItem.isDefault
+
+                    text: KI18n.i18nc("@action:button mark source as default", "Make Default")
+                    icon.name: "favorite"
+                    onTriggered: Discover.ResourcesModel.currentApplicationBackend = backendItem.backend.resourcesBackend
+                }
+
+                Component {
+                    id: kirigamiAction
+                    ConvertDiscoverAction {}
+                }
+
+                function mergeActions(moreActions) {
+                    const actions = [
+                        isDefaultbackendLabelAction,
+                        makeDefaultAction
+                    ]
+                    for (const action of moreActions) {
+                        actions.push(kirigamiAction.createObject(this, { action }))
+                    }
+                    return actions;
+                }
+                actions: mergeActions(backendItem.backend.actions)
+            }
+        }
+
+        Kirigami.FormGroup {
+            ListView {
+                Layout.fillWidth: true
+                implicitHeight: contentHeight
+                interactive: false
+                model: sourcesModel
+
+                add: Transition { Anim { property: "opacity"; from: 0; to: 1 } }
+                remove: Transition { Anim { property: "opacity"; to: 0 } }
+                displaced: Transition { Anim { property: "y" } }
+
+                delegate: SourceDelegate {
+                    reorderable: backendItem.reorderable
+                }
+            }
+
+            Kirigami.FormSeparator {
+                visible: sourcesModel.count > 0 && backendItem.backend.supportsAdding
+            }
+
+            Kirigami.FormAction {
+                visible: backendItem.backend.supportsAdding
+                triggerIcon.name: ""
+                action: Kirigami.Action {
+                    text: KI18n.i18nc("@action:button add new package repository", "Add Source…")
+                    icon.name: "list-add"
+                    onTriggered: {
+                        const addSourceDialog = dialogComponent.createObject(window, {
+                            displayName: backendItem.backend.resourcesBackend.displayName,
+                        })
+                        addSourceDialog.open()
+                    }
+                }
+            }
+        }
+    }
 
     header: ColumnLayout {
         spacing: Kirigami.Units.smallSpacing
@@ -54,288 +200,29 @@ DiscoverPage {
         }
     }
 
-    ListView {
-        id: sourcesView
-        model: KItemModels.KSortFilterProxyModel {
+    Kirigami.Form {
+        KItemModels.KSortFilterProxyModel {
+            id: searchModel
             sourceModel: Discover.SourcesModel
             filterString: page.search
             filterCaseSensitivity: Qt.CaseInsensitive
         }
 
         Component.onCompleted: Qt.callLater(Discover.SourcesModel.showingNow)
-        currentIndex: -1
-        pixelAligned: true
-        section.property: "sourceName"
-        section.delegate: Kirigami.ListSectionHeader {
-            id: backendItem
 
-            required property string section
+        Repeater {
+            model: Discover.SourcesModel.sources
 
-            height: Math.ceil(Math.max(Kirigami.Units.gridUnit * 2.5, contentItem.implicitHeight))
-
-            readonly property Discover.AbstractSourcesBackend backend: Discover.SourcesModel.sourcesBackendByName(section)
-            readonly property Discover.AbstractResourcesBackend resourcesBackend: backend.resourcesBackend
-            readonly property bool isDefault: Discover.ResourcesModel.currentApplicationBackend === resourcesBackend
-
-            width: sourcesView.width
-
-            Connections {
-                target: backendItem.backend
-                function onPassiveMessage(message) {
-                    window.showPassiveNotification(message)
-                }
-                function onProceedRequest(title, description) {
-                    const dialog = sourceProceedDialog.createObject(window, {
-                        sourcesBackend: backendItem.backend,
-                        title,
-                        description,
-                    })
-                    dialog.open()
-                }
-            }
-
-            contentItem: RowLayout {
-                spacing: Kirigami.Units.smallSpacing
-
-                Kirigami.Heading {
-                    text: resourcesBackend.displayName
-                    level: 3
-                    font.weight: backendItem.isDefault ? Font.Bold : Font.Normal
-                }
-
-                Kirigami.ActionToolBar {
-                    id: actionBar
-
-                    alignment: Qt.AlignRight
-
-                    Kirigami.Action {
-                        id: isDefaultbackendLabelAction
-
-                        visible: backendItem.isDefault
-                        displayHint: Kirigami.DisplayHint.KeepVisible
-                        displayComponent: Kirigami.Heading {
-                            text: KI18n.i18nc("@info this source is the default", "Default Source")
-                            level: 3
-                            font.weight: Font.Bold
-                        }
-                    }
-
-                    Kirigami.Action {
-                        id: addSourceAction
-                        text: KI18n.i18nc("@action:button add new package repository", "Add Source…")
-                        icon.name: "list-add"
-                        visible: backendItem.backend && backendItem.backend.supportsAdding
-
-                        onTriggered: {
-                            const addSourceDialog = dialogComponent.createObject(window, {
-                                displayName: backendItem.backend.resourcesBackend.displayName,
-                            })
-                            addSourceDialog.open()
-                        }
-                    }
-
-                    Component {
-                        id: dialogComponent
-                        AddSourceDialog {
-                            source: backendItem.backend
-
-                            onClosed: {
-                                destroy();
-                            }
-                        }
-                    }
-
-                    Kirigami.Action {
-                        id: makeDefaultAction
-                        visible: resourcesBackend && resourcesBackend.hasApplications && !backendItem.isDefault
-
-                        text: KI18n.i18nc("@action:button mark source as default", "Make Default")
-                        icon.name: "favorite"
-                        onTriggered: Discover.ResourcesModel.currentApplicationBackend = backendItem.backend.resourcesBackend
-                    }
-
-                    Component {
-                        id: kirigamiAction
-                        ConvertDiscoverAction {}
-                    }
-
-                    function mergeActions(moreActions) {
-                        const actions = [
-                            isDefaultbackendLabelAction,
-                            makeDefaultAction,
-                            addSourceAction
-                        ]
-                        for (const action of moreActions) {
-                            actions.push(kirigamiAction.createObject(this, { action }))
-                        }
-                        return actions;
-                    }
-                    actions: mergeActions(backendItem.backend.actions)
-                }
+            delegate: BackendGroup {
+                filteredSources: searchModel
+                proceedDialog: sourceProceedDialog
+                reorderable: page.search.length === 0
             }
         }
 
-        Component {
-            id: sourceProceedDialog
-            Kirigami.OverlaySheet {
-                id: sheet
-
-                property Discover.AbstractSourcesBackend sourcesBackend
-                property alias description: descriptionLabel.text
-                property bool acted: false
-
-                parent: page.QQC2.Overlay.overlay
-                showCloseButton: false
-
-                implicitWidth: Kirigami.Units.gridUnit * 30
-
-                Kirigami.SelectableLabel {
-                    id: descriptionLabel
-                    width: parent.width
-                    textFormat: TextEdit.RichText
-                    wrapMode: TextEdit.Wrap
-                }
-
-                footer: QQC2.DialogButtonBox {
-                    QQC2.Button {
-                        QQC2.DialogButtonBox.buttonRole: QQC2.DialogButtonBox.AcceptRole
-                        text: KI18n.i18nc("@action:button", "Proceed")
-                        icon.name: "dialog-ok"
-                    }
-
-                    QQC2.Button {
-                        QQC2.DialogButtonBox.buttonRole: QQC2.DialogButtonBox.RejectRole
-                        text: KI18n.i18nc("@action:button", "Cancel")
-                        icon.name: "dialog-cancel"
-                    }
-
-                    onAccepted: {
-                        sheet.sourcesBackend.proceed()
-                        sheet.acted = true
-                        sheet.close()
-                    }
-
-                    onRejected: {
-                        sheet.sourcesBackend.cancel()
-                        sheet.acted = true
-                        sheet.close()
-                    }
-                }
-
-                onOpened: {
-                    descriptionLabel.forceActiveFocus(Qt.PopupFocusReason);
-                }
-
-                onClosed: {
-                    if (!acted) {
-                        sourcesBackend.cancel()
-                    }
-                    destroy();
-                }
-            }
-        }
-
-        delegate: Kirigami.SwipeListItem {
-            id: delegate
-
-            required property int index
-            required property var model
-
-            enabled: model.display.length > 0 && model.enabled
-            highlighted: ListView.isCurrentItem
-            supportsMouseEvents: false
-
-            Keys.onReturnPressed: enabledBox.clicked()
-            Keys.onSpacePressed: enabledBox.clicked()
-            actions: [
-                Kirigami.Action {
-                    icon.name: "go-up"
-                    tooltip: KI18n.i18nc("@info:tooltip rank repository higher", "Increase priority")
-                    enabled: delegate.model.sourcesBackend.firstDisambiguatedSourceId !== delegate.model.disambiguatedSourceId
-                    visible: delegate.model.sourcesBackend.canMoveSources
-                    onTriggered: {
-                        const ret = delegate.model.sourcesBackend.moveSource(delegate.model.disambiguatedSourceId, -1)
-                        if (!ret) {
-                            window.showPassiveNotification(KI18n.i18nc(
-                                "@info:status in passive notification %1, is repository name",
-                                "Failed to increase “%1” preference",
-                                delegate.model.display))
-                        }
-                    }
-                },
-                Kirigami.Action {
-                    icon.name: "go-down"
-                    tooltip: KI18n.i18nc("@info:tooltip rank repository lower", "Decrease priority")
-                    enabled: delegate.model.sourcesBackend.lastDisambiguatedSourceId !== delegate.model.disambiguatedSourceId
-                    visible: delegate.model.sourcesBackend.canMoveSources
-                    onTriggered: {
-                        const ret = delegate.model.sourcesBackend.moveSource(delegate.model.disambiguatedSourceId, +1)
-                        if (!ret) {
-                            window.showPassiveNotification(KI18n.i18nc(
-                                "@info:status in passive notification, %1 is repository name",
-                                "Failed to decrease “%1” preference",
-                                delegate.model.display))
-                        }
-                    }
-                },
-                Kirigami.Action {
-                    icon.name: "edit-delete"
-                    tooltip: KI18n.i18nc("@info;tooltip for button", "Remove repository")
-                    visible: delegate.model.sourcesBackend.supportsAdding
-                    onTriggered: {
-                        const backend = delegate.model.sourcesBackend
-                        if (!backend.removeSource(delegate.model.disambiguatedSourceId)) {
-                            console.warn("Failed to remove the source", delegate.model.display)
-                        }
-                    }
-                },
-                Kirigami.Action {
-                    icon.name: delegate.mirrored ? "go-next-symbolic-rtl" : "go-next-symbolic"
-                    tooltip: KI18n.i18nc("@action:button show packages in repository", "Show contents")
-                    visible: delegate.model.sourcesBackend.canFilterSources
-                    onTriggered: {
-                        Navigation.openApplicationListSource(delegate.model.disambiguatedSourceId, delegate.model.display)
-                    }
-                }
-            ]
-
-            contentItem: RowLayout {
-                spacing: Kirigami.Units.smallSpacing
-
-                QQC2.CheckBox {
-                    id: enabledBox
-
-                    readonly property var idx: index !== -1 ? sourcesView.model.index(index, 0) : null
-                    readonly property /*Qt::CheckState*/int modelChecked: delegate.model.checkState
-                    checked: modelChecked !== Qt.Unchecked
-                    enabled: idx && sourcesView.model.flags(idx) & Qt.ItemIsUserCheckable
-                    onClicked: if (idx) {
-                        sourcesView.model.setData(idx, checkState, Qt.CheckStateRole)
-                        checked = Qt.binding(() => (modelChecked !== Qt.Unchecked))
-                    }
-                    QQC2.ToolTip.visible: hovered || visualFocus
-                    QQC2.ToolTip.text: KI18n.i18nc("@info:tooltip", "Enable this source")
-                    QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
-                }
-                QQC2.Label {
-                    text: delegate.model.display + (delegate.model.toolTip ? " - <i>" + delegate.model.toolTip + "</i>" : "")
-                    elide: Text.ElideRight
-                    textFormat: Text.StyledText
-                    Layout.fillWidth: true
-                }
-            }
-        }
-
-        footer: ColumnLayout {
-            spacing: 0
-            width: ListView.view.width
-
-            Kirigami.ListSectionHeader {
-                Layout.fillWidth: true
-
-                visible: back.count > 0
-                text: KI18n.i18nc("@title:group for list of missing backends", "Missing Backends")
-            }
+        Kirigami.FormGroup {
+            visible: back.count > 0
+            title: KI18n.i18nc("@title:group for list of missing backends", "Missing Backends")
 
             Repeater {
                 id: back
@@ -344,31 +231,99 @@ DiscoverPage {
                     filterMinimumState: false
                     stateFilter: Discover.AbstractResource.None
                 }
-                delegate: QQC2.ItemDelegate {
+                delegate: Kirigami.FormEntry {
                     id: delegate
 
                     required property int index
                     required property var model
                     required property string name
 
-                    Layout.fillWidth: true
-                    background: null
-                    hoverEnabled: false
-                    down: false
-
-                    contentItem: RowLayout {
-                        spacing: Kirigami.Units.smallSpacing
-                        KD.IconTitleSubtitle {
-                            title: name
-                            icon.source: delegate.model.icon
-                            subtitle: delegate.model.comment
-                            Layout.fillWidth: true
-                        }
-                        InstallApplicationButton {
-                            application: delegate.model.application
-                        }
+                    contentItem: KD.IconTitleSubtitle {
+                        Layout.fillWidth: true
+                        title: delegate.name
+                        icon.source: delegate.model.icon
+                        subtitle: delegate.model.comment
+                    }
+                    trailingItems: InstallApplicationButton {
+                        application: delegate.model.application
                     }
                 }
+            }
+        }
+    }
+
+    children: Kirigami.PlaceholderMessage {
+        anchors.centerIn: parent
+        width: parent.width - Kirigami.Units.largeSpacing * 4
+        visible: Discover.SourcesModel.sources.length === 0
+        text: KI18n.i18nc("@info placeholdermessage text", "Unable to load sources")
+    }
+
+    Kirigami.Action {
+        id: configureUpdatesAction
+        text: KI18n.i18nc("@action:inmenu opens updates kcm", "Configure Updates…")
+        displayHint: Kirigami.DisplayHint.AlwaysHide
+        onTriggered: {
+            KCMUtils.KCMLauncher.openSystemSettings("kcm_updates");
+        }
+    }
+
+    Component {
+        id: sourceProceedDialog
+        Kirigami.OverlaySheet {
+            id: sheet
+
+            property Discover.AbstractSourcesBackend sourcesBackend
+            property alias description: descriptionLabel.text
+            property bool acted: false
+
+            parent: page.QQC2.Overlay.overlay
+            showCloseButton: false
+
+            implicitWidth: Kirigami.Units.gridUnit * 30
+
+            Kirigami.SelectableLabel {
+                id: descriptionLabel
+                width: parent.width
+                textFormat: TextEdit.RichText
+                wrapMode: TextEdit.Wrap
+            }
+
+            footer: QQC2.DialogButtonBox {
+                QQC2.Button {
+                    QQC2.DialogButtonBox.buttonRole: QQC2.DialogButtonBox.AcceptRole
+                    text: KI18n.i18nc("@action:button", "Proceed")
+                    icon.name: "dialog-ok"
+                }
+
+                QQC2.Button {
+                    QQC2.DialogButtonBox.buttonRole: QQC2.DialogButtonBox.RejectRole
+                    text: KI18n.i18nc("@action:button", "Cancel")
+                    icon.name: "dialog-cancel"
+                }
+
+                onAccepted: {
+                    sheet.sourcesBackend.proceed()
+                    sheet.acted = true
+                    sheet.close()
+                }
+
+                onRejected: {
+                    sheet.sourcesBackend.cancel()
+                    sheet.acted = true
+                    sheet.close()
+                }
+            }
+
+            onOpened: {
+                descriptionLabel.forceActiveFocus(Qt.PopupFocusReason);
+            }
+
+            onClosed: {
+                if (!acted) {
+                    sourcesBackend.cancel()
+                }
+                destroy();
             }
         }
     }
