@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-08 01:05+0000\n"
-"PO-Revision-Date: 2026-12-03 14:29+0400\n"
+"PO-Revision-Date: 2026-12-10 09:48+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -217,19 +217,16 @@ msgstr "ثبّت"
 
 #: discover/bigscreen/qml/InstalledPage.qml:14
 #: discover/bigscreen/qml/Main.qml:33
-#, fuzzy, kde-format
-#| msgid "Installed"
+#, kde-format
 msgctxt "@title"
 msgid "Installed"
-msgstr "المثبّتة"
+msgstr "المثبّت"
 
 #: discover/bigscreen/qml/InstalledPage.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "No ratings yet"
+#, kde-format
 msgctxt "@info"
 msgid "No apps installed yet"
-msgstr "لم يقيم بعد"
+msgstr "لا يوجد تطبيقات مثبّتة بعد"
 
 #: discover/bigscreen/qml/Main.qml:19
 #, kde-format
@@ -327,9 +324,7 @@ msgid "Installed"
 msgstr "مثبّت"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action:button as in, 'update all items'"
-#| msgid "Update All"
+#, kde-format
 msgctxt "@action:button"
 msgid "Update all"
 msgstr "حدّث الكلّ"
@@ -343,66 +338,58 @@ msgid "Cancel"
 msgstr "ألغِ"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:88
-#, fuzzy, kde-format
-#| msgid "Checking for updates..."
+#, kde-format
 msgctxt "@info:status"
 msgid "Checking for updates…"
-msgstr "يلتمس التّحديثات..."
+msgstr "يتحقق من التحديثات…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:92
 #, kde-format
 msgctxt "@info:status %1 is a time"
 msgid "%1 left"
-msgstr ""
+msgstr "بقي %1"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:93
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Updating..."
+#, kde-format
 msgctxt "@info:status"
 msgid "Updating…"
-msgstr "يحدّث..."
+msgstr "يحدّث…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:96
 #, kde-format
 msgctxt "@info %2 is a size like 20 MB"
 msgid "1 update · %2"
 msgid_plural "%1 updates · %2"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "لا يوجد تحديثات · %2"
+msgstr[1] "تحديث واحد · %2"
+msgstr[2] "تحديثان · %2"
+msgstr[3] "%1 تحديثات · %2"
+msgstr[4] "%1 تحديثًا · %2"
+msgstr[5] "%1 تحديث · %2"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:108
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Restart and Install Updates"
+#, kde-format
 msgctxt "@info"
 msgid "Restart to finish installing updates."
-msgstr "أعد التشغيل وثبّت التحديثات"
+msgstr "أعد التشغيل لإكمال تثبيت التحديثات."
 
 #: discover/bigscreen/qml/UpdatesPage.qml:155
-#, fuzzy, kde-format
-#| msgid "%1. %2"
+#, kde-format
 msgctxt "@info a percentage"
 msgid "%1%"
-msgstr "%1. %2"
+msgstr "%1٪"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:175
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The system is up to date"
+#, kde-format
 msgctxt "@info"
 msgid "Everything is up to date"
-msgstr "النّظام محدّث"
+msgstr "كل شيء محدّث"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:176
 #, kde-format
 msgctxt "@info %1 is a date"
 msgid "Last checked %1"
-msgstr ""
+msgstr "آخر تحقق %1"
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -2092,13 +2079,11 @@ msgid "Update All"
 msgstr "حدّث الكلّ"
 
 #: discover/qml/UpdatesPage.qml:193
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Updates will be installed after the system is restarted"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Some of these updates will be installed next time the system is restarted."
-msgstr "ستُثبت التحديثات بعد إعادة تشغيل النظام"
+msgstr "ستُثبَّت بعض هذه التحديثات في المرة القادمة التي يُعاد فيها تشغيل النظام."
 
 #: discover/qml/UpdatesPage.qml:214
 #, kde-format

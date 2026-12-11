@@ -51,7 +51,7 @@ msgstr "Bezsaistē"
 #: notifier/DiscoverNotifier.cpp:373
 #, kde-format
 msgid "Applying unattended updates…"
-msgstr "Tiek pielietoti nepieskatītie atjauninājumi…"
+msgstr "Tiek instalēti automātiskie atjauninājumi…"
 
 #: notifier/DiscoverNotifier.cpp:398
 #, kde-format
@@ -150,7 +150,7 @@ msgstr "Atvērt „Discover“…"
 #, kde-format
 msgctxt "@action:button Starts an update in the background"
 msgid "Start Update"
-msgstr "Atjaunināt"
+msgstr "Sākt atjaunināšanu"
 
 #: notifier/NotifierItem.cpp:50
 #, kde-format

@@ -53,12 +53,12 @@ msgstr "Sabiedrības īpašums"
 #: libdiscover/appstream/OdrsReviewsBackend.cpp:206
 #, kde-format
 msgid "Error while submitting usefulness: %1"
-msgstr "Kļūda iesniedzot lietderību: %1"
+msgstr "Kļūda, iesniedzot lietderību: %1"
 
 #: libdiscover/appstream/OdrsReviewsJob.cpp:38
 #, kde-format
 msgid "Error while submitting review: %1"
-msgstr "Kļūda iesniedzot apskatu: %1"
+msgstr "Kļūda, iesniedzot atsauksmi: %1"
 
 #: libdiscover/appstream/OdrsReviewsJob.cpp:68
 #, kde-format
@@ -397,7 +397,7 @@ msgstr "Zīmēšana"
 #, kde-format
 msgctxt "Category"
 msgid "Painting and Editing"
-msgstr "Zīmēšana un apstrāde"
+msgstr "Gleznošana un rediģēšana"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:397
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:397
@@ -446,7 +446,7 @@ msgstr "Tērzēšana"
 #, kde-format
 msgctxt "Category"
 msgid "File Sharing"
-msgstr "Datņu pārsūtīšana"
+msgstr "Datņu kopīgošana"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:464
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:464
@@ -526,7 +526,7 @@ msgstr "Vietējs komplekts"
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:864
 #, kde-format
 msgid "Malformed appstream url “%1”"
-msgstr "Nepareizi noformēta lietotņu plūsmas adrese „%1“"
+msgstr "Nepareizi noformēts „AppStream“ URL „%1“"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2085
 #, kde-format
@@ -637,7 +637,9 @@ msgstr "Sesijas kopnes piekļuve"
 msgid ""
 "Can communicate with all other applications and processes run in this user "
 "account"
-msgstr "Var sazināties ar citām programmām un procesiem lietotāja sesijā"
+msgstr ""
+"Var sazināties ar visām citām programmām un procesiem, kas darbojas šajā "
+"lietotāja kontā"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:887
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1037
@@ -648,7 +650,7 @@ msgstr "Sistēmas kopnes piekļuve"
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:888
 #, kde-format
 msgid "Can communicate with all other applications and processes on the system"
-msgstr "Var sazināties ar citām programmām un procesiem sistēmā"
+msgstr "Var sazināties ar visām citām programmām un procesiem sistēmā"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:893
 #, kde-format
@@ -664,7 +666,7 @@ msgstr ""
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:898
 #, kde-format
 msgid "Smart Card Access"
-msgstr "Piekļuve ar viedkarti"
+msgstr "Piekļuve viedkartei"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:899
 #, kde-format
@@ -698,7 +700,7 @@ msgstr ""
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:915
 #, kde-format
 msgid "Bluetooth Access"
-msgstr "Piekļuve pie „Bluetooth“"
+msgstr "Piekļuve „Bluetooth“"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:916
 #, kde-format
@@ -734,7 +736,7 @@ msgstr "Kodolā balstītas virtuālās mašīnas piekļuve"
 #, kde-format
 msgid "Allows running other operating systems as guests in virtual machines"
 msgstr ""
-"Ļauj palaist citas operētājsistēmas kā viesu sistēmas virtuālās mašīnas"
+"Ļauj palaist citas operētājsistēmas kā viesu sistēmas virtuālajās mašīnās"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:960
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:972
@@ -860,7 +862,7 @@ msgstr "Programmu pārbaudīja „%1“, apstiprinot, ka to piedāvā tās autor
 #: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:98
 #, kde-format
 msgid "Add Flathub"
-msgstr "Pievienot „FlatHub“"
+msgstr "Pievienot „Flathub“"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:99
 #, kde-format
@@ -966,9 +968,9 @@ msgid ""
 "Launcher favorites, you will need to remove it and manually add the new one "
 "there."
 msgstr ""
-"„<resource>%1</resource>“ vairs nesaņem atjauninājumus.<nl/><nl/>Vai to "
-"aizvietot ar atbalstītu versiju, ko nodrošina „<resource>%2</resource>“?<nl/"
-"><nl/>Jūsu iestatījumi un dati tiks automātiski pārsūtīti uz jauno "
+"<resource>%1</resource> vairs nesaņem atjauninājumus.<nl/><nl/>Vai to "
+"aizstāt ar atbalstītu versiju, ko nodrošina <resource>%2</resource>?<nl/><nl/"
+">Jūsu iestatījumi un dati tiks automātiski pārsūtīti uz jauno "
 "lietojumprogrammu.<nl/><nl/>Ja vecā lietojumprogramma atrodas panelī vai "
 "starp programmu palaidēja izlases vienumiem, tā būs manuāli jānoņem un "
 "jāpievieno jaunā."
@@ -987,7 +989,7 @@ msgid ""
 "<resource>%1</resource> is no longer receiving updates.<nl/><p>The reason "
 "given is: <message>%2</message></p><nl/><p>Automatically remove it?</p>"
 msgstr ""
-"„<resource>%1</resource>“ vairs nesaņem atjauninājumus.<nl/><p>Norādītais "
+"<resource>%1</resource> vairs nesaņem atjauninājumus.<nl/><p>Norādītais "
 "iemesls ir: <message>%2</message></p><nl/><p>Vai to automātiski noņemt?</p>"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:30
@@ -1010,12 +1012,14 @@ msgstr "Ir pieejama „%1“ lietojumprogrammas stabilāka versija."
 #, kde-format
 msgctxt "@action: button %1 is the name of a Flatpak repo"
 msgid "View Stable Version on %1"
-msgstr "Skatiet stabilo versiju „%1“"
+msgstr "Skatīt stabilo versiju „%1“"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:19
 #, kde-format
 msgid "%1 is not installed but it still has user data and settings present."
-msgstr "„%1“ vairs nav instalēta, bet ierīcē ir saglabāti tās dati."
+msgstr ""
+"„%1“ nav instalēta, taču ierīcē joprojām ir tās lietotāja dati un "
+"iestatījumi."
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:45
 #, kde-format
@@ -1126,7 +1130,7 @@ msgid ""
 "Too many requests sent to the server for backend %1. Please try again in a "
 "few minutes."
 msgstr ""
-"Serverim saistībā ar aizmigursistēmu %1 ir nosūtīti pārāk daudzi "
+"Serverim saistībā ar aizmugursistēmu %1 ir nosūtīti pārāk daudzi "
 "pieprasījumi. Nogaidiet dažas minūtes un mēģiniet vēlreiz."
 
 #: libdiscover/backends/KNSBackend/KNSBackend.cpp:412
@@ -1152,12 +1156,12 @@ msgstr ""
 #: libdiscover/backends/KNSBackend/KNSBackend.cpp:452
 #, kde-format
 msgid "Could not fetch screenshot for the entry %1 in backend %2"
-msgstr "Neizdevās pievienot ekrānattēlu ierakstam %1 aizmugursistēmā %2"
+msgstr "Neizdevās iegūt ekrānattēlu ierakstam %1 aizmugursistēmā %2"
 
 #: libdiscover/backends/KNSBackend/KNSBackend.cpp:456
 #, kde-format
 msgid "Unhandled error in %1 backend. Contact your distributor."
-msgstr "Kritiska kļūda aizmugursistēmā %1. Sazinieties ar izplatītāju."
+msgstr "Neapstrādāta kļūda aizmugursistēmā %1. Sazinieties ar izplatītāju."
 
 #: libdiscover/backends/KNSBackend/KNSBackend.cpp:580
 #, kde-format
@@ -1173,7 +1177,7 @@ msgstr "KDE veikals"
 #: libdiscover/backends/KNSBackend/KNSReviews.cpp:146
 #, kde-format
 msgid "Log in information for %1"
-msgstr "Ierakstīšanās informācija priekš %1"
+msgstr "„%1“ ierakstīšanās informācija"
 
 #: libdiscover/backends/PackageKitBackend/AppPackageKitResource.cpp:263
 #, kde-format
@@ -1203,12 +1207,12 @@ msgstr "„Plasma“ pielikumi"
 #, kde-format
 msgctxt "Category"
 msgid "Plasma Widgets"
-msgstr "Plasma logdaļas"
+msgstr "„Plasma“ logrīki"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:327
 #, kde-format
 msgid "Please make sure that Appstream is properly set up on your system"
-msgstr "Pārliecinieties, ka „Appstream“ ir pareizi pielāgots sistēmai"
+msgstr "Pārliecinieties, ka „Appstream“ sistēmā ir pareizi iestatīts"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:363
 #, kde-format
@@ -1263,7 +1267,7 @@ msgid ""
 "The PackageKit background service stopped unexpectedly.<nl/></nl/>Please "
 "<link url='%1'>report this issue to %2</link>"
 msgstr ""
-"„PackageKit“ fona serviss negaidīti beidz darbu.<nl/></nl/>Ziņojiet <link "
+"„PackageKit“ fona serviss negaidīti beidza darbu.<nl/></nl/>Ziņojiet <link "
 "url='%1'>par problēmu „%2“ veidotājiem</link>"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:18
@@ -1274,7 +1278,7 @@ msgstr "Nepietiek atmiņas"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:20
 #, kde-format
 msgid "No network connection available"
-msgstr "Nav pieejams interneta savienojums"
+msgstr "Nav pieejams tīkla savienojums"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:22
 #, kde-format
@@ -1384,7 +1388,7 @@ msgstr "Inicializēšanas kļūme"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:67
 #, kde-format
 msgid "Failed to finalize transaction"
-msgstr "Kļūme operācijas inicializēšanā"
+msgstr "Neizdevās pabeigt operāciju"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:69
 #, kde-format
@@ -1596,7 +1600,7 @@ msgstr "Neizdodas iegūt avotus"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:151
 #, kde-format
 msgid "Canceled priority"
-msgstr "Atcelta prioritāte"
+msgstr "Atcelts prioritāras darbības dēļ"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:153
 #, kde-format
@@ -1714,7 +1718,7 @@ msgstr "Atjaunina…"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:224
 #, kde-format
 msgid "Cleaning up…"
-msgstr "Satīra…"
+msgstr "Tīra…"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:227
 #, kde-format
@@ -1775,7 +1779,7 @@ msgstr "Kaut ko gaida."
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:260
 #, kde-format
 msgid "Setting up transaction…"
-msgstr "Sagatavo darbību"
+msgstr "Sagatavo darbību…"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:262
 #, kde-format
@@ -1812,7 +1816,7 @@ msgstr "Notiek satīrīšana…"
 msgid ""
 "The transaction is currently resolving the dependencies of the packages it "
 "will install…"
-msgstr "Notiek instalējamās pakotnes atkarību risināšana…"
+msgstr "Notiek instalējamo pakotņu atkarību risināšana…"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:277
 #, kde-format
@@ -1952,7 +1956,7 @@ msgstr "Noņem"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:354
 #, kde-format
 msgid "Cleanup"
-msgstr "Satīra"
+msgstr "Tīrīšana"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:356
 #, kde-format
@@ -1987,7 +1991,7 @@ msgstr "Sagatavo"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:370
 #, kde-format
 msgid "Decompressing"
-msgstr "Atarhivē"
+msgstr "Atspiež"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:372
 #, kde-format
@@ -2012,7 +2016,7 @@ msgstr "Kritisks"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:380
 #, kde-format
 msgid "Install"
-msgstr "Instalēts"
+msgstr "Instalēt"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:382
 #, kde-format
@@ -2180,7 +2184,7 @@ msgstr "<h3>%1</h3>%2"
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:208
 #, kde-format
 msgid "<h3>%1</h3>%2<br/>Release notes:<blockquote>%3</blockquote>"
-msgstr "<h3>%1</h3>%2<br/>Relīzes informācija:<blockquote>%3</blockquote>"
+msgstr "<h3>%1</h3>%2<br/>Laidiena informācija:<blockquote>%3</blockquote>"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:231
 #, kde-format
@@ -2209,8 +2213,8 @@ msgid ""
 msgstr ""
 "Nav iespējams atjaunināt, jo darbības rezultātā tiktu noņemta šī "
 "programmatūra, kas ir kritiska sistēmas darbībai:<nl/><ul><li>%1</li></"
-"ul><nl/>Ja, jūsuprāt, tā ir kļūda, sazinieties ar sava distributīva pakotņu "
-"pārziņiem."
+"ul><nl/>Ja, jūsuprāt, tā ir kļūda, sazinieties ar savas distribūcijas "
+"pakotņu pārziņiem."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:602
 #, kde-format
@@ -2223,7 +2227,7 @@ msgid ""
 "The following packages will be removed by the update:<ul><li>%1</li></ul><br/"
 ">in order to install:<ul><li>%2</li></ul>"
 msgstr ""
-"Atjaunināšanās rezultātā tiks noņemtas šīs pakotnes:<ul><li>%1</li></ul><br/"
+"Atjaunināšanas rezultātā tiks noņemtas šīs pakotnes:<ul><li>%1</li></ul><br/"
 ">lai ieinstalētu:<ul><li>%2</li></ul>"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:735
@@ -2292,10 +2296,10 @@ msgid ""
 "you believe this is an error, please report it as a bug to the packagers of "
 "your distribution."
 msgstr ""
-"Šo darbību nav iespējams pabeigt, jo tās rezultātā tikt noņemta šī "
+"Šo darbību nav iespējams pabeigt, jo tās rezultātā tiktu noņemta šī "
 "programmatūra, kas ir kritiska sistēmas pareizai darbībai:<nl/><ul><li>%1</"
-"li></ul><nl/>Ja uzskatāt, ka tā ir kļūda, ziņojiet par to sava distributīva "
-"pakotņu pārzinim."
+"li></ul><nl/>Ja uzskatāt, ka tā ir kļūda, ziņojiet par to savas "
+"distribūcijas pakotņu pārziņiem."
 
 #: libdiscover/backends/PackageKitBackend/PKTransaction.cpp:214
 #, kde-format
@@ -2365,13 +2369,12 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button Perform a distro upgrade, not just a package update"
 msgid "Begin Upgrade…"
-msgstr "Sāk atjaunināšanu…"
+msgstr "Sākt atjaunināšanu…"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:518
 #, kde-format
 msgid "You have pending updates for the current version. Proceeding anyway."
-msgstr ""
-"Jums ir neapstiprināti atjauninājumi pašreizējai versijai. Turpina tāpat."
+msgstr "Jums ir neinstalēti atjauninājumi pašreizējai versijai. Tomēr turpina."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:521
 #, kde-format
@@ -2450,7 +2453,7 @@ msgstr "Šobrīd sāknētā versija"
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:403
 #, kde-format
 msgid "Version that will be used after reboot"
-msgstr "Versija, kas tiks lietota pēc sāknēšanas"
+msgstr "Versija, kas tiks lietota pēc pārstartēšanas"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:405
 #, kde-format
@@ -2509,7 +2512,7 @@ msgstr ""
 #, kde-format
 msgid "rpm-ostree backend: Error: Unknown resource format. Please file a bug."
 msgstr ""
-"„rpm-ostree“ aizmugursistēma: kļūda. Nezināms resursa formāts. Ziņojiet par "
+"„rpm-ostree“ aizmugursistēma: kļūda: nezināms resursa formāts. Ziņojiet par "
 "kļūdu."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:362
@@ -2620,7 +2623,7 @@ msgstr "Pārslēgties"
 #: libdiscover/backends/SnapBackend/qml/PermissionsButton.qml:28
 #, kde-format
 msgid "Permissions for %1"
-msgstr "Atļaujas attiecībā uz %1"
+msgstr "„%1“ atļaujas"
 
 #: libdiscover/backends/SnapBackend/SnapBackend.cpp:42
 #, kde-format
@@ -2630,7 +2633,7 @@ msgstr "Snap"
 #: libdiscover/backends/SnapBackend/SnapResource.cpp:580
 #, kde-format
 msgid "Verified Publisher on snapcraft.io"
-msgstr "Pārbaudīts izplatītājs vietnē „snapcraft.io“"
+msgstr "Pārbaudīts publicētājs vietnē „snapcraft.io“"
 
 #: libdiscover/backends/SnapBackend/SnapResource.cpp:582
 #, kde-format
@@ -2650,8 +2653,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Failed to get appstream data for “%1”.<nl/><nl/>Error message: %2"
-msgstr ""
-"Neizdevās iegūt „appstream“ datus priekš „%1“.<nl/><nl/>Kļūdas ziņojums: %2"
+msgstr "Neizdevās iegūt „%1“ „appstream“ datus.<nl/><nl/>Kļūdas ziņojums: %2"
 
 #: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:156
 #, kde-format
@@ -2708,7 +2710,7 @@ msgstr "Pieejama"
 #: libdiscover/resources/AbstractResource.cpp:119
 #, kde-format
 msgid "Upgradeable"
-msgstr "Uzlabojama"
+msgstr "Atjaunināma"
 
 #: libdiscover/resources/AbstractResource.cpp:259
 #, kde-format
@@ -2784,7 +2786,7 @@ msgstr "Atjauninājumi"
 #, kde-format
 msgctxt "@label Download rate"
 msgid "%1/s"
-msgstr "%1/sek."
+msgstr "%1/s"
 
 #: libdiscover/Transaction/TransactionModel.cpp:79
 #, kde-format
@@ -2896,7 +2898,7 @@ msgstr "Pielikumi"
 #~ msgstr "Neizdevās atvērt APK datubāzi!"
 
 #~ msgid "Failed to get a list of packages to upgrade!"
-#~ msgstr "Neizdevās iegūt atjaunināmo pakotņu sarakstu"
+#~ msgstr "Neizdevās iegūt atjaunināmo pakotņu sarakstu!"
 
 #~ msgid "<h3>%1</h3>Upgrade to new version %2<br/>No release notes provided"
 #~ msgstr ""

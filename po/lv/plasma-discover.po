@@ -513,10 +513,10 @@ msgid ""
 msgstr ""
 "„%1“ atbalsts pakotņu pārvaldībai ir nepabeigts, tāpēc varat saskarties ar "
 "dažādām problēmām. Neziņojiet par šīm kļūdām KDE. Iesakām atinstalēt "
-"„<resource>packagekit-qt6</resource>“ pakotni un izmantot „Discover“, ai "
-"pārvaldītu „Flatpak“ un „Snap“ pakotnes un papildinājumus.<para>„%1“ "
-"uzturētāji ir ieteikuši tā vietā pakotņu pārvaldībai izmantot "
-"„<command>pacman</command>“ komandrindas rīku.</para>"
+"„<resource>packagekit-qt6</resource>“ pakotni un izmantot „Discover“, lai "
+"pārvaldītu „Flatpak“ un „Snap“ pakotnes un pielikumus.<para>„%1“ uzturētāji "
+"ir ieteikuši tā vietā pakotņu pārvaldībai izmantot „<command>pacman</"
+"command>“ komandrindas rīku.</para>"
 
 #: discover/DiscoverObject.cpp:305
 #, kde-format
@@ -552,7 +552,7 @@ msgstr "Pārliecinieties, ka ir instalēts „Snap“ atbalsts"
 msgid ""
 "The requested application could not be found in any available software "
 "repositories"
-msgstr "Pieprasīto programmu neizdevās atrast nevienā programmatūras krātuvē."
+msgstr "Pieprasīto programmu neizdevās atrast nevienā programmatūras krātuvē"
 
 #: discover/DiscoverObject.cpp:424
 #, kde-kuit-format
@@ -563,15 +563,15 @@ msgid ""
 "(No entry for %1)<nl/><nl/>Please <link url='%2'>report this issue to %3.</"
 "link>"
 msgstr ""
-"(Nav atrasts ieraksts priekš %1)<nl/><nl/>Lūdzu, <link url='%2'>ziņojiet par "
-"šo problēmu „%3“ veidotājiem.</link>"
+"(Nav ieraksta: %1)<nl/><nl/>Lūdzu, <link url='%2'>ziņojiet par šo problēmu "
+"„%3“ veidotājiem.</link>"
 
 #: discover/DiscoverObject.cpp:518
 #, kde-format
 msgid ""
 "Discover was closed before certain tasks were done, waiting for it to finish."
 msgstr ""
-"Discover tika aizvērts pirms noteiktu uzdevumu veikšanas, gaida to "
+"„Discover“ tika aizvērts pirms noteiktu uzdevumu veikšanas, gaida to "
 "pabeigšanu."
 
 #: discover/main.cpp:34
@@ -583,8 +583,7 @@ msgstr ""
 #: discover/main.cpp:35
 #, kde-format
 msgid "Open with a search for programs that can deal with the given mimetype."
-msgstr ""
-"Atvērt ar meklēšanas programmām, kas spēj apstrādāt attiecīgu MIME tipu."
+msgstr "Atvērt, meklējot programmas, kas spēj apstrādāt norādīto MIME tipu."
 
 #: discover/main.cpp:36
 #, kde-format
@@ -599,7 +598,7 @@ msgstr "Atvērt „Discover“ minētajā režīmā. Režīmi atbilst rīkjoslas
 #: discover/main.cpp:38
 #, kde-format
 msgid "List all the available modes."
-msgstr "Norādīt visus pieejamos režīmus."
+msgstr "Uzskaitīt visus pieejamos režīmus."
 
 #: discover/main.cpp:39
 #, kde-format
@@ -609,7 +608,7 @@ msgstr "Instalējamā lokālā pakotnes datne"
 #: discover/main.cpp:40
 #, kde-format
 msgid "List all the available backends."
-msgstr "Visu pieejamo aizmugursistēmu saraksts."
+msgstr "Uzskaitīt visas pieejamās aizmugursistēmas."
 
 #: discover/main.cpp:41
 #, kde-format
@@ -773,7 +772,7 @@ msgstr ""
 "<emphasis strong='true'>īpašniekprogrammatūra</emphasis>. Jūsu brīvības "
 "izmantot, mainīt un izplatīt tālāk šo programmu ir ierobežotas, bet tās "
 "pirmkodu ir daļēji vai pilnībā aizliegts citiem apskatīt un uzlabot. Tas "
-"nozīmē, ka trešās puses un lietotāji kā tu nevar pārliecināties par tās "
+"nozīmē, ka trešās puses un lietotāji kā jūs nevar pārliecināties par tās "
 "darbību, drošību un uzticamību.<nl/><nl/>Programmu var būt droši lietot, bet "
 "tā var arī darboties pret jūsu interesēm, piemēram, vākt jūsu personas "
 "datus, izsekot jūsu atrašanās vietai vai pārsūtīt jūsu datņu saturu citām "
@@ -866,7 +865,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button share a link to this app"
 msgid "Share"
-msgstr "Dalīties"
+msgstr "Koplietot"
 
 #: discover/qml/ApplicationPage.qml:147
 #, kde-format
@@ -892,7 +891,7 @@ msgstr "%1 — %2"
 #, kde-format
 msgctxt "@title:window"
 msgid "Share Link to Application"
-msgstr "Nosūtiet saiti uz šo programmu"
+msgstr "Koplietot saiti uz programmu"
 
 #: discover/qml/ApplicationPage.qml:238
 #, kde-format
@@ -952,7 +951,7 @@ msgstr "Rakstīt atsauksmi"
 #, kde-format
 msgctxt "@action:button placeholdermessage helpfulAction installs app"
 msgid "Install to Write a Review"
-msgstr "Ieinstalējiet, lai rakstītu atsauksmi"
+msgstr "Instalēt, lai rakstītu atsauksmi"
 
 #: discover/qml/ApplicationPage.qml:529
 #, kde-format
@@ -970,7 +969,7 @@ msgstr "Rakstīt atsauksmi"
 #, kde-format
 msgctxt "@action:button installs app"
 msgid "Install to Write a Review"
-msgstr "Ieinstalējiet, lai rakstītu atsauksmi"
+msgstr "Instalēt, lai rakstītu atsauksmi"
 
 #: discover/qml/ApplicationPage.qml:571
 #, kde-format
@@ -1103,7 +1102,7 @@ msgstr[2] "Licences:"
 #, kde-format
 msgctxt "@info"
 msgid "The app does not provide any licenses"
-msgstr "Lietotnē nav norādīts izmantotās licences"
+msgstr "Programmai nav norādīta neviena licence"
 
 #: discover/qml/ApplicationPageFullComponent.qml:269
 #: discover/qml/ApplicationPageFullComponent.qml:326
@@ -1122,7 +1121,7 @@ msgstr "Visas licences…"
 #, kde-format
 msgctxt "@label The app is suitable for people of the following ages or older"
 msgid "Ages:"
-msgstr "Vecumi:"
+msgstr "Vecums:"
 
 #: discover/qml/ApplicationPageFullComponent.qml:381
 #, kde-format
@@ -1153,15 +1152,15 @@ msgstr "Ritināt uz sākumu"
 msgctxt "@title:window page title %2 is search term %3 number of results"
 msgid "Search: %2 - %3 item"
 msgid_plural "Search: %2 - %3 items"
-msgstr[0] "Meklē: „%2“ — %3 vienums"
-msgstr[1] "Meklē: „%2“ — %3 vienumi"
-msgstr[2] "Meklē: „%2“ — %3 vienumu"
+msgstr[0] "Meklēšana: „%2“ — %3 vienums"
+msgstr[1] "Meklēšana: „%2“ — %3 vienumi"
+msgstr[2] "Meklēšana: „%2“ — %3 vienumu"
 
 #: discover/qml/ApplicationsListPage.qml:60
 #, kde-format
 msgctxt "@title:window page title %1 is search term"
 msgid "Search: %1"
-msgstr "Meklē: „%1“"
+msgstr "Meklēšana: „%1“"
 
 #: discover/qml/ApplicationsListPage.qml:64
 #, kde-format
@@ -1227,7 +1226,7 @@ msgstr "Izmērs"
 #, kde-format
 msgctxt "@item:inmenu sort by release date"
 msgid "Release date"
-msgstr "Versijas datums"
+msgstr "Laidiena datums"
 
 #: discover/qml/ApplicationsListPage.qml:179
 #, kde-format
@@ -1356,7 +1355,7 @@ msgstr "Pauzēt"
 #, kde-format
 msgctxt "@action:button"
 msgid "Switch to Overlay"
-msgstr "Pārslēgties uz pārskatu"
+msgstr "Pārslēgties uz pārklājumu"
 
 #: discover/qml/CarouselMaximizedViewContent.qml:43
 #, kde-format
@@ -1399,7 +1398,8 @@ msgstr "Ir pieejami atjauninājumi"
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Running as <em>root</em> is discouraged and unnecessary."
-msgstr "Palaišana kā <em>saknes</em> lietotājam nav ieteicama un nepieciešama."
+msgstr ""
+"Palaišana kā <em>saknes</em> lietotājam nav ieteicama un nav nepieciešama."
 
 #: discover/qml/DiscoverWindow.qml:75
 #, kde-format
@@ -1483,7 +1483,7 @@ msgstr "Ziņot par kļūdu „%1“ veidotājiem"
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Discover is Offline"
-msgstr "„Discover“ darbojas nesaistē"
+msgstr "„Discover“ darbojas bezsaistē"
 
 #: discover/qml/DiscoverWindow.qml:353
 #, kde-format
@@ -1491,8 +1491,7 @@ msgctxt "@info"
 msgid ""
 "Please connect to a network to install applications and update the system."
 msgstr ""
-"Lai instalētu programmas un atjauninātu sistēmu, savienojiet sistēmu ar "
-"internetu."
+"Lai instalētu programmas un atjauninātu sistēmu, savienojieties ar tīklu."
 
 #: discover/qml/DiscoverWindow.qml:373
 #, kde-format
@@ -1610,7 +1609,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button on passive notification, opens feedback kcm"
 msgid "Contribute…"
-msgstr "Dod ieguldījumu…"
+msgstr "Sniegt ieguldījumu…"
 
 #: discover/qml/Feedback.qml:72
 #, kde-format
@@ -1652,7 +1651,7 @@ msgstr "Noņemt"
 #, kde-format
 msgctxt "@title:window page title"
 msgid "Installed"
-msgstr "Instalēts"
+msgstr "Instalētās"
 
 #: discover/qml/Navigation.qml:37
 #, kde-format
@@ -1713,7 +1712,7 @@ msgstr "Vērtējums"
 #, kde-format
 msgctxt "@info reviewer name not given"
 msgid "unknown reviewer"
-msgstr "nezināms autors"
+msgstr "nezināms atsauksmes autors"
 
 #: discover/qml/ReviewDelegate.qml:61
 #, kde-format
@@ -1983,13 +1982,13 @@ msgstr "Nezināms atsauksmes autors"
 #, kde-format
 msgctxt "Opening upper air quote"
 msgid "“"
-msgstr "“"
+msgstr "„"
 
 #: discover/qml/ReviewsStats.qml:204
 #, kde-format
 msgctxt "Closing lower air quote"
 msgid "„"
-msgstr "„"
+msgstr "“"
 
 #: discover/qml/SearchField.qml:28
 #, kde-format
@@ -2153,7 +2152,7 @@ msgstr "Ziņot par problēmu „%1“"
 #, kde-format
 msgctxt "@action:button as in, 'update the selected items' "
 msgid "Update Selected"
-msgstr "Atjaunināt izvēlēto"
+msgstr "Atjaunināt atlasītos"
 
 #: discover/qml/UpdatesPage.qml:166
 #, kde-format
@@ -2285,7 +2284,7 @@ msgstr "Ja vēl nevēlaties sistēmu pārstartēt, varat turpināt to lietot."
 #, kde-format
 msgctxt "@info"
 msgid "Up to date"
-msgstr "Atjaunināta"
+msgstr "Viss ir atjaunināts"
 
 #: discover/qml/UpdatesPage.qml:706
 #, kde-format
