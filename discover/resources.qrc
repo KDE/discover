@@ -22,6 +22,7 @@
     <file>qml/InstalledPage.qml</file>
     <file>qml/SearchPage.qml</file>
     <file>qml/SourcesPage.qml</file>
+    <file>qml/SourceDelegate.qml</file>
     <file>qml/ReviewDelegate.qml</file>
     <file>qml/ReviewsStats.qml</file>
     <file>qml/AddSourceDialog.qml</file>
