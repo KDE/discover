@@ -5,8 +5,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:05+0000\n"
-"PO-Revision-Date: 2026-11-19 09:26+0100\n"
+"POT-Creation-Date: 2026-12-11 15:24+0000\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavianlatin\n"
@@ -20,179 +20,113 @@ msgstr ""
 "X-Environment: kde\n"
 "X-Associated-UI-Catalogs: libdiscover\n"
 
-#: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
-#: discover/bigscreen/qml/Main.qml:82 discover/DiscoverObject.cpp:515
-#: discover/DiscoverObject.cpp:517 discover/main.cpp:120
-#, kde-format
-msgid "Discover"
-msgstr "Otkrivač"
-
-#: discover/bigscreen/main.cpp:59
-#, fuzzy, kde-format
-#| msgid "An application explorer"
-msgid "An application explorer for Plasma Bigscreen"
-msgstr "Istraživač programa"
-
-#: discover/bigscreen/main.cpp:61 discover/main.cpp:124
-#, kde-format
-msgid "© 2010-2026 Plasma Development Team"
-msgstr "© 2010–2026, razvojni tim Plasme"
-
-#: discover/bigscreen/main.cpp:62
-#, kde-format
-msgid "Devin Lin"
-msgstr ""
-
-#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "Časlav Ilić,Nemanja Hiršl"
-
-#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "caslav.ilic@gmx.net,nemhirsl@gmail.com"
-
 #: discover/bigscreen/qml/AppPage.qml:21
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip for badge with update counts"
-#| msgid "Updates available"
+#, kde-format
 msgid "Update available"
-msgstr "Dostupne su dopune"
+msgstr "Dostupna je dopuna"
 
 # >> @title
 #: discover/bigscreen/qml/AppPage.qml:22
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Installed"
+#, kde-format
 msgid "Installed"
 msgstr "Instalirano"
 
 #: discover/bigscreen/qml/AppPage.qml:23
-#, fuzzy, kde-format
-#| msgctxt "@info %1 is a person's age in number of years"
-#| msgid "%1+"
+#, kde-format
 msgctxt "@info minimum age to use an app"
 msgid "%1+"
 msgstr "%1+"
 
 #: discover/bigscreen/qml/AppPage.qml:27
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Version:"
+#, kde-format
 msgctxt "@label"
 msgid "Version"
-msgstr "Izdanje:"
+msgstr "Izdanje"
 
 #: discover/bigscreen/qml/AppPage.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu sort by size"
-#| msgid "Size"
+#, kde-format
 msgctxt "@label"
 msgid "Size"
 msgstr "Veličina"
 
 #: discover/bigscreen/qml/AppPage.qml:29
-#, fuzzy, kde-format
-#| msgctxt "@action:button add new package repository"
-#| msgid "Add Source…"
+#, kde-format
 msgctxt "@label"
 msgid "Source"
-msgstr "Dodaj izvor…"
+msgstr "Izvor"
 
 #: discover/bigscreen/qml/AppPage.qml:30
-#, fuzzy, kde-format
-#| msgctxt "label"
-#| msgid "License:"
-#| msgid_plural "Licenses:"
+#, kde-format
 msgctxt "@label"
 msgid "License"
-msgstr "Licenca:"
+msgstr "Licenca"
 
 #: discover/bigscreen/qml/AppPage.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu sort by release date"
-#| msgid "Release date"
+#, kde-format
 msgctxt "@label"
 msgid "Released"
 msgstr "Datum izdavanja"
 
 #: discover/bigscreen/qml/AppPage.qml:105
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Next Screenshot"
+#, kde-format
 msgctxt "@title"
 msgid "Screenshots"
-msgstr "Sljedeći snimak ekrana"
+msgstr "Snimci ekrana"
 
 #: discover/bigscreen/qml/AppPage.qml:116
 #, kde-format
 msgctxt "@info"
 msgid "Screenshot %1 of %2"
-msgstr ""
+msgstr "Snimak ekrana %1 od %2"
 
 #: discover/bigscreen/qml/AppPage.qml:141
 #: discover/bigscreen/qml/SettingsPage.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action opens about page"
-#| msgid "&About"
+#, kde-format
 msgctxt "@title"
 msgid "About"
-msgstr "&O programu"
+msgstr "O programu"
 
 #: discover/bigscreen/qml/AppPage.qml:183
-#, fuzzy, kde-format
-#| msgctxt "@action:button next error if there are multiple"
-#| msgid "Show Next"
+#, kde-format
 msgctxt "@action:button"
 msgid "Show more"
-msgstr "Prikaži sljedeću"
+msgstr "Prikaži više"
 
 #: discover/bigscreen/qml/AppPage.qml:234
-#, fuzzy, kde-format
-#| msgctxt "@action:button remove application"
-#| msgid "Remove"
+#, kde-format
 msgctxt "@title:window"
 msgid "Remove %1?"
-msgstr "Ukloni"
+msgstr "Ukloniti %1?"
 
 #: discover/bigscreen/qml/AppPage.qml:238
 #, kde-format
 msgid "You can install it again later."
-msgstr ""
+msgstr "Možete ga ponovo instalirati kasnije."
 
 #: discover/bigscreen/qml/AppPage.qml:243
-#, fuzzy, kde-format
-#| msgctxt "@action:button remove application"
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Ukloni"
 
 #: discover/bigscreen/qml/HomePage.qml:42
-#, fuzzy, kde-format
-#| msgctxt "@info placeholdermessage text"
-#| msgid "Unable to load applications"
+#, kde-format
 msgid "Unable to load apps"
 msgstr "Ne mogu da učitam programe"
 
 #: discover/bigscreen/qml/HomePage.qml:43
 #, kde-format
 msgid "Check your internet connection, or the sources in settings."
-msgstr ""
+msgstr "Provjerite vezu sa internetom ili izvore u postavkama."
 
 #: discover/bigscreen/qml/HomePage.qml:77
 #, kde-format
 msgctxt "@title"
 msgid "Featured"
-msgstr ""
+msgstr "Istaknuto"
 
 #: discover/bigscreen/qml/HomePage.qml:85
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Most Popular"
+#, kde-format
 msgctxt "@title"
 msgid "Most popular"
 msgstr "Najpopularnije"
@@ -201,108 +135,98 @@ msgstr "Najpopularnije"
 #, kde-format
 msgctxt "@title"
 msgid "Watch"
-msgstr ""
+msgstr "Gledanje"
 
+# >> @item:inmenu
 #: discover/bigscreen/qml/HomePage.qml:98
 #, kde-format
 msgctxt "@title"
 msgid "Listen"
-msgstr ""
+msgstr "Slušanje"
 
 #: discover/bigscreen/qml/HomePage.qml:103
 #, kde-format
 msgctxt "@title"
 msgid "Games"
-msgstr ""
+msgstr "Igre"
 
 #: discover/bigscreen/qml/HomePage.qml:108
 #, kde-format
 msgctxt "@title"
 msgid "Emulators"
-msgstr ""
+msgstr "Emulatori"
 
 #: discover/bigscreen/qml/HomePage.qml:113
 #, kde-format
 msgctxt "@title"
 msgid "Recently updated"
-msgstr ""
+msgstr "Nedavno ažurirano"
 
 #: discover/bigscreen/qml/InstallButton.qml:26
 #, kde-format
 msgctxt "%1 is a status such as Downloading, %2 is a percentage"
 msgid "%1 %2%"
-msgstr ""
+msgstr "%1 %2%"
 
 #: discover/bigscreen/qml/InstallButton.qml:30
-#, fuzzy, kde-format
-#| msgctxt "State being fetched"
-#| msgid "Loading…"
+#, kde-format
 msgid "Loading…"
 msgstr "Učitavam…"
 
 #: discover/bigscreen/qml/InstallButton.qml:33
-#, fuzzy, kde-format
-#| msgctxt "@action:button remove application"
-#| msgid "Remove"
+#, kde-format
 msgid "Remove"
 msgstr "Ukloni"
 
 #: discover/bigscreen/qml/InstallButton.qml:35
-#, fuzzy, kde-format
-#| msgctxt "@action:button install application"
-#| msgid "Install"
+#, kde-format
 msgid "Install"
 msgstr "Instaliraj"
 
 # >> @title
 #: discover/bigscreen/qml/InstalledPage.qml:14
 #: discover/bigscreen/qml/Main.qml:33
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Installed"
+#, kde-format
 msgctxt "@title"
 msgid "Installed"
 msgstr "Instalirano"
 
 #: discover/bigscreen/qml/InstalledPage.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "No ratings yet"
+#, kde-format
 msgctxt "@info"
 msgid "No apps installed yet"
-msgstr "Još nema ocjena"
+msgstr "Još nema instaliranih programa"
+
+#: discover/bigscreen/qml/Main.qml:16 discover/bigscreen/qml/Main.qml:82
+#: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
+#: discover/main.cpp:122
+#, kde-format
+msgid "Discover"
+msgstr "Otkrivač"
 
 #: discover/bigscreen/qml/Main.qml:19
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Updates"
+#, kde-format
 msgctxt "@title %1 is the number of updates"
 msgid "Updates (%1)"
-msgstr "Dopune"
+msgstr "Dopune (%1)"
 
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
 #: discover/bigscreen/qml/UpdatesPage.qml:16
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Updates"
+#, kde-format
 msgctxt "@title"
 msgid "Updates"
 msgstr "Dopune"
 
 #: discover/bigscreen/qml/Main.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@title:window the name of a top-level 'home' page"
-#| msgid "Home"
+#, kde-format
 msgctxt "@title"
 msgid "Home"
 msgstr "Domaće"
 
 # >> @title
 #: discover/bigscreen/qml/Main.qml:44
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Search"
+#, kde-format
 msgctxt "@title"
 msgid "Search"
 msgstr "Pretraga"
@@ -310,9 +234,7 @@ msgstr "Pretraga"
 # >> @title
 #: discover/bigscreen/qml/Main.qml:100
 #: discover/bigscreen/qml/SettingsPage.qml:14
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Settings"
+#, kde-format
 msgctxt "@title"
 msgid "Settings"
 msgstr "Postavke"
@@ -321,83 +243,67 @@ msgstr "Postavke"
 #, kde-format
 msgctxt "%1 is the current screenshot, %2 how many there are"
 msgid "%1 / %2"
-msgstr ""
+msgstr "%1 / %2"
 
 # >> @title
 #: discover/bigscreen/qml/SearchPage.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@info:placeholder for search field"
-#| msgid "Search…"
+#, kde-format
 msgid "Search for apps…"
-msgstr "Traži…"
+msgstr "Traži programe…"
 
 #: discover/bigscreen/qml/SearchPage.qml:58
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title %1 is mimetype description"
-#| msgid "Resources for “%1”"
+#, kde-format
 msgid "No apps found for “%1”"
-msgstr "Resursi za „%1“"
+msgstr "Nije nađen nijedan program za „%1“"
 
 # >> @title
 #: discover/bigscreen/qml/SearchPage.qml:59
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Search"
+#, kde-format
 msgid "Search apps"
-msgstr "Pretraga"
+msgstr "Pretraga programa"
 
 #: discover/bigscreen/qml/SettingsPage.qml:35
 #: discover/bigscreen/qml/UpdatesPage.qml:178
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Should check for updates"
+#, kde-format
 msgctxt "@action:button"
 msgid "Check for updates"
-msgstr "Treba provjeriti dopune"
+msgstr "Provjeri dopune"
 
 #: discover/bigscreen/qml/SettingsPage.qml:37
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip for badge with update counts"
-#| msgid "Updates available"
+#, kde-format
 msgid "1 update available"
 msgid_plural "%1 updates available"
-msgstr[0] "Dostupne su dopune"
-msgstr[1] "Dostupne su dopune"
-msgstr[2] "Dostupne su dopune"
-msgstr[3] "Dostupne su dopune"
+msgstr[0] "Dostupna je %1 dopuna"
+msgstr[1] "Dostupne su %1 dopune"
+msgstr[2] "Dostupno je %1 dopuna"
+msgstr[3] "Dostupna je jedna dopuna"
 
 #: discover/bigscreen/qml/SettingsPage.qml:38
 #, kde-format
 msgid "Look for new versions of your apps and system"
-msgstr ""
+msgstr "Potražite nova izdanja programa i sistema"
 
 #: discover/bigscreen/qml/SettingsPage.qml:48
 #, kde-format
 msgctxt "@title"
 msgid "Appearance"
-msgstr ""
+msgstr "Izgled"
 
 #: discover/bigscreen/qml/StateBadge.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Updates"
+#, kde-format
 msgctxt "@info:status the app has an update"
 msgid "Update"
-msgstr "Dopune"
+msgstr "Dopuna"
 
 # >> @title
 #: discover/bigscreen/qml/StateBadge.qml:50
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Installed"
+#, kde-format
 msgctxt "@info:status"
 msgid "Installed"
 msgstr "Instalirano"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action:button as in, 'update all items'"
-#| msgid "Update All"
+#, kde-format
 msgctxt "@action:button"
 msgid "Update all"
 msgstr "Ažuriraj sve"
@@ -411,66 +317,56 @@ msgid "Cancel"
 msgstr "Odustani"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:88
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Should check for updates"
+#, kde-format
 msgctxt "@info:status"
 msgid "Checking for updates…"
-msgstr "Treba provjeriti dopune"
+msgstr "Provjeravam dopune…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:92
 #, kde-format
 msgctxt "@info:status %1 is a time"
 msgid "%1 left"
-msgstr ""
+msgstr "Preostalo %1"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:93
-#, fuzzy, kde-format
-#| msgctxt "State being fetched"
-#| msgid "Loading…"
+#, kde-format
 msgctxt "@info:status"
 msgid "Updating…"
-msgstr "Učitavam…"
+msgstr "Ažuriram…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:96
 #, kde-format
 msgctxt "@info %2 is a size like 20 MB"
 msgid "1 update · %2"
 msgid_plural "%1 updates · %2"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%1 dopuna · %2"
+msgstr[1] "%1 dopune · %2"
+msgstr[2] "%1 dopuna · %2"
+msgstr[3] "Jedna dopuna · %2"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:108
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Restart and Install Updates"
+#, kde-format
 msgctxt "@info"
 msgid "Restart to finish installing updates."
-msgstr "Ponovo pokreni i instaliraj dopune"
+msgstr "Ponovo pokrenite sistem da biste dovršili instaliranje dopuna."
 
 #: discover/bigscreen/qml/UpdatesPage.qml:155
-#, fuzzy, kde-format
-#| msgctxt "@info %1 is a person's age in number of years"
-#| msgid "%1+"
+#, kde-format
 msgctxt "@info a percentage"
 msgid "%1%"
-msgstr "%1+"
+msgstr "%1%"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:175
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Fetching updates…"
+#, kde-format
 msgctxt "@info"
 msgid "Everything is up to date"
-msgstr "Dobavljam dopune…"
+msgstr "Sve je ažurno"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:176
 #, kde-format
 msgctxt "@info %1 is a date"
 msgid "Last checked %1"
-msgstr ""
+msgstr "Posljednja provjera: %1"
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -585,99 +481,126 @@ msgstr ""
 "Otkrivač je zatvoren prije nego što su neki zadaci završeni, čekam da se "
 "završe."
 
-#: discover/main.cpp:34
+#: discover/main.cpp:35
 #, kde-format
 msgid "Directly open the specified application by its appstream:// URI."
 msgstr "Neposredno otvori zadati program po adresi appstream://."
 
-#: discover/main.cpp:35
+#: discover/main.cpp:36
 #, kde-format
 msgid "Open with a search for programs that can deal with the given mimetype."
 msgstr "Otvori sa pretragom programa koji umiju da rukuju datim MIME tipom."
 
-#: discover/main.cpp:36
+#: discover/main.cpp:37
 #, kde-format
 msgid "Display a list of entries with a category."
 msgstr "Prikaži spisak unosa sa kategorijom"
 
-#: discover/main.cpp:37
+#: discover/main.cpp:38
 #, kde-format
 msgid "Open Discover in a said mode. Modes correspond to the toolbar buttons."
 msgstr ""
 "Otvori Otkrivač u datom režimu. Režimi odgovaraju dugmadima trake alatki."
 
-#: discover/main.cpp:38
+#: discover/main.cpp:39
 #, kde-format
 msgid "List all the available modes."
 msgstr "Nabroji sve dostupne režime."
 
-#: discover/main.cpp:39
+#: discover/main.cpp:40
 #, kde-format
 msgid "Local package file to install"
 msgstr "Lokalni paket za instaliranje."
 
-#: discover/main.cpp:40
+#: discover/main.cpp:41
 #, kde-format
 msgid "List all the available backends."
 msgstr "Nabroji sve dostupne pozadine."
 
 # >> %1 is one of categories from libmuon
-#: discover/main.cpp:41
+#: discover/main.cpp:42
 #, kde-format
 msgid "Search string."
 msgstr "Izraz za pretragu."
 
-#: discover/main.cpp:42
+#: discover/main.cpp:43
 #, kde-format
 msgid "Lists the available options for user feedback"
 msgstr "Nabroji dostupne opcije povratnih informacija korisnika"
 
-#: discover/main.cpp:43
+#: discover/main.cpp:44
 #, kde-format
 msgid "Starts an update automatically, headless"
 msgstr "Automatski pokreni ažuriranje, bez sučelja"
 
-#: discover/main.cpp:45
+#: discover/main.cpp:46
+#, kde-format
+msgid "Interface to show: \"desktop\" or \"bigscreen\""
+msgstr ""
+
+#: discover/main.cpp:47
 #, kde-format
 msgid "Supports appstream: url scheme"
 msgstr "Podrška za URL šemu appstream:."
 
-#: discover/main.cpp:122
+#: discover/main.cpp:124
 #, kde-format
 msgid "An application explorer"
 msgstr "Istraživač programa"
 
-#: discover/main.cpp:125
+#: discover/main.cpp:126
+#, kde-format
+msgid "© 2010-2026 Plasma Development Team"
+msgstr "© 2010–2026, razvojni tim Plasme"
+
+#: discover/main.cpp:127
 #, kde-format
 msgid "Aleix Pol Gonzalez"
 msgstr "Aleks Pol Gonzalez"
 
-#: discover/main.cpp:126
+#: discover/main.cpp:128
 #, kde-format
 msgid "Nate Graham"
 msgstr "Nate Graham"
 
-#: discover/main.cpp:127
+#: discover/main.cpp:129
 #, kde-format
 msgid "Quality Assurance, Design, and Usability"
 msgstr "Osiguranje kvaliteta, dizajn i upotrebljivost"
 
-#: discover/main.cpp:131
+#: discover/main.cpp:133
 #, kde-format
 msgid "Dan Leinir Turthra Jensen"
 msgstr "Dan Lejnir Turtra Jensen"
 
-#: discover/main.cpp:132
+#: discover/main.cpp:134
 #, kde-format
 msgid "KNewStuff"
 msgstr "K‑novotarije"
 
-#: discover/main.cpp:159
+#: discover/main.cpp:141
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Časlav Ilić,Nemanja Hiršl"
+
+#: discover/main.cpp:141
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "caslav.ilic@gmx.net,nemhirsl@gmail.com"
+
+#: discover/main.cpp:168
+#, kde-format
+msgid "Unknown interface \"%1\", expected \"desktop\" or \"bigscreen\"."
+msgstr ""
+
+#: discover/main.cpp:174
 #, kde-format
 msgid "Available backends:\n"
 msgstr "Dostupne pozadine:\n"
 
-#: discover/main.cpp:212
+#: discover/main.cpp:233
 #, kde-format
 msgid "Available modes:\n"
 msgstr "Dostupni režimi:\n"
@@ -2179,13 +2102,13 @@ msgid "Update All"
 msgstr "Ažuriraj sve"
 
 #: discover/qml/UpdatesPage.qml:193
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Updates will be installed after the system is restarted"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Some of these updates will be installed next time the system is restarted."
-msgstr "Dopune će biti instalirane poslije ponovnog pokretanja sistema"
+msgstr ""
+"Neke od ovih dopuna biće instalirane pri sljedećem ponovnom pokretanju "
+"sistema."
 
 #: discover/qml/UpdatesPage.qml:214
 #, kde-format
@@ -2324,6 +2247,8 @@ msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Odustani"
 
-#~ msgctxt "@info"
-#~ msgid "A pending update will be installed when restarting the system."
-#~ msgstr "Dopuna na čekanju biće instalirana pri ponovnom pokretanju sistema."
+#~ msgid "An application explorer for Plasma Bigscreen"
+#~ msgstr "Istraživač programa za Plasmu za veliki ekran"
+
+#~ msgid "Devin Lin"
+#~ msgstr "Devin Lin"

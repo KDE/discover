@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: libdiscover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 01:04+0000\n"
-"PO-Revision-Date: 2026-11-14 16:15+0100\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavianlatin\n"
@@ -1246,10 +1246,9 @@ msgstr ""
 "podržano izdanje."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:968
-#, fuzzy, kde-format
-#| msgid "Cannot remove “%1”"
+#, kde-format
 msgid "Cannot install “%1”"
-msgstr "Ne mogu da uklonim „%1“"
+msgstr "Ne mogu da instaliram „%1“"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:978
 #, kde-format
@@ -2587,43 +2586,44 @@ msgstr "Nepoznat tip transakcije"
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:14
 #, kde-format
 msgid "Dialog"
-msgstr ""
+msgstr "Dijalog"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:22
 #, kde-format
 msgid "Log in to the <a href=\"https://login.ubuntu.com/\">Snap store</a>:"
 msgstr ""
+"Prijavite se na <a href=\"https://login.ubuntu.com/\">snap prodavnicu</a>:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:29
 #, kde-format
 msgid "Username:"
-msgstr ""
+msgstr "Korisničko ime:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, username)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:36
 #, kde-format
 msgid "Username"
-msgstr ""
+msgstr "Korisničko ime"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:43
 #, kde-format
 msgid "Password:"
-msgstr ""
+msgstr "Lozinka:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, password)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:53
 #, kde-format
 msgid "Password"
-msgstr ""
+msgstr "Lozinka"
 
 #. i18n: ectx: property (text), widget (QLabel, otpLabel)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:60
 #, kde-format
 msgid "Two-Factor:"
-msgstr ""
+msgstr "Dvofaktorski kod:"
 
 #: libdiscover/backends/SnapBackend/qml/ChannelsButton.qml:22
 #, kde-format
@@ -2884,43 +2884,3 @@ msgstr "Sistemski softver"
 msgctxt "@item:inlistbox"
 msgid "Addons"
 msgstr "Dodaci"
-
-#~ msgid "Package management"
-#~ msgstr "Upravljanje paketima"
-
-#~ msgid "Loading, please wait..."
-#~ msgstr "Učitavam, sačekajte..."
-
-#~ msgctxt "Root category name"
-#~ msgid "Alpine Linux packages"
-#~ msgstr "Paketi Alpine Linux"
-
-#~ msgctxt "Backend plugin display name"
-#~ msgid "Alpine APK"
-#~ msgstr "Alpine APK"
-
-#~ msgid "Authorization denied"
-#~ msgstr "Ovlašćenje odbijeno"
-
-#~ msgid "Error: "
-#~ msgstr "Greška: "
-
-#~ msgctxt "Adding repo"
-#~ msgid ""
-#~ "Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
-#~ "alpine/edge/testing/"
-#~ msgstr ""
-#~ "Unesite URL Alpine riznice, na primjer: http://dl-cdn.alpinelinux.org/"
-#~ "alpine/edge/testing/"
-
-#~ msgid "Error: Authorization denied"
-#~ msgstr "Greška: ovlašćenje odbijeno"
-
-#~ msgid "Error"
-#~ msgstr "Greška"
-
-#~ msgid "Failed to open APK database!"
-#~ msgstr "Ne mogu da otvorim bazu paketa APK!"
-
-#~ msgid "Failed to get a list of packages to upgrade!"
-#~ msgstr "Ne mogu da dobavim spisak paketa za nadogradnju!"

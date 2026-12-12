@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:05+0000\n"
+"POT-Creation-Date: 2026-12-11 15:24+0000\n"
 "PO-Revision-Date: 2025-05-22 13:02+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -19,42 +19,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 25.04.1\n"
-
-#: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
-#: discover/bigscreen/qml/Main.qml:82 discover/DiscoverObject.cpp:515
-#: discover/DiscoverObject.cpp:517 discover/main.cpp:120
-#, kde-format
-msgid "Discover"
-msgstr "Descubrir"
-
-#: discover/bigscreen/main.cpp:59
-#, fuzzy, kde-format
-#| msgid "An application explorer"
-msgid "An application explorer for Plasma Bigscreen"
-msgstr "Un explorador de aplicacións"
-
-#: discover/bigscreen/main.cpp:61 discover/main.cpp:124
-#, fuzzy, kde-format
-#| msgid "© 2010-2025 Plasma Development Team"
-msgid "© 2010-2026 Plasma Development Team"
-msgstr "© 2010-2025 Equipo desenvolvedor de Plasma"
-
-#: discover/bigscreen/main.cpp:62
-#, kde-format
-msgid "Devin Lin"
-msgstr ""
-
-#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "Adrian Chaves (Gallaecio)"
-
-#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "adrian@chaves.gal"
 
 #: discover/bigscreen/qml/AppPage.qml:21
 #, fuzzy, kde-format
@@ -261,6 +225,13 @@ msgstr "Instalado"
 msgctxt "@info"
 msgid "No apps installed yet"
 msgstr "Aínda non ten valoracións."
+
+#: discover/bigscreen/qml/Main.qml:16 discover/bigscreen/qml/Main.qml:82
+#: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
+#: discover/main.cpp:122
+#, kde-format
+msgid "Discover"
+msgstr "Descubrir"
 
 #: discover/bigscreen/qml/Main.qml:19
 #, fuzzy, kde-format
@@ -565,101 +536,129 @@ msgstr ""
 "Discover pechouse antes de que rematasen algunhas tarefas, agardando a que "
 "rematen."
 
-#: discover/main.cpp:34
+#: discover/main.cpp:35
 #, kde-format
 msgid "Directly open the specified application by its appstream:// URI."
 msgstr "Abre directamente a aplicación indicada polo seu URI de appstream://."
 
-#: discover/main.cpp:35
+#: discover/main.cpp:36
 #, kde-format
 msgid "Open with a search for programs that can deal with the given mimetype."
 msgstr ""
 "Abrir cunha busca de programas que poida xestionar o tipo MIME indicado."
 
-#: discover/main.cpp:36
+#: discover/main.cpp:37
 #, kde-format
 msgid "Display a list of entries with a category."
 msgstr "Mostra unha lista de entradas cunha categoría."
 
-#: discover/main.cpp:37
+#: discover/main.cpp:38
 #, kde-format
 msgid "Open Discover in a said mode. Modes correspond to the toolbar buttons."
 msgstr ""
 "Abrir Discover nun modo dito. Os modos correspóndense cos botón da barra de "
 "ferramentas."
 
-#: discover/main.cpp:38
+#: discover/main.cpp:39
 #, kde-format
 msgid "List all the available modes."
 msgstr "Listar todos os modos dispoñíbeis."
 
-#: discover/main.cpp:39
+#: discover/main.cpp:40
 #, kde-format
 msgid "Local package file to install"
 msgstr "O ficheiro local de paquete para instalar"
 
-#: discover/main.cpp:40
+#: discover/main.cpp:41
 #, kde-format
 msgid "List all the available backends."
 msgstr "Listar todas as infraestruturas dispoñíbeis."
 
-#: discover/main.cpp:41
+#: discover/main.cpp:42
 #, kde-format
 msgid "Search string."
 msgstr "Cadea de busca."
 
-#: discover/main.cpp:42
+#: discover/main.cpp:43
 #, kde-format
 msgid "Lists the available options for user feedback"
 msgstr "Lista todas as opcións dispoñíbeis de comentarios."
 
-#: discover/main.cpp:43
+#: discover/main.cpp:44
 #, kde-format
 msgid "Starts an update automatically, headless"
 msgstr "Inicia unha actualización automaticamente."
 
-#: discover/main.cpp:45
+#: discover/main.cpp:46
+#, kde-format
+msgid "Interface to show: \"desktop\" or \"bigscreen\""
+msgstr ""
+
+#: discover/main.cpp:47
 #, kde-format
 msgid "Supports appstream: url scheme"
 msgstr "Compatíbel co esquema de URL «appstream:»"
 
-#: discover/main.cpp:122
+#: discover/main.cpp:124
 #, kde-format
 msgid "An application explorer"
 msgstr "Un explorador de aplicacións"
 
-#: discover/main.cpp:125
+#: discover/main.cpp:126
+#, fuzzy, kde-format
+#| msgid "© 2010-2025 Plasma Development Team"
+msgid "© 2010-2026 Plasma Development Team"
+msgstr "© 2010-2025 Equipo desenvolvedor de Plasma"
+
+#: discover/main.cpp:127
 #, kde-format
 msgid "Aleix Pol Gonzalez"
 msgstr "Aleix Pol i Gonzàlez"
 
-#: discover/main.cpp:126
+#: discover/main.cpp:128
 #, kde-format
 msgid "Nate Graham"
 msgstr "Nate Graham"
 
-#: discover/main.cpp:127
+#: discover/main.cpp:129
 #, fuzzy, kde-format
 #| msgid "Quality Assurance, Design and Usability"
 msgid "Quality Assurance, Design, and Usability"
 msgstr "Control de calidade, deseño e ergonomía."
 
-#: discover/main.cpp:131
+#: discover/main.cpp:133
 #, kde-format
 msgid "Dan Leinir Turthra Jensen"
 msgstr "Dan Leinir Turthra Jensen"
 
-#: discover/main.cpp:132
+#: discover/main.cpp:134
 #, kde-format
 msgid "KNewStuff"
 msgstr "KNewStuff"
 
-#: discover/main.cpp:159
+#: discover/main.cpp:141
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Adrian Chaves (Gallaecio)"
+
+#: discover/main.cpp:141
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "adrian@chaves.gal"
+
+#: discover/main.cpp:168
+#, kde-format
+msgid "Unknown interface \"%1\", expected \"desktop\" or \"bigscreen\"."
+msgstr ""
+
+#: discover/main.cpp:174
 #, kde-format
 msgid "Available backends:\n"
 msgstr "Infraestruturas dispoñíbeis:\n"
 
-#: discover/main.cpp:212
+#: discover/main.cpp:233
 #, kde-format
 msgid "Available modes:\n"
 msgstr "Modos dispoñíbeis:\n"
@@ -2548,6 +2547,11 @@ msgstr "Descoñécese a hora da última actualización"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Cancelar"
+
+#, fuzzy
+#~| msgid "An application explorer"
+#~ msgid "An application explorer for Plasma Bigscreen"
+#~ msgstr "Un explorador de aplicacións"
 
 #, fuzzy
 #~| msgid "Libraries"

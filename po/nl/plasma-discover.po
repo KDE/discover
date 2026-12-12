@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-08 01:05+0000\n"
+"POT-Creation-Date: 2026-12-11 15:24+0000\n"
 "PO-Revision-Date: 2026-12-08 11:06+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -17,40 +17,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Lokalize 26.04.1\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-
-#: discover/bigscreen/main.cpp:57 discover/bigscreen/qml/Main.qml:16
-#: discover/bigscreen/qml/Main.qml:82 discover/DiscoverObject.cpp:515
-#: discover/DiscoverObject.cpp:517 discover/main.cpp:120
-#, kde-format
-msgid "Discover"
-msgstr "Ontdekken"
-
-#: discover/bigscreen/main.cpp:59
-#, kde-format
-msgid "An application explorer for Plasma Bigscreen"
-msgstr "Een ontdekhulpmiddel voor toepassingen voor Plasma Bigscreen"
-
-#: discover/bigscreen/main.cpp:61 discover/main.cpp:124
-#, kde-format
-msgid "© 2010-2026 Plasma Development Team"
-msgstr "© 2010-2026 Ontwikkelteam van Plasma"
-
-#: discover/bigscreen/main.cpp:62
-#, kde-format
-msgid "Devin Lin"
-msgstr "Devin Lin"
-
-#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
-#, kde-format
-msgctxt "NAME OF TRANSLATORS"
-msgid "Your names"
-msgstr "Freek de Kruijf"
-
-#: discover/bigscreen/main.cpp:66 discover/main.cpp:139
-#, kde-format
-msgctxt "EMAIL OF TRANSLATORS"
-msgid "Your emails"
-msgstr "freekdekruijf@kde.nl"
 
 #: discover/bigscreen/qml/AppPage.qml:21
 #, kde-format
@@ -225,6 +191,13 @@ msgstr "Geïnstalleerd"
 msgctxt "@info"
 msgid "No apps installed yet"
 msgstr "Nog geen toepassingen geïnstalleerd"
+
+#: discover/bigscreen/qml/Main.qml:16 discover/bigscreen/qml/Main.qml:82
+#: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
+#: discover/main.cpp:122
+#, kde-format
+msgid "Discover"
+msgstr "Ontdekken"
 
 #: discover/bigscreen/qml/Main.qml:19
 #, kde-format
@@ -497,101 +470,128 @@ msgstr ""
 "Ontdekken werd gesloten voordat bepaalde taken gereed waren, wacht tot het "
 "klaar is."
 
-#: discover/main.cpp:34
+#: discover/main.cpp:35
 #, kde-format
 msgid "Directly open the specified application by its appstream:// URI."
 msgstr "De gespecificeerde toepassing direct openen met zijn appstream:// URI."
 
-#: discover/main.cpp:35
+#: discover/main.cpp:36
 #, kde-format
 msgid "Open with a search for programs that can deal with the given mimetype."
 msgstr ""
 "Openen met een zoekopdracht naar programma's die overweg kunnen met het "
 "gegeven mimetype."
 
-#: discover/main.cpp:36
+#: discover/main.cpp:37
 #, kde-format
 msgid "Display a list of entries with a category."
 msgstr "Toon een lijst met items met een categorie."
 
-#: discover/main.cpp:37
+#: discover/main.cpp:38
 #, kde-format
 msgid "Open Discover in a said mode. Modes correspond to the toolbar buttons."
 msgstr ""
 "Ontdekken openen in de aangegeven modus. Modi komen overeen met de "
 "werkbalkknoppen."
 
-#: discover/main.cpp:38
+#: discover/main.cpp:39
 #, kde-format
 msgid "List all the available modes."
 msgstr "Toon alle beschikbare modi."
 
-#: discover/main.cpp:39
+#: discover/main.cpp:40
 #, kde-format
 msgid "Local package file to install"
 msgstr "Lokaal pakket-bestand om te installeren"
 
-#: discover/main.cpp:40
+#: discover/main.cpp:41
 #, kde-format
 msgid "List all the available backends."
 msgstr "Toon alle beschikbare backends."
 
-#: discover/main.cpp:41
+#: discover/main.cpp:42
 #, kde-format
 msgid "Search string."
 msgstr "Zoekterm."
 
-#: discover/main.cpp:42
+#: discover/main.cpp:43
 #, kde-format
 msgid "Lists the available options for user feedback"
 msgstr "Toon de beschikbare opties voor terugkoppeling van gebruiker"
 
-#: discover/main.cpp:43
+#: discover/main.cpp:44
 #, kde-format
 msgid "Starts an update automatically, headless"
 msgstr "Begint automatisch bij te werken, headless"
 
-#: discover/main.cpp:45
+#: discover/main.cpp:46
+#, kde-format
+msgid "Interface to show: \"desktop\" or \"bigscreen\""
+msgstr ""
+
+#: discover/main.cpp:47
 #, kde-format
 msgid "Supports appstream: url scheme"
 msgstr "Ondersteunt appstream: url schema"
 
-#: discover/main.cpp:122
+#: discover/main.cpp:124
 #, kde-format
 msgid "An application explorer"
 msgstr "Een ontdekhulpmiddel voor toepassingen"
 
-#: discover/main.cpp:125
+#: discover/main.cpp:126
+#, kde-format
+msgid "© 2010-2026 Plasma Development Team"
+msgstr "© 2010-2026 Ontwikkelteam van Plasma"
+
+#: discover/main.cpp:127
 #, kde-format
 msgid "Aleix Pol Gonzalez"
 msgstr "Aleix Pol Gonzalez"
 
-#: discover/main.cpp:126
+#: discover/main.cpp:128
 #, kde-format
 msgid "Nate Graham"
 msgstr "Nate Graham"
 
-#: discover/main.cpp:127
+#: discover/main.cpp:129
 #, kde-format
 msgid "Quality Assurance, Design, and Usability"
 msgstr "Kwaliteitscontrole, ontwerp en bruikbaarheid"
 
-#: discover/main.cpp:131
+#: discover/main.cpp:133
 #, kde-format
 msgid "Dan Leinir Turthra Jensen"
 msgstr "Dan Leinir Turthra Jensen"
 
-#: discover/main.cpp:132
+#: discover/main.cpp:134
 #, kde-format
 msgid "KNewStuff"
 msgstr "KNewStuff"
 
-#: discover/main.cpp:159
+#: discover/main.cpp:141
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Freek de Kruijf"
+
+#: discover/main.cpp:141
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "freekdekruijf@kde.nl"
+
+#: discover/main.cpp:168
+#, kde-format
+msgid "Unknown interface \"%1\", expected \"desktop\" or \"bigscreen\"."
+msgstr ""
+
+#: discover/main.cpp:174
 #, kde-format
 msgid "Available backends:\n"
 msgstr "Beschikbare backends:\n"
 
-#: discover/main.cpp:212
+#: discover/main.cpp:233
 #, kde-format
 msgid "Available modes:\n"
 msgstr "Beschikbare modi:\n"
@@ -2228,6 +2228,12 @@ msgstr "Tijd van de laatste update is onbekend"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Annuleren"
+
+#~ msgid "An application explorer for Plasma Bigscreen"
+#~ msgstr "Een ontdekhulpmiddel voor toepassingen voor Plasma Bigscreen"
+
+#~ msgid "Devin Lin"
+#~ msgstr "Devin Lin"
 
 #~ msgctxt "@title"
 #~ msgid "Browse"
