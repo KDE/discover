@@ -459,26 +459,38 @@ bool FlatpakTransactionThread::end_of_lifed_with_rebase(const char *remote,
     } else {
         m_proceed = false;
 
+        const auto refId = [](const char *fullRef) {
+            return QString::fromUtf8(fullRef).section(u'/', 1, 1);
+        };
+        const auto appId = refId(ref);
+        const auto appName = m_appNamesByRef.value(QString::fromUtf8(ref));
+        // name() falls back to the id when there's no AppStream name; don't print it twice then
+        const auto app = appName.isEmpty() || appName == appId
+            ? kxi18nc("@info %1 is a flatpak id e.g. org.kde.krita", "<icode>%1</icode>").subs(appId)
+            : kxi18nc("@info %1 is an application name e.g. Krita, %2 is its flatpak id e.g. org.kde.krita", "<resource>%1</resource> (<icode>%2</icode>)")
+                  .subs(appName)
+                  .subs(appId);
+
         switch (target) {
         case Execute::Rebase:
             Q_EMIT proceedRequest(i18nc("@title", "Replacement Available"),
-                                  xi18nc("@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy though)",
-                                         "<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace it with the supported version provided by "
-                                         "<resource>%2</resource>?<nl/><nl/>Your settings and data will be automatically transferred to the new application."
+                                  xi18nc("@info %1 is an application e.g. “Krita (org.kde.krita)”, %2 is a flatpak id e.g. org.kde.krita",
+                                         "%1 is no longer receiving updates.<nl/><nl/>Replace it with the supported version provided by "
+                                         "<icode>%2</icode>?<nl/><nl/>Your settings and data will be automatically transferred to the new application."
                                          "<nl/><nl/>If the old application is in your panel or Application Launcher favorites, you will need to remove it"
                                          " and manually add the new one there.",
-                                         QString::fromUtf8(ref),
-                                         QString::fromUtf8(rebased_to_ref)));
+                                         app,
+                                         refId(rebased_to_ref)));
             break;
         case Execute::Uninstall:
             Q_EMIT proceedRequest(i18nc("@title", "Automatic Removal"),
-                                  xi18nc("@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though), "
+                                  xi18nc("@info %1 is an application e.g. “Krita (org.kde.krita)”, "
                                          "%2 is free-form text provided by the repository, not by Discover",
-                                         "<resource>%1</resource> is no longer receiving updates.<nl/><nl/>"
+                                         "%1 is no longer receiving updates.<nl/><nl/>"
                                          "Message from its repository:<nl/><message>%2</message><nl/><nl/>"
                                          "Your settings and data will be kept.<nl/><nl/>"
-                                         "Remove it now?",
-                                         QString::fromUtf8(ref),
+                                         "Remove the application now?",
+                                         app,
                                          QString::fromUtf8(reason)));
             break;
         }
@@ -531,6 +543,7 @@ void FlatpakTransactionThread::addJobTransaction(FlatpakJobTransaction *jobTrans
     const QString ref = jobTransaction->m_app->ref();
     Q_ASSERT(!m_jobTransactionsByRef.contains(ref));
     m_jobTransactionsByRef.insert(ref, jobTransaction);
+    m_appNamesByRef.insert(ref, jobTransaction->m_app->name());
 }
 
 void FlatpakTransactionThread::setCurrentRef(const char *ref_cstr)

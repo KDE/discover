@@ -112,6 +112,7 @@ private:
     bool m_proceed = false;
     // WARNING: Beware that the JobTransaction objects live in another thread! Do not call them directly. Use Signals.
     QHash<QString, QPointer<FlatpakJobTransaction>> m_jobTransactionsByRef;
+    QHash<QString, QString> m_appNamesByRef; // filled on the main thread before run(), so the transaction thread can read it
     void *m_currentJobTransaction = nullptr; // void so you can't accidentally call into it. Use Signals. This is a different thread!
     QString m_initializationErrorMessage;
     std::optional<bool> m_operationSuccess;
