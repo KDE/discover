@@ -792,7 +792,7 @@ msgstr "无法加载应用程序"
 #, kde-format
 msgctxt "@title:group"
 msgid "Most Popular"
-msgstr "最热门"
+msgstr "热门软件"
 
 #: discover/qml/BrowsingPage.qml:113 discover/qml/BrowsingPage.qml:245
 #: discover/qml/BrowsingPage.qml:302
@@ -817,13 +817,13 @@ msgstr "全新推出和最近更新"
 #, kde-format
 msgctxt "@title:group"
 msgid "Highest-Rated Games"
-msgstr "最高评分的游戏"
+msgstr "好评游戏"
 
 #: discover/qml/BrowsingPage.qml:271
 #, kde-format
 msgctxt "@title:group"
 msgid "Highest-Rated Developer Tools"
-msgstr "最高评分的开发者工具"
+msgstr "好评开发者工具"
 
 #: discover/qml/CarouselDelegate.qml:213
 #, kde-format
