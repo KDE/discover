@@ -2361,8 +2361,3 @@ msgstr "Tid for sist oppdatering er ukjent"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Avbryt"
-
-#, fuzzy
-#~| msgid "An application explorer"
-#~ msgid "An application explorer for Plasma Bigscreen"
-#~ msgstr "En programutforsker"

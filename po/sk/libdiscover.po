@@ -1240,10 +1240,9 @@ msgstr ""
 "Váš operačný systém ukončil podporu %1. Zvážte prechod na podporovanú verziu."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:968
-#, fuzzy, kde-format
-#| msgid "Cannot remove “%1”"
+#, kde-format
 msgid "Cannot install “%1”"
-msgstr "Nedá sa odstrániť '%1'"
+msgstr "„%1“ nemožno nainštalovať"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:978
 #, kde-format
@@ -2575,43 +2574,44 @@ msgstr "Neznámy typ transakcie"
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:14
 #, kde-format
 msgid "Dialog"
-msgstr ""
+msgstr "Dialóg"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:22
 #, kde-format
 msgid "Log in to the <a href=\"https://login.ubuntu.com/\">Snap store</a>:"
 msgstr ""
+"Prihláste sa do <a href=\"https://login.ubuntu.com/\">obchodu Snap</a>:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:29
 #, kde-format
 msgid "Username:"
-msgstr ""
+msgstr "Užívateľské meno:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, username)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:36
 #, kde-format
 msgid "Username"
-msgstr ""
+msgstr "Používateľské meno"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:43
 #, kde-format
 msgid "Password:"
-msgstr ""
+msgstr "Heslo:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, password)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:53
 #, kde-format
 msgid "Password"
-msgstr ""
+msgstr "Heslo"
 
 #. i18n: ectx: property (text), widget (QLabel, otpLabel)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:60
 #, kde-format
 msgid "Two-Factor:"
-msgstr ""
+msgstr "Dvojfaktorové overenie:"
 
 #: libdiscover/backends/SnapBackend/qml/ChannelsButton.qml:22
 #, kde-format

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 15:24+0000\n"
-"PO-Revision-Date: 2026-12-08 06:45+0100\n"
+"PO-Revision-Date: 2026-12-12 06:56+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -520,7 +520,7 @@ msgstr "განახლების ავტომატურად, ინ
 #: discover/main.cpp:46
 #, kde-format
 msgid "Interface to show: \"desktop\" or \"bigscreen\""
-msgstr ""
+msgstr "საჩვენებელი ინტერფეისი: \"სამუშაო მაგიდა\" ან \"დიდი ეკრანი\""
 
 #: discover/main.cpp:47
 #, kde-format
@@ -578,6 +578,7 @@ msgstr "Temuri.doghonadze@gmail.com"
 #, kde-format
 msgid "Unknown interface \"%1\", expected \"desktop\" or \"bigscreen\"."
 msgstr ""
+"უცნობი ინტერფეისი \"%1\". მოველოდი: \"სამუშაო მაგიდას\" ან \"დიდ ეკრანს\"."
 
 #: discover/main.cpp:174
 #, kde-format

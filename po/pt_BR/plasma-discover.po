@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 15:24+0000\n"
-"PO-Revision-Date: 2026-12-08 06:19-0300\n"
+"PO-Revision-Date: 2026-12-12 07:07-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: discover/bigscreen/qml/AppPage.qml:21
 #, kde-format
@@ -531,7 +531,7 @@ msgstr "Inicia uma atualização automaticamente, sem interface gráfica"
 #: discover/main.cpp:46
 #, kde-format
 msgid "Interface to show: \"desktop\" or \"bigscreen\""
-msgstr ""
+msgstr "Interface a exibir: \"desktop\" ou \"bigscreen\""
 
 #: discover/main.cpp:47
 #, kde-format
@@ -589,6 +589,7 @@ msgstr "elchevive@opensuse.org, geraldosimiao@fedoraproject.org"
 #, kde-format
 msgid "Unknown interface \"%1\", expected \"desktop\" or \"bigscreen\"."
 msgstr ""
+"Interface desconhecida \"%1\"; esperava-se \"desktop\" ou \"bigscreen\"."
 
 #: discover/main.cpp:174
 #, kde-format

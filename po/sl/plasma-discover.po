@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 15:24+0000\n"
-"PO-Revision-Date: 2026-12-08 07:24+0100\n"
+"PO-Revision-Date: 2026-12-12 11:07+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -313,7 +313,7 @@ msgstr "Prekliči"
 #, kde-format
 msgctxt "@info:status"
 msgid "Checking for updates…"
-msgstr "Preverjanje za posodobitvami..."
+msgstr "Preverjanje za posodobitvami…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:92
 #, kde-format
@@ -341,7 +341,7 @@ msgstr[3] "%1 posodobitve · %2"
 #, kde-format
 msgctxt "@info"
 msgid "Restart to finish installing updates."
-msgstr "Znova zaženite napravo za dokončanje namestitve posodobitev"
+msgstr "Znova zaženite napravo za dokončanje namestitve posodobitev."
 
 #: discover/bigscreen/qml/UpdatesPage.qml:155
 #, kde-format
@@ -530,7 +530,7 @@ msgstr "Zažene posodobitev samodejno, brez glave"
 #: discover/main.cpp:46
 #, kde-format
 msgid "Interface to show: \"desktop\" or \"bigscreen\""
-msgstr ""
+msgstr "Vmesnik za prikaz: \"desktop\" ali \"bigscreen\""
 
 #: discover/main.cpp:47
 #, kde-format
@@ -588,6 +588,7 @@ msgstr "matjaz.jeran@amis.net,miles@filmsi.net"
 #, kde-format
 msgid "Unknown interface \"%1\", expected \"desktop\" or \"bigscreen\"."
 msgstr ""
+"Neznan vmesnik \"%1\"; pričakovana vrednost je \"desktop\" ali \"bigscreen\"."
 
 #: discover/main.cpp:174
 #, kde-format

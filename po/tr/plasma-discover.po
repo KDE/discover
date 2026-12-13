@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: extragear-sysadmin-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 15:24+0000\n"
-"PO-Revision-Date: 2026-12-08 17:03+0300\n"
+"PO-Revision-Date: 2026-12-12 17:36+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -524,7 +524,7 @@ msgstr "Programı başlatmadan kendiliğinden güncelleme yap"
 #: discover/main.cpp:46
 #, kde-format
 msgid "Interface to show: \"desktop\" or \"bigscreen\""
-msgstr ""
+msgstr "Gösterilecek arayüz: “desktop” veya “bigscreen”"
 
 #: discover/main.cpp:47
 #, kde-format
@@ -581,7 +581,7 @@ msgstr "sunder67@hotmail.com, emir_sari@icloud.com"
 #: discover/main.cpp:168
 #, kde-format
 msgid "Unknown interface \"%1\", expected \"desktop\" or \"bigscreen\"."
-msgstr ""
+msgstr "Bilinmeyen arayüz “%1”; “desktop” veya “bigscreen” bekleniyordu."
 
 #: discover/main.cpp:174
 #, kde-format

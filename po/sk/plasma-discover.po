@@ -21,140 +21,111 @@ msgstr ""
 "X-Generator: Lokalize 23.08.3\n"
 
 #: discover/bigscreen/qml/AppPage.qml:21
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip for badge with update counts"
-#| msgid "Updates available"
+#, kde-format
 msgid "Update available"
-msgstr "Sú dostupné aktualizácie"
+msgstr "Je dostupná aktualizácia"
 
 #: discover/bigscreen/qml/AppPage.qml:22
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Installed"
+#, kde-format
 msgid "Installed"
 msgstr "Nainštalované"
 
 #: discover/bigscreen/qml/AppPage.qml:23
-#, fuzzy, kde-format
-#| msgctxt "@info %1 is a person's age in number of years"
-#| msgid "%1+"
+#, kde-format
 msgctxt "@info minimum age to use an app"
 msgid "%1+"
 msgstr "%1+"
 
 #: discover/bigscreen/qml/AppPage.qml:27
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Version:"
+#, kde-format
 msgctxt "@label"
 msgid "Version"
-msgstr "Verzia:"
+msgstr "Verzia"
 
 #: discover/bigscreen/qml/AppPage.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu sort by size"
-#| msgid "Size"
+#, kde-format
 msgctxt "@label"
 msgid "Size"
-msgstr "Veľkosti"
+msgstr "Veľkosť"
 
 #: discover/bigscreen/qml/AppPage.qml:29
-#, fuzzy, kde-format
-#| msgid "Sources"
+#, kde-format
 msgctxt "@label"
 msgid "Source"
-msgstr "Zdroje"
+msgstr "Zdroj"
 
 #: discover/bigscreen/qml/AppPage.qml:30
-#, fuzzy, kde-format
-#| msgctxt "label"
-#| msgid "License:"
-#| msgid_plural "Licenses:"
+#, kde-format
 msgctxt "@label"
 msgid "License"
-msgstr "Licencia:"
+msgstr "Licencia"
 
 #: discover/bigscreen/qml/AppPage.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu sort by release date"
-#| msgid "Release date"
+#, kde-format
 msgctxt "@label"
 msgid "Released"
-msgstr "Dátum vydania"
+msgstr "Vydané"
 
 #: discover/bigscreen/qml/AppPage.qml:105
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Next Screenshot"
+#, kde-format
 msgctxt "@title"
 msgid "Screenshots"
-msgstr "Ďalšia snímka obrazovky"
+msgstr "Zachytené obrazovky"
 
 #: discover/bigscreen/qml/AppPage.qml:116
 #, kde-format
 msgctxt "@info"
 msgid "Screenshot %1 of %2"
-msgstr ""
+msgstr "Snímka obrazovky %1 z %2"
 
 #: discover/bigscreen/qml/AppPage.qml:141
 #: discover/bigscreen/qml/SettingsPage.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action opens about page"
-#| msgid "&About"
+#, kde-format
 msgctxt "@title"
 msgid "About"
 msgstr "O aplikácii"
 
 #: discover/bigscreen/qml/AppPage.qml:183
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button"
 msgid "Show more"
-msgstr "Viac..."
+msgstr "Show more"
 
 #: discover/bigscreen/qml/AppPage.qml:234
-#, fuzzy, kde-format
-#| msgctxt "@action:button remove application"
-#| msgid "Remove"
+#, kde-format
 msgctxt "@title:window"
 msgid "Remove %1?"
-msgstr "Odstrániť"
+msgstr "Odstrániť %1?"
 
 #: discover/bigscreen/qml/AppPage.qml:238
 #, kde-format
 msgid "You can install it again later."
-msgstr ""
+msgstr "Neskôr ju môžete znova nainštalovať."
 
 #: discover/bigscreen/qml/AppPage.qml:243
-#, fuzzy, kde-format
-#| msgctxt "@action:button remove application"
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Odstrániť"
 
 #: discover/bigscreen/qml/HomePage.qml:42
-#, fuzzy, kde-format
-#| msgctxt "@info placeholdermessage text"
-#| msgid "Unable to load applications"
+#, kde-format
 msgid "Unable to load apps"
-msgstr "Nepodarilo sa načítať aplikcie"
+msgstr "Nepodarilo sa načítať aplikácie"
 
 #: discover/bigscreen/qml/HomePage.qml:43
 #, kde-format
 msgid "Check your internet connection, or the sources in settings."
-msgstr ""
+msgstr "Skontrolujte internetové pripojenie alebo zdroje v nastaveniach."
 
 #: discover/bigscreen/qml/HomePage.qml:77
-#, fuzzy, kde-format
-#| msgid "Featured"
+#, kde-format
 msgctxt "@title"
 msgid "Featured"
 msgstr "Vybrané aplikácie"
 
 #: discover/bigscreen/qml/HomePage.qml:85
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Most Popular"
+#, kde-format
 msgctxt "@title"
 msgid "Most popular"
 msgstr "Najpopulárnejšie"
@@ -163,38 +134,37 @@ msgstr "Najpopulárnejšie"
 #, kde-format
 msgctxt "@title"
 msgid "Watch"
-msgstr ""
+msgstr "Sledovanie"
 
 #: discover/bigscreen/qml/HomePage.qml:98
-#, fuzzy, kde-format
-#| msgid "List"
+#, kde-format
 msgctxt "@title"
 msgid "Listen"
-msgstr "Zoznam"
+msgstr "Počúvať"
 
 #: discover/bigscreen/qml/HomePage.qml:103
 #, kde-format
 msgctxt "@title"
 msgid "Games"
-msgstr ""
+msgstr "Hry"
 
 #: discover/bigscreen/qml/HomePage.qml:108
 #, kde-format
 msgctxt "@title"
 msgid "Emulators"
-msgstr ""
+msgstr "Emulátory"
 
 #: discover/bigscreen/qml/HomePage.qml:113
 #, kde-format
 msgctxt "@title"
 msgid "Recently updated"
-msgstr ""
+msgstr "Nedávno aktualizované"
 
 #: discover/bigscreen/qml/InstallButton.qml:26
 #, kde-format
 msgctxt "%1 is a status such as Downloading, %2 is a percentage"
 msgid "%1 %2%"
-msgstr ""
+msgstr "%1 %2 %"
 
 #: discover/bigscreen/qml/InstallButton.qml:30
 #, kde-format
@@ -202,35 +172,27 @@ msgid "Loading…"
 msgstr "Načítava sa…"
 
 #: discover/bigscreen/qml/InstallButton.qml:33
-#, fuzzy, kde-format
-#| msgctxt "@action:button remove application"
-#| msgid "Remove"
+#, kde-format
 msgid "Remove"
 msgstr "Odstrániť"
 
 #: discover/bigscreen/qml/InstallButton.qml:35
-#, fuzzy, kde-format
-#| msgctxt "@action:button install application"
-#| msgid "Install"
+#, kde-format
 msgid "Install"
-msgstr "Nainštalovať"
+msgstr "Inštalovať"
 
 #: discover/bigscreen/qml/InstalledPage.qml:14
 #: discover/bigscreen/qml/Main.qml:33
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Installed"
+#, kde-format
 msgctxt "@title"
 msgid "Installed"
 msgstr "Nainštalované"
 
 #: discover/bigscreen/qml/InstalledPage.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "No ratings yet"
+#, kde-format
 msgctxt "@info"
 msgid "No apps installed yet"
-msgstr "Zatiaľ bez hodnotení"
+msgstr "Zatiaľ nie sú nainštalované žiadne aplikácie"
 
 #: discover/bigscreen/qml/Main.qml:16 discover/bigscreen/qml/Main.qml:82
 #: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
@@ -240,42 +202,34 @@ msgid "Discover"
 msgstr "Discover"
 
 #: discover/bigscreen/qml/Main.qml:19
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title %1 is the number of updates"
 msgid "Updates (%1)"
-msgstr "Akt&ualizácia (%1)"
+msgstr "Aktualizácie (%1)"
 
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
 #: discover/bigscreen/qml/UpdatesPage.qml:16
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Updates"
+#, kde-format
 msgctxt "@title"
 msgid "Updates"
 msgstr "Aktualizácie"
 
 #: discover/bigscreen/qml/Main.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@title:window the name of a top-level 'home' page"
-#| msgid "Home"
+#, kde-format
 msgctxt "@title"
 msgid "Home"
 msgstr "Domov"
 
 #: discover/bigscreen/qml/Main.qml:44
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Search"
+#, kde-format
 msgctxt "@title"
 msgid "Search"
 msgstr "Hľadať"
 
 #: discover/bigscreen/qml/Main.qml:100
 #: discover/bigscreen/qml/SettingsPage.qml:14
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Settings"
+#, kde-format
 msgctxt "@title"
 msgid "Settings"
 msgstr "Nastavenia"
@@ -284,78 +238,63 @@ msgstr "Nastavenia"
 #, kde-format
 msgctxt "%1 is the current screenshot, %2 how many there are"
 msgid "%1 / %2"
-msgstr ""
+msgstr "%1 / %2"
 
 #: discover/bigscreen/qml/SearchPage.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@info:placeholder for search field"
-#| msgid "Search…"
+#, kde-format
 msgid "Search for apps…"
-msgstr "Hľadať..."
+msgstr "Hľadať aplikácie…"
 
 #: discover/bigscreen/qml/SearchPage.qml:58
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title %1 is mimetype description"
-#| msgid "Resources for “%1”"
+#, kde-format
 msgid "No apps found for “%1”"
-msgstr "Prostriedky pre \"%1\""
+msgstr "Pre „%1“ sa nenašli žiadne aplikácie"
 
 #: discover/bigscreen/qml/SearchPage.qml:59
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Search"
+#, kde-format
 msgid "Search apps"
-msgstr "Hľadať"
+msgstr "Hľadať aplikácie"
 
 #: discover/bigscreen/qml/SettingsPage.qml:35
 #: discover/bigscreen/qml/UpdatesPage.qml:178
-#, fuzzy, kde-format
-#| msgid "Checking for updates..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Check for updates"
-msgstr "Kontrolujú sa aktualizácie..."
+msgstr "Skontrolovať aktualizácie"
 
 #: discover/bigscreen/qml/SettingsPage.qml:37
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip for badge with update counts"
-#| msgid "Updates available"
+#, kde-format
 msgid "1 update available"
 msgid_plural "%1 updates available"
-msgstr[0] "Sú dostupné aktualizácie"
-msgstr[1] "Sú dostupné aktualizácie"
-msgstr[2] "Sú dostupné aktualizácie"
+msgstr[0] "Dostupná je 1 aktualizácia"
+msgstr[1] "Dostupné sú %1 aktualizácie"
+msgstr[2] "Dostupných je %1 aktualizácií"
 
 #: discover/bigscreen/qml/SettingsPage.qml:38
 #, kde-format
 msgid "Look for new versions of your apps and system"
-msgstr ""
+msgstr "Vyhľadať nové verzie aplikácií a systému"
 
 #: discover/bigscreen/qml/SettingsPage.qml:48
 #, kde-format
 msgctxt "@title"
 msgid "Appearance"
-msgstr ""
+msgstr "Vzhľad"
 
 #: discover/bigscreen/qml/StateBadge.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Updates"
+#, kde-format
 msgctxt "@info:status the app has an update"
 msgid "Update"
-msgstr "Aktualizácie"
+msgstr "Aktualizovať"
 
 #: discover/bigscreen/qml/StateBadge.qml:50
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Installed"
+#, kde-format
 msgctxt "@info:status"
 msgid "Installed"
 msgstr "Nainštalované"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action:button as in, 'update all items'"
-#| msgid "Update All"
+#, kde-format
 msgctxt "@action:button"
 msgid "Update all"
 msgstr "Aktualizovať všetko"
@@ -369,23 +308,19 @@ msgid "Cancel"
 msgstr "Zrušiť"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:88
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Checking for updates..."
+#, kde-format
 msgctxt "@info:status"
 msgid "Checking for updates…"
-msgstr "Kontrolujú sa aktualizácie..."
+msgstr "Kontrolujú sa aktualizácie…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:92
 #, kde-format
 msgctxt "@info:status %1 is a time"
 msgid "%1 left"
-msgstr ""
+msgstr "Zostáva %1"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:93
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Updating..."
+#, kde-format
 msgctxt "@info:status"
 msgid "Updating…"
 msgstr "Aktualizuje sa..."
@@ -395,40 +330,33 @@ msgstr "Aktualizuje sa..."
 msgctxt "@info %2 is a size like 20 MB"
 msgid "1 update · %2"
 msgid_plural "%1 updates · %2"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "1 aktualizácia · %2"
+msgstr[1] "%1 aktualizácie · %2"
+msgstr[2] "%1 aktualizácií · %2"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:108
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Restart and Install Updates"
+#, kde-format
 msgctxt "@info"
 msgid "Restart to finish installing updates."
-msgstr "Restart and Install Updates"
+msgstr "Inštaláciu aktualizácií dokončíte reštartom."
 
 #: discover/bigscreen/qml/UpdatesPage.qml:155
-#, fuzzy, kde-format
-#| msgid "%1. %2"
+#, kde-format
 msgctxt "@info a percentage"
 msgid "%1%"
-msgstr "%1. %2"
+msgstr "%1%"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:175
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The system is up to date"
+#, kde-format
 msgctxt "@info"
 msgid "Everything is up to date"
-msgstr "Softvér na tomto počítači je aktuálny"
+msgstr "Všetko je aktuálne"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:176
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Last checked %1 ago."
+#, kde-format
 msgctxt "@info %1 is a date"
 msgid "Last checked %1"
-msgstr "Naposledy skontrolované pred %1."
+msgstr "Naposledy skontrolované %1"
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -601,7 +529,7 @@ msgstr "Starts an update automatically, headless"
 #: discover/main.cpp:46
 #, kde-format
 msgid "Interface to show: \"desktop\" or \"bigscreen\""
-msgstr ""
+msgstr "Rozhranie, ktoré sa má zobraziť: „desktop“ alebo „bigscreen“"
 
 #: discover/main.cpp:47
 #, kde-format
@@ -658,7 +586,7 @@ msgstr "jari_45@hotmail.com,prescott66@gmail.com"
 #: discover/main.cpp:168
 #, kde-format
 msgid "Unknown interface \"%1\", expected \"desktop\" or \"bigscreen\"."
-msgstr ""
+msgstr "Neznáme rozhranie „%1“, očakávalo sa „desktop“ alebo „bigscreen“."
 
 #: discover/main.cpp:174
 #, kde-format
@@ -2153,13 +2081,12 @@ msgid "Update All"
 msgstr "Aktualizovať všetko"
 
 #: discover/qml/UpdatesPage.qml:193
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Updates will be installed after the system is restarted"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Some of these updates will be installed next time the system is restarted."
-msgstr "Aktualizácie sa nainštalujú pri ďalšom reštarte systému"
+msgstr ""
+"Niektoré z týchto aktualizácií sa nainštalujú pri ďalšom reštarte systému."
 
 #: discover/qml/UpdatesPage.qml:214
 #, kde-format

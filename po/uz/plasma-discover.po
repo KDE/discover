@@ -181,19 +181,16 @@ msgstr "Örnatiş"
 
 #: discover/bigscreen/qml/InstalledPage.qml:14
 #: discover/bigscreen/qml/Main.qml:33
-#, fuzzy, kde-format
-#| msgid "Installed"
+#, kde-format
 msgctxt "@title"
 msgid "Installed"
 msgstr "Örnatilgan"
 
 #: discover/bigscreen/qml/InstalledPage.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "No ratings yet"
+#, kde-format
 msgctxt "@info"
 msgid "No apps installed yet"
-msgstr "Hali baholar yöq"
+msgstr "Hali ilovalar örnatilmagan"
 
 #: discover/bigscreen/qml/Main.qml:16 discover/bigscreen/qml/Main.qml:82
 #: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
@@ -294,9 +291,7 @@ msgid "Installed"
 msgstr "Örnatilgan"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action:button as in, 'update all items'"
-#| msgid "Update All"
+#, kde-format
 msgctxt "@action:button"
 msgid "Update all"
 msgstr "Barçasini yangilaş"
@@ -310,63 +305,54 @@ msgid "Cancel"
 msgstr "Bekor qiliş"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:88
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Check for updates"
+#, kde-format
 msgctxt "@info:status"
 msgid "Checking for updates…"
-msgstr "Yangilanişlarni tekşiriş"
+msgstr "Yangilanişlar tekşirilmoqda…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:92
 #, kde-format
 msgctxt "@info:status %1 is a time"
 msgid "%1 left"
-msgstr ""
+msgstr "%1 qoldi"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:93
-#, fuzzy, kde-format
-#| msgid "Loading…"
+#, kde-format
 msgctxt "@info:status"
 msgid "Updating…"
-msgstr "Yuklanmoqda…"
+msgstr "Yangilanmoqda…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:96
 #, kde-format
 msgctxt "@info %2 is a size like 20 MB"
 msgid "1 update · %2"
 msgid_plural "%1 updates · %2"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "1 ta yangilaniş · %2"
+msgstr[1] "%1 ta yangilaniş · %2"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:108
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Restart and Install Updates"
+#, kde-format
 msgctxt "@info"
 msgid "Restart to finish installing updates."
-msgstr "Qayta işga tuşiriş va yangilanişlarni örnatiş"
+msgstr "Yangilanişlarni örnatişni yakunlaş uçun qayta işga tuşiring."
 
 #: discover/bigscreen/qml/UpdatesPage.qml:155
-#, fuzzy, kde-format
-#| msgctxt "@info minimum age to use an app"
-#| msgid "%1+"
+#, kde-format
 msgctxt "@info a percentage"
 msgid "%1%"
-msgstr "%1+"
+msgstr "%1%"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:175
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Fetching updates…"
+#, kde-format
 msgctxt "@info"
 msgid "Everything is up to date"
-msgstr "Yangilanişlar tekşirilmoqda…"
+msgstr "Hamma narsa yangilangan"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:176
 #, kde-format
 msgctxt "@info %1 is a date"
 msgid "Last checked %1"
-msgstr ""
+msgstr "Oxirgi tekşiruv: %1"
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -541,7 +527,7 @@ msgstr "Grafik interfeyssiz (headless) yangilanişni avtomatik ravişda boşlayd
 #: discover/main.cpp:46
 #, kde-format
 msgid "Interface to show: \"desktop\" or \"bigscreen\""
-msgstr ""
+msgstr "Körsatiladigan interfeys: \"desktop\" yoki \"bigscreen\""
 
 #: discover/main.cpp:47
 #, kde-format
@@ -599,6 +585,7 @@ msgstr "idiyevmh@gmail.com"
 #, kde-format
 msgid "Unknown interface \"%1\", expected \"desktop\" or \"bigscreen\"."
 msgstr ""
+"Nomaʼlum interfeys \"%1\", \"desktop\" yoki \"bigscreen\" kutilgan edi."
 
 #: discover/main.cpp:174
 #, kde-format
@@ -2100,13 +2087,13 @@ msgid "Update All"
 msgstr "Barçasini yangilaş"
 
 #: discover/qml/UpdatesPage.qml:193
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Updates will be installed after the system is restarted"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Some of these updates will be installed next time the system is restarted."
-msgstr "Yangilanişlar tizim qayta işga tuşirilgandan söng örnatiladi"
+msgstr ""
+"Uşbu yangilanişlarning baʼzilari tizim keyingi safar qayta işga tuşirilganda "
+"örnatiladi."
 
 #: discover/qml/UpdatesPage.qml:214
 #, kde-format

@@ -2907,11 +2907,3 @@ msgstr "Systemprogram"
 msgctxt "@item:inlistbox"
 msgid "Addons"
 msgstr "Tillegg"
-
-#, fuzzy
-#~ msgctxt "Root category name"
-#~ msgid "Alpine Linux packages"
-#~ msgstr "Tilleggspakker"
-
-#~ msgid "Error"
-#~ msgstr "Feil"
