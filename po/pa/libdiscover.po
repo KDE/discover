@@ -1,21 +1,21 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 #
-# SPDX-FileCopyrightText: 2012, 2013, 2021, 2022, 2024 A S Alam <aalam@users.sf.net>
+# SPDX-FileCopyrightText: 2012-2013, 2021-2022, 2024, 2026 A S Alam <aalam@users.sf.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 03:27+0000\n"
-"PO-Revision-Date: 2024-02-10 10:00-0600\n"
-"Last-Translator: A S Alam <aalam@punlinux.org>\n"
-"Language-Team: Punjabi <kde-i18n-doc@kde.org>\n"
+"PO-Revision-Date: 2026-12-13 17:15-0500\n"
+"Last-Translator: A S Alam <aman@punlinux.org>\n"
+"Language-Team: pa\n"
 "Language: pa\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 23.08.4\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -201,11 +201,7 @@ msgstr "ਸਭ ਐਪਲੀਕੇਸ਼ਨਾਂ"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:29
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:29
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Human-readable name for the Debian package section \"utils"
-#| "\""
-#| msgid "Utilities"
+#, kde-format
 msgctxt "Category"
 msgid "Utilities"
 msgstr "ਸਹੂਲਤਾਂ"
@@ -219,11 +215,7 @@ msgstr "ਅਸੈੱਸਬਿਲਟੀ"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:51
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:51
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Human-readable name for the Debian package section \"devel"
-#| "\""
-#| msgid "Development"
+#, kde-format
 msgctxt "Category"
 msgid "Development"
 msgstr "ਡਿਵੈਲਪਮੈਂਟ"
@@ -279,14 +271,10 @@ msgstr "ਸਿੱਖਿਆ"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:131
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:130
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Human-readable name for the Debian package section "
-#| "\"science\""
-#| msgid "Science"
+#, kde-format
 msgctxt "Category"
 msgid "Science & Math"
-msgstr "ਵਿਗਿਆਨ"
+msgstr "ਵਿਗਿਆਨ ਅਤੇ ਗਣਿਤ"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:140
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:139
@@ -437,18 +425,17 @@ msgstr "ਇਮੂਲੇਟਰ"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:334
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:333
-#, fuzzy, kde-format
-#| msgid "Launch"
+#, kde-format
 msgctxt "Category"
 msgid "Launchers"
-msgstr "ਚਲਾਓ"
+msgstr "ਲਾਂਚਰ"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:343
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:342
 #, kde-format
 msgctxt "Category"
 msgid "Tools"
-msgstr ""
+msgstr "ਟੂਲ"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:355
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:355
@@ -476,7 +463,7 @@ msgstr "ਡਰਾਇੰਗ"
 #, kde-format
 msgctxt "Category"
 msgid "Painting and Editing"
-msgstr "ਚਿੱਤਰਕਾਰੀ ਤੇ ਸੰਪਾਦਕੀ"
+msgstr "ਚਿੱਤਰਕਾਰੀ ਅਤੇ ਸੰਪਾਦਕੀ"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:397
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:397
@@ -497,7 +484,7 @@ msgstr "ਪਰਕਾਸ਼ਨ"
 #, kde-format
 msgctxt "Category"
 msgid "Scanning and OCR"
-msgstr "ਸਕੈਨ ਕਰਨਾ ਤੇ OCR"
+msgstr "ਸਕੈਨ ਕਰਨਾ ਅਤੇ OCR"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:425
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:425
@@ -574,7 +561,7 @@ msgstr "ਵੀਡੀਓ ਪਲੇਅਰ"
 #, kde-format
 msgctxt "Category"
 msgid "Disc Burning"
-msgstr ""
+msgstr "ਡਿਸਕ ਲਿਖਣਾ"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:554
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:554
@@ -585,12 +572,10 @@ msgstr "ਦਫਤਰ"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:564
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:564
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Repair System"
+#, kde-format
 msgctxt "Category"
 msgid "System"
-msgstr "ਸਿਸਟਮ ਰਿਪੇਅਰ ਕਰੋ"
+msgstr "ਸਿਸਟਮ"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:208
 #, kde-format
@@ -612,13 +597,12 @@ msgstr ""
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2077
 #, kde-format
 msgid "Source “%1” already exists"
-msgstr ""
+msgstr "“%1” ਸਰੋਤ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦ ਹੈ"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2094
-#, fuzzy, kde-format
-#| msgid "Failed to add source '%1': %2"
+#, kde-format
 msgid "Failed to add source “%1”: %2"
-msgstr "'%1' ਸਰੋਤ ਜੋੜਨ ਲਈ ਅਸਫ਼ਲ: %2"
+msgstr "“%1” ਸਰੋਤ ਜੋੜਨ ਲਈ ਅਸਫ਼ਲ: %2"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2221
 #, kde-format
@@ -651,10 +635,9 @@ msgstr "ਅਣਪਛਾਤਾ"
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:524
 #: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:467
 #: libdiscover/backends/PackageKitBackend/PackageKitSourcesBackend.cpp:70
-#, fuzzy, kde-format
-#| msgid "Failed to start '%1': %2"
+#, kde-format
 msgid "Failed to start “%1”: %2"
-msgstr "'%1' ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਅਸਫ਼ਲ: %2"
+msgstr "”%1” ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਅਸਫ਼ਲ: %2"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:765
 #, kde-format
@@ -698,10 +681,9 @@ msgid "Sound system access"
 msgstr "ਸਾਊਂਡ ਸਿਸਟਮ ਪਹੁੰਚ"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:878
-#, fuzzy, kde-format
-#| msgid "Can play audio"
+#, kde-format
 msgid "Can play and record audio"
-msgstr "ਆਡੀਓ ਚਲਾਈ ਜਾ ਸਕਦੀ ਹੈ"
+msgstr "ਆਡੀਓ ਚਲਾ ਅਤੇ ਰਿਕਾਰਡ ਕਰ ਸਕਦੀ ਹੈ"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:882
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1026
@@ -959,10 +941,9 @@ msgid "Could not add the source %1"
 msgstr "%1 ਸਰੋਤ ਜੋੜਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:296
-#, fuzzy, kde-format
-#| msgid "Removing '%1'"
+#, kde-format
 msgid "Removing “%1”"
-msgstr "'%1' ਨੂੰ ਹਟਾਇਆ ਜਾ ਰਿਹਾ ਹੈ"
+msgstr "”%1” ਨੂੰ ਹਟਾਇਆ ਜਾ ਰਿਹਾ ਹੈ"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:297
 #, kde-format
@@ -1012,13 +993,14 @@ msgid ""
 "An internal error occurred. Please file a report at https://bugs.kde.org/"
 "enter_bug.cgi?product=Discover"
 msgstr ""
+"ਅੰਦਰੂਨੀ ਗਲਤੀ ਆਈ। https://bugs.kde.org/enter_bug.cgi?product=Discover ਉੱਤੇ ਰਿਪੋਰਟ "
+"ਦਿਓ"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:462
-#, fuzzy, kde-format
-#| msgid "Repo not available"
+#, kde-format
 msgctxt "@title"
 msgid "Replacement Available"
-msgstr "ਰਿਪੋ ਉਪਲਬਧ ਨਹੀਂ ਹੈ"
+msgstr "ਬਦਲ ਮੌਜੂਦ ਹੈ"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:464
 #, kde-kuit-format
@@ -1038,7 +1020,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title"
 msgid "Automatic Removal"
-msgstr ""
+msgstr "ਆਪਣੇ-ਆਪ ਹਟਾਉਣਾ"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:474
 #, kde-kuit-format
@@ -1048,6 +1030,8 @@ msgid ""
 "<resource>%1</resource> is no longer receiving updates.<nl/><p>The reason "
 "given is: <message>%2</message></p><nl/><p>Automatically remove it?</p>"
 msgstr ""
+"<resource>%1</resource> ਲਈ ਅੱਪਡੇਟ ਪ੍ਰਾਪਤ ਨਹੀਂ ਹੋਣਗੇ।<nl/><p>ਦਿੱਤਾ ਗਿਆ ਕਾਰਨ: "
+"<message>%2</message></p><nl/><p>ਕੀ ਇਸ ਨੂੰ ਆਪਣੇ-ਆਪ ਹਟਾਉਣਾ ਹੈ?</p>"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:30
 #, kde-format
@@ -1055,13 +1039,15 @@ msgctxt "@label %1 is the name of an application"
 msgid ""
 "This development version of %1 is outdated. Using the stable version is "
 "highly recommended."
-msgstr "%1 ਦਾ ਇਸ ਡਿਵੈਲਪਮੈਂਟ ਵਰਜ਼ਨ ਹੈ। ਸਥਿਰ ਵਰਜ਼ਨ ਵਰਤਣ ਦੀ ਜ਼ੋਰਦਾਰ ਸਿਫਾਰਸ਼ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।"
+msgstr ""
+"%1 ਦਾ ਇਹ ਡਿਵੈਲਪਮੈਂਟ ਵਰਜ਼ਨ ਪੁਰਾਣਾ ਹੋ ਗਿਆ ਹੈ। ਸਥਿਰ ਵਰਜ਼ਨ ਵਰਤਣ ਦੀ ਜ਼ੋਰਦਾਰ ਸਿਫਾਰਸ਼ ਕੀਤੀ "
+"ਜਾਂਦੀ ਹੈ।"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:31
 #, kde-format
 msgctxt "@label %1 is the name of an application"
 msgid "A more stable version of %1 is available."
-msgstr "%1 ਦਾ ਹੋਰ ਸਥਿਰ ਵਰਜ਼ਨ ਹੈ।"
+msgstr "%1 ਦਾ ਹੋਰ ਸਥਿਰ ਵਰਜ਼ਨ ਮੌਜੂਦ ਹੈ।"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:50
 #, kde-format
@@ -1070,15 +1056,14 @@ msgid "View Stable Version on %1"
 msgstr "%1 ਉੱਤੇ ਸਥਿਰ ਵਰਜ਼ਨ ਵੇਖੋ"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:19
-#, fuzzy, kde-format
-#| msgid "%1 is not installed but it still has data present."
+#, kde-format
 msgid "%1 is not installed but it still has user data and settings present."
-msgstr "%1 ਇੰਸਟਾਲ ਨਹੀਂ ਹੈ, ਪਰ ਇਸ ਦਾ ਡਾਟਾ ਹਾਲੇ ਵੀ ਮੌਜੂਦ ਹੈ।"
+msgstr "%1 ਇੰਸਟਾਲ ਨਹੀਂ ਹੈ, ਪਰ ਇਸ ਦਾ ਡਾਟਾ ਅਤੇ ਸੈਟਿੰਗਾਂ ਹਾਲੇ ਵੀ ਮੌਜੂਦ ਹਨ।"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:45
 #, kde-format
 msgid "Move to Trash"
-msgstr ""
+msgstr "ਰੱਦੀ ਵਿੱਚ ਭੇਜੋ"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:48
 #, kde-format
@@ -1087,11 +1072,10 @@ msgstr "…ਸੈਟਿੰਗਾਂ ਅਤੇ ਵਰਤੋਂਕਾਰ ਡਾਟ
 
 #: libdiscover/backends/FlatpakBackend/qml/PermissionsList.qml:26
 #: libdiscover/backends/PackageKitBackend/qml/PackageKitPermissions.qml:23
-#, fuzzy, kde-format
-#| msgid "Permissions for %1"
+#, kde-format
 msgctxt "Permission to access system resources and hardware devices"
 msgid "Permissions"
-msgstr "%1 ਲਈ ਇਜਾਜ਼ਤਾਂ"
+msgstr "ਇਜਾਜ਼ਤਾਂ"
 
 #: libdiscover/backends/FlatpakBackend/qml/PermissionsList.qml:76
 #: libdiscover/backends/SnapBackend/qml/PermissionsButton.qml:20
@@ -1132,14 +1116,13 @@ msgstr "ਸਟੀਮ-ਓ.ਐਸ."
 #: libdiscover/backends/HoloBackend/HoloBackend.cpp:73
 #, kde-format
 msgid "Holo"
-msgstr ""
+msgstr "ਹੋਲੋ"
 
 #: libdiscover/backends/HoloBackend/HoloBackend.cpp:113
-#, fuzzy, kde-format
-#| msgid "SteamOS: Unable to query atomupd for SteamOS Updates..."
+#, kde-format
 msgctxt "%1 is the pretty name of the distro e.g. Holo or SteamOS"
 msgid "Holo: Unable to query atomupd for %1 Updates..."
-msgstr "SteamOS: ਸਟੀਮਓ.ਐਸ. ਅੱਪਡੇਟ ਲਈ atomupd ਕਿਊਰੀ ਲਈ ਅਸਮਰੱਥ ਹੈ..."
+msgstr "Holo: %1 ਅੱਪਡੇਟਾਂ ਲਈ atomupd ਕਿਊਰ ਵਾਸਤੇ ਅਸਮਰੱਥ.."
 
 #: libdiscover/backends/KNSBackend/KNSBackend.cpp:65
 #, kde-format
@@ -1240,7 +1223,7 @@ msgstr "ਫੋਂਟ"
 #, kde-format
 msgctxt "Category"
 msgid "Hardware Drivers"
-msgstr ""
+msgstr "ਹਾਰਡਵੇਅਰ ਡਰਾਇਵਰ"
 
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:597
 #, kde-format
@@ -1269,10 +1252,9 @@ msgstr ""
 "ਤੁਹਾਡੇ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਲਈ ਸਹਿਯੋਗ %1 ਨੂੰ ਖਤਮ ਹੋਈ ਹੈ। ਸਹਾਇਕ ਵਰਜ਼ਨ ਲਈ ਅੱਪਗਰੇਡ ਬਾਰੇ ਵਿਚਾਰ ਕਰੋ।"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:958
-#, fuzzy, kde-format
-#| msgid "Cannot remove '%1'"
+#, kde-format
 msgid "Cannot remove “%1”"
-msgstr "'%1' ਨੂੰ ਹਟਾ ਨਹੀਂ ਸਕਦੇ"
+msgstr "”%1” ਨੂੰ ਹਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ ਹੈ"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1042
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:363
@@ -1307,6 +1289,8 @@ msgid ""
 "The PackageKit background service stopped unexpectedly.<nl/></nl/>Please "
 "<link url='%1'>report this issue to %2</link>"
 msgstr ""
+"ਪੈਕੇਜ-ਕਿੱਟ ਬੈਕਗਰਾਊਂਡ ਸਰਵਿਸ ਅਚਾਨਕ ਬੰਦ ਹੋ ਗਈ ਹੈ।<nl/></nl/><link url='%1'>ਇਸ ਮਸਲੇ ਬਾਰੇ "
+"%2 ਨੂੰ ਰਿਪੋਰਟ ਦਿਓ</link>"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:18
 #, kde-format
@@ -1431,7 +1415,7 @@ msgstr ""
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:69
 #, kde-format
 msgid "Config parsing failed"
-msgstr ""
+msgstr "ਸੰਰਚਨਾ ਪਾਰਸ ਕਰਨ ਲਈ ਅਸਫ਼ਲ"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:71
 #, kde-format
@@ -1576,7 +1560,7 @@ msgstr "ਫਾਇਲ ਲਿਸਟ ਲਈ ਨਹੀਂ ਜਾ ਸਕਦੀ"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:127
 #, kde-format
 msgid "Cannot get requires"
-msgstr ""
+msgstr "ਚਾਹੀਦੇ ਲਏ ਨਹੀਂ ਜਾ ਸਕਦੇ"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:129
 #, kde-format
@@ -1656,45 +1640,36 @@ msgid "Unknown error %1."
 msgstr "ਅਣਪਛਾਤੀ ਗਲਤੀ %1।"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:169
-#, fuzzy, kde-format
-#| msgid "'%1' was changed and suggests to be restarted."
+#, kde-format
 msgid "“%1” was changed and suggests to be restarted."
-msgstr "'%1' ਨੂੰ ਬਦਲਿਆ ਸੀ, ਮੁੜ-ਚਾਲੂ ਕਰਨ ਦਾ ਸੁਝਾਅ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।"
+msgstr "”%1” ਨੂੰ ਬਦਲਿਆ ਸੀ, ਮੁੜ-ਚਾਲੂ ਕਰਨ ਦਾ ਸੁਝਾਅ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:171
-#, fuzzy, kde-format
-#| msgid "A change by '%1' suggests your session to be restarted."
+#, kde-format
 msgid "A change by “%1” suggests your session to be restarted."
-msgstr "'%1' ਵਲੋਂ ਤਬਦੀਲੀ ਨੇ ਤੁਹਾਡੇ ਸ਼ੈਸ਼ਨ ਨੂੰ ਮੁੜ-ਚਾਲੂ ਕਰਨ ਦਾ ਸੁਝਾਅ ਦਿੱਤਾ ਹੈ।"
+msgstr "”%1” ਵਲੋਂ ਤਬਦੀਲੀ ਨੇ ਤੁਹਾਡੇ ਸ਼ੈਸ਼ਨ ਨੂੰ ਮੁੜ-ਚਾਲੂ ਕਰਨ ਦਾ ਸੁਝਾਅ ਦਿੱਤਾ ਹੈ।"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:173
-#, fuzzy, kde-format
-#| msgid ""
-#| "'%1' was updated for security reasons, a restart of the session is "
-#| "recommended."
+#, kde-format
 msgid ""
 "“%1” was updated for security reasons, a restart of the session is "
 "recommended."
 msgstr ""
-"ਸੁਰੱਖਿਆ ਕਾਰਨਾਂ ਕਰਕੇ '%1' ਨੂੰ ਅੱਪਡੇਟ ਕੀਤਾ ਸੀ, ਸ਼ੈਸ਼ਨ ਨੂੰ ਮੁੜ-ਚਾਲੂ ਕਰਨ ਦੀ ਸਿਫਾਰਸ਼ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।"
+"ਸੁਰੱਖਿਆ ਕਾਰਨਾਂ ਕਰਕੇ ”%1” ਨੂੰ ਅੱਪਡੇਟ ਕੀਤਾ ਸੀ, ਸ਼ੈਸ਼ਨ ਨੂੰ ਮੁੜ-ਚਾਲੂ ਕਰਨ ਦੀ ਸਿਫਾਰਸ਼ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:175
-#, fuzzy, kde-format
-#| msgid ""
-#| "'%1' was updated for security reasons, a restart of the system is "
-#| "recommended."
+#, kde-format
 msgid ""
 "“%1” was updated for security reasons, a restart of the system is "
 "recommended."
 msgstr ""
-"ਸੁਰੱਖਿਆ ਕਾਰਨਾਂ ਕਰਕੇ '%1' ਨੂੰ ਅੱਪਡੇਟ ਕੀਤਾ ਸੀ, ਸਿਸਟਮ ਨੂੰ ਮੁੜ-ਚਾਲੂ ਕਰਨ ਦੀ ਸਿਫਾਰਸ਼ ਕੀਤੀ ਜਾਂਦੀ "
+"ਸੁਰੱਖਿਆ ਕਾਰਨਾਂ ਕਰਕੇ ”%1” ਨੂੰ ਅੱਪਡੇਟ ਕੀਤਾ ਸੀ, ਸਿਸਟਮ ਨੂੰ ਮੁੜ-ਚਾਲੂ ਕਰਨ ਦੀ ਸਿਫਾਰਸ਼ ਕੀਤੀ ਜਾਂਦੀ "
 "ਹੈ।"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:180
-#, fuzzy, kde-format
-#| msgid "A change by '%1' suggests your system to be restarted."
+#, kde-format
 msgid "A change by “%1” suggests your system to be restarted."
-msgstr "'%1' ਵਲੋਂ ਤਬਦੀਲੀ ਨੇ ਤੁਹਾਡੇ ਸਿਸਟਮ ਨੂੰ ਮੁੜ-ਚਾਲੂ ਕਰਨ ਦਾ ਸੁਝਾਅ ਦਿੱਤਾ ਹੈ।"
+msgstr "”%1” ਵਲੋਂ ਤਬਦੀਲੀ ਨੇ ਤੁਹਾਡੇ ਸਿਸਟਮ ਨੂੰ ਮੁੜ-ਚਾਲੂ ਕਰਨ ਦਾ ਸੁਝਾਅ ਦਿੱਤਾ ਹੈ।"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:188
 #, kde-format
@@ -2057,31 +2032,25 @@ msgstr "ਨਾ ਉਪਲੱਬਧ"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:380
 #, kde-format
 msgid "Critical"
-msgstr ""
+msgstr "ਨਾਜ਼ੁਕ"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:382
-#, fuzzy, kde-format
-#| msgctxt "@info:status Requested action"
-#| msgid "Install"
+#, kde-format
 msgid "Install"
 msgstr "ਇੰਸਟਾਲ"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:384
-#, fuzzy, kde-format
-#| msgid "Remove…"
+#, kde-format
 msgid "Remove"
-msgstr "…ਹਟਾਓ"
+msgstr "ਹਟਾਓ"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:386
-#, fuzzy, kde-format
-#| msgid "Obsoletes:"
+#, kde-format
 msgid "Obsolete"
-msgstr "ਬਰਤਰਫ਼:"
+msgstr "ਬਰਤਰਫ਼"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:388
-#, fuzzy, kde-format
-#| msgctxt "@info:status Requested action"
-#| msgid "Downgrade"
+#, kde-format
 msgid "Downgrade"
 msgstr "ਡਾਊਨਗਰੇਡ"
 
@@ -2174,7 +2143,7 @@ msgstr ", "
 #: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:358
 #, kde-format
 msgid "Software verified by %1"
-msgstr ""
+msgstr "%1 ਵਲੋਂ ਤਸਦੀਕ ਕੀਤਾ ਸਾਫਟਵੇਅਰ"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:413
 #, kde-format
@@ -2284,15 +2253,12 @@ msgstr "%1:<nl/><nl/>%2"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:745
 #: libdiscover/backends/PackageKitBackend/PKTransaction.cpp:328
-#, fuzzy, kde-format
-#| msgid ""
-#| "Media Change of type '%1' is requested.\n"
-#| "%2"
+#, kde-format
 msgid ""
 "Media Change of type “%1” is requested.\n"
 "%2"
 msgstr ""
-"'%1' ਕਿਸਮ ਦੀ ਮੀਡਿਆ ਤਬਦੀਲੀ ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਹੈ।\n"
+"”%1” ਕਿਸਮ ਦੀ ਮੀਡਿਆ ਤਬਦੀਲੀ ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਹੈ।\n"
 "%2"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:778
@@ -2393,17 +2359,15 @@ msgid "Operating System"
 msgstr "ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:172
-#, fuzzy, kde-format
-#| msgid "rpm-ostree: Multiple booted deployments found. Please file a bug."
+#, kde-format
 msgid ""
 "rpm-ostree backend: Multiple booted deployments found. Please file a bug."
-msgstr "rpm-ostree: ਕਈ ਬੂਟ ਹੋਏ ਡਿਪਲਾਏਮੈਂਟ ਲੱਭੇ। ਬੱਗ ਬਾਰੇ ਰਿਪੋਰਟ ਕਰੋ।"
+msgstr "rpm-ostree ਬੈਕਐਂਡ: ਕਈ ਬੂਟ ਹੋਏ ਡਿਪਲਾਏਮੈਂਟ ਲੱਭੇ। ਬੱਗ ਬਾਰੇ ਰਿਪੋਰਟ ਕਰੋ।"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:184
-#, fuzzy, kde-format
-#| msgid "rpm-ostree: No booted deployment found. Please file a bug."
+#, kde-format
 msgid "rpm-ostree backend: No booted deployment found. Please file a bug."
-msgstr "rpm-ostree: ਕੋਈ ਵੀ ਬੂਟ ਹੋਏ ਡਿਪਲਾਏਮੈਂਟ ਨਹੀਂ ਲੱਭੇ। ਬੱਗ ਬਾਰੇ ਰਿਪੋਰਟ ਕਰੋ।"
+msgstr "rpm-ostree ਬੈਕਐਂਡ: ਕੋਈ ਵੀ ਬੂਟ ਹੋਏ ਡਿਪਲਾਏਮੈਂਟ ਨਹੀਂ ਲੱਭੇ। ਬੱਗ ਬਾਰੇ ਰਿਪੋਰਟ ਕਰੋ।"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:371
 #, kde-format
@@ -2427,9 +2391,7 @@ msgid "Missing remote ref for rebase operation. Please file a bug."
 msgstr "ਰੀ-ਬੇਸ ਓਪਰੇਸ਼ਨ ਲਈ ਰਿਮੋਟ ref ਗੁੰਮ ਹੈ। ਬੱਗ ਬਾਰੇ ਰਿਪੋਰਟ ਕਰੋ।"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:547
-#, fuzzy, kde-format
-#| msgctxt "Category"
-#| msgid "Operating System"
+#, kde-format
 msgid "Operating System"
 msgstr "ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ"
 
@@ -2468,7 +2430,7 @@ msgstr "ਹਟਾਉਣਯੋਗ ਪੈਕੇਜ:"
 msgctxt "@label OS updater message"
 msgid ""
 "<br/>This version is pinned and won’t be automatically removed on updates."
-msgstr ""
+msgstr "<br/>ਇਹ ਵਰਜ਼ਨ ਪਿੰਨ ਕੀਤਾ ਹੈ ਅਤੇ ਅੱਪਡੇਟ ਹੋਣ ਉੱਤੇ ਆਪਣੇ-ਆਪ ਹਟਾਇਆ ਨਹੀਂ ਜਾਵੇਗਾ।"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:358
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:371
@@ -2476,7 +2438,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label OS vendor"
 msgid "Fedora Project"
-msgstr ""
+msgstr "ਫੇਡੋਰਾ ਪਰੋਜੈਕਟ"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:398
 #, kde-format
@@ -2569,11 +2531,12 @@ msgstr "ਸਿਸਟਮ ਅੱਪਡੇਟ ਲਈ ਚੈਕ ਕੀਤਾ ਜਾ 
 msgid ""
 "Downloading system update. Please be patient as progress is not reported."
 msgstr ""
+"ਸਿਸਟਮ ਅੱਪਡੇਟ ਨੂੰ ਡਾਊਨਲੋਡ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ। ਤਰੱਕੀ ਬਾਰੇ ਜਾਣਕਾਰੀ ਨਾ ਦਿੱਤੇ ਜਾਣ ਕਰਕੇ ਸਬਰ ਰੱਖੋ।"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:397
 #, kde-format
 msgid "Updating the system. Please be patient as progress is not reported."
-msgstr ""
+msgstr "ਸਿਸਟਮ ਨੂੰ ਅੱਪਡੇਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ। ਤਰੱਕੀ ਬਾਰੇ ਜਾਣਕਾਰੀ ਨਾ ਦਿੱਤੇ ਜਾਣ ਕਰਕੇ ਸਬਰ ਰੱਖੋ।"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:400
 #, kde-format
@@ -2581,6 +2544,7 @@ msgid ""
 "Updating to the next major version. Please be patient as progress is not "
 "reported."
 msgstr ""
+"ਨਵੇਂ ਵੱਡੇ ਵਰਜਨ ਲਈ ਅੱਪਡੇਟ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ। ਤਰੱਕੀ ਬਾਰੇ ਜਾਣਕਾਰੀ ਨਾ ਦਿੱਤੇ ਜਾਣ ਕਰਕੇ ਸਬਰ ਰੱਖੋ।"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:403
 #, kde-format
@@ -2593,16 +2557,14 @@ msgid "Unknown transaction type"
 msgstr "ਅਣਪਛਾੀ ਟਰਾਂਜ਼ੈਕਸ਼ਨ ਕਿਸਮ"
 
 #: libdiscover/backends/SnapBackend/qml/ChannelsButton.qml:22
-#, fuzzy, kde-format
-#| msgid "Channels…"
+#, kde-format
 msgid "Channel: %1"
-msgstr "ਚੈਨਲ…"
+msgstr "ਚੈਨਲ: %1"
 
 #: libdiscover/backends/SnapBackend/qml/ChannelsButton.qml:31
-#, fuzzy, kde-format
-#| msgid "Channels…"
+#, kde-format
 msgid "Channels for %1"
-msgstr "ਚੈਨਲ…"
+msgstr "%1 ਲਈ ਚੈਨਲ"
 
 #: libdiscover/backends/SnapBackend/qml/ChannelsButton.qml:45
 #: libdiscover/backends/SnapBackend/SnapResource.cpp:384
@@ -2613,7 +2575,7 @@ msgstr "%1 - %2"
 #: libdiscover/backends/SnapBackend/qml/ChannelsButton.qml:57
 #, kde-format
 msgid "Switch"
-msgstr "ਬਲੋ"
+msgstr "ਬਦਲੋ"
 
 #: libdiscover/backends/SnapBackend/qml/PermissionsButton.qml:28
 #, kde-format
@@ -2701,10 +2663,7 @@ msgid "Launch"
 msgstr "ਚਲਾਓ"
 
 #: libdiscover/resources/AbstractResource.cpp:270
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@info 'Refresh' is used as a noun here, and %1 is an app's version number"
-#| msgid "Refresh of version %1"
+#, kde-format
 msgctxt ""
 "@info 'Refresh' is used as a noun here. An app or runtime got updated "
 "without changing the user-facing version number %1"
@@ -2728,44 +2687,34 @@ msgid "Refresh"
 msgstr "ਤਾਜ਼ਾ ਕਰੋ"
 
 #: libdiscover/resources/ResourcesModel.cpp:392
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@info 'Refresh' is used as a noun here, and %1 is an app's version number"
-#| msgid "Refresh of version %1"
+#, kde-format
 msgctxt "@info:status %1 is the name of a source of updates"
 msgid "Refreshing %1"
-msgstr "ਵਰਜ਼ਨ %1 ਲਈ ਤਾਜ਼ਾ ਕਰੋ"
+msgstr "%1 ਨੂੰ ਤਾਜ਼ਾ ਕੀਤਾ ਜਾ ਰਿਹਾ ਹੈ"
 
 #: libdiscover/resources/ResourcesProxyModel.cpp:561
-#, fuzzy, kde-format
-#| msgid "Applications"
+#, kde-format
 msgctxt "@label"
 msgid "Applications"
 msgstr "ਐਪਲੀਕੇਸ਼ਨਾਂ"
 
 #: libdiscover/resources/ResourcesProxyModel.cpp:563
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox"
-#| msgid "Addons"
+#, kde-format
 msgctxt "@label"
 msgid "Addons"
 msgstr "ਐਡ-ਆਨ"
 
 #: libdiscover/resources/ResourcesProxyModel.cpp:565
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox"
-#| msgid "Application Updates"
+#, kde-format
 msgctxt "@label"
 msgid "Application Support"
-msgstr "ਐਪਲੀਕੇਸ਼ਨ ਅੱਪਡੇਟ ਕਰੋ"
+msgstr "ਐਪਲੀਕੇਸ਼ਨ ਸਹਿਯੋਗ"
 
 #: libdiscover/resources/ResourcesProxyModel.cpp:567
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Repair System"
+#, kde-format
 msgctxt "@label"
 msgid "System"
-msgstr "ਸਿਸਟਮ ਰਿਪੇਅਰ ਕਰੋ"
+msgstr "ਸਿਸਟਮ"
 
 #: libdiscover/resources/ResourcesProxyModel.cpp:809
 #, kde-format
@@ -2839,12 +2788,10 @@ msgid "Applications"
 msgstr "ਐਪਲੀਕੇਸ਼ਨਾਂ"
 
 #: libdiscover/UpdateModel/UpdateModel.cpp:139
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox"
-#| msgid "Application Updates"
+#, kde-format
 msgctxt "@item:inlistbox"
 msgid "Application Support"
-msgstr "ਐਪਲੀਕੇਸ਼ਨ ਅੱਪਡੇਟ ਕਰੋ"
+msgstr "ਐਪਲੀਕੇਸ਼ਨ ਸਹਿਯੋਗ"
 
 #: libdiscover/UpdateModel/UpdateModel.cpp:140
 #, kde-format
