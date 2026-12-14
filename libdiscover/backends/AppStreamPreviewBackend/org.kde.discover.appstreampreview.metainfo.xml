@@ -25,6 +25,7 @@
   <name xml:lang="lv">„AppStream“ priekšskatījuma aizmugursistēma</name>
   <name xml:lang="nl">AppStream-voorbeeld-backend</name>
   <name xml:lang="nn">Motor for AppStream-førehandsvising</name>
+  <name xml:lang="pa">ਐਪ-ਸਟਰੀਮ ਝਲਕ ਬੈਕਐਂਡ</name>
   <name xml:lang="pl">Silnik podglądu AppStream</name>
   <name xml:lang="pt-BR">Backend de pré-visualização do AppStream</name>
   <name xml:lang="ru">Модуль поддержки предварительного просмотра AppStream</name>
@@ -65,6 +66,7 @@
   <summary xml:lang="lv">Priekšskatīt „AppStream“ datnes programmā „Discover“</summary>
   <summary xml:lang="nl">Voorbeeld AppStream-bestanden in Ontdekken</summary>
   <summary xml:lang="nn">Førehandsvising av AppStream-filer i Discover</summary>
+  <summary xml:lang="pa">ਡਿਸਕਵਰ ਲੀ ਐਪ-ਸਟਕਰੀਨ ਦੀ ਝਲਕ</summary>
   <summary xml:lang="pl">Podgląd plików AppStream w Discoverze</summary>
   <summary xml:lang="pt-BR">Pré-visualização de arquivos do AppStream no Discover.</summary>
   <summary xml:lang="ru">Просмотр файлов AppStream в Discover</summary>
