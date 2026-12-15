@@ -3,13 +3,14 @@
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 15:24+0000\n"
-"PO-Revision-Date: 2026-11-28 15:12+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -20,142 +21,111 @@ msgstr ""
 "X-Generator: Lokalize 26.08.3\n"
 
 #: discover/bigscreen/qml/AppPage.qml:21
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip for badge with update counts"
-#| msgid "Updates available"
+#, kde-format
 msgid "Update available"
-msgstr "Ir pieejami atjauninājumi"
+msgstr "Pieejams atjauninājums"
 
 #: discover/bigscreen/qml/AppPage.qml:22
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Installed"
+#, kde-format
 msgid "Installed"
-msgstr "Instalēts"
+msgstr "Instalēta"
 
 #: discover/bigscreen/qml/AppPage.qml:23
-#, fuzzy, kde-format
-#| msgctxt "@info %1 is a person's age in number of years"
-#| msgid "%1+"
+#, kde-format
 msgctxt "@info minimum age to use an app"
 msgid "%1+"
 msgstr "%1+"
 
 #: discover/bigscreen/qml/AppPage.qml:27
-#, fuzzy, kde-format
-#| msgctxt "@label"
-#| msgid "Version:"
+#, kde-format
 msgctxt "@label"
 msgid "Version"
-msgstr "Versija:"
+msgstr "Versija"
 
 #: discover/bigscreen/qml/AppPage.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu sort by size"
-#| msgid "Size"
+#, kde-format
 msgctxt "@label"
 msgid "Size"
 msgstr "Izmērs"
 
 #: discover/bigscreen/qml/AppPage.qml:29
-#, fuzzy, kde-format
-#| msgctxt "@action:button add new package repository"
-#| msgid "Add Source…"
+#, kde-format
 msgctxt "@label"
 msgid "Source"
-msgstr "Pievienot avotu…"
+msgstr "Avots"
 
 #: discover/bigscreen/qml/AppPage.qml:30
-#, fuzzy, kde-format
-#| msgctxt "label"
-#| msgid "License:"
-#| msgid_plural "Licenses:"
+#, kde-format
 msgctxt "@label"
 msgid "License"
-msgstr "Licence:"
+msgstr "Licence"
 
 #: discover/bigscreen/qml/AppPage.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@item:inmenu sort by release date"
-#| msgid "Release date"
+#, kde-format
 msgctxt "@label"
 msgid "Released"
-msgstr "Versijas datums"
+msgstr "Izlaista"
 
 #: discover/bigscreen/qml/AppPage.qml:105
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Next Screenshot"
+#, kde-format
 msgctxt "@title"
 msgid "Screenshots"
-msgstr "Nākamais ekrānattēls"
+msgstr "Ekrānattēli"
 
 #: discover/bigscreen/qml/AppPage.qml:116
 #, kde-format
 msgctxt "@info"
 msgid "Screenshot %1 of %2"
-msgstr ""
+msgstr "%1. ekrānattēls no %2"
 
 #: discover/bigscreen/qml/AppPage.qml:141
 #: discover/bigscreen/qml/SettingsPage.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action opens about page"
-#| msgid "&About"
+#, kde-format
 msgctxt "@title"
 msgid "About"
-msgstr "&Par"
+msgstr "Par"
 
 #: discover/bigscreen/qml/AppPage.qml:183
-#, fuzzy, kde-format
-#| msgctxt "@action:button next error if there are multiple"
-#| msgid "Show Next"
+#, kde-format
 msgctxt "@action:button"
 msgid "Show more"
-msgstr "Rādīt nākamo"
+msgstr "Rādīt vairāk"
 
 #: discover/bigscreen/qml/AppPage.qml:234
-#, fuzzy, kde-format
-#| msgctxt "@action:button remove application"
-#| msgid "Remove"
+#, kde-format
 msgctxt "@title:window"
 msgid "Remove %1?"
-msgstr "Noņemt"
+msgstr "Noņemt %1?"
 
 #: discover/bigscreen/qml/AppPage.qml:238
 #, kde-format
 msgid "You can install it again later."
-msgstr ""
+msgstr "Vēlāk to var instalēt atkal."
 
 #: discover/bigscreen/qml/AppPage.qml:243
-#, fuzzy, kde-format
-#| msgctxt "@action:button remove application"
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Noņemt"
 
 #: discover/bigscreen/qml/HomePage.qml:42
-#, fuzzy, kde-format
-#| msgctxt "@info placeholdermessage text"
-#| msgid "Unable to load applications"
+#, kde-format
 msgid "Unable to load apps"
-msgstr "Neizdodas ielādēt programmas"
+msgstr "Neizdodas ielādēt lietotnes"
 
 #: discover/bigscreen/qml/HomePage.qml:43
 #, kde-format
 msgid "Check your internet connection, or the sources in settings."
-msgstr ""
+msgstr "Pārbaudiet interneta savienojumu vai avotus iestatījumos."
 
 #: discover/bigscreen/qml/HomePage.qml:77
 #, kde-format
 msgctxt "@title"
 msgid "Featured"
-msgstr ""
+msgstr "Izceltās"
 
 #: discover/bigscreen/qml/HomePage.qml:85
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Most Popular"
+#, kde-format
 msgctxt "@title"
 msgid "Most popular"
 msgstr "Populārākās"
@@ -164,75 +134,65 @@ msgstr "Populārākās"
 #, kde-format
 msgctxt "@title"
 msgid "Watch"
-msgstr ""
+msgstr "Skatīties"
 
 #: discover/bigscreen/qml/HomePage.qml:98
 #, kde-format
 msgctxt "@title"
 msgid "Listen"
-msgstr ""
+msgstr "Klausīties"
 
 #: discover/bigscreen/qml/HomePage.qml:103
 #, kde-format
 msgctxt "@title"
 msgid "Games"
-msgstr ""
+msgstr "Spēles"
 
 #: discover/bigscreen/qml/HomePage.qml:108
 #, kde-format
 msgctxt "@title"
 msgid "Emulators"
-msgstr ""
+msgstr "Emulatori"
 
 #: discover/bigscreen/qml/HomePage.qml:113
 #, kde-format
 msgctxt "@title"
 msgid "Recently updated"
-msgstr ""
+msgstr "Nesen atjauninātās"
 
 #: discover/bigscreen/qml/InstallButton.qml:26
 #, kde-format
 msgctxt "%1 is a status such as Downloading, %2 is a percentage"
 msgid "%1 %2%"
-msgstr ""
+msgstr "%1 %2%"
 
 #: discover/bigscreen/qml/InstallButton.qml:30
-#, fuzzy, kde-format
-#| msgctxt "State being fetched"
-#| msgid "Loading…"
+#, kde-format
 msgid "Loading…"
 msgstr "Ielādē…"
 
 #: discover/bigscreen/qml/InstallButton.qml:33
-#, fuzzy, kde-format
-#| msgctxt "@action:button remove application"
-#| msgid "Remove"
+#, kde-format
 msgid "Remove"
 msgstr "Noņemt"
 
 #: discover/bigscreen/qml/InstallButton.qml:35
-#, fuzzy, kde-format
-#| msgctxt "@action:button install application"
-#| msgid "Install"
+#, kde-format
 msgid "Install"
 msgstr "Instalēt"
 
 #: discover/bigscreen/qml/InstalledPage.qml:14
 #: discover/bigscreen/qml/Main.qml:33
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Installed"
+#, kde-format
 msgctxt "@title"
 msgid "Installed"
-msgstr "Instalēts"
+msgstr "Instalētās"
 
 #: discover/bigscreen/qml/InstalledPage.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "No ratings yet"
+#, kde-format
 msgctxt "@info"
 msgid "No apps installed yet"
-msgstr "Vēl nav vērtējumu"
+msgstr "Vēl nav instalētu lietotņu"
 
 #: discover/bigscreen/qml/Main.qml:16 discover/bigscreen/qml/Main.qml:82
 #: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
@@ -242,43 +202,34 @@ msgid "Discover"
 msgstr "Discover"
 
 #: discover/bigscreen/qml/Main.qml:19
-#, fuzzy, kde-format
-#| msgid "&Updates (%1)"
+#, kde-format
 msgctxt "@title %1 is the number of updates"
 msgid "Updates (%1)"
-msgstr "&Atjauninājumi (%1)"
+msgstr "Atjauninājumi (%1)"
 
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
 #: discover/bigscreen/qml/UpdatesPage.qml:16
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Updates"
+#, kde-format
 msgctxt "@title"
 msgid "Updates"
 msgstr "Atjauninājumi"
 
 #: discover/bigscreen/qml/Main.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@title:window the name of a top-level 'home' page"
-#| msgid "Home"
+#, kde-format
 msgctxt "@title"
 msgid "Home"
-msgstr "Mājas"
+msgstr "Sākums"
 
 #: discover/bigscreen/qml/Main.qml:44
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Search"
+#, kde-format
 msgctxt "@title"
 msgid "Search"
 msgstr "Meklēšana"
 
 #: discover/bigscreen/qml/Main.qml:100
 #: discover/bigscreen/qml/SettingsPage.qml:14
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Settings"
+#, kde-format
 msgctxt "@title"
 msgid "Settings"
 msgstr "Iestatījumi"
@@ -287,79 +238,63 @@ msgstr "Iestatījumi"
 #, kde-format
 msgctxt "%1 is the current screenshot, %2 how many there are"
 msgid "%1 / %2"
-msgstr ""
+msgstr "%1 / %2"
 
 #: discover/bigscreen/qml/SearchPage.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@info:placeholder for search field"
-#| msgid "Search…"
+#, kde-format
 msgid "Search for apps…"
-msgstr "Meklēt…"
+msgstr "Meklēt lietotnes…"
 
 #: discover/bigscreen/qml/SearchPage.qml:58
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title %1 is mimetype description"
-#| msgid "Resources for “%1”"
+#, kde-format
 msgid "No apps found for “%1”"
-msgstr "„%1“ resursi"
+msgstr "Lietotnes, kas atbilst „%1“, nav atrastas"
 
 #: discover/bigscreen/qml/SearchPage.qml:59
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Search"
+#, kde-format
 msgid "Search apps"
-msgstr "Meklēšana"
+msgstr "Meklēt lietotnes"
 
 #: discover/bigscreen/qml/SettingsPage.qml:35
 #: discover/bigscreen/qml/UpdatesPage.qml:178
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Should check for updates"
+#, kde-format
 msgctxt "@action:button"
 msgid "Check for updates"
-msgstr "Jāpārbauda atjauninājumi"
+msgstr "Pārbaudīt atjauninājumus"
 
 #: discover/bigscreen/qml/SettingsPage.qml:37
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip for badge with update counts"
-#| msgid "Updates available"
+#, kde-format
 msgid "1 update available"
 msgid_plural "%1 updates available"
-msgstr[0] "Ir pieejami atjauninājumi"
-msgstr[1] "Ir pieejami atjauninājumi"
-msgstr[2] "Ir pieejami atjauninājumi"
+msgstr[0] "Pieejams %1 atjauninājums"
+msgstr[1] "Pieejami %1 atjauninājumi"
+msgstr[2] "Pieejami %1 atjauninājumu"
 
 #: discover/bigscreen/qml/SettingsPage.qml:38
 #, kde-format
 msgid "Look for new versions of your apps and system"
-msgstr ""
+msgstr "Meklēt jaunas lietotņu un sistēmas versijas"
 
 #: discover/bigscreen/qml/SettingsPage.qml:48
 #, kde-format
 msgctxt "@title"
 msgid "Appearance"
-msgstr ""
+msgstr "Izskats"
 
 #: discover/bigscreen/qml/StateBadge.qml:32
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Updates"
+#, kde-format
 msgctxt "@info:status the app has an update"
 msgid "Update"
-msgstr "Atjauninājumi"
+msgstr "Atjauninājums"
 
 #: discover/bigscreen/qml/StateBadge.qml:50
-#, fuzzy, kde-format
-#| msgctxt "@title:window page title"
-#| msgid "Installed"
+#, kde-format
 msgctxt "@info:status"
 msgid "Installed"
-msgstr "Instalēts"
+msgstr "Instalēta"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action:button as in, 'update all items'"
-#| msgid "Update All"
+#, kde-format
 msgctxt "@action:button"
 msgid "Update all"
 msgstr "Atjaunināt visu"
@@ -373,65 +308,55 @@ msgid "Cancel"
 msgstr "Atcelt"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:88
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Should check for updates"
+#, kde-format
 msgctxt "@info:status"
 msgid "Checking for updates…"
-msgstr "Jāpārbauda atjauninājumi"
+msgstr "Pārbauda atjauninājumus…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:92
 #, kde-format
 msgctxt "@info:status %1 is a time"
 msgid "%1 left"
-msgstr ""
+msgstr "Atlikušais laiks: %1"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:93
-#, fuzzy, kde-format
-#| msgctxt "State being fetched"
-#| msgid "Loading…"
+#, kde-format
 msgctxt "@info:status"
 msgid "Updating…"
-msgstr "Ielādē…"
+msgstr "Atjaunina…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:96
 #, kde-format
 msgctxt "@info %2 is a size like 20 MB"
 msgid "1 update · %2"
 msgid_plural "%1 updates · %2"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 atjauninājums · %2"
+msgstr[1] "%1 atjauninājumi · %2"
+msgstr[2] "%1 atjauninājumu · %2"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:108
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Restart and Install Updates"
+#, kde-format
 msgctxt "@info"
 msgid "Restart to finish installing updates."
-msgstr "Pārstartēt un instalēt atjauninājumus"
+msgstr "Pārstartējiet, lai pabeigtu atjauninājumu instalēšanu."
 
 #: discover/bigscreen/qml/UpdatesPage.qml:155
-#, fuzzy, kde-format
-#| msgctxt "@info %1 is a person's age in number of years"
-#| msgid "%1+"
+#, kde-format
 msgctxt "@info a percentage"
 msgid "%1%"
-msgstr "%1+"
+msgstr "%1%"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:175
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Fetching updates…"
+#, kde-format
 msgctxt "@info"
 msgid "Everything is up to date"
-msgstr "Meklē atjauninājumus…"
+msgstr "Viss ir atjaunināts"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:176
 #, kde-format
 msgctxt "@info %1 is a date"
 msgid "Last checked %1"
-msgstr ""
+msgstr "Pēdējo reizi pārbaudīts: %1"
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -600,7 +525,7 @@ msgstr "Sāk atjauninājumu automātiski un bez saskarnes"
 #: discover/main.cpp:46
 #, kde-format
 msgid "Interface to show: \"desktop\" or \"bigscreen\""
-msgstr ""
+msgstr "Rādāmā saskarne: „desktop“ vai „bigscreen“"
 
 #: discover/main.cpp:47
 #, kde-format
@@ -657,7 +582,7 @@ msgstr "toms.trasuns@posteo.net"
 #: discover/main.cpp:168
 #, kde-format
 msgid "Unknown interface \"%1\", expected \"desktop\" or \"bigscreen\"."
-msgstr ""
+msgstr "Nezināma saskarne „%1“, gaidīta „desktop“ vai „bigscreen“."
 
 #: discover/main.cpp:174
 #, kde-format
@@ -864,7 +789,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button share a link to this app"
 msgid "Share"
-msgstr "Koplietot"
+msgstr "Kopīgot"
 
 #: discover/qml/ApplicationPage.qml:147
 #, kde-format
@@ -890,7 +815,7 @@ msgstr "%1 — %2"
 #, kde-format
 msgctxt "@title:window"
 msgid "Share Link to Application"
-msgstr "Koplietot saiti uz programmu"
+msgstr "Kopīgot saiti uz lietotni"
 
 #: discover/qml/ApplicationPage.qml:238
 #, kde-format
@@ -2160,13 +2085,12 @@ msgid "Update All"
 msgstr "Atjaunināt visu"
 
 #: discover/qml/UpdatesPage.qml:193
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Updates will be installed after the system is restarted"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Some of these updates will be installed next time the system is restarted."
-msgstr "Atjauninājumi tiks instalēti pēc sistēmas pārstartēšanas"
+msgstr ""
+"Daļa šo atjauninājumu tiks instalēti nākamajā sistēmas pārstartēšanas reizē."
 
 #: discover/qml/UpdatesPage.qml:214
 #, kde-format
