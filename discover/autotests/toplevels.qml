@@ -10,25 +10,25 @@ DiscoverTest {
     function test_openCategory() {
         var categoryName = "dummy 3";
         app.openCategory(categoryName);
-        verify(appRoot.stack.currentItem, "has a page");
-        compare(appRoot.stack.currentItem.title, categoryName, "same title");
+        verify(appRoot.pageStack.currentItem, "has a page");
+        compare(appRoot.pageStack.currentItem.name, categoryName, "same category");
         verify(waitForRendering())
 
         categoryName = "dummy 4";
         app.openCategory(categoryName);
-        verify(appRoot.stack.currentItem, "has a page");
-        compare(appRoot.stack.currentItem.title, categoryName, "same title");
+        verify(appRoot.pageStack.currentItem, "has a page");
+        compare(appRoot.pageStack.currentItem.name, categoryName, "same category");
         verify(waitForRendering())
     }
 
     function test_openHome() {
         var drawer = appRoot.globalDrawer;
         drawer.actions[0].children[2].trigger()
-        compare(appRoot.stack.currentItem.title, "dummy 3", "same title");
+        compare(appRoot.pageStack.currentItem.name, "dummy 3", "same category");
 
         app.openMode("Browsing");
 
-        compare(appRoot.stack.currentItem.title, "Featured", "same title");
+        compare(typeName(appRoot.pageStack.currentItem), "BrowsingPage", "home page");
         compare(drawer.currentSubMenu, null)
     }
 
@@ -46,7 +46,7 @@ DiscoverTest {
 
         firstitem.trigger()
         verify(updateButton.enabled)
-        updateButton.clicked()
+        updateButton.click()
 
         compare(appRoot.currentTopLevel, appRoot.topUpdateComp, "correct component, updates");
     }
@@ -54,19 +54,26 @@ DiscoverTest {
     function test_update() {
         app.openMode("Update");
 
-        var updatePage = appRoot.stack.currentItem;
+        var updatePage = appRoot.pageStack.currentItem;
         compare(typeName(updatePage), "UpdatesPage")
+        if (updatePage.state === "fetching")
+            verify(waitForSignal(updatePage, "stateChanged"), "fetching finished")
         compare(updatePage.state, "has-updates", "to update")
-        var action = updatePage.actions.main
+        var action = updatePage.actions[0]
         verify(action);
-        action.triggered(updatePage);
+        action.trigger();
         compare(updatePage.state, "progressing", "updating")
 
-        //make sure the window doesn't close while updating
+        // Closing while updating only hides the window, Discover keeps running until done
         verify(appRoot.visible);
         verify(waitForRendering())
         appRoot.close()
-        verify(appRoot.visible);
+        verify(!appRoot.visible, "window hidden while the update runs");
+        compare(updatePage.state, "progressing", "still updating")
+
+        // Bring it back, otherwise Discover quits as soon as the update is done
+        app.restore()
+        verify(appRoot.visible, "restore() shows the window again");
 
         while(updatePage.state !== "now-uptodate")
             waitForSignal(updatePage, "stateChanged")
@@ -76,15 +83,15 @@ DiscoverTest {
     function test_search() {
         app.openMode("Browsing");
         app.openSearch("cocacola")
-        while(!isType(appRoot.stack.currentItem, "ApplicationsListPage"))
-            verify(waitForSignal(appRoot.stack, "currentItemChanged"))
-        var listPage = appRoot.stack.currentItem
+        while(!isType(appRoot.pageStack.currentItem, "ApplicationsListPage"))
+            verify(waitForSignal(appRoot.pageStack, "currentItemChanged"))
+        var listPage = appRoot.pageStack.currentItem
         while(listPage.count>0)
             verify(waitForSignal(listPage, "countChanged"))
         compare(listPage.count, 0)
         compare(listPage.search, "cocacola")
         app.openSearch("dummy")
-        listPage = appRoot.stack.currentItem
+        listPage = appRoot.pageStack.currentItem
         compare(listPage.search, "dummy")
 //     compare(listPage.count, Discover.ResourcesModel.rowCount()/2)
     }

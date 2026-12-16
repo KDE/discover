@@ -4,6 +4,8 @@ import QtTest 1.1
 DiscoverTest
 {
     function test_open() {
-        compare(appRoot.stack.currentItem.title, "Error")
+        while (appRoot.pageStack.currentItem.title === "Loading…")
+            verify(waitForSignal(appRoot.pageStack, "currentItemChanged"), "error page opened");
+        compare(appRoot.pageStack.currentItem.title, "Error")
     }
 }

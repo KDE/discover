@@ -3,9 +3,9 @@ import QtTest
 
 DiscoverTest {
     function test_openCategory() {
-        verify(appRoot.stack.currentItem, "has a page");
-        while (appRoot.stack.currentItem.title === "")
+        verify(appRoot.pageStack.currentItem, "has a page");
+        while (appRoot.pageStack.currentItem.name === "")
             verify(waitForRendering());
-        compare(appRoot.stack.currentItem.title, "dummy 2.1", "same title");
+        compare(appRoot.pageStack.currentItem.name, "dummy 2.1", "same category");
     }
 }

@@ -4,8 +4,10 @@ import QtTest 1.1
 DiscoverTest
 {
     function test_open() {
-        verify(appRoot.stack.currentItem, "has a loading page");
-        compare(appRoot.stack.currentItem.title, "techie1", "same title");
-        compare(appRoot.stack.currentItem.application.packageName, "techie1", "pkgname");
+        verify(appRoot.pageStack.currentItem, "has a loading page");
+        while (!isType(appRoot.pageStack.currentItem, "ApplicationPage"))
+            verify(waitForSignal(appRoot.pageStack, "currentItemChanged"), "application page opened");
+        compare(appRoot.pageStack.currentItem.application.name, "techie1", "same application");
+        compare(appRoot.pageStack.currentItem.application.packageName, "techie1", "pkgname");
     }
 }
