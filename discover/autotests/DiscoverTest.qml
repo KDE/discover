@@ -102,24 +102,30 @@ Item {
     property string currentTest: "<null>"
     onCurrentTestChanged: console.log("changed to test", currentTest)
 
+    property bool done: false
+    function runTests() {
+        if (done)
+            return;
+
+        done = true;
+        for(var v in testRoot) {
+            if (v.indexOf("test_") === 0) {
+                console.log("doing", v)
+                testRoot.currentTest = v;
+                testRoot.reset();
+                testRoot[v]();
+            }
+        }
+        console.log("done")
+        appRoot.close()
+    }
+
     Connections {
         target: Discover.ResourcesModel
-        property bool done: false
-        function onIsFetchingChanged() {
-            if (Discover.ResourcesModel.isFetching || done)
-                return;
-
-            done = true;
-            for(var v in testRoot) {
-                if (v.indexOf("test_") === 0) {
-                    console.log("doing", v)
-                    testRoot.currentTest = v;
-                    testRoot.reset();
-                    testRoot[v]();
-                }
-            }
-            console.log("done")
-            appRoot.close()
+        function onFetchingUpdatesProgressChanged() {
+            if (Discover.ResourcesModel.fetchingUpdatesProgress === 100)
+                testRoot.runTests()
         }
     }
+    Component.onCompleted: if (Discover.ResourcesModel.fetchingUpdatesProgress === 100) Qt.callLater(runTests)
 }
