@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 15:24+0000\n"
+"POT-Creation-Date: 2026-12-15 15:58+0000\n"
 "PO-Revision-Date: 2020-08-27 11:51+0500\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: English <kde-i18n-doc@kde.org>\n"
@@ -654,13 +654,13 @@ msgctxt "@action:button cancel adding repository"
 msgid "Cancel"
 msgstr "Бекор кардан"
 
-#: discover/qml/ApplicationDelegate.qml:164
+#: discover/qml/ApplicationDelegate.qml:171
 #, kde-format
 msgctxt "@info %1 is number of ratings"
 msgid "(%1)"
 msgstr ""
 
-#: discover/qml/ApplicationDelegate.qml:165
+#: discover/qml/ApplicationDelegate.qml:172
 #, fuzzy, kde-format
 #| msgid "No ratings yet"
 msgctxt "@info"

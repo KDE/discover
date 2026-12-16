@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 15:24+0000\n"
+"POT-Creation-Date: 2026-12-15 15:58+0000\n"
 "PO-Revision-Date: 2020-10-11 01:25+0200\n"
 "Last-Translator: Mihkel Tõnnov <mihhkel@gmail.com>\n"
 "Language-Team: Estonian <>\n"
@@ -668,13 +668,13 @@ msgctxt "@action:button cancel adding repository"
 msgid "Cancel"
 msgstr "Loobu"
 
-#: discover/qml/ApplicationDelegate.qml:164
+#: discover/qml/ApplicationDelegate.qml:171
 #, kde-format
 msgctxt "@info %1 is number of ratings"
 msgid "(%1)"
 msgstr ""
 
-#: discover/qml/ApplicationDelegate.qml:165
+#: discover/qml/ApplicationDelegate.qml:172
 #, fuzzy, kde-format
 #| msgid "No ratings yet"
 msgctxt "@info"

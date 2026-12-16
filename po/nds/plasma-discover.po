@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 15:24+0000\n"
+"POT-Creation-Date: 2026-12-15 15:58+0000\n"
 "PO-Revision-Date: 2014-03-16 09:10+0100\n"
 "Last-Translator: Manfred Wiese <m.j.wiese@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -650,13 +650,13 @@ msgctxt "@action:button cancel adding repository"
 msgid "Cancel"
 msgstr "Afbreken"
 
-#: discover/qml/ApplicationDelegate.qml:164
+#: discover/qml/ApplicationDelegate.qml:171
 #, kde-format
 msgctxt "@info %1 is number of ratings"
 msgid "(%1)"
 msgstr ""
 
-#: discover/qml/ApplicationDelegate.qml:165
+#: discover/qml/ApplicationDelegate.qml:172
 #, fuzzy, kde-format
 #| msgid "Rating"
 msgctxt "@info"

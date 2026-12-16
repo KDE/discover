@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: muon-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 15:24+0000\n"
+"POT-Creation-Date: 2026-12-15 15:58+0000\n"
 "PO-Revision-Date: 2026-07-07 21:57+0100\n"
 "Last-Translator: César A. P. Cláudio <cesarapclaudio@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-doc@kde.org>\n"
@@ -712,13 +712,13 @@ msgctxt "@action:button cancel adding repository"
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: discover/qml/ApplicationDelegate.qml:164
+#: discover/qml/ApplicationDelegate.qml:171
 #, kde-format
 msgctxt "@info %1 is number of ratings"
 msgid "(%1)"
 msgstr ""
 
-#: discover/qml/ApplicationDelegate.qml:165
+#: discover/qml/ApplicationDelegate.qml:172
 #, fuzzy, kde-format
 #| msgid "No ratings"
 msgctxt "@info"

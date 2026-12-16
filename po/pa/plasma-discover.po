@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 15:24+0000\n"
+"POT-Creation-Date: 2026-12-15 15:58+0000\n"
 "PO-Revision-Date: 2026-12-13 16:51-0500\n"
 "Last-Translator: A S Alam <aman@punlinux.org>\n"
 "Language-Team: pa\n"
@@ -607,13 +607,13 @@ msgctxt "@action:button cancel adding repository"
 msgid "Cancel"
 msgstr "ਰੱਦ ਕਰੋ"
 
-#: discover/qml/ApplicationDelegate.qml:164
+#: discover/qml/ApplicationDelegate.qml:171
 #, kde-format
 msgctxt "@info %1 is number of ratings"
 msgid "(%1)"
 msgstr "(%1)"
 
-#: discover/qml/ApplicationDelegate.qml:165
+#: discover/qml/ApplicationDelegate.qml:172
 #, kde-format
 msgctxt "@info"
 msgid "No ratings"
