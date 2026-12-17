@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extragear-sysadmin-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-15 15:58+0000\n"
+"POT-Creation-Date: 2026-12-17 00:29+0000\n"
 "PO-Revision-Date: 2026-12-12 17:36+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -301,7 +301,7 @@ msgstr "Tümünü Güncelle"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:71
 #: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:324
+#: discover/qml/SourcesPage.qml:301 discover/qml/UpdatesPage.qml:324
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
@@ -1377,7 +1377,7 @@ msgctxt "@info:status error message"
 msgid "Unable to find resource: %1"
 msgstr "Özkaynak bulunamadı: %1"
 
-#: discover/qml/DiscoverWindow.qml:277
+#: discover/qml/DiscoverWindow.qml:278
 #, kde-format
 msgctxt ""
 "@action:button generic proceed dialog for various situations with custom "
@@ -1385,7 +1385,7 @@ msgctxt ""
 msgid "Proceed"
 msgstr "Sürdür"
 
-#: discover/qml/DiscoverWindow.qml:290
+#: discover/qml/DiscoverWindow.qml:291
 #, kde-format
 msgctxt ""
 "@action:button generic proceed dialog for various situations with custom "
@@ -1393,26 +1393,26 @@ msgctxt ""
 msgid "Cancel"
 msgstr "İptal"
 
-#: discover/qml/DiscoverWindow.qml:336
+#: discover/qml/DiscoverWindow.qml:337
 #, kde-format
 msgctxt "@info %1 is the name of the operating system"
 msgid "Report this issue to %1"
 msgstr "Sorunu %1 topluluğuna bildirin"
 
-#: discover/qml/DiscoverWindow.qml:352
+#: discover/qml/DiscoverWindow.qml:353
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Discover is Offline"
 msgstr "Keşfet Çevrim Dışı"
 
-#: discover/qml/DiscoverWindow.qml:353
+#: discover/qml/DiscoverWindow.qml:354
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Please connect to a network to install applications and update the system."
 msgstr "Uygulamalar kurmak ve sistemi güncellemek için bir ağa bağlanın."
 
-#: discover/qml/DiscoverWindow.qml:373
+#: discover/qml/DiscoverWindow.qml:374
 #, kde-format
 msgctxt ""
 "@title:window error message dialog with technical detail, %1 is total number "
@@ -1420,20 +1420,20 @@ msgctxt ""
 msgid "Error %2 of %1"
 msgstr "Hata %2/%1"
 
-#: discover/qml/DiscoverWindow.qml:375
+#: discover/qml/DiscoverWindow.qml:376
 #, kde-format
 msgctxt ""
 "@title:window error message dialog with technical detail, single error"
 msgid "Error"
 msgstr "Hata"
 
-#: discover/qml/DiscoverWindow.qml:378
+#: discover/qml/DiscoverWindow.qml:379
 #, kde-format
 msgctxt "@title:window error message dialog without technical detail"
 msgid "Update Issue"
 msgstr "Güncelleme Sorunu"
 
-#: discover/qml/DiscoverWindow.qml:391
+#: discover/qml/DiscoverWindow.qml:392
 #, kde-format
 msgctxt "@info error message dialog content without technical detail"
 msgid ""
@@ -1443,31 +1443,31 @@ msgstr ""
 "Güncelleme veya kurulum süreci sırasında bir sorun oluştu. Lütfen daha sonra "
 "yeniden deneyin."
 
-#: discover/qml/DiscoverWindow.qml:427
+#: discover/qml/DiscoverWindow.qml:428
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Previous"
 msgstr "Öncekini Göster"
 
-#: discover/qml/DiscoverWindow.qml:438
+#: discover/qml/DiscoverWindow.qml:439
 #, kde-format
 msgctxt "@action:button next error if there are multiple"
 msgid "Show Next"
 msgstr "Sonrakini Göster"
 
-#: discover/qml/DiscoverWindow.qml:450
+#: discover/qml/DiscoverWindow.qml:451
 #, kde-format
 msgctxt "@action:button switches technical details on"
 msgid "See Technical Details"
 msgstr "Teknik Ayrıntıları Gör"
 
-#: discover/qml/DiscoverWindow.qml:458
+#: discover/qml/DiscoverWindow.qml:459
 #, kde-format
 msgctxt "@action:button copy error"
 msgid "Copy to Clipboard"
 msgstr "Panoya Kopyala"
 
-#: discover/qml/DiscoverWindow.qml:492
+#: discover/qml/DiscoverWindow.qml:493
 #, kde-format
 msgctxt "@title:window error dialog for distribution-related errors"
 msgid "Error"
@@ -1923,89 +1923,86 @@ msgctxt "@info:placeholder for search field, %1 is category"
 msgid "Search in “%1”…"
 msgstr "“%1” içinde ara…"
 
+#: discover/qml/SourceDelegate.qml:36
+#, kde-format
+msgctxt "@info:status in passive notification %1, is repository name"
+msgid "Failed to increase “%1” preference"
+msgstr "“%1” tercihi artırılamadı"
+
+#: discover/qml/SourceDelegate.qml:38
+#, kde-format
+msgctxt "@info:status in passive notification, %1 is repository name"
+msgid "Failed to decrease “%1” preference"
+msgstr "“%1” tercihi azaltılamadı"
+
+#: discover/qml/SourceDelegate.qml:96
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Enable this source"
+msgstr "Bu kaynağı etkinleştir"
+
+#: discover/qml/SourceDelegate.qml:108
+#, kde-format
+msgctxt "@info;tooltip for button"
+msgid "Remove repository"
+msgstr "Depoyu kaldır"
+
+#: discover/qml/SourceDelegate.qml:119
+#, kde-format
+msgctxt "@action:button show packages in repository"
+msgid "Show contents"
+msgstr "İçeriği göster"
+
 #: discover/qml/SourcesPage.qml:20
 #, kde-format
 msgctxt "@title:window page title"
 msgid "Settings"
 msgstr "Ayarlar"
 
-#: discover/qml/SourcesPage.qml:24
-#, kde-format
-msgctxt "@action:inmenu opens updates kcm"
-msgid "Configure Updates…"
-msgstr "Güncellemeleri Yapılandır…"
+#: discover/qml/SourcesPage.qml:98
+#, fuzzy, kde-format
+#| msgctxt "@action:button mark source as default"
+#| msgid "Make Default"
+msgctxt "@info:status this software backend is the default one"
+msgid "Default"
+msgstr "Varsayılan Yap"
 
-#: discover/qml/SourcesPage.qml:117
-#, kde-format
-msgctxt "@info this source is the default"
-msgid "Default Source"
-msgstr "Varsayılan Kaynak"
-
-#: discover/qml/SourcesPage.qml:125
-#, kde-format
-msgctxt "@action:button add new package repository"
-msgid "Add Source…"
-msgstr "Kaynak Ekle…"
-
-#: discover/qml/SourcesPage.qml:152
+#: discover/qml/SourcesPage.qml:118
 #, kde-format
 msgctxt "@action:button mark source as default"
 msgid "Make Default"
 msgstr "Varsayılan Yap"
 
-#: discover/qml/SourcesPage.qml:202
+#: discover/qml/SourcesPage.qml:166
 #, kde-format
-msgctxt "@action:button"
-msgid "Proceed"
-msgstr "Sürdür"
+msgctxt "@action:button add new package repository"
+msgid "Add Source…"
+msgstr "Kaynak Ekle…"
 
-#: discover/qml/SourcesPage.qml:253
-#, kde-format
-msgctxt "@info:tooltip rank repository higher"
-msgid "Increase priority"
-msgstr "Önceliği artırın"
-
-#: discover/qml/SourcesPage.qml:261
-#, kde-format
-msgctxt "@info:status in passive notification %1, is repository name"
-msgid "Failed to increase “%1” preference"
-msgstr "“%1” tercihi artırılamadı"
-
-#: discover/qml/SourcesPage.qml:268
-#, kde-format
-msgctxt "@info:tooltip rank repository lower"
-msgid "Decrease priority"
-msgstr "Önceliği azaltın"
-
-#: discover/qml/SourcesPage.qml:276
-#, kde-format
-msgctxt "@info:status in passive notification, %1 is repository name"
-msgid "Failed to decrease “%1” preference"
-msgstr "“%1” tercihi azaltılamadı"
-
-#: discover/qml/SourcesPage.qml:283
-#, kde-format
-msgctxt "@info;tooltip for button"
-msgid "Remove repository"
-msgstr "Depoyu kaldır"
-
-#: discover/qml/SourcesPage.qml:294
-#, kde-format
-msgctxt "@action:button show packages in repository"
-msgid "Show contents"
-msgstr "İçeriği göster"
-
-#: discover/qml/SourcesPage.qml:317
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Enable this source"
-msgstr "Bu kaynağı etkinleştir"
-
-#: discover/qml/SourcesPage.qml:337
+#: discover/qml/SourcesPage.qml:225
 #, kde-format
 msgctxt "@title:group for list of missing backends"
 msgid "Missing Backends"
 msgstr "Eksik Arka Uçlar"
+
+#: discover/qml/SourcesPage.qml:259
+#, fuzzy, kde-format
+#| msgid "Unable to load apps"
+msgctxt "@info placeholdermessage text"
+msgid "Unable to load sources"
+msgstr "Uygulamalar yüklenemiyor"
+
+#: discover/qml/SourcesPage.qml:264
+#, kde-format
+msgctxt "@action:inmenu opens updates kcm"
+msgid "Configure Updates…"
+msgstr "Güncellemeleri Yapılandır…"
+
+#: discover/qml/SourcesPage.qml:295
+#, kde-format
+msgctxt "@action:button"
+msgid "Proceed"
+msgstr "Sürdür"
 
 #: discover/qml/UpdatesPage.qml:15
 #, kde-format
@@ -2225,6 +2222,18 @@ msgstr "Son güncelleme zamanı bilinmiyor"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "İptal"
+
+#~ msgctxt "@info this source is the default"
+#~ msgid "Default Source"
+#~ msgstr "Varsayılan Kaynak"
+
+#~ msgctxt "@info:tooltip rank repository higher"
+#~ msgid "Increase priority"
+#~ msgstr "Önceliği artırın"
+
+#~ msgctxt "@info:tooltip rank repository lower"
+#~ msgid "Decrease priority"
+#~ msgstr "Önceliği azaltın"
 
 #~ msgid "An application explorer for Plasma Bigscreen"
 #~ msgstr "Plasma Büyükekran için bir uygulama kâşifi"

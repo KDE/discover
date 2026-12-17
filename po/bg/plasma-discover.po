@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-15 15:58+0000\n"
+"POT-Creation-Date: 2026-12-17 00:29+0000\n"
 "PO-Revision-Date: 2026-12-14 12:49+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -297,7 +297,7 @@ msgstr "Актуализиране на всички"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:71
 #: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:324
+#: discover/qml/SourcesPage.qml:301 discover/qml/UpdatesPage.qml:324
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
@@ -1373,7 +1373,7 @@ msgctxt "@info:status error message"
 msgid "Unable to find resource: %1"
 msgstr "Не може да се намери ресурс: %1"
 
-#: discover/qml/DiscoverWindow.qml:277
+#: discover/qml/DiscoverWindow.qml:278
 #, kde-format
 msgctxt ""
 "@action:button generic proceed dialog for various situations with custom "
@@ -1381,7 +1381,7 @@ msgctxt ""
 msgid "Proceed"
 msgstr "Продължаване"
 
-#: discover/qml/DiscoverWindow.qml:290
+#: discover/qml/DiscoverWindow.qml:291
 #, kde-format
 msgctxt ""
 "@action:button generic proceed dialog for various situations with custom "
@@ -1389,19 +1389,19 @@ msgctxt ""
 msgid "Cancel"
 msgstr "Отказ"
 
-#: discover/qml/DiscoverWindow.qml:336
+#: discover/qml/DiscoverWindow.qml:337
 #, kde-format
 msgctxt "@info %1 is the name of the operating system"
 msgid "Report this issue to %1"
 msgstr "Докладвайте този проблем на %1"
 
-#: discover/qml/DiscoverWindow.qml:352
+#: discover/qml/DiscoverWindow.qml:353
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Discover is Offline"
 msgstr "Discover е офлайн"
 
-#: discover/qml/DiscoverWindow.qml:353
+#: discover/qml/DiscoverWindow.qml:354
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1410,7 +1410,7 @@ msgstr ""
 "Моля, свържете се към мрежа, за да инсталирате приложения и да обновите "
 "системата."
 
-#: discover/qml/DiscoverWindow.qml:373
+#: discover/qml/DiscoverWindow.qml:374
 #, kde-format
 msgctxt ""
 "@title:window error message dialog with technical detail, %1 is total number "
@@ -1418,20 +1418,20 @@ msgctxt ""
 msgid "Error %2 of %1"
 msgstr "Грешка %2 от %1"
 
-#: discover/qml/DiscoverWindow.qml:375
+#: discover/qml/DiscoverWindow.qml:376
 #, kde-format
 msgctxt ""
 "@title:window error message dialog with technical detail, single error"
 msgid "Error"
 msgstr "Грешка"
 
-#: discover/qml/DiscoverWindow.qml:378
+#: discover/qml/DiscoverWindow.qml:379
 #, kde-format
 msgctxt "@title:window error message dialog without technical detail"
 msgid "Update Issue"
 msgstr "Проблем с актуализацията"
 
-#: discover/qml/DiscoverWindow.qml:391
+#: discover/qml/DiscoverWindow.qml:392
 #, kde-format
 msgctxt "@info error message dialog content without technical detail"
 msgid ""
@@ -1441,31 +1441,31 @@ msgstr ""
 "Имаше проблем с инсталирането или с процеса на актуализация. Моля, опитайте "
 "по-късно."
 
-#: discover/qml/DiscoverWindow.qml:427
+#: discover/qml/DiscoverWindow.qml:428
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Previous"
 msgstr "Показване на предишно"
 
-#: discover/qml/DiscoverWindow.qml:438
+#: discover/qml/DiscoverWindow.qml:439
 #, kde-format
 msgctxt "@action:button next error if there are multiple"
 msgid "Show Next"
 msgstr "Показване на следващо"
 
-#: discover/qml/DiscoverWindow.qml:450
+#: discover/qml/DiscoverWindow.qml:451
 #, kde-format
 msgctxt "@action:button switches technical details on"
 msgid "See Technical Details"
 msgstr "Вижте техническите подробности"
 
-#: discover/qml/DiscoverWindow.qml:458
+#: discover/qml/DiscoverWindow.qml:459
 #, kde-format
 msgctxt "@action:button copy error"
 msgid "Copy to Clipboard"
 msgstr "Копиране в клипборда"
 
-#: discover/qml/DiscoverWindow.qml:492
+#: discover/qml/DiscoverWindow.qml:493
 #, kde-format
 msgctxt "@title:window error dialog for distribution-related errors"
 msgid "Error"
@@ -1919,89 +1919,86 @@ msgctxt "@info:placeholder for search field, %1 is category"
 msgid "Search in “%1”…"
 msgstr "Търсене в „%1“…"
 
+#: discover/qml/SourceDelegate.qml:36
+#, kde-format
+msgctxt "@info:status in passive notification %1, is repository name"
+msgid "Failed to increase “%1” preference"
+msgstr "Неуспешно увеличаване на предпочитанието „%1“"
+
+#: discover/qml/SourceDelegate.qml:38
+#, kde-format
+msgctxt "@info:status in passive notification, %1 is repository name"
+msgid "Failed to decrease “%1” preference"
+msgstr "Неуспешно намаляване на предпочитанието „%1“"
+
+#: discover/qml/SourceDelegate.qml:96
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Enable this source"
+msgstr "Включване на тази източник"
+
+#: discover/qml/SourceDelegate.qml:108
+#, kde-format
+msgctxt "@info;tooltip for button"
+msgid "Remove repository"
+msgstr "Премахване на хранилище"
+
+#: discover/qml/SourceDelegate.qml:119
+#, kde-format
+msgctxt "@action:button show packages in repository"
+msgid "Show contents"
+msgstr "Показване на съдържанието"
+
 #: discover/qml/SourcesPage.qml:20
 #, kde-format
 msgctxt "@title:window page title"
 msgid "Settings"
 msgstr "Настройки"
 
-#: discover/qml/SourcesPage.qml:24
-#, kde-format
-msgctxt "@action:inmenu opens updates kcm"
-msgid "Configure Updates…"
-msgstr "Конфигуриране на актуализациите…"
+#: discover/qml/SourcesPage.qml:98
+#, fuzzy, kde-format
+#| msgctxt "@action:button mark source as default"
+#| msgid "Make Default"
+msgctxt "@info:status this software backend is the default one"
+msgid "Default"
+msgstr "Задаване по подразбиране"
 
-#: discover/qml/SourcesPage.qml:117
-#, kde-format
-msgctxt "@info this source is the default"
-msgid "Default Source"
-msgstr "Стандартен източник"
-
-#: discover/qml/SourcesPage.qml:125
-#, kde-format
-msgctxt "@action:button add new package repository"
-msgid "Add Source…"
-msgstr "Добавяне на източник…"
-
-#: discover/qml/SourcesPage.qml:152
+#: discover/qml/SourcesPage.qml:118
 #, kde-format
 msgctxt "@action:button mark source as default"
 msgid "Make Default"
 msgstr "Задаване по подразбиране"
 
-#: discover/qml/SourcesPage.qml:202
+#: discover/qml/SourcesPage.qml:166
 #, kde-format
-msgctxt "@action:button"
-msgid "Proceed"
-msgstr "Продължаване"
+msgctxt "@action:button add new package repository"
+msgid "Add Source…"
+msgstr "Добавяне на източник…"
 
-#: discover/qml/SourcesPage.qml:253
-#, kde-format
-msgctxt "@info:tooltip rank repository higher"
-msgid "Increase priority"
-msgstr "Увеличаване приоритета"
-
-#: discover/qml/SourcesPage.qml:261
-#, kde-format
-msgctxt "@info:status in passive notification %1, is repository name"
-msgid "Failed to increase “%1” preference"
-msgstr "Неуспешно увеличаване на предпочитанието „%1“"
-
-#: discover/qml/SourcesPage.qml:268
-#, kde-format
-msgctxt "@info:tooltip rank repository lower"
-msgid "Decrease priority"
-msgstr "Намаляване приоритета"
-
-#: discover/qml/SourcesPage.qml:276
-#, kde-format
-msgctxt "@info:status in passive notification, %1 is repository name"
-msgid "Failed to decrease “%1” preference"
-msgstr "Неуспешно намаляване на предпочитанието „%1“"
-
-#: discover/qml/SourcesPage.qml:283
-#, kde-format
-msgctxt "@info;tooltip for button"
-msgid "Remove repository"
-msgstr "Премахване на хранилище"
-
-#: discover/qml/SourcesPage.qml:294
-#, kde-format
-msgctxt "@action:button show packages in repository"
-msgid "Show contents"
-msgstr "Показване на съдържанието"
-
-#: discover/qml/SourcesPage.qml:317
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Enable this source"
-msgstr "Включване на тази източник"
-
-#: discover/qml/SourcesPage.qml:337
+#: discover/qml/SourcesPage.qml:225
 #, kde-format
 msgctxt "@title:group for list of missing backends"
 msgid "Missing Backends"
 msgstr "Липсващ бекенд"
+
+#: discover/qml/SourcesPage.qml:259
+#, fuzzy, kde-format
+#| msgid "Unable to load apps"
+msgctxt "@info placeholdermessage text"
+msgid "Unable to load sources"
+msgstr "Приложенията не могат да бъдат заредени"
+
+#: discover/qml/SourcesPage.qml:264
+#, kde-format
+msgctxt "@action:inmenu opens updates kcm"
+msgid "Configure Updates…"
+msgstr "Конфигуриране на актуализациите…"
+
+#: discover/qml/SourcesPage.qml:295
+#, kde-format
+msgctxt "@action:button"
+msgid "Proceed"
+msgstr "Продължаване"
 
 #: discover/qml/UpdatesPage.qml:15
 #, kde-format
@@ -2220,3 +2217,15 @@ msgstr "Неизвестно време от последното актуали
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Отказ"
+
+#~ msgctxt "@info this source is the default"
+#~ msgid "Default Source"
+#~ msgstr "Стандартен източник"
+
+#~ msgctxt "@info:tooltip rank repository higher"
+#~ msgid "Increase priority"
+#~ msgstr "Увеличаване приоритета"
+
+#~ msgctxt "@info:tooltip rank repository lower"
+#~ msgid "Decrease priority"
+#~ msgstr "Намаляване приоритета"

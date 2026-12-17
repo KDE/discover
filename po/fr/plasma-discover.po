@@ -15,7 +15,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: muon-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-15 15:58+0000\n"
+"POT-Creation-Date: 2026-12-17 00:29+0000\n"
 "PO-Revision-Date: 2026-11-27 20:51+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -367,7 +367,7 @@ msgstr "Tout mettre à jour"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:71
 #: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:324
+#: discover/qml/SourcesPage.qml:301 discover/qml/UpdatesPage.qml:324
 #, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
@@ -1475,7 +1475,7 @@ msgctxt "@info:status error message"
 msgid "Unable to find resource: %1"
 msgstr "Impossible de trouver la ressource : %1"
 
-#: discover/qml/DiscoverWindow.qml:277
+#: discover/qml/DiscoverWindow.qml:278
 #, kde-format
 msgctxt ""
 "@action:button generic proceed dialog for various situations with custom "
@@ -1483,7 +1483,7 @@ msgctxt ""
 msgid "Proceed"
 msgstr "Continuer"
 
-#: discover/qml/DiscoverWindow.qml:290
+#: discover/qml/DiscoverWindow.qml:291
 #, kde-format
 msgctxt ""
 "@action:button generic proceed dialog for various situations with custom "
@@ -1491,19 +1491,19 @@ msgctxt ""
 msgid "Cancel"
 msgstr "Annuler"
 
-#: discover/qml/DiscoverWindow.qml:336
+#: discover/qml/DiscoverWindow.qml:337
 #, kde-format
 msgctxt "@info %1 is the name of the operating system"
 msgid "Report this issue to %1"
 msgstr "Signaler ce problème à %1"
 
-#: discover/qml/DiscoverWindow.qml:352
+#: discover/qml/DiscoverWindow.qml:353
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Discover is Offline"
 msgstr "Discover est hors ligne"
 
-#: discover/qml/DiscoverWindow.qml:353
+#: discover/qml/DiscoverWindow.qml:354
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1512,7 +1512,7 @@ msgstr ""
 "Veuillez vous connecter à un réseau pour l'installation d'applications et de "
 "mise à jour du système."
 
-#: discover/qml/DiscoverWindow.qml:373
+#: discover/qml/DiscoverWindow.qml:374
 #, kde-format
 msgctxt ""
 "@title:window error message dialog with technical detail, %1 is total number "
@@ -1520,20 +1520,20 @@ msgctxt ""
 msgid "Error %2 of %1"
 msgstr "Erreur %1 parmi %2"
 
-#: discover/qml/DiscoverWindow.qml:375
+#: discover/qml/DiscoverWindow.qml:376
 #, kde-format
 msgctxt ""
 "@title:window error message dialog with technical detail, single error"
 msgid "Error"
 msgstr "Erreur"
 
-#: discover/qml/DiscoverWindow.qml:378
+#: discover/qml/DiscoverWindow.qml:379
 #, kde-format
 msgctxt "@title:window error message dialog without technical detail"
 msgid "Update Issue"
 msgstr "Problème de mise à jour"
 
-#: discover/qml/DiscoverWindow.qml:391
+#: discover/qml/DiscoverWindow.qml:392
 #, kde-format
 msgctxt "@info error message dialog content without technical detail"
 msgid ""
@@ -1543,31 +1543,31 @@ msgstr ""
 "Il y a eu un problème durant le processus de mise à jour ou d'installation. "
 "Veuillez essayer à nouveau plus tard."
 
-#: discover/qml/DiscoverWindow.qml:427
+#: discover/qml/DiscoverWindow.qml:428
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Previous"
 msgstr "Afficher le précédent"
 
-#: discover/qml/DiscoverWindow.qml:438
+#: discover/qml/DiscoverWindow.qml:439
 #, kde-format
 msgctxt "@action:button next error if there are multiple"
 msgid "Show Next"
 msgstr "Afficher le suivant"
 
-#: discover/qml/DiscoverWindow.qml:450
+#: discover/qml/DiscoverWindow.qml:451
 #, kde-format
 msgctxt "@action:button switches technical details on"
 msgid "See Technical Details"
 msgstr "Veuillez consulter les détails techniques"
 
-#: discover/qml/DiscoverWindow.qml:458
+#: discover/qml/DiscoverWindow.qml:459
 #, kde-format
 msgctxt "@action:button copy error"
 msgid "Copy to Clipboard"
 msgstr "Copier dans le presse-papier"
 
-#: discover/qml/DiscoverWindow.qml:492
+#: discover/qml/DiscoverWindow.qml:493
 #, kde-format
 msgctxt "@title:window error dialog for distribution-related errors"
 msgid "Error"
@@ -2026,89 +2026,86 @@ msgctxt "@info:placeholder for search field, %1 is category"
 msgid "Search in “%1”…"
 msgstr "Rechercher dans « %1 »…"
 
+#: discover/qml/SourceDelegate.qml:36
+#, kde-format
+msgctxt "@info:status in passive notification %1, is repository name"
+msgid "Failed to increase “%1” preference"
+msgstr "Impossible d'augmenter la préférence « %1 »"
+
+#: discover/qml/SourceDelegate.qml:38
+#, kde-format
+msgctxt "@info:status in passive notification, %1 is repository name"
+msgid "Failed to decrease “%1” preference"
+msgstr "Impossible de diminuer la préférence « %1 »"
+
+#: discover/qml/SourceDelegate.qml:96
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Enable this source"
+msgstr "Activer cette ressource"
+
+#: discover/qml/SourceDelegate.qml:108
+#, kde-format
+msgctxt "@info;tooltip for button"
+msgid "Remove repository"
+msgstr "Supprimer le dépôt"
+
+#: discover/qml/SourceDelegate.qml:119
+#, kde-format
+msgctxt "@action:button show packages in repository"
+msgid "Show contents"
+msgstr "Afficher le contenu"
+
 #: discover/qml/SourcesPage.qml:20
 #, kde-format
 msgctxt "@title:window page title"
 msgid "Settings"
 msgstr "Configuration"
 
-#: discover/qml/SourcesPage.qml:24
-#, kde-format
-msgctxt "@action:inmenu opens updates kcm"
-msgid "Configure Updates…"
-msgstr "Configurer les mises à jour…"
+#: discover/qml/SourcesPage.qml:98
+#, fuzzy, kde-format
+#| msgid "%1 (Default)"
+msgctxt "@info:status this software backend is the default one"
+msgid "Default"
+msgstr "%1 (par défaut)"
 
-#: discover/qml/SourcesPage.qml:117
-#, kde-format
-msgctxt "@info this source is the default"
-msgid "Default Source"
-msgstr "Source par défaut"
-
-#: discover/qml/SourcesPage.qml:125
-#, kde-format
-msgctxt "@action:button add new package repository"
-msgid "Add Source…"
-msgstr "Ajouter une source…"
-
-#: discover/qml/SourcesPage.qml:152
+#: discover/qml/SourcesPage.qml:118
 #, kde-format
 msgctxt "@action:button mark source as default"
 msgid "Make Default"
 msgstr "Définir comme configuration par défaut"
 
-#: discover/qml/SourcesPage.qml:202
+#: discover/qml/SourcesPage.qml:166
 #, kde-format
-msgctxt "@action:button"
-msgid "Proceed"
-msgstr "Continuer"
+msgctxt "@action:button add new package repository"
+msgid "Add Source…"
+msgstr "Ajouter une source…"
 
-#: discover/qml/SourcesPage.qml:253
-#, kde-format
-msgctxt "@info:tooltip rank repository higher"
-msgid "Increase priority"
-msgstr "Augmenter la priorité"
-
-#: discover/qml/SourcesPage.qml:261
-#, kde-format
-msgctxt "@info:status in passive notification %1, is repository name"
-msgid "Failed to increase “%1” preference"
-msgstr "Impossible d'augmenter la préférence « %1 »"
-
-#: discover/qml/SourcesPage.qml:268
-#, kde-format
-msgctxt "@info:tooltip rank repository lower"
-msgid "Decrease priority"
-msgstr "Réduire la priorité"
-
-#: discover/qml/SourcesPage.qml:276
-#, kde-format
-msgctxt "@info:status in passive notification, %1 is repository name"
-msgid "Failed to decrease “%1” preference"
-msgstr "Impossible de diminuer la préférence « %1 »"
-
-#: discover/qml/SourcesPage.qml:283
-#, kde-format
-msgctxt "@info;tooltip for button"
-msgid "Remove repository"
-msgstr "Supprimer le dépôt"
-
-#: discover/qml/SourcesPage.qml:294
-#, kde-format
-msgctxt "@action:button show packages in repository"
-msgid "Show contents"
-msgstr "Afficher le contenu"
-
-#: discover/qml/SourcesPage.qml:317
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Enable this source"
-msgstr "Activer cette ressource"
-
-#: discover/qml/SourcesPage.qml:337
+#: discover/qml/SourcesPage.qml:225
 #, kde-format
 msgctxt "@title:group for list of missing backends"
 msgid "Missing Backends"
 msgstr "Moteurs manquants"
+
+#: discover/qml/SourcesPage.qml:259
+#, fuzzy, kde-format
+#| msgctxt "@info placeholdermessage text"
+#| msgid "Unable to load applications"
+msgctxt "@info placeholdermessage text"
+msgid "Unable to load sources"
+msgstr "Impossible de charger des applications"
+
+#: discover/qml/SourcesPage.qml:264
+#, kde-format
+msgctxt "@action:inmenu opens updates kcm"
+msgid "Configure Updates…"
+msgstr "Configurer les mises à jour…"
+
+#: discover/qml/SourcesPage.qml:295
+#, kde-format
+msgctxt "@action:button"
+msgid "Proceed"
+msgstr "Continuer"
 
 #: discover/qml/UpdatesPage.qml:15
 #, kde-format
@@ -2330,6 +2327,18 @@ msgstr "Date inconnue de la dernière mise à jour"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Annuler"
+
+#~ msgctxt "@info this source is the default"
+#~ msgid "Default Source"
+#~ msgstr "Source par défaut"
+
+#~ msgctxt "@info:tooltip rank repository higher"
+#~ msgid "Increase priority"
+#~ msgstr "Augmenter la priorité"
+
+#~ msgctxt "@info:tooltip rank repository lower"
+#~ msgid "Decrease priority"
+#~ msgstr "Réduire la priorité"
 
 #, fuzzy
 #~| msgid "An application explorer"
@@ -2621,9 +2630,6 @@ msgstr "Annuler"
 
 #~ msgid "Report a problem"
 #~ msgstr "Signaler un problème"
-
-#~ msgid "%1 (Default)"
-#~ msgstr "%1 (par défaut)"
 
 #~ msgid "Extensions…"
 #~ msgstr "Extensions…"

@@ -32,7 +32,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: muon-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-15 15:58+0000\n"
+"POT-Creation-Date: 2026-12-17 00:29+0000\n"
 "PO-Revision-Date: 2026-10-16 15:34+0300\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -368,7 +368,7 @@ msgstr "Ενημέρωση όλων"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:71
 #: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:324
+#: discover/qml/SourcesPage.qml:301 discover/qml/UpdatesPage.qml:324
 #, fuzzy, kde-format
 #| msgid "Cancel"
 msgctxt "@action:button"
@@ -1547,7 +1547,7 @@ msgctxt "@info:status error message"
 msgid "Unable to find resource: %1"
 msgstr "Αδυναμία εύρεσης πηγής: %1"
 
-#: discover/qml/DiscoverWindow.qml:277
+#: discover/qml/DiscoverWindow.qml:278
 #, fuzzy, kde-format
 #| msgid "Proceed"
 msgctxt ""
@@ -1556,7 +1556,7 @@ msgctxt ""
 msgid "Proceed"
 msgstr "Συνέχεια"
 
-#: discover/qml/DiscoverWindow.qml:290
+#: discover/qml/DiscoverWindow.qml:291
 #, fuzzy, kde-format
 #| msgid "Cancel"
 msgctxt ""
@@ -1565,19 +1565,19 @@ msgctxt ""
 msgid "Cancel"
 msgstr "Ακύρωση"
 
-#: discover/qml/DiscoverWindow.qml:336
+#: discover/qml/DiscoverWindow.qml:337
 #, kde-format
 msgctxt "@info %1 is the name of the operating system"
 msgid "Report this issue to %1"
 msgstr "Αναφορά προβλήματος στο %1"
 
-#: discover/qml/DiscoverWindow.qml:352
+#: discover/qml/DiscoverWindow.qml:353
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Discover is Offline"
 msgstr "Η Ανακάλυψη είναι εκτός σύνδεσης"
 
-#: discover/qml/DiscoverWindow.qml:353
+#: discover/qml/DiscoverWindow.qml:354
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1586,7 +1586,7 @@ msgstr ""
 "Παρακαλώ συνδεθείτε σε ένα δίκτυο για να εγκαταστήσετε εφαρμογές και "
 "ενημερώσετε το σύστημα."
 
-#: discover/qml/DiscoverWindow.qml:373
+#: discover/qml/DiscoverWindow.qml:374
 #, fuzzy, kde-format
 #| msgid "Error %1 of %2"
 msgctxt ""
@@ -1595,7 +1595,7 @@ msgctxt ""
 msgid "Error %2 of %1"
 msgstr "Σφάλμα %1 από %2"
 
-#: discover/qml/DiscoverWindow.qml:375
+#: discover/qml/DiscoverWindow.qml:376
 #, fuzzy, kde-format
 #| msgid "Error"
 msgctxt ""
@@ -1603,14 +1603,14 @@ msgctxt ""
 msgid "Error"
 msgstr "Σφάλμα"
 
-#: discover/qml/DiscoverWindow.qml:378
+#: discover/qml/DiscoverWindow.qml:379
 #, fuzzy, kde-format
 #| msgid "Update Issue"
 msgctxt "@title:window error message dialog without technical detail"
 msgid "Update Issue"
 msgstr "Πρόβλημα ενημέρωσης"
 
-#: discover/qml/DiscoverWindow.qml:391
+#: discover/qml/DiscoverWindow.qml:392
 #, fuzzy, kde-format
 #| msgid ""
 #| "There was an issue during the update or installation process. Please try "
@@ -1623,13 +1623,13 @@ msgstr ""
 "Υπήρξε ένα πρόβλημα κατά την διαδικασία ενημέρωσης ή εγκατάστασης. Παρακαλώ "
 "δοκιμάστε αργότερα."
 
-#: discover/qml/DiscoverWindow.qml:427
+#: discover/qml/DiscoverWindow.qml:428
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Previous"
 msgstr "Εμφάνιση προηγούμενου"
 
-#: discover/qml/DiscoverWindow.qml:438
+#: discover/qml/DiscoverWindow.qml:439
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Show Next"
@@ -1637,21 +1637,21 @@ msgctxt "@action:button next error if there are multiple"
 msgid "Show Next"
 msgstr "Εμφάνιση επόμενου"
 
-#: discover/qml/DiscoverWindow.qml:450
+#: discover/qml/DiscoverWindow.qml:451
 #, fuzzy, kde-format
 #| msgid "See Technical Details"
 msgctxt "@action:button switches technical details on"
 msgid "See Technical Details"
 msgstr "Δείτε Τεχνικές Λεπτομέρειες"
 
-#: discover/qml/DiscoverWindow.qml:458
+#: discover/qml/DiscoverWindow.qml:459
 #, fuzzy, kde-format
 #| msgid "Copy to Clipboard"
 msgctxt "@action:button copy error"
 msgid "Copy to Clipboard"
 msgstr "Αντιγραφή στο πρόχειρο"
 
-#: discover/qml/DiscoverWindow.qml:492
+#: discover/qml/DiscoverWindow.qml:493
 #, fuzzy, kde-format
 #| msgid "Error"
 msgctxt "@title:window error dialog for distribution-related errors"
@@ -2175,6 +2175,40 @@ msgctxt "@info:placeholder for search field, %1 is category"
 msgid "Search in “%1”…"
 msgstr "Αναζήτηση στο \"%1\"..."
 
+#: discover/qml/SourceDelegate.qml:36
+#, fuzzy, kde-format
+#| msgid "Failed to increase “%1” preference"
+msgctxt "@info:status in passive notification %1, is repository name"
+msgid "Failed to increase “%1” preference"
+msgstr "Απέτυχε η αύξηση της προτίμησης \"%1\""
+
+#: discover/qml/SourceDelegate.qml:38
+#, fuzzy, kde-format
+#| msgid "Failed to decrease “%1” preference"
+msgctxt "@info:status in passive notification, %1 is repository name"
+msgid "Failed to decrease “%1” preference"
+msgstr "Απέτυχε η μείωση της προτίμησης \"%1\""
+
+#: discover/qml/SourceDelegate.qml:96
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Enable this source"
+msgstr "Ενεργοποίηση της πηγής"
+
+#: discover/qml/SourceDelegate.qml:108
+#, fuzzy, kde-format
+#| msgid "Remove repository"
+msgctxt "@info;tooltip for button"
+msgid "Remove repository"
+msgstr "Αφαίρεση αποθετηρίου"
+
+#: discover/qml/SourceDelegate.qml:119
+#, fuzzy, kde-format
+#| msgid "Show contents"
+msgctxt "@action:button show packages in repository"
+msgid "Show contents"
+msgstr "Εμφάνιση περιεχομένου"
+
 #: discover/qml/SourcesPage.qml:20
 #, fuzzy, kde-format
 #| msgid "Settings"
@@ -2182,95 +2216,54 @@ msgctxt "@title:window page title"
 msgid "Settings"
 msgstr "Ρυθμίσεις"
 
-#: discover/qml/SourcesPage.qml:24
+#: discover/qml/SourcesPage.qml:98
 #, fuzzy, kde-format
-#| msgid "Configure Updates…"
-msgctxt "@action:inmenu opens updates kcm"
-msgid "Configure Updates…"
-msgstr "Ρύθμιση ενημερώσεων..."
+#| msgid "Make Default"
+msgctxt "@info:status this software backend is the default one"
+msgid "Default"
+msgstr "Ορισμός ως προεπιλογή"
 
-#: discover/qml/SourcesPage.qml:117
-#, fuzzy, kde-format
-#| msgid "Default Source"
-msgctxt "@info this source is the default"
-msgid "Default Source"
-msgstr "Προεπιλεγμένη πηγή"
-
-#: discover/qml/SourcesPage.qml:125
-#, fuzzy, kde-format
-#| msgid "Add Source…"
-msgctxt "@action:button add new package repository"
-msgid "Add Source…"
-msgstr "Προσθήκη πηγής..."
-
-#: discover/qml/SourcesPage.qml:152
+#: discover/qml/SourcesPage.qml:118
 #, fuzzy, kde-format
 #| msgid "Make Default"
 msgctxt "@action:button mark source as default"
 msgid "Make Default"
 msgstr "Ορισμός ως προεπιλογή"
 
-#: discover/qml/SourcesPage.qml:202
+#: discover/qml/SourcesPage.qml:166
 #, fuzzy, kde-format
-#| msgid "Proceed"
-msgctxt "@action:button"
-msgid "Proceed"
-msgstr "Συνέχεια"
+#| msgid "Add Source…"
+msgctxt "@action:button add new package repository"
+msgid "Add Source…"
+msgstr "Προσθήκη πηγής..."
 
-#: discover/qml/SourcesPage.qml:253
-#, fuzzy, kde-format
-#| msgid "Increase priority"
-msgctxt "@info:tooltip rank repository higher"
-msgid "Increase priority"
-msgstr "Αυξάνει την προτεραιότητα"
-
-#: discover/qml/SourcesPage.qml:261
-#, fuzzy, kde-format
-#| msgid "Failed to increase “%1” preference"
-msgctxt "@info:status in passive notification %1, is repository name"
-msgid "Failed to increase “%1” preference"
-msgstr "Απέτυχε η αύξηση της προτίμησης \"%1\""
-
-#: discover/qml/SourcesPage.qml:268
-#, fuzzy, kde-format
-#| msgid "Decrease priority"
-msgctxt "@info:tooltip rank repository lower"
-msgid "Decrease priority"
-msgstr "Μείωση προτεραιότητας"
-
-#: discover/qml/SourcesPage.qml:276
-#, fuzzy, kde-format
-#| msgid "Failed to decrease “%1” preference"
-msgctxt "@info:status in passive notification, %1 is repository name"
-msgid "Failed to decrease “%1” preference"
-msgstr "Απέτυχε η μείωση της προτίμησης \"%1\""
-
-#: discover/qml/SourcesPage.qml:283
-#, fuzzy, kde-format
-#| msgid "Remove repository"
-msgctxt "@info;tooltip for button"
-msgid "Remove repository"
-msgstr "Αφαίρεση αποθετηρίου"
-
-#: discover/qml/SourcesPage.qml:294
-#, fuzzy, kde-format
-#| msgid "Show contents"
-msgctxt "@action:button show packages in repository"
-msgid "Show contents"
-msgstr "Εμφάνιση περιεχομένου"
-
-#: discover/qml/SourcesPage.qml:317
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Enable this source"
-msgstr "Ενεργοποίηση της πηγής"
-
-#: discover/qml/SourcesPage.qml:337
+#: discover/qml/SourcesPage.qml:225
 #, fuzzy, kde-format
 #| msgid "Missing Backends"
 msgctxt "@title:group for list of missing backends"
 msgid "Missing Backends"
 msgstr "Έλλειψη Backends"
+
+#: discover/qml/SourcesPage.qml:259
+#, fuzzy, kde-format
+#| msgid "Unable to load applications"
+msgctxt "@info placeholdermessage text"
+msgid "Unable to load sources"
+msgstr "Αδυναμία φόρτωσης εφαρμογών"
+
+#: discover/qml/SourcesPage.qml:264
+#, fuzzy, kde-format
+#| msgid "Configure Updates…"
+msgctxt "@action:inmenu opens updates kcm"
+msgid "Configure Updates…"
+msgstr "Ρύθμιση ενημερώσεων..."
+
+#: discover/qml/SourcesPage.qml:295
+#, fuzzy, kde-format
+#| msgid "Proceed"
+msgctxt "@action:button"
+msgid "Proceed"
+msgstr "Συνέχεια"
 
 #: discover/qml/UpdatesPage.qml:15
 #, fuzzy, kde-format
@@ -2503,6 +2496,24 @@ msgstr "Άγνωστος χρόνος τελευταίας ενημέρωσης"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Ακύρωση"
+
+#, fuzzy
+#~| msgid "Default Source"
+#~ msgctxt "@info this source is the default"
+#~ msgid "Default Source"
+#~ msgstr "Προεπιλεγμένη πηγή"
+
+#, fuzzy
+#~| msgid "Increase priority"
+#~ msgctxt "@info:tooltip rank repository higher"
+#~ msgid "Increase priority"
+#~ msgstr "Αυξάνει την προτεραιότητα"
+
+#, fuzzy
+#~| msgid "Decrease priority"
+#~ msgctxt "@info:tooltip rank repository lower"
+#~ msgid "Decrease priority"
+#~ msgstr "Μείωση προτεραιότητας"
 
 #, fuzzy
 #~| msgid "An application explorer"

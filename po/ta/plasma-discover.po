@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-15 15:58+0000\n"
+"POT-Creation-Date: 2026-12-17 00:29+0000\n"
 "PO-Revision-Date: 2026-05-10 16:28+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -342,7 +342,7 @@ msgstr "அனைத்தையும் புதுப்பி"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:71
 #: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:324
+#: discover/qml/SourcesPage.qml:301 discover/qml/UpdatesPage.qml:324
 #, fuzzy, kde-format
 #| msgid "Cancel"
 msgctxt "@action:button"
@@ -1480,7 +1480,7 @@ msgctxt "@info:status error message"
 msgid "Unable to find resource: %1"
 msgstr "இதை கண்டுபிடிக்க முடியவில்லை: %1"
 
-#: discover/qml/DiscoverWindow.qml:277
+#: discover/qml/DiscoverWindow.qml:278
 #, fuzzy, kde-format
 #| msgid "Proceed"
 msgctxt ""
@@ -1489,7 +1489,7 @@ msgctxt ""
 msgid "Proceed"
 msgstr "தொடர்"
 
-#: discover/qml/DiscoverWindow.qml:290
+#: discover/qml/DiscoverWindow.qml:291
 #, fuzzy, kde-format
 #| msgid "Cancel"
 msgctxt ""
@@ -1498,26 +1498,26 @@ msgctxt ""
 msgid "Cancel"
 msgstr "ரத்து செய்"
 
-#: discover/qml/DiscoverWindow.qml:336
+#: discover/qml/DiscoverWindow.qml:337
 #, kde-format
 msgctxt "@info %1 is the name of the operating system"
 msgid "Report this issue to %1"
 msgstr "%1-க்கு இச்சிக்கலை தெரிவிக்கவும்"
 
-#: discover/qml/DiscoverWindow.qml:352
+#: discover/qml/DiscoverWindow.qml:353
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Discover is Offline"
 msgstr "டிஸ்கவர் தொடர்பற்று உள்ளது"
 
-#: discover/qml/DiscoverWindow.qml:353
+#: discover/qml/DiscoverWindow.qml:354
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Please connect to a network to install applications and update the system."
 msgstr "நிரல்களை நிறுவவும் இயங்குதளத்தைப் புதுப்பிக்கவும் இணையத்தில் இணையவும்."
 
-#: discover/qml/DiscoverWindow.qml:373
+#: discover/qml/DiscoverWindow.qml:374
 #, fuzzy, kde-format
 #| msgid "Error %1 of %2"
 msgctxt ""
@@ -1526,7 +1526,7 @@ msgctxt ""
 msgid "Error %2 of %1"
 msgstr "%2-இல் %1-வது சிக்கல்"
 
-#: discover/qml/DiscoverWindow.qml:375
+#: discover/qml/DiscoverWindow.qml:376
 #, fuzzy, kde-format
 #| msgid "Error"
 msgctxt ""
@@ -1534,14 +1534,14 @@ msgctxt ""
 msgid "Error"
 msgstr "சிக்கல்"
 
-#: discover/qml/DiscoverWindow.qml:378
+#: discover/qml/DiscoverWindow.qml:379
 #, fuzzy, kde-format
 #| msgid "Update Issue"
 msgctxt "@title:window error message dialog without technical detail"
 msgid "Update Issue"
 msgstr "புதுப்பிப்பதில் சிக்கல்"
 
-#: discover/qml/DiscoverWindow.qml:391
+#: discover/qml/DiscoverWindow.qml:392
 #, fuzzy, kde-format
 #| msgid ""
 #| "There was an issue during the update or installation process. Please try "
@@ -1552,13 +1552,13 @@ msgid ""
 "again later."
 msgstr "நிறுவும்போதோ புதுப்பிக்கும்போதோ சிக்கல் நேர்ந்தது. பின்னர் மீண்டும் முயற்சிக்கவும்."
 
-#: discover/qml/DiscoverWindow.qml:427
+#: discover/qml/DiscoverWindow.qml:428
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Previous"
 msgstr "முந்தையதைக் காட்டு"
 
-#: discover/qml/DiscoverWindow.qml:438
+#: discover/qml/DiscoverWindow.qml:439
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Show Next"
@@ -1566,21 +1566,21 @@ msgctxt "@action:button next error if there are multiple"
 msgid "Show Next"
 msgstr "அடுத்ததைக் காட்டு"
 
-#: discover/qml/DiscoverWindow.qml:450
+#: discover/qml/DiscoverWindow.qml:451
 #, fuzzy, kde-format
 #| msgid "See Technical Details"
 msgctxt "@action:button switches technical details on"
 msgid "See Technical Details"
 msgstr "தொழிற்நுட்ப விவரங்களை காட்டு"
 
-#: discover/qml/DiscoverWindow.qml:458
+#: discover/qml/DiscoverWindow.qml:459
 #, fuzzy, kde-format
 #| msgid "Copy to Clipboard"
 msgctxt "@action:button copy error"
 msgid "Copy to Clipboard"
 msgstr "பிடிப்புப்பலகைக்கு நகலெடு"
 
-#: discover/qml/DiscoverWindow.qml:492
+#: discover/qml/DiscoverWindow.qml:493
 #, fuzzy, kde-format
 #| msgid "Error"
 msgctxt "@title:window error dialog for distribution-related errors"
@@ -2122,6 +2122,40 @@ msgctxt "@info:placeholder for search field, %1 is category"
 msgid "Search in “%1”…"
 msgstr "'%1' என்பதில் தேடு…"
 
+#: discover/qml/SourceDelegate.qml:36
+#, fuzzy, kde-format
+#| msgid "Failed to increase '%1' preference"
+msgctxt "@info:status in passive notification %1, is repository name"
+msgid "Failed to increase “%1” preference"
+msgstr "'%1' என்பதன் முதன்மையை கூட்ட முடியவில்லை"
+
+#: discover/qml/SourceDelegate.qml:38
+#, fuzzy, kde-format
+#| msgid "Failed to decrease '%1' preference"
+msgctxt "@info:status in passive notification, %1 is repository name"
+msgid "Failed to decrease “%1” preference"
+msgstr "'%1' என்பதன் முதன்மையை குறைக்க முடியவில்லை"
+
+#: discover/qml/SourceDelegate.qml:96
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Enable this source"
+msgstr "இந்த களஞ்சியத்தை இயக்கு"
+
+#: discover/qml/SourceDelegate.qml:108
+#, fuzzy, kde-format
+#| msgid "Remove repository"
+msgctxt "@info;tooltip for button"
+msgid "Remove repository"
+msgstr "களஞ்சியத்தை நீக்கு"
+
+#: discover/qml/SourceDelegate.qml:119
+#, fuzzy, kde-format
+#| msgid "Show contents"
+msgctxt "@action:button show packages in repository"
+msgid "Show contents"
+msgstr "உள்ளடக்கத்தை காட்டு"
+
 #: discover/qml/SourcesPage.qml:20
 #, fuzzy, kde-format
 #| msgid "Settings"
@@ -2129,95 +2163,54 @@ msgctxt "@title:window page title"
 msgid "Settings"
 msgstr "அமைப்புகள்"
 
-#: discover/qml/SourcesPage.qml:24
+#: discover/qml/SourcesPage.qml:98
 #, fuzzy, kde-format
-#| msgid "Configure Updates…"
-msgctxt "@action:inmenu opens updates kcm"
-msgid "Configure Updates…"
-msgstr "புதுப்பிப்புகளை அமையுங்கள்..."
+#| msgid "%1 (Default)"
+msgctxt "@info:status this software backend is the default one"
+msgid "Default"
+msgstr "%1 (இயல்பிருப்பு)"
 
-#: discover/qml/SourcesPage.qml:117
-#, fuzzy, kde-format
-#| msgid "Default Source"
-msgctxt "@info this source is the default"
-msgid "Default Source"
-msgstr "இயல்பிருப்பு மூலம்"
-
-#: discover/qml/SourcesPage.qml:125
-#, fuzzy, kde-format
-#| msgid "Add Source…"
-msgctxt "@action:button add new package repository"
-msgid "Add Source…"
-msgstr "மூலத்தை சேர்…"
-
-#: discover/qml/SourcesPage.qml:152
+#: discover/qml/SourcesPage.qml:118
 #, fuzzy, kde-format
 #| msgid "Make Default"
 msgctxt "@action:button mark source as default"
 msgid "Make Default"
 msgstr "இயல்பிருப்பாக்கு"
 
-#: discover/qml/SourcesPage.qml:202
+#: discover/qml/SourcesPage.qml:166
 #, fuzzy, kde-format
-#| msgid "Proceed"
-msgctxt "@action:button"
-msgid "Proceed"
-msgstr "தொடர்"
+#| msgid "Add Source…"
+msgctxt "@action:button add new package repository"
+msgid "Add Source…"
+msgstr "மூலத்தை சேர்…"
 
-#: discover/qml/SourcesPage.qml:253
-#, fuzzy, kde-format
-#| msgid "Increase priority"
-msgctxt "@info:tooltip rank repository higher"
-msgid "Increase priority"
-msgstr "முன்னிலை அளவை கூட்டு"
-
-#: discover/qml/SourcesPage.qml:261
-#, fuzzy, kde-format
-#| msgid "Failed to increase '%1' preference"
-msgctxt "@info:status in passive notification %1, is repository name"
-msgid "Failed to increase “%1” preference"
-msgstr "'%1' என்பதன் முதன்மையை கூட்ட முடியவில்லை"
-
-#: discover/qml/SourcesPage.qml:268
-#, fuzzy, kde-format
-#| msgid "Decrease priority"
-msgctxt "@info:tooltip rank repository lower"
-msgid "Decrease priority"
-msgstr "முன்னிலை அளவை குறை"
-
-#: discover/qml/SourcesPage.qml:276
-#, fuzzy, kde-format
-#| msgid "Failed to decrease '%1' preference"
-msgctxt "@info:status in passive notification, %1 is repository name"
-msgid "Failed to decrease “%1” preference"
-msgstr "'%1' என்பதன் முதன்மையை குறைக்க முடியவில்லை"
-
-#: discover/qml/SourcesPage.qml:283
-#, fuzzy, kde-format
-#| msgid "Remove repository"
-msgctxt "@info;tooltip for button"
-msgid "Remove repository"
-msgstr "களஞ்சியத்தை நீக்கு"
-
-#: discover/qml/SourcesPage.qml:294
-#, fuzzy, kde-format
-#| msgid "Show contents"
-msgctxt "@action:button show packages in repository"
-msgid "Show contents"
-msgstr "உள்ளடக்கத்தை காட்டு"
-
-#: discover/qml/SourcesPage.qml:317
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Enable this source"
-msgstr "இந்த களஞ்சியத்தை இயக்கு"
-
-#: discover/qml/SourcesPage.qml:337
+#: discover/qml/SourcesPage.qml:225
 #, fuzzy, kde-format
 #| msgid "Missing Backends"
 msgctxt "@title:group for list of missing backends"
 msgid "Missing Backends"
 msgstr "இல்லாத பின்நிலைகள்"
+
+#: discover/qml/SourcesPage.qml:259
+#, fuzzy, kde-format
+#| msgid "Unable to load applications"
+msgctxt "@info placeholdermessage text"
+msgid "Unable to load sources"
+msgstr "செயலிகளை ஏற்ற முடியவில்லை"
+
+#: discover/qml/SourcesPage.qml:264
+#, fuzzy, kde-format
+#| msgid "Configure Updates…"
+msgctxt "@action:inmenu opens updates kcm"
+msgid "Configure Updates…"
+msgstr "புதுப்பிப்புகளை அமையுங்கள்..."
+
+#: discover/qml/SourcesPage.qml:295
+#, fuzzy, kde-format
+#| msgid "Proceed"
+msgctxt "@action:button"
+msgid "Proceed"
+msgstr "தொடர்"
 
 #: discover/qml/UpdatesPage.qml:15
 #, fuzzy, kde-format
@@ -2451,6 +2444,24 @@ msgstr "கடைசியாக புதுப்பித்த நேரம�
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "ரத்து செய்"
+
+#, fuzzy
+#~| msgid "Default Source"
+#~ msgctxt "@info this source is the default"
+#~ msgid "Default Source"
+#~ msgstr "இயல்பிருப்பு மூலம்"
+
+#, fuzzy
+#~| msgid "Increase priority"
+#~ msgctxt "@info:tooltip rank repository higher"
+#~ msgid "Increase priority"
+#~ msgstr "முன்னிலை அளவை கூட்டு"
+
+#, fuzzy
+#~| msgid "Decrease priority"
+#~ msgctxt "@info:tooltip rank repository lower"
+#~ msgid "Decrease priority"
+#~ msgstr "முன்னிலை அளவை குறை"
 
 #, fuzzy
 #~| msgid "An application explorer"
@@ -2717,9 +2728,6 @@ msgstr "ரத்து செய்"
 
 #~ msgid "Report a problem"
 #~ msgstr "பிழையை தெரிவியுங்கள்"
-
-#~ msgid "%1 (Default)"
-#~ msgstr "%1 (இயல்பிருப்பு)"
 
 #~ msgid "Extensions…"
 #~ msgstr "துணை நிரல்கள்…"

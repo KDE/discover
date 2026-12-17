@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-15 15:58+0000\n"
+"POT-Creation-Date: 2026-12-17 00:29+0000\n"
 "PO-Revision-Date: 2024-12-24 20:39+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -344,7 +344,7 @@ msgstr "सर्वं अद्यतनं कुर्वन्तु"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:71
 #: discover/qml/InstallApplicationButton.qml:52
-#: discover/qml/SourcesPage.qml:208 discover/qml/UpdatesPage.qml:324
+#: discover/qml/SourcesPage.qml:301 discover/qml/UpdatesPage.qml:324
 #, fuzzy, kde-format
 #| msgid "Cancel"
 msgctxt "@action:button"
@@ -1551,7 +1551,7 @@ msgctxt "@info:status error message"
 msgid "Unable to find resource: %1"
 msgstr "संसाधनं अन्वेष्टुं असमर्थः: %1"
 
-#: discover/qml/DiscoverWindow.qml:277
+#: discover/qml/DiscoverWindow.qml:278
 #, fuzzy, kde-format
 #| msgid "Proceed"
 msgctxt ""
@@ -1560,7 +1560,7 @@ msgctxt ""
 msgid "Proceed"
 msgstr "प्रवर्तते"
 
-#: discover/qml/DiscoverWindow.qml:290
+#: discover/qml/DiscoverWindow.qml:291
 #, fuzzy, kde-format
 #| msgid "Cancel"
 msgctxt ""
@@ -1569,7 +1569,7 @@ msgctxt ""
 msgid "Cancel"
 msgstr "निरसयतु"
 
-#: discover/qml/DiscoverWindow.qml:336
+#: discover/qml/DiscoverWindow.qml:337
 #, fuzzy, kde-format
 #| msgctxt "@action:button %1 is the distro name"
 #| msgid "Report This Issue to %1"
@@ -1577,20 +1577,20 @@ msgctxt "@info %1 is the name of the operating system"
 msgid "Report this issue to %1"
 msgstr "%1 इत्यस्मै एतत् समस्यां प्रतिवेदयन्तु"
 
-#: discover/qml/DiscoverWindow.qml:352
+#: discover/qml/DiscoverWindow.qml:353
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Discover is Offline"
 msgstr ""
 
-#: discover/qml/DiscoverWindow.qml:353
+#: discover/qml/DiscoverWindow.qml:354
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Please connect to a network to install applications and update the system."
 msgstr ""
 
-#: discover/qml/DiscoverWindow.qml:373
+#: discover/qml/DiscoverWindow.qml:374
 #, fuzzy, kde-format
 #| msgid "Error %1 of %2"
 msgctxt ""
@@ -1599,7 +1599,7 @@ msgctxt ""
 msgid "Error %2 of %1"
 msgstr "%2 इत्यस्य %1 त्रुटिः"
 
-#: discover/qml/DiscoverWindow.qml:375
+#: discover/qml/DiscoverWindow.qml:376
 #, fuzzy, kde-format
 #| msgid "Error"
 msgctxt ""
@@ -1607,14 +1607,14 @@ msgctxt ""
 msgid "Error"
 msgstr "त्रुटि"
 
-#: discover/qml/DiscoverWindow.qml:378
+#: discover/qml/DiscoverWindow.qml:379
 #, fuzzy, kde-format
 #| msgid "Update Issue"
 msgctxt "@title:window error message dialog without technical detail"
 msgid "Update Issue"
 msgstr "अद्यतनस्य समस्या"
 
-#: discover/qml/DiscoverWindow.qml:391
+#: discover/qml/DiscoverWindow.qml:392
 #, fuzzy, kde-format
 #| msgid ""
 #| "There was an issue during the update or installation process. Please try "
@@ -1627,13 +1627,13 @@ msgstr ""
 "अद्यतनस्य अथवा संस्थापनप्रक्रियायाः समये एकः समस्या आसीत् । कृपया पश्चात् पुनः प्रयासं "
 "कुर्वन्तु।"
 
-#: discover/qml/DiscoverWindow.qml:427
+#: discover/qml/DiscoverWindow.qml:428
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Previous"
 msgstr "पूर्वम् दर्शयतु"
 
-#: discover/qml/DiscoverWindow.qml:438
+#: discover/qml/DiscoverWindow.qml:439
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Show Next"
@@ -1641,21 +1641,21 @@ msgctxt "@action:button next error if there are multiple"
 msgid "Show Next"
 msgstr "अग्रिमम् दर्शयतु"
 
-#: discover/qml/DiscoverWindow.qml:450
+#: discover/qml/DiscoverWindow.qml:451
 #, fuzzy, kde-format
 #| msgid "See Technical Details"
 msgctxt "@action:button switches technical details on"
 msgid "See Technical Details"
 msgstr "तकनीकीविवरणं पश्यन्तु"
 
-#: discover/qml/DiscoverWindow.qml:458
+#: discover/qml/DiscoverWindow.qml:459
 #, fuzzy, kde-format
 #| msgid "Copy to Clipboard"
 msgctxt "@action:button copy error"
 msgid "Copy to Clipboard"
 msgstr "अंशफलकं प्रति प्रतिलिख्यताम्"
 
-#: discover/qml/DiscoverWindow.qml:492
+#: discover/qml/DiscoverWindow.qml:493
 #, fuzzy, kde-format
 #| msgid "Error"
 msgctxt "@title:window error dialog for distribution-related errors"
@@ -2193,6 +2193,41 @@ msgctxt "@info:placeholder for search field, %1 is category"
 msgid "Search in “%1”…"
 msgstr "'%1' इत्यत्र अन्वेष्टुम्…"
 
+#: discover/qml/SourceDelegate.qml:36
+#, fuzzy, kde-format
+#| msgid "Failed to increase '%1' preference"
+msgctxt "@info:status in passive notification %1, is repository name"
+msgid "Failed to increase “%1” preference"
+msgstr "'%1' प्राधान्यं वर्धयितुं असफलम्"
+
+#: discover/qml/SourceDelegate.qml:38
+#, fuzzy, kde-format
+#| msgid "Failed to decrease '%1' preference"
+msgctxt "@info:status in passive notification, %1 is repository name"
+msgid "Failed to decrease “%1” preference"
+msgstr "'%1' प्राधान्यं न्यूनीकर्तुं असफलम्"
+
+#: discover/qml/SourceDelegate.qml:96
+#, fuzzy, kde-format
+#| msgid "Unable to find resource: %1"
+msgctxt "@info:tooltip"
+msgid "Enable this source"
+msgstr "संसाधनं अन्वेष्टुं असमर्थः: %1"
+
+#: discover/qml/SourceDelegate.qml:108
+#, fuzzy, kde-format
+#| msgid "Remove repository"
+msgctxt "@info;tooltip for button"
+msgid "Remove repository"
+msgstr "भण्डारं निष्कासयन्तु"
+
+#: discover/qml/SourceDelegate.qml:119
+#, fuzzy, kde-format
+#| msgid "Show contents"
+msgctxt "@action:button show packages in repository"
+msgid "Show contents"
+msgstr "सामग्रीं दर्शयन्तु"
+
 #: discover/qml/SourcesPage.qml:20
 #, fuzzy, kde-format
 #| msgid "Settings"
@@ -2200,96 +2235,54 @@ msgctxt "@title:window page title"
 msgid "Settings"
 msgstr "समयोजनानि"
 
-#: discover/qml/SourcesPage.qml:24
+#: discover/qml/SourcesPage.qml:98
 #, fuzzy, kde-format
-#| msgid "Configure Updates…"
-msgctxt "@action:inmenu opens updates kcm"
-msgid "Configure Updates…"
-msgstr "अद्यतनं विन्यस्यताम्…"
+#| msgid "Make Default"
+msgctxt "@info:status this software backend is the default one"
+msgid "Default"
+msgstr "पूर्वनिर्धारितं कुरुत"
 
-#: discover/qml/SourcesPage.qml:117
-#, fuzzy, kde-format
-#| msgid "Default Source"
-msgctxt "@info this source is the default"
-msgid "Default Source"
-msgstr "पूर्वनिर्धारित स्रोतः"
-
-#: discover/qml/SourcesPage.qml:125
-#, fuzzy, kde-format
-#| msgid "Add Source…"
-msgctxt "@action:button add new package repository"
-msgid "Add Source…"
-msgstr "स्रोतः योजयतु…"
-
-#: discover/qml/SourcesPage.qml:152
+#: discover/qml/SourcesPage.qml:118
 #, fuzzy, kde-format
 #| msgid "Make Default"
 msgctxt "@action:button mark source as default"
 msgid "Make Default"
 msgstr "पूर्वनिर्धारितं कुरुत"
 
-#: discover/qml/SourcesPage.qml:202
+#: discover/qml/SourcesPage.qml:166
 #, fuzzy, kde-format
-#| msgid "Proceed"
-msgctxt "@action:button"
-msgid "Proceed"
-msgstr "प्रवर्तते"
+#| msgid "Add Source…"
+msgctxt "@action:button add new package repository"
+msgid "Add Source…"
+msgstr "स्रोतः योजयतु…"
 
-#: discover/qml/SourcesPage.qml:253
-#, fuzzy, kde-format
-#| msgid "Increase priority"
-msgctxt "@info:tooltip rank repository higher"
-msgid "Increase priority"
-msgstr "प्राथमिकता वर्धयतु"
-
-#: discover/qml/SourcesPage.qml:261
-#, fuzzy, kde-format
-#| msgid "Failed to increase '%1' preference"
-msgctxt "@info:status in passive notification %1, is repository name"
-msgid "Failed to increase “%1” preference"
-msgstr "'%1' प्राधान्यं वर्धयितुं असफलम्"
-
-#: discover/qml/SourcesPage.qml:268
-#, fuzzy, kde-format
-#| msgid "Decrease priority"
-msgctxt "@info:tooltip rank repository lower"
-msgid "Decrease priority"
-msgstr "प्राधान्यं न्यूनीकरोतु"
-
-#: discover/qml/SourcesPage.qml:276
-#, fuzzy, kde-format
-#| msgid "Failed to decrease '%1' preference"
-msgctxt "@info:status in passive notification, %1 is repository name"
-msgid "Failed to decrease “%1” preference"
-msgstr "'%1' प्राधान्यं न्यूनीकर्तुं असफलम्"
-
-#: discover/qml/SourcesPage.qml:283
-#, fuzzy, kde-format
-#| msgid "Remove repository"
-msgctxt "@info;tooltip for button"
-msgid "Remove repository"
-msgstr "भण्डारं निष्कासयन्तु"
-
-#: discover/qml/SourcesPage.qml:294
-#, fuzzy, kde-format
-#| msgid "Show contents"
-msgctxt "@action:button show packages in repository"
-msgid "Show contents"
-msgstr "सामग्रीं दर्शयन्तु"
-
-#: discover/qml/SourcesPage.qml:317
-#, fuzzy, kde-format
-#| msgid "Unable to find resource: %1"
-msgctxt "@info:tooltip"
-msgid "Enable this source"
-msgstr "संसाधनं अन्वेष्टुं असमर्थः: %1"
-
-#: discover/qml/SourcesPage.qml:337
+#: discover/qml/SourcesPage.qml:225
 #, fuzzy, kde-format
 #| msgid "Missing Backends"
 msgctxt "@title:group for list of missing backends"
 msgid "Missing Backends"
 msgstr "अनुपलब्धः पृष्ठभागाः"
+
+#: discover/qml/SourcesPage.qml:259
+#, fuzzy, kde-format
+#| msgid "Unable to load applications"
+msgctxt "@info placeholdermessage text"
+msgid "Unable to load sources"
+msgstr "अनुप्रयोगाः आरोपयतुं असमर्थाः"
+
+#: discover/qml/SourcesPage.qml:264
+#, fuzzy, kde-format
+#| msgid "Configure Updates…"
+msgctxt "@action:inmenu opens updates kcm"
+msgid "Configure Updates…"
+msgstr "अद्यतनं विन्यस्यताम्…"
+
+#: discover/qml/SourcesPage.qml:295
+#, fuzzy, kde-format
+#| msgid "Proceed"
+msgctxt "@action:button"
+msgid "Proceed"
+msgstr "प्रवर्तते"
 
 #: discover/qml/UpdatesPage.qml:15
 #, fuzzy, kde-format
@@ -2526,6 +2519,24 @@ msgstr "अन्तिम-अद्यतनस्य समयः अज्ञ
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "निरसयतु"
+
+#, fuzzy
+#~| msgid "Default Source"
+#~ msgctxt "@info this source is the default"
+#~ msgid "Default Source"
+#~ msgstr "पूर्वनिर्धारित स्रोतः"
+
+#, fuzzy
+#~| msgid "Increase priority"
+#~ msgctxt "@info:tooltip rank repository higher"
+#~ msgid "Increase priority"
+#~ msgstr "प्राथमिकता वर्धयतु"
+
+#, fuzzy
+#~| msgid "Decrease priority"
+#~ msgctxt "@info:tooltip rank repository lower"
+#~ msgid "Decrease priority"
+#~ msgstr "प्राधान्यं न्यूनीकरोतु"
 
 #, fuzzy
 #~| msgid "An application explorer"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 01:04+0000\n"
+"POT-Creation-Date: 2026-12-17 01:02+0000\n"
 "PO-Revision-Date: 2026-11-14 12:17+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -955,24 +955,47 @@ msgstr ""
 "内部エラーが発生しました。https://bugs.kde.org/enter_bug.cgi?"
 "product=Discover にレポートを提出してください。"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:464
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:469
+#, kde-kuit-format
+msgctxt "@info %1 is a flatpak id e.g. org.kde.krita"
+msgid "<icode>%1</icode>"
+msgstr ""
+
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:470
+#, kde-kuit-format
+msgctxt ""
+"@info %1 is an application name e.g. Krita, %2 is its flatpak id e.g. org."
+"kde.krita"
+msgid "<resource>%1</resource> (<icode>%2</icode>)"
+msgstr ""
+
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:476
 #, kde-format
 msgctxt "@title"
 msgid "Replacement Available"
 msgstr "代替アプリケーションがあります"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:466
-#, kde-kuit-format
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:478
+#, fuzzy, kde-kuit-format
+#| msgctxt ""
+#| "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
+#| "though)"
+#| msgid ""
+#| "<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace "
+#| "it with the supported version provided by <resource>%2</resource>?<nl/"
+#| "><nl/>Your settings and data will be automatically transferred to the new "
+#| "application.<nl/><nl/>If the old application is in your panel or "
+#| "Application Launcher favorites, you will need to remove it and manually "
+#| "add the new one there."
 msgctxt ""
-"@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
-"though)"
+"@info %1 is an application e.g. “Krita (org.kde.krita)”, %2 is a flatpak id "
+"e.g. org.kde.krita"
 msgid ""
-"<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace it "
-"with the supported version provided by <resource>%2</resource>?<nl/><nl/"
-">Your settings and data will be automatically transferred to the new "
-"application.<nl/><nl/>If the old application is in your panel or Application "
-"Launcher favorites, you will need to remove it and manually add the new one "
-"there."
+"%1 is no longer receiving updates.<nl/><nl/>Replace it with the supported "
+"version provided by <icode>%2</icode>?<nl/><nl/>Your settings and data will "
+"be automatically transferred to the new application.<nl/><nl/>If the old "
+"application is in your panel or Application Launcher favorites, you will "
+"need to remove it and manually add the new one there."
 msgstr ""
 "<resource>%1</resource> の更新は終了しました。<nl/><nl/><resource>%2</"
 "resource> 提供のサポート対象のバージョンに置き換えますか？<nl/><nl/>設定と"
@@ -980,22 +1003,22 @@ msgstr ""
 "ケーションをパネルやアプリケーションランチャーのお気に入りに登録している場合"
 "は、該当の項目を削除して手動で追加しなおす必要があります。"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:474
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:486
 #, kde-format
 msgctxt "@title"
 msgid "Automatic Removal"
 msgstr "自動削除"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:476
+#: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:489
 #, kde-kuit-format
 msgctxt ""
-"@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)"
+"@info %1 is an application e.g. “Krita (org.kde.krita)”, %2 is free-form "
+"text provided by the repository, not by Discover"
 msgid ""
-"<resource>%1</resource> is no longer receiving updates.<nl/><p>The reason "
-"given is: <message>%2</message></p><nl/><p>Automatically remove it?</p>"
+"%1 is no longer receiving updates.<nl/><nl/>Message from its repository:<nl/"
+"><message>%2</message><nl/><nl/>Your settings and data will be kept.<nl/><nl/"
+">Remove the application now?"
 msgstr ""
-"<resource>%1</resource> はもう更新を受け取ることができません。<nl/> <p>理由: "
-"<message>%2</message></p><nl/> <p>自動で削除しますか？</p>"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:30
 #, kde-format
@@ -2898,6 +2921,15 @@ msgstr "システムソフトウェア"
 msgctxt "@item:inlistbox"
 msgid "Addons"
 msgstr "アドオン"
+
+#~ msgctxt ""
+#~ "@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)"
+#~ msgid ""
+#~ "<resource>%1</resource> is no longer receiving updates.<nl/><p>The reason "
+#~ "given is: <message>%2</message></p><nl/><p>Automatically remove it?</p>"
+#~ msgstr ""
+#~ "<resource>%1</resource> はもう更新を受け取ることができません。<nl/> <p>理"
+#~ "由: <message>%2</message></p><nl/> <p>自動で削除しますか？</p>"
 
 #~ msgid "Package management"
 #~ msgstr "パッケージ管理"
