@@ -100,6 +100,7 @@ private:
     QHash<QString, FwupdResource *> m_resources;
     StandardBackendUpdater *m_updater;
     bool m_fetching = false;
+    bool m_refreshPending = false;
     int m_startElements;
     QList<AbstractResource *> m_toUpdate;
     GLibHolder<GCancellable> m_cancellable;

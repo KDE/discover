@@ -201,6 +201,11 @@ void FwupdBackend::addUpdates()
 void FwupdBackend::finishRefresh()
 {
     m_fetching = false;
+    if (m_refreshPending) {
+        m_refreshPending = false;
+        refreshDevices();
+        return;
+    }
     Q_EMIT fetchingUpdatesProgressChanged();
     Q_EMIT contentsChanged();
     Q_EMIT initialized();
@@ -394,8 +399,10 @@ void FwupdBackend::setRemotes(GPtrArray *remotes)
 
 void FwupdBackend::refreshDevices()
 {
-    if (m_fetching)
+    if (m_fetching) {
+        m_refreshPending = true;
         return;
+    }
 
     m_fetching = true;
     Q_EMIT fetchingUpdatesProgressChanged();
