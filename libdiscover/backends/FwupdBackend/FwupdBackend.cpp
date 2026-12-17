@@ -99,22 +99,22 @@ FwupdBackend::~FwupdBackend()
     g_cancellable_cancel(m_cancellable.get());
 }
 
-void FwupdBackend::addResource(FwupdResource *res)
+FwupdResource *FwupdBackend::resourceForDevice(FwupdDevice *device)
 {
-    res->setParent(this);
-    auto &r = m_resources[res->packageName()];
-    if (r) {
-        Q_EMIT resourceRemoved(r);
-        delete r;
+    const auto id = QString::fromUtf8(fwupd_device_get_id(device));
+    auto &resource = m_resources[id];
+    if (resource) {
+        resource->setDeviceDetails(device);
+        return resource;
     }
-    r = res;
-    Q_ASSERT(m_resources.value(res->packageName()) == res);
+    resource = new FwupdResource(device, this);
+    return resource;
 }
 
 FwupdResource *FwupdBackend::createRelease(FwupdDevice *device)
 {
     FwupdRelease *release = fwupd_device_get_release_default(device);
-    FwupdResource *res = new FwupdResource(device, QString::fromUtf8(fwupd_release_get_appstream_id(release)), this);
+    FwupdResource *res = resourceForDevice(device);
     res->setReleaseDetails(release);
 
     /* the same as we have already */
@@ -183,10 +183,6 @@ void FwupdBackend::addUpdates()
                                     }
                                 }
                                 res->setDescription(descriptions.join(QStringLiteral("\n\n")));
-                                auto installed = self->m_resources.value(res->packageName());
-                                if (installed)
-                                    res->setInstalledVersion(installed->availableVersion());
-                                self->addResource(res);
                             }
                         } else if (error && !g_error_matches(error, FWUPD_ERROR, FWUPD_ERROR_NOT_SUPPORTED)
                                    && !g_error_matches(error, FWUPD_ERROR, FWUPD_ERROR_NOTHING_TO_DO)) {
@@ -231,41 +227,38 @@ QByteArray FwupdBackend::getChecksum(const QString &filename, QCryptographicHash
 FwupdResource *FwupdBackend::createApp(FwupdDevice *device)
 {
     FwupdRelease *release = fwupd_device_get_release_default(device);
-    std::unique_ptr<FwupdResource> app(createRelease(device));
-
-    if (!app->isLiveUpdatable()) {
-        qWarning() << "Fwupd Error: " << app->name() << "[" << app->id() << "]"
+    const auto name = fwupd_device_get_name(device);
+    const auto id = fwupd_release_get_appstream_id(release);
+    if (!fwupd_device_has_flag(device, FWUPD_DEVICE_FLAG_UPDATABLE)) {
+        qWarning() << "Fwupd Error: " << name << "[" << id << "]"
                    << "cannot be updated";
         return nullptr;
     }
 
-    if (app->id().isNull()) {
+    if (!id) {
         qWarning() << "Fwupd Error: No id for firmware";
         return nullptr;
     }
 
-    if (app->availableVersion().isNull()) {
-        qWarning() << "Fwupd Error: No version! for " << app->id();
+    if (!fwupd_release_get_version(release)) {
+        qWarning() << "Fwupd Error: No version! for " << id;
         return nullptr;
     }
 
     GPtrArray *checksums = fwupd_release_get_checksums(release);
     if (checksums->len == 0) {
-        qWarning() << "Fwupd Error: " << app->name() << "[" << app->id() << "] has no checksums, ignoring as unsafe";
+        qWarning() << "Fwupd Error: " << name << "[" << id << "] has no checksums, ignoring as unsafe";
         return nullptr;
     }
 
-#if FWUPD_CHECK_VERSION(1, 5, 6)
     GPtrArray *locations = fwupd_release_get_locations(release);
-    const QUrl update_uri(locations->len == 0 ? QString::fromUtf8("") : QString::fromUtf8((const gchar *)g_ptr_array_index(locations, 0)));
-#else
-    const QUrl update_uri(QString::fromUtf8(fwupd_release_get_uri(release)));
-#endif
+    const QUrl update_uri(locations->len == 0 ? QString() : QString::fromUtf8(static_cast<const char *>(g_ptr_array_index(locations, 0))));
     if (!update_uri.isValid()) {
-        qWarning() << "Fwupd Error: No Update URI available for" << app->name() << "[" << app->id() << "]";
+        qWarning() << "Fwupd Error: No Update URI available for" << name << "[" << id << "]";
         return nullptr;
     }
 
+    auto app = createRelease(device);
     /* Checking for firmware in the cache? */
     const QString filename_cache = app->cacheFile();
     if (QFile::exists(filename_cache)) {
@@ -278,7 +271,7 @@ FwupdResource *FwupdBackend::createApp(FwupdDevice *device)
     }
 
     app->setState(AbstractResource::Upgradeable);
-    return app.release();
+    return app;
 }
 
 void FwupdBackend::handleError(GError *perror)
@@ -342,7 +335,7 @@ void FwupdBackend::setDevices(GPtrArray *devices)
                                                 if (!error
                                                     || (!g_error_matches(error, FWUPD_ERROR, FWUPD_ERROR_NOT_SUPPORTED)
                                                         && !g_error_matches(error, FWUPD_ERROR, FWUPD_ERROR_INVALID_FILE))) {
-                                                    auto res = new FwupdResource(device.get(), guard);
+                                                    auto res = guard->resourceForDevice(device.get());
                                                     for (uint i = 0; releases && i < releases->len; ++i) {
                                                         auto release = FWUPD_RELEASE(g_ptr_array_index(releases, i));
                                                         if (res->installedVersion() == QUtf8StringView(fwupd_release_get_version(release))) {
@@ -350,7 +343,6 @@ void FwupdBackend::setDevices(GPtrArray *devices)
                                                             break;
                                                         }
                                                     }
-                                                    guard->addResource(res);
                                                 }
                                             }
                                         }));
@@ -369,7 +361,6 @@ void FwupdBackend::setRemotes(GPtrArray *remotes)
             continue;
         }
 
-#if FWUPD_CHECK_VERSION(2, 0, 0)
         fwupd_client_refresh_remote_async(m_client.get(),
                                           remote,
                                           FWUPD_CLIENT_DOWNLOAD_FLAG_NONE,
@@ -381,19 +372,6 @@ void FwupdBackend::setRemotes(GPtrArray *remotes)
                                               if (guard && !success)
                                                   guard->handleError(error);
                                           }));
-#else
-        fwupd_client_refresh_remote2_async(m_client.get(),
-                                           remote,
-                                           FWUPD_CLIENT_DOWNLOAD_FLAG_NONE,
-                                           m_cancellable.get(),
-                                           fwupdCallback,
-                                           new FwupdCallback([guard = QPointer(this)](GObject *source, GAsyncResult *result) {
-                                               g_autoptr(GError) error = nullptr;
-                                               const bool success = fwupd_client_refresh_remote_finish(FWUPD_CLIENT(source), result, &error);
-                                               if (guard && !success)
-                                                   guard->handleError(error);
-                                           }));
-#endif
     }
 }
 
@@ -454,7 +432,7 @@ ResultsStream *FwupdBackend::search(const AbstractResourcesBackend::Filters &fil
 {
     if (!filter.resourceUrl.isEmpty()) {
         if (filter.resourceUrl.scheme() == QLatin1String("fwupd")) {
-            return findResourceByPackageName(filter.resourceUrl);
+            return findResourceByDeviceId(filter.resourceUrl);
         } else if (filter.resourceUrl.isLocalFile()) {
             return resourceForFile(filter.resourceUrl);
         }
@@ -485,9 +463,9 @@ ResultsStream *FwupdBackend::search(const AbstractResourcesBackend::Filters &fil
     return stream;
 }
 
-ResultsStream *FwupdBackend::findResourceByPackageName(const QUrl &search)
+ResultsStream *FwupdBackend::findResourceByDeviceId(const QUrl &search)
 {
-    auto res = search.scheme() == QLatin1String("fwupd") ? m_resources.value(search.host().replace(QLatin1Char('.'), QLatin1Char(' '))) : nullptr;
+    auto res = search.scheme() == QLatin1String("fwupd") ? m_resources.value(search.host()) : nullptr;
     if (!res) {
         return new ResultsStream(QStringLiteral("FwupdStream"), {});
     } else
@@ -539,8 +517,6 @@ ResultsStream *FwupdBackend::resourceForFile(const QUrl &path)
                                        if (guard && devices && devices->len > 0) {
                                            auto app = guard->createRelease(FWUPD_DEVICE(g_ptr_array_index(devices, 0)));
                                            app->setState(AbstractResource::None);
-                                           guard->addResource(app);
-                                           connect(app, &FwupdResource::stateChanged, guard, &FwupdBackend::updatesCountChanged);
                                            Q_EMIT streamGuard->resourcesFound({app});
                                        } else if (guard && error) {
                                            guard->handleError(error);

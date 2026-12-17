@@ -17,7 +17,6 @@ class FwupdResource : public AbstractResource
     Q_OBJECT
 public:
     explicit FwupdResource(FwupdDevice *device, AbstractResourcesBackend *parent);
-    explicit FwupdResource(FwupdDevice *device, const QString &id, AbstractResourcesBackend *parent);
 
     QList<PackageState> addonsInformation() override
     {
@@ -55,7 +54,7 @@ public:
     QString executeLabel() const override;
     QDate releaseDate() const override
     {
-        return m_releaseDate;
+        return m_details.releaseDate;
     }
     QString sourceIcon() const override
     {
@@ -68,24 +67,12 @@ public:
 
     void setIsDeviceLocked(bool locked)
     {
-        m_isDeviceLocked = locked;
+        m_details.isDeviceLocked = locked;
     }
-    void setDescription(const QString &description)
-    {
-        m_description = description;
-    }
-    void setInstalledVersion(const QString &version)
-    {
-        m_installedVersion = version;
-    }
-
+    void setDescription(const QString &description);
     void setState(AbstractResource::State state);
+    void setDeviceDetails(FwupdDevice *device);
     void setReleaseDetails(FwupdRelease *release);
-
-    QString id() const
-    {
-        return m_id;
-    }
 
     QString deviceId() const
     {
@@ -94,22 +81,17 @@ public:
 
     QUrl updateURI() const
     {
-        return QUrl(m_updateURI);
+        return QUrl(m_details.updateURI);
     }
 
     bool isDeviceLocked() const
     {
-        return m_isDeviceLocked;
-    }
-
-    bool isLiveUpdatable() const
-    {
-        return m_isLiveUpdatable;
+        return m_details.isDeviceLocked;
     }
 
     bool needsReboot() const
     {
-        return m_needsReboot;
+        return m_details.needsReboot;
     }
 
     QString cacheFile() const;
@@ -119,29 +101,29 @@ public:
     }
 
 private:
-    void setDeviceDetails(FwupdDevice *device);
+    struct Details {
+        QString displayName;
+        QString summary;
+        QString description;
+        QString installedVersion;
+        QString availableVersion;
+        QString vendor;
+        QStringList categories;
+        QString license;
+        QString origin;
+        QString iconName;
+        QDate releaseDate;
+        QUrl homepage;
+        quint64 size = 0;
+        QString updateURI;
+        bool isDeviceLocked = false; // True if device is locked!
+        bool needsReboot = false; // True if device needs Reboot
+    };
+    void notifyChanges(const Details &previous);
 
-    const QString m_id;
     const QString m_name;
     const QString m_deviceID;
-    QString m_summary;
-    QString m_description;
-    QString m_installedVersion;
-    QString m_availableVersion;
-    QString m_vendor;
-    QStringList m_categories;
-    QString m_license;
-    QString m_displayName;
-    QDate m_releaseDate;
-
+    Details m_details;
     AbstractResource::State m_state = None;
-    QUrl m_homepage;
-    QString m_iconName;
-    quint64 m_size = 0;
-
-    QString m_updateURI;
-    bool m_isDeviceLocked = false; // True if device is locked!
-    bool m_isLiveUpdatable = false; // True if device is live updatable
-    bool m_needsReboot = false; // True if device needs Reboot
-    QString m_origin;
+    bool m_initialized = false;
 };

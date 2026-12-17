@@ -15,7 +15,4 @@ target_link_libraries(fwupd-backend
     Discover::Common
     PkgConfig::Fwupd
 )
-if (Fwupd_VERSION VERSION_LESS 1.5.8)
-    target_compile_definitions(fwupd-backend PRIVATE -DFWUPD_EXTERNC_REQUIRED)
-endif()
 
