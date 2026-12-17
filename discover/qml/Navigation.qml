@@ -10,6 +10,7 @@ pragma Singleton
 import QtQml
 import org.kde.ki18n
 import org.kde.discover as Discover
+import org.kde.discover.app as DiscoverApp
 
 QtObject {
     // Initialized from C++
@@ -33,14 +34,14 @@ QtObject {
 
         const mimeTypeComment = app.mimeTypeComment(mime);
         openApplicationList({
-            mimeTypeFilter: mime, filterPlatform: true,
+            mimeTypeFilter: mime, filterPlatform: DiscoverApp.DiscoverSettings.filterPlatformApps,
             title: KI18n.i18nc("@title:window page title %1 is mimetype description", "Resources for “%1”", mimeTypeComment),
         });
     }
 
     function openCategory(category: string, search = "") {
         clearStack()
-        openApplicationList({ category, search, filterPlatform: true })
+        openApplicationList({ category, search, filterPlatform: DiscoverApp.DiscoverSettings.filterPlatformApps })
     }
 
     function openApplicationList(props) {

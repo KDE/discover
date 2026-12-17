@@ -4,6 +4,7 @@ import QtQuick
 import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 import org.kde.discover as Discover
+import org.kde.discover.app as DiscoverApp
 import org.kde.kcmutils as KCMUtils
 import org.kde.ki18n
 import org.kde.kirigami as Kirigami
@@ -209,6 +210,17 @@ DiscoverPage {
         }
 
         Component.onCompleted: Qt.callLater(Discover.SourcesModel.showingNow)
+
+        Kirigami.FormGroup {
+            Kirigami.FormEntry {
+                title: KI18n.i18nc("@label", "Search")
+                contentItem: QQC2.CheckBox {
+                    text: KI18n.i18nc("@label", "Only show apps compatible with this device")
+                    checked: DiscoverApp.DiscoverSettings.filterPlatformApps
+                    onToggled: DiscoverApp.DiscoverSettings.filterPlatformApps = checked
+                }
+            }
+        }
 
         Repeater {
             model: Discover.SourcesModel.sources
