@@ -49,7 +49,7 @@ public:
     AbstractBackendUpdater *backendUpdater() const override;
     AbstractReviewsBackend *reviewsBackend() const override;
     ResultsStream *search(const AbstractResourcesBackend::Filters &search) override;
-    ResultsStream *findResourceByPackageName(const QUrl &search);
+    ResultsStream *findResourceByDeviceId(const QUrl &search);
     QHash<QString, FwupdResource *> resources() const
     {
         return m_resources;
@@ -89,7 +89,7 @@ private:
     ResultsStream *resourceForFile(const QUrl &);
     void addUpdates();
     void finishRefresh();
-    void addResource(FwupdResource *res);
+    FwupdResource *resourceForDevice(FwupdDevice *device);
 
     static QMap<GChecksumType, QCryptographicHash::Algorithm> gchecksumToQChryptographicHash();
     static QByteArray getChecksum(const QString &filename, QCryptographicHash::Algorithm hashAlgorithm);

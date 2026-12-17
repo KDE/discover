@@ -14,46 +14,39 @@
 #include <Transaction/AddonList.h>
 
 FwupdResource::FwupdResource(FwupdDevice *device, AbstractResourcesBackend *parent)
-    : FwupdResource(device,
-                    QStringLiteral("org.fwupd.%1.device").arg(QString::fromUtf8(fwupd_device_get_id(device)).replace(QLatin1Char('/'), QLatin1Char('_'))),
-                    parent)
-{
-}
-
-FwupdResource::FwupdResource(FwupdDevice *device, const QString &id, AbstractResourcesBackend *parent)
     : AbstractResource(parent)
-    , m_id(id)
     , m_name(QString::fromUtf8(fwupd_device_get_name(device)))
     , m_deviceID(QString::fromUtf8(fwupd_device_get_id(device)))
 {
     Q_ASSERT(!m_name.isEmpty());
     setObjectName(m_name);
     setDeviceDetails(device);
+    m_initialized = true;
 }
 
 QString FwupdResource::availableVersion() const
 {
-    return m_availableVersion;
+    return m_details.availableVersion;
 }
 
 bool FwupdResource::hasCategory(const QString &category) const
 {
-    return m_categories.contains(category);
+    return m_details.categories.contains(category);
 }
 
 QString FwupdResource::comment()
 {
-    return m_summary;
+    return m_details.summary;
 }
 
 quint64 FwupdResource::size()
 {
-    return m_size;
+    return m_details.size;
 }
 
 QUrl FwupdResource::homepage()
 {
-    return m_homepage;
+    return m_details.homepage;
 }
 
 QUrl FwupdResource::helpURL()
@@ -73,37 +66,37 @@ QUrl FwupdResource::donationURL()
 
 QVariant FwupdResource::icon() const
 {
-    return m_iconName;
+    return m_details.iconName;
 }
 
 QString FwupdResource::installedVersion() const
 {
-    return m_installedVersion;
+    return m_details.installedVersion;
 }
 
 QJsonArray FwupdResource::licenses()
 {
-    return {QJsonObject{{QStringLiteral("name"), m_license}}};
+    return {QJsonObject{{QStringLiteral("name"), m_details.license}}};
 }
 
 QString FwupdResource::longDescription()
 {
-    return m_description;
+    return m_details.description;
 }
 
 QString FwupdResource::name() const
 {
-    return m_displayName.isEmpty() ? m_name : m_displayName;
+    return m_details.displayName.isEmpty() ? m_name : m_details.displayName;
 }
 
 QString FwupdResource::vendor() const
 {
-    return m_vendor;
+    return m_details.vendor;
 }
 
 QString FwupdResource::origin() const
 {
-    return m_origin;
+    return m_details.origin;
 }
 
 QString FwupdResource::packageName() const
@@ -134,6 +127,59 @@ void FwupdResource::setState(AbstractResource::State state)
     }
 }
 
+void FwupdResource::notifyChanges(const Details &previous)
+{
+    if (!m_initialized)
+        return;
+
+    QVector<QByteArray> properties;
+    if ((previous.displayName.isEmpty() ? m_name : previous.displayName) != name())
+        properties.append("name");
+    if (previous.summary != m_details.summary)
+        properties.append("comment");
+    if (previous.description != m_details.description) {
+        properties.append("longDescription");
+        Q_EMIT longDescriptionChanged();
+    }
+    if (previous.installedVersion != m_details.installedVersion || previous.availableVersion != m_details.availableVersion
+        || previous.releaseDate != m_details.releaseDate) {
+        if (previous.installedVersion != m_details.installedVersion)
+            properties.append("installedVersion");
+        if (previous.availableVersion != m_details.availableVersion)
+            properties.append("availableVersion");
+        if (previous.releaseDate != m_details.releaseDate)
+            properties.append("releaseDate");
+        Q_EMIT versionsChanged();
+    }
+    if (previous.license != m_details.license) {
+        properties.append("licenses");
+        Q_EMIT licensesChanged();
+    }
+    if (previous.origin != m_details.origin)
+        properties.append("origin");
+    if (previous.iconName != m_details.iconName) {
+        properties.append("icon");
+        Q_EMIT iconChanged();
+    }
+    if (previous.homepage != m_details.homepage)
+        properties.append({"homepage", "url"});
+    if (previous.size != m_details.size) {
+        properties.append({"size", "sizeDescription"});
+        Q_EMIT sizeChanged();
+    }
+    if (!properties.isEmpty())
+        Q_EMIT backend()->resourcesChanged(this, properties);
+}
+
+void FwupdResource::setDescription(const QString &description)
+{
+    if (m_details.description == description)
+        return;
+    m_details.description = description;
+    Q_EMIT longDescriptionChanged();
+    Q_EMIT backend()->resourcesChanged(this, {"longDescription"});
+}
+
 void FwupdResource::invokeApplication() const
 {
     qWarning() << "Not Launchable";
@@ -141,7 +187,7 @@ void FwupdResource::invokeApplication() const
 
 QUrl FwupdResource::url() const
 {
-    return m_homepage;
+    return m_details.homepage;
 }
 
 QString FwupdResource::executeLabel() const
@@ -151,26 +197,35 @@ QString FwupdResource::executeLabel() const
 
 void FwupdResource::setReleaseDetails(FwupdRelease *release)
 {
-    m_origin = QString::fromUtf8(fwupd_release_get_remote_id(release));
-    m_summary = QString::fromUtf8(fwupd_release_get_summary(release));
-    m_vendor = QString::fromUtf8(fwupd_release_get_vendor(release));
-    m_size = fwupd_release_get_size(release);
-    m_availableVersion = QString::fromUtf8(fwupd_release_get_version(release));
-    m_description = QString::fromUtf8((fwupd_release_get_description(release)));
-    m_homepage = QUrl(QString::fromUtf8(fwupd_release_get_homepage(release)));
-    m_license = QString::fromUtf8(fwupd_release_get_license(release));
-#if FWUPD_CHECK_VERSION(1, 5, 6)
+    const auto previous = m_details;
+    m_details.origin = QString::fromUtf8(fwupd_release_get_remote_id(release));
+    m_details.summary = QString::fromUtf8(fwupd_release_get_summary(release));
+    m_details.vendor = QString::fromUtf8(fwupd_release_get_vendor(release));
+    m_details.size = fwupd_release_get_size(release);
+    m_details.availableVersion = QString::fromUtf8(fwupd_release_get_version(release));
+    m_details.description = QString::fromUtf8(fwupd_release_get_description(release));
+    m_details.homepage = QUrl(QString::fromUtf8(fwupd_release_get_homepage(release)));
+    m_details.license = QString::fromUtf8(fwupd_release_get_license(release));
     GPtrArray *locations = fwupd_release_get_locations(release);
-    m_updateURI = locations->len == 0 ? QString::fromUtf8("") : QString::fromUtf8((const gchar *)g_ptr_array_index(locations, 0));
-#else
-    m_updateURI = QString::fromUtf8(fwupd_release_get_uri(release));
-#endif
+    m_details.updateURI = locations->len == 0 ? QString() : QString::fromUtf8(static_cast<const char *>(g_ptr_array_index(locations, 0)));
+    notifyChanges(previous);
 }
 
 void FwupdResource::setDeviceDetails(FwupdDevice *dev)
 {
-    m_isLiveUpdatable = fwupd_device_has_flag(dev, FWUPD_DEVICE_FLAG_UPDATABLE);
-    m_needsReboot = fwupd_device_has_flag(dev, FWUPD_DEVICE_FLAG_NEEDS_REBOOT);
+    const auto previous = m_details;
+    Q_ASSERT(m_deviceID == QString::fromUtf8(fwupd_device_get_id(dev)));
+    m_details.description.clear();
+    m_details.installedVersion = QString::fromUtf8(fwupd_device_get_version(dev));
+    m_details.categories.clear();
+    m_details.license.clear();
+    m_details.displayName.clear();
+    m_details.homepage = {};
+    m_details.size = 0;
+    m_details.updateURI.clear();
+    m_details.origin.clear();
+    m_details.isDeviceLocked = false;
+    m_details.needsReboot = fwupd_device_has_flag(dev, FWUPD_DEVICE_FLAG_NEEDS_REBOOT);
 
     if (fwupd_device_get_name(dev)) {
         QString vendorDesc = QString::fromUtf8(fwupd_device_get_name(dev));
@@ -178,22 +233,24 @@ void FwupdResource::setDeviceDetails(FwupdDevice *dev)
 
         if (!vendorDesc.startsWith(vendorName))
             vendorDesc = vendorName + QLatin1Char(' ') + vendorDesc;
-        m_displayName = vendorDesc;
+        m_details.displayName = vendorDesc;
     }
-    m_summary = QString::fromUtf8(fwupd_device_get_summary(dev));
-    m_vendor = QString::fromUtf8(fwupd_device_get_vendor(dev));
-    m_releaseDate = QDateTime::fromSecsSinceEpoch(fwupd_device_get_created(dev)).date();
-    m_availableVersion = QString::fromUtf8(fwupd_device_get_version(dev));
+    m_details.summary = QString::fromUtf8(fwupd_device_get_summary(dev));
+    m_details.vendor = QString::fromUtf8(fwupd_device_get_vendor(dev));
+    m_details.releaseDate = QDateTime::fromSecsSinceEpoch(fwupd_device_get_created(dev)).date();
+    m_details.availableVersion = m_details.installedVersion;
 
     if (fwupd_device_get_icons(dev)->len >= 1)
-        m_iconName = QString::fromUtf8((const gchar *)g_ptr_array_index(fwupd_device_get_icons(dev), 0)); // Check whether given icon exists or not!
+        m_details.iconName = QString::fromUtf8((const gchar *)g_ptr_array_index(fwupd_device_get_icons(dev), 0)); // Check whether given icon exists or not!
     else
-        m_iconName = QStringLiteral("device-notifier");
+        m_details.iconName = QStringLiteral("device-notifier");
+    notifyChanges(previous);
+    setState(None);
 }
 
 QString FwupdResource::cacheFile() const
 {
-    const auto filename_cache = FwupdBackend::cacheFile(QStringLiteral("fwupd"), QFileInfo(QUrl(m_updateURI).path()).fileName());
+    const auto filename_cache = FwupdBackend::cacheFile(QStringLiteral("fwupd"), QFileInfo(QUrl(m_details.updateURI).path()).fileName());
     Q_ASSERT(!filename_cache.isEmpty());
     return filename_cache;
 }
