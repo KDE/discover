@@ -32,12 +32,16 @@ FwupdTransaction::~FwupdTransaction()
 
 void FwupdTransaction::install()
 {
+    if (g_cancellable_is_cancelled(m_cancellable.get())) {
+        return;
+    }
     if (m_app->isDeviceLocked()) {
         QString device_id = m_app->deviceId();
         if (device_id.isEmpty()) {
             qWarning() << "Fwupd Error: No Device ID set, cannot unlock device " << this << m_app->name();
             setStatus(DoneWithErrorStatus);
         } else {
+            setCancellable(false);
             setStatus(CommittingStatus);
             fwupd_client_unlock_async(
                 m_backend->m_client.get(),
@@ -107,6 +111,10 @@ void FwupdTransaction::install()
 
 void FwupdTransaction::fwupdInstall(const QString &file)
 {
+    if (g_cancellable_is_cancelled(m_cancellable.get())) {
+        return;
+    }
+    setCancellable(false);
     setStatus(CommittingStatus);
     fwupd_client_install_async(
         m_backend->m_client.get(),
@@ -143,6 +151,9 @@ void FwupdTransaction::proceed()
 
 void FwupdTransaction::cancel()
 {
+    if (!isCancellable()) {
+        return;
+    }
     g_cancellable_cancel(m_cancellable.get());
     setStatus(CancelledStatus);
 }
