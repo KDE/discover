@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 03:27+0000\n"
+"POT-Creation-Date: 2026-12-17 03:02+0000\n"
 "PO-Revision-Date: 2026-12-04 12:21+0100\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -1113,7 +1113,7 @@ msgstr "Permissiones"
 msgid "Configure permissions…"
 msgstr "Configura permissiones..."
 
-#: libdiscover/backends/FwupdBackend/FwupdBackend.cpp:492
+#: libdiscover/backends/FwupdBackend/FwupdBackend.cpp:500
 #: libdiscover/backends/FwupdBackend/FwupdResource.cpp:116
 #, kde-format
 msgid "Firmware Updates"
