@@ -8,6 +8,10 @@ set(systemdsysupdate-backend_SRCS
     SystemdSysupdateResource.h
     SysupdateInternal.cpp
     SysupdateInternal.h
+    SysupdateVarlink.cpp
+    SysupdateVarlink.h
+    SysupdateVarlinkTransaction.cpp
+    SysupdateVarlinkTransaction.h
     SystemdSysupdateTransaction.cpp
     SystemdSysupdateTransaction.h
 )
@@ -32,10 +36,15 @@ kcoreaddons_add_plugin(systemdsysupdate-backend SOURCES ${systemdsysupdate-backe
 target_link_libraries(systemdsysupdate-backend
     Qt::Core
     Qt::DBus
+    Qt::Network
     KF6::CoreAddons
     Discover::Common
     AppStreamQt
-    QCoro::Core
-    QCoro::DBus
-    QCoro::Network
 )
+
+if(BUILD_TESTING)
+    ecm_add_test(test/VarlinkTest.cpp SysupdateVarlink.cpp
+        TEST_NAME sysupdate-varlink-test
+        LINK_LIBRARIES Qt::Network Qt::Test KF6::CoreAddons KF6::I18n
+    )
+endif()

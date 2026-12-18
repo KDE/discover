@@ -7,6 +7,7 @@
 #include "SystemdSysupdateResource.h"
 #include "SystemdSysupdateBackend.h"
 #include "SystemdSysupdateTransaction.h"
+#include "SysupdateVarlinkTransaction.h"
 
 #include <AppStreamQt/developer.h>
 #include <libdiscover_systemdsysupdate_debug.h>
@@ -22,14 +23,18 @@
 SystemdSysupdateResource::SystemdSysupdateResource(AbstractResourcesBackend *parent,
                                                    const AppStream::Component &component,
                                                    const Sysupdate::TargetInfo &targetInfo,
-                                                   org::freedesktop::sysupdate1::Target *target)
+                                                   org::freedesktop::sysupdate1::Target *target,
+                                                   const QJsonObject &varlinkTarget)
 
     : AbstractResource(parent)
     , m_component(component)
     , m_targetInfo(targetInfo)
     , m_target(target)
+    , m_varlinkTarget(varlinkTarget)
 {
-    m_target->setParent(this);
+    if (m_target) {
+        m_target->setParent(this);
+    }
 }
 
 QString SystemdSysupdateResource::packageName() const
@@ -200,9 +205,13 @@ void SystemdSysupdateResource::fetchChangelog()
     }
 }
 
-SystemdSysupdateTransaction *SystemdSysupdateResource::update()
+Transaction *SystemdSysupdateResource::update()
 {
     qCInfo(SYSTEMDSYSUPDATE_LOG) << "Updating target" << name();
+
+    if (!m_target) {
+        return new Sysupdate::VarlinkTransaction(this, m_varlinkTarget);
+    }
 
     auto transaction = new SystemdSysupdateTransaction(this, m_target);
     connect(transaction, &Transaction::statusChanged, this, [this](Transaction::Status status) {
@@ -212,6 +221,13 @@ SystemdSysupdateTransaction *SystemdSysupdateResource::update()
     });
 
     return transaction;
+}
+
+void SystemdSysupdateResource::updateInstalledVersion(const QString &version)
+{
+    m_targetInfo.installedVersion = version;
+    m_targetInfo.availableVersion = version;
+    Q_EMIT stateChanged();
 }
 
 #include "moc_SystemdSysupdateResource.cpp"

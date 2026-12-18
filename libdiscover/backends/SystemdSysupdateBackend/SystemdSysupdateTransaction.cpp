@@ -8,8 +8,6 @@
 #include "SystemdSysupdateBackend.h"
 #include "libdiscover_systemdsysupdate_debug.h"
 
-#include <QCoroDBusPendingReply>
-
 #include <KSafeStringError>
 
 #include <errno.h>
@@ -76,9 +74,9 @@ void SystemdSysupdateTransaction::acquire()
         connect(properties,
                 &org::freedesktop::DBus::Properties::PropertiesChanged,
                 this,
-                [this, properties](const QString &interface, const QVariantMap &changed, const QStringList &invalidated) -> QCoro::Task<> {
+                [this, properties](const QString &interface, const QVariantMap &changed, const QStringList &invalidated) {
                     if (interface != SYSUPDATE_JOB_INTERFACE_NAME) {
-                        co_return;
+                        return;
                     }
 
                     qCDebug(SYSTEMDSYSUPDATE_LOG) << "Properties changed:" << changed << "Invalidated:" << invalidated;
@@ -88,13 +86,16 @@ void SystemdSysupdateTransaction::acquire()
                     }
 
                     if (invalidated.contains(PROGRESS_PROPERTY_NAME)) {
-                        const auto reply = co_await properties->Get(SYSUPDATE_JOB_INTERFACE_NAME, PROGRESS_PROPERTY_NAME);
-                        if (reply.isError()) {
-                            qCCritical(SYSTEMDSYSUPDATE_LOG) << "Failed to get progress:" << reply.error().message();
-                            co_return;
-                        }
-
-                        setProgress(reply.argumentAt(0).toUInt());
+                        auto watcher = new QDBusPendingCallWatcher(properties->Get(SYSUPDATE_JOB_INTERFACE_NAME, PROGRESS_PROPERTY_NAME), this);
+                        connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher] {
+                            watcher->deleteLater();
+                            const QDBusPendingReply<QDBusVariant> reply = *watcher;
+                            if (reply.isError()) {
+                                qCCritical(SYSTEMDSYSUPDATE_LOG) << "Failed to get progress:" << reply.error().message();
+                                return;
+                            }
+                            setProgress(reply.value().variant().toUInt());
+                        });
                     }
                 });
     });

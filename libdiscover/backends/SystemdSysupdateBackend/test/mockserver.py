@@ -149,9 +149,9 @@ class MockTarget(dbus.service.Object):
     def List(self, offline):
         return self._available_versions
 
-    @dbus.service.method(TARGET_INTERFACE, in_signature='sb', out_signature='s')
-    def Describe(self, version, offline):
-        description = f"""{
+    @dbus.service.method(TARGET_INTERFACE, in_signature='st', out_signature='s')
+    def Describe(self, version, flags):
+        description = f"""{{
                 "version" : "{version}",
                 "newest" : true,
                 "available" : true,
@@ -161,20 +161,20 @@ class MockTarget(dbus.service.Object):
                 "incomplete" : false,
                 "changelogUrls" : [],
                 "contents" : [
-                    {
+                    {{
                         "type" : "regular-file",
                         "path" : "/system/kde-linux_202508240429.erofs",
                         "mtime" : 1756074882866705,
                         "mode" : 416
-                    },
-                    {
+                    }},
+                    {{
                         "type" : "regular-file",
                         "path" : "/boot/EFI/Linux/kde-linux_202508240429.efi",
                         "mtime" : 1756082194000000,
                         "mode" : 384
-                    }
+                    }}
                 ]
-            }
+            }}
             """
         return description
 
@@ -205,10 +205,10 @@ class MockTarget(dbus.service.Object):
             self._manager._jobs[job_id] = (job, job_path)
         return (new_version, dbus.UInt64(job_id), dbus.ObjectPath(job_path))
 
-    @dbus.service.method(TARGET_INTERFACE, out_signature='u')
+    @dbus.service.method(TARGET_INTERFACE, out_signature='uu')
     def Vacuum(self):
         # Simulate removing 2 old versions
-        return dbus.UInt32(2)
+        return dbus.UInt32(2), dbus.UInt32(0)
 
     @dbus.service.method(TARGET_INTERFACE, out_signature='as')
     def GetAppStream(self):
@@ -285,7 +285,7 @@ class MockSysupdateManager(dbus.service.Object):
     @dbus.service.method(dbus.INTROSPECTABLE_IFACE, out_signature='s')
     def Introspect(self):
         baseDir = Path(__file__).resolve().parent.parent
-        return (baseDir / "sysupdate1.xml").read_text(encoding="utf-8")
+        return (baseDir / "org.freedesktop.sysupdate1.xml").read_text(encoding="utf-8")
 
     @dbus.service.method(dbus.PEER_IFACE)
     def Ping(self):

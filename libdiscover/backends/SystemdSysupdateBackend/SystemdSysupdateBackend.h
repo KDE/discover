@@ -9,8 +9,10 @@
 #include "SystemdSysupdateResource.h"
 #include "sysupdate1.h"
 
-#include <QCoro/QCoroTask>
+#include <QJsonObject>
 #include <QNetworkAccessManager>
+#include <QQueue>
+#include <memory>
 #include <resources/AbstractResourcesBackend.h>
 #include <resources/StandardBackendUpdater.h>
 
@@ -48,12 +50,30 @@ public:
     QString displayName() const override;
 
     static QDBusConnection OUR_BUS();
+    QString varlinkSocket() const
+    {
+        return m_varlinkSocket;
+    }
+    void requireReboot();
 
 private:
+    struct PendingTarget {
+        QString name;
+        QString dbusPath;
+        QJsonObject varlink;
+    };
+    struct MetadataFetch;
+
+    void clearResources();
+    void checkNextTarget();
+    void checkDBusTarget(const PendingTarget &pending);
+    void checkVarlinkTarget(const PendingTarget &pending);
+    void addTarget(QString name, QStringList urls, Sysupdate::TargetInfo info, org::freedesktop::sysupdate1::Target *dbusTarget, QJsonObject varlinkTarget);
+    void fetchMetadata(const std::shared_ptr<MetadataFetch> &fetch);
     void beginFetch();
     void endFetch();
-    QCoro::Task<> checkForUpdatesAsync();
 
+    QQueue<PendingTarget> m_pendingTargets;
     int m_fetchOperationCount = 0;
     StandardBackendUpdater *m_updater;
 
@@ -61,6 +81,8 @@ private:
     QPointer<org::freedesktop::sysupdate1::Manager> m_manager;
 
     QNetworkAccessManager *m_nam;
+    QString m_varlinkSocket;
+    bool m_valid = false;
 
 Q_SIGNALS:
     void transactionRemoved(qulonglong id, const QDBusObjectPath &path, int status);

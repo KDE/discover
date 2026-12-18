@@ -8,7 +8,7 @@
 
 #include "SystemdSysupdateTransaction.h"
 
-#include <optional>
+#include <QJsonObject>
 #include <qobject.h>
 #include <resources/AbstractResource.h>
 
@@ -24,7 +24,8 @@ public:
     SystemdSysupdateResource(AbstractResourcesBackend *parent,
                              const AppStream::Component &component,
                              const Sysupdate::TargetInfo &targetInfo,
-                             org::freedesktop::sysupdate1::Target *target);
+                             org::freedesktop::sysupdate1::Target *target,
+                             const QJsonObject &varlinkTarget);
     QString packageName() const override;
     QString name() const override;
     QString comment() override;
@@ -49,12 +50,14 @@ public:
     QDate releaseDate() const override;
     void fetchChangelog() override;
 
-    SystemdSysupdateTransaction *update();
+    Transaction *update();
+    void updateInstalledVersion(const QString &version);
 
 private:
     AppStream::Component m_component;
     Sysupdate::TargetInfo m_targetInfo{};
     org::freedesktop::sysupdate1::Target *m_target;
+    QJsonObject m_varlinkTarget;
     bool m_fetchedSize = false;
     quint64 m_size = 0;
 };

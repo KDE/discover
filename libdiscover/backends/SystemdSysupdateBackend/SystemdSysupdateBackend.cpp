@@ -7,16 +7,17 @@
 #include "SystemdSysupdateBackend.h"
 #include "SystemdSysupdateResource.h"
 #include "SystemdSysupdateTransaction.h"
+#include "SysupdateVarlink.h"
 #include "libdiscover_systemdsysupdate_debug.h"
 
 #include <AppStreamQt/metadata.h>
 #include <KLocalizedString>
-#include <QCoro/QCoroDBusPendingReply>
-#include <QCoro/QCoroNetworkReply>
+#include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QList>
 #include <QNetworkReply>
+#include <QTimer>
 #include <QtPreprocessorSupport>
 #include <appstream/AppStreamIntegration.h>
 #include <resources/AbstractResource.h>
@@ -31,15 +32,30 @@ const auto path = QStringLiteral("/org/freedesktop/sysupdate1");
 SystemdSysupdateBackend::SystemdSysupdateBackend(QObject *parent)
     : AbstractResourcesBackend(parent)
     , m_updater(new StandardBackendUpdater(this))
-    , m_manager(new org::freedesktop::sysupdate1::Manager(SYSUPDATE1_SERVICE, path, OUR_BUS(), this))
     , m_nam(new QNetworkAccessManager(this))
 {
-    qDBusRegisterMetaType<Sysupdate::Target>();
-    qDBusRegisterMetaType<Sysupdate::TargetList>();
-
-    connect(m_manager, &org::freedesktop::sysupdate1::Manager::JobRemoved, this, &SystemdSysupdateBackend::transactionRemoved);
+    const auto socket = qEnvironmentVariableIntValue("DISCOVER_TEST_SYSUPDATE") != 0 ? qEnvironmentVariable("DISCOVER_TEST_SYSUPDATE_VARLINK_SOCKET")
+                                                                                     : QStringLiteral("/run/systemd/io.systemd.SysUpdate");
+    if (!socket.isEmpty() && Sysupdate::VarlinkCall::supportsUpdates(socket)) {
+        m_varlinkSocket = socket;
+        m_valid = true;
+        qCDebug(SYSTEMDSYSUPDATE_LOG) << "Using Varlink for sysupdate";
+    } else {
+        auto ping = org::freedesktop::DBus::Peer(SYSUPDATE1_SERVICE, path, OUR_BUS()).Ping();
+        ping.waitForFinished();
+        if (!ping.isError()) {
+            qDBusRegisterMetaType<Sysupdate::Target>();
+            qDBusRegisterMetaType<Sysupdate::TargetList>();
+            m_manager = new org::freedesktop::sysupdate1::Manager(SYSUPDATE1_SERVICE, path, OUR_BUS(), this);
+            connect(m_manager, &org::freedesktop::sysupdate1::Manager::JobRemoved, this, &SystemdSysupdateBackend::transactionRemoved);
+            m_valid = true;
+            qCDebug(SYSTEMDSYSUPDATE_LOG) << "Using D-Bus for sysupdate";
+        }
+    }
     connect(m_updater, &StandardBackendUpdater::updatesCountChanged, this, &SystemdSysupdateBackend::updatesCountChanged);
-    QTimer::singleShot(0, this, &SystemdSysupdateBackend::checkForUpdates);
+    if (m_valid) {
+        QTimer::singleShot(0, this, &SystemdSysupdateBackend::checkForUpdates);
+    }
 }
 
 int SystemdSysupdateBackend::updatesCount() const
@@ -49,9 +65,7 @@ int SystemdSysupdateBackend::updatesCount() const
 
 bool SystemdSysupdateBackend::isValid() const
 {
-    auto ping = org::freedesktop::DBus::Peer(SYSUPDATE1_SERVICE, path, OUR_BUS()).Ping();
-    ping.waitForFinished();
-    return !ping.isError();
+    return m_valid;
 }
 
 ResultsStream *SystemdSysupdateBackend::search(const AbstractResourcesBackend::Filters &filter)
@@ -96,8 +110,15 @@ Transaction *SystemdSysupdateBackend::installApplication(AbstractResource *app)
         return nullptr;
     }
 
-    m_updater->setNeedsReboot(true);
+    if (m_manager) {
+        requireReboot();
+    }
     return resource->update();
+}
+
+void SystemdSysupdateBackend::requireReboot()
+{
+    m_updater->setNeedsReboot(true);
 }
 
 Transaction *SystemdSysupdateBackend::installApplication(AbstractResource *app, const AddonList &addons)
@@ -112,127 +133,225 @@ Transaction *SystemdSysupdateBackend::removeApplication(AbstractResource *app)
     return nullptr;
 }
 
-void SystemdSysupdateBackend::checkForUpdates()
+namespace
 {
-    qCDebug(SYSTEMDSYSUPDATE_LOG) << "Updating systemd-sysupdate backend...";
-    checkForUpdatesAsync();
+template<typename Reply, typename Callback>
+void watchReply(QObject *context, const Reply &pending, Callback callback)
+{
+    auto watcher = new QDBusPendingCallWatcher(pending, context);
+    QObject::connect(watcher, &QDBusPendingCallWatcher::finished, context, [watcher, callback = std::move(callback)] {
+        watcher->deleteLater();
+        callback(Reply(*watcher));
+    });
+}
 }
 
-QCoro::Task<> SystemdSysupdateBackend::checkForUpdatesAsync()
+void SystemdSysupdateBackend::checkForUpdates()
 {
-    if (m_fetchOperationCount > 0) {
-        qCInfo(SYSTEMDSYSUPDATE_LOG) << "Already fetching updates. Skipping...";
-        co_return;
+    if (!m_valid || m_fetchOperationCount > 0) {
+        return;
     }
-
     beginFetch();
 
-    for (const auto &resource : m_resources) {
+    if (m_manager) {
+        watchReply(this, m_manager->ListTargets(), [this](const auto &reply) {
+            if (reply.isError()) {
+                qCWarning(SYSTEMDSYSUPDATE_LOG) << "Failed to list targets:" << reply.error().message();
+                endFetch();
+                return;
+            }
+            clearResources();
+            for (const auto &target : reply.value()) {
+                m_pendingTargets.enqueue({target.name, target.objectPath.path(), {}});
+            }
+            checkNextTarget();
+        });
+        return;
+    }
+
+    Sysupdate::VarlinkCall::query(this, m_varlinkSocket, QStringLiteral("io.systemd.SysUpdate.ListTargets"), {}, [this](const auto &reply) {
+        const auto targets = reply.parameters.value(QStringLiteral("targets"));
+        if (!reply.error.isEmpty() || !targets.isArray()) {
+            qCWarning(SYSTEMDSYSUPDATE_LOG) << "Failed to list Varlink targets:" << reply.message;
+            endFetch();
+            return;
+        }
+        clearResources();
+        for (const auto &value : targets.toArray()) {
+            const auto target = value.toObject();
+            const auto id = target.value(QStringLiteral("id")).toObject();
+            if (id.value(QStringLiteral("class")).toString().isEmpty() || target.value(QStringLiteral("currentVersion")).toString().isEmpty()
+                || !target.value(QStringLiteral("enabled")).toBool(true)) {
+                continue;
+            }
+            m_pendingTargets.enqueue({id.value(QStringLiteral("name")).toString(displayName()), {}, target});
+        }
+        checkNextTarget();
+    });
+}
+
+void SystemdSysupdateBackend::clearResources()
+{
+    for (const auto &resource : std::as_const(m_resources)) {
         Q_EMIT resourceRemoved(resource);
     }
     m_resources.clear();
+}
 
-    const auto targetsReply = co_await m_manager->ListTargets();
-    if (targetsReply.isError()) {
-        qCWarning(SYSTEMDSYSUPDATE_LOG) << "Failed to list targets:" << targetsReply.error().message();
-        co_return;
+void SystemdSysupdateBackend::checkNextTarget()
+{
+    if (m_pendingTargets.isEmpty()) {
+        endFetch();
+        return;
     }
 
-    // TODO: Make this parallel once QCoro2 is released
-    // https://github.com/qcoro/qcoro/issues/250
-    const auto targets = targetsReply.value();
-    for (const auto &[targetClass, name, objectPath] : targets) {
-        qCDebug(SYSTEMDSYSUPDATE_LOG) << "Target:" << name << targetClass << objectPath.path();
+    const auto pending = m_pendingTargets.dequeue();
+    if (m_manager) {
+        checkDBusTarget(pending);
+    } else {
+        checkVarlinkTarget(pending);
+    }
+}
 
-        auto target = new org::freedesktop::sysupdate1::Target(SYSUPDATE1_SERVICE, objectPath.path(), OUR_BUS(), this);
-        target->setInteractiveAuthorizationAllowed(true); // in case Update() needs authentication
-        const auto appStream = co_await target->GetAppStream();
+void SystemdSysupdateBackend::checkVarlinkTarget(const PendingTarget &pending)
+{
+    const auto id = pending.varlink.value(QStringLiteral("id")).toObject();
+    Sysupdate::VarlinkCall::query(this,
+                                  m_varlinkSocket,
+                                  QStringLiteral("io.systemd.SysUpdate.CheckNew"),
+                                  {{QStringLiteral("target"), id}},
+                                  [this, pending, id](const auto &reply) {
+                                      if (!reply.error.isEmpty() && reply.error != QLatin1StringView("io.systemd.SysUpdate.NoUpdateNeeded")) {
+                                          qCWarning(SYSTEMDSYSUPDATE_LOG) << "Failed to check Varlink target" << id << reply.message;
+                                      }
+                                      const auto available = reply.parameters.value(QStringLiteral("available")).toString();
+                                      if (!reply.error.isEmpty() || available.isEmpty()) {
+                                          checkNextTarget();
+                                          return;
+                                      }
+                                      QStringList urls;
+                                      for (const auto &url : pending.varlink.value(QStringLiteral("appStream")).toArray()) {
+                                          if (url.isString()) {
+                                              urls.append(url.toString());
+                                          }
+                                      }
+                                      const auto installed = pending.varlink.value(QStringLiteral("currentVersion")).toString();
+                                      addTarget(pending.name, urls, {installed, available, false}, nullptr, id);
+                                  });
+}
+
+void SystemdSysupdateBackend::checkDBusTarget(const PendingTarget &pending)
+{
+    auto target = new org::freedesktop::sysupdate1::Target(SYSUPDATE1_SERVICE, pending.dbusPath, OUR_BUS(), this);
+    target->setInteractiveAuthorizationAllowed(true);
+    watchReply(this, target->GetAppStream(), [this, target, name = pending.name](const auto &appStream) {
         if (appStream.isError()) {
-            Q_EMIT passiveMessage(xi18nc("@info:status", "Failed to get appstream data for “%1”.<nl/><nl/>Error message: %2", name, appStream.error().message()));
-            continue;
+            Q_EMIT passiveMessage(
+                xi18nc("@info:status", "Failed to get appstream data for “%1”.<nl/><nl/>Error message: %2", name, appStream.error().message()));
+            target->deleteLater();
+            checkNextTarget();
+            return;
         }
-        const auto appStreamUrls = appStream.value();
-        if (appStreamUrls.isEmpty()) {
-            Q_EMIT passiveMessage(i18nc("@info:status", "No appstream URLs found for target “%1”", name));
-            continue;
-        }
-
-        qCDebug(SYSTEMDSYSUPDATE_LOG) << "AppStream:" << appStreamUrls;
-        AppStream::Metadata metadata;
-        for (const auto &url : appStreamUrls) {
-            const auto reply = co_await m_nam->get(QNetworkRequest(QUrl(url)));
-            reply->deleteLater();
-            if (reply->error() != QNetworkReply::NoError) {
-                qCWarning(SYSTEMDSYSUPDATE_LOG) << "Failed to fetch appstream:" << reply->errorString();
-                Q_EMIT passiveMessage(xi18nc("@info:status",
-                                             "Failed to fetch the updates from <a href='%1'>%1</a>.<nl/><nl/>Error message: %2",
-                                             reply->url().toDisplayString(),
-                                             reply->errorString()));
-                continue;
+        watchReply(this, target->GetVersion(), [this, target, name, urls = appStream.value()](const auto &version) {
+            const auto installed = version.value();
+            if (installed.isEmpty()) {
+                qCWarning(SYSTEMDSYSUPDATE_LOG) << "Failed to get installed version for target:" << name;
+                target->deleteLater();
+                checkNextTarget();
+                return;
             }
-
-            // if the first non-whitespace character is not a '<', it's probably a YAML file
-            auto data = QString::fromUtf8(reply->readAll()).trimmed();
-            auto format = data.startsWith(QLatin1Char('<')) ? AppStream::Metadata::FormatKindXml : AppStream::Metadata::FormatKindYaml;
-
-            auto error = metadata.parse(data, format);
-            if (error != AppStream::Metadata::MetadataErrorNoError) {
-                qCCritical(SYSTEMDSYSUPDATE_LOG) << "Failed to parse appstream metadata for target:" << name << ": " << error << " - " << metadata.lastError();
-                Q_EMIT passiveMessage(xi18nc("@info:status", "Failed to parse update metadata.<nl/><nl/>Error message: %1", metadata.lastError()));
-                continue;
-            } else {
-                qCDebug(SYSTEMDSYSUPDATE_LOG) << "Successfully parsed appstream metadata for target:" << name;
-            }
-        }
-
-        auto components = metadata.components();
-        if (components.isEmpty()) {
-            Q_EMIT passiveMessage(i18nc("@info:status", "No components found in appstream metadata for target “%1”", name));
-            continue;
-        }
-
-        if (components.size() > 1) {
-            qCWarning(SYSTEMDSYSUPDATE_LOG) << "Multiple components found in appstream metadata for target:" << name << ". Using the first one.";
-        }
-
-        auto component = metadata.component();
-        qCDebug(SYSTEMDSYSUPDATE_LOG) << "Component:" << component.name() << component.summary() << component.description();
-
-        QString installedVersion = co_await target->GetVersion();
-        if (installedVersion.isEmpty()) {
-            qCWarning(SYSTEMDSYSUPDATE_LOG) << "Failed to get installed version for target:" << name;
-            continue;
-        }
-
-        QString availableVersion = co_await target->CheckNew();
-        qCDebug(SYSTEMDSYSUPDATE_LOG) << "Installed version:" << installedVersion << "Available version:" << availableVersion;
-
-        if (availableVersion.isEmpty()) {
-            qCInfo(SYSTEMDSYSUPDATE_LOG) << "No new version available for target:" << name;
-            continue;
-        }
-
-        bool partial = false;
-
-        // Check whether the new available version might be only partially downloaded and needs to be vacuumed.
-        const QString describeString = co_await target->Describe(availableVersion, 0 /*flags*/);
-        if (!describeString.isEmpty()) {
-            QJsonParseError error;
-            const QJsonObject describeJson = QJsonDocument::fromJson(describeString.toUtf8(), &error).object();
-            if (error.error != QJsonParseError::NoError) {
-                qCWarning(SYSTEMDSYSUPDATE_LOG) << "Failed to parse Describe string to json" << error.errorString();
-            } else {
-                if (describeJson.value(QLatin1StringView{"partial"}).toBool()) {
-                    qCInfo(SYSTEMDSYSUPDATE_LOG) << "New version only partially downloaded, have to download again";
-                    partial = true;
+            watchReply(this, target->CheckNew(), [this, target, name, urls, installed](const auto &check) {
+                const auto available = check.value();
+                if (available.isEmpty()) {
+                    target->deleteLater();
+                    checkNextTarget();
+                    return;
                 }
-            }
-        }
+                watchReply(this, target->Describe(available, 0), [this, target, name, urls, installed, available](const auto &describe) {
+                    const auto description = describe.value();
+                    bool partial = false;
+                    if (!description.isEmpty()) {
+                        QJsonParseError error;
+                        const auto json = QJsonDocument::fromJson(description.toUtf8(), &error).object();
+                        if (error.error != QJsonParseError::NoError) {
+                            qCWarning(SYSTEMDSYSUPDATE_LOG) << "Failed to parse Describe string to json" << error.errorString();
+                        }
+                        partial = json.value(QStringLiteral("partial")).toBool();
+                    }
+                    addTarget(name, urls, {installed, available, partial}, target, {});
+                });
+            });
+        });
+    });
+}
 
-        m_resources << new SystemdSysupdateResource(this, component, {installedVersion, availableVersion, partial}, target);
+struct SystemdSysupdateBackend::MetadataFetch {
+    QString name;
+    QStringList urls;
+    Sysupdate::TargetInfo info;
+    org::freedesktop::sysupdate1::Target *dbusTarget = nullptr;
+    QJsonObject varlinkTarget;
+    AppStream::Metadata metadata;
+    qsizetype nextUrl = 0;
+};
+
+void SystemdSysupdateBackend::addTarget(QString name,
+                                        QStringList urls,
+                                        Sysupdate::TargetInfo info,
+                                        org::freedesktop::sysupdate1::Target *dbusTarget,
+                                        QJsonObject varlinkTarget)
+{
+    if (urls.isEmpty()) {
+        Q_EMIT passiveMessage(i18nc("@info:status", "No appstream URLs found for target “%1”", name));
+        if (dbusTarget) {
+            dbusTarget->deleteLater();
+        }
+        checkNextTarget();
+        return;
     }
 
-    endFetch();
+    fetchMetadata(std::make_shared<MetadataFetch>(MetadataFetch{std::move(name), std::move(urls), std::move(info), dbusTarget, std::move(varlinkTarget), {}}));
+}
+
+void SystemdSysupdateBackend::fetchMetadata(const std::shared_ptr<MetadataFetch> &fetch)
+{
+    if (fetch->nextUrl == fetch->urls.size()) {
+        const auto components = fetch->metadata.components();
+        if (components.isEmpty()) {
+            Q_EMIT passiveMessage(i18nc("@info:status", "No components found in appstream metadata for target “%1”", fetch->name));
+            if (fetch->dbusTarget) {
+                fetch->dbusTarget->deleteLater();
+            }
+        } else {
+            if (components.size() > 1) {
+                qCWarning(SYSTEMDSYSUPDATE_LOG) << "Multiple components found in appstream metadata for target:" << fetch->name << ". Using the first one.";
+            }
+            m_resources << new SystemdSysupdateResource(this, fetch->metadata.component(), fetch->info, fetch->dbusTarget, fetch->varlinkTarget);
+        }
+        checkNextTarget();
+        return;
+    }
+
+    auto reply = m_nam->get(QNetworkRequest(QUrl(fetch->urls.at(fetch->nextUrl++))));
+    connect(reply, &QNetworkReply::finished, this, [this, reply, fetch] {
+        reply->deleteLater();
+        if (reply->error() != QNetworkReply::NoError) {
+            qCWarning(SYSTEMDSYSUPDATE_LOG) << "Failed to fetch appstream:" << reply->errorString();
+            Q_EMIT passiveMessage(xi18nc("@info:status",
+                                         "Failed to fetch the updates from <a href='%1'>%1</a>.<nl/><nl/>Error message: %2",
+                                         reply->url().toDisplayString(),
+                                         reply->errorString()));
+        } else {
+            const auto data = QString::fromUtf8(reply->readAll()).trimmed();
+            const auto format = data.startsWith(QLatin1Char('<')) ? AppStream::Metadata::FormatKindXml : AppStream::Metadata::FormatKindYaml;
+            const auto error = fetch->metadata.parse(data, format);
+            if (error != AppStream::Metadata::MetadataErrorNoError) {
+                qCWarning(SYSTEMDSYSUPDATE_LOG) << "Failed to parse appstream metadata for target:" << fetch->name << fetch->metadata.lastError();
+                Q_EMIT passiveMessage(xi18nc("@info:status", "Failed to parse update metadata.<nl/><nl/>Error message: %1", fetch->metadata.lastError()));
+            }
+        }
+        fetchMetadata(fetch);
+    });
 }
 
 QString SystemdSysupdateBackend::displayName() const
@@ -251,6 +370,7 @@ void SystemdSysupdateBackend::endFetch()
 {
     m_fetchOperationCount--;
     if (m_fetchOperationCount == 0) {
+        Q_EMIT fetchingUpdatesProgressChanged();
         Q_EMIT contentsChanged();
     }
 }
