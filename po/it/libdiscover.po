@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libmuon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:02+0000\n"
+"POT-Creation-Date: 2026-12-18 01:06+0000\n"
 "PO-Revision-Date: 2026-11-27 09:58+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -511,39 +511,39 @@ msgctxt "Category"
 msgid "System"
 msgstr "Sistema"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:208
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:209
 #, kde-format
 msgctxt "user denotes this as user-scoped flatpak repo"
 msgid "%1 (user)"
 msgstr "%1 (utente)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:818
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:819
 #, kde-format
 msgid "Local bundle"
 msgstr "Pacchetto locale"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1971
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1986
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:864
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "URL appstream «%1» non corretto"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2085
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2100
 #, kde-format
 msgid "Source “%1” already exists"
 msgstr "La fonte «%1» esiste già"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2102
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2117
 #, kde-format
 msgid "Failed to add source “%1”: %2"
 msgstr "Aggiunta della fonte «%1» non riuscita: %2"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2229
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2244
 #, kde-format
 msgid "There are no Flatpak sources."
 msgstr "Sono presenti fonti Flatpak."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2233
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2248
 #, kde-format
 msgid "Failed to load \"%1\" source"
 msgstr "Caricamento della fonte «%1» non riuscito"

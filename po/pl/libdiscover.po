@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:02+0000\n"
+"POT-Creation-Date: 2026-12-18 01:06+0000\n"
 "PO-Revision-Date: 2026-09-27 20:20+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -513,39 +513,39 @@ msgctxt "Category"
 msgid "System"
 msgstr "System"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:208
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:209
 #, kde-format
 msgctxt "user denotes this as user-scoped flatpak repo"
 msgid "%1 (user)"
 msgstr "%1 (użytkownik)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:818
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:819
 #, kde-format
 msgid "Local bundle"
 msgstr "Lokalny pęk"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1971
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1986
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:864
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "Zniekształcony adres url appstream ”%1”"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2085
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2100
 #, kde-format
 msgid "Source “%1” already exists"
 msgstr "Źródło ”%1” już istnieje"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2102
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2117
 #, kde-format
 msgid "Failed to add source “%1”: %2"
 msgstr "Nie udało się dodać źródła ”%1”: %2"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2229
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2244
 #, kde-format
 msgid "There are no Flatpak sources."
 msgstr "Nie ma źródeł Flatpak."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2233
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2248
 #, kde-format
 msgid "Failed to load \"%1\" source"
 msgstr "Nie udało wczytać źródła \"%1\""

@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:02+0000\n"
-"PO-Revision-Date: 2026-11-26 06:39+0100\n"
+"POT-Creation-Date: 2026-12-18 01:06+0000\n"
+"PO-Revision-Date: 2026-12-17 06:11+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -510,39 +510,39 @@ msgctxt "Category"
 msgid "System"
 msgstr "სისტემა"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:208
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:209
 #, kde-format
 msgctxt "user denotes this as user-scoped flatpak repo"
 msgid "%1 (user)"
 msgstr "%1 (მომხმარებელი)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:818
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:819
 #, kde-format
 msgid "Local bundle"
 msgstr "ლოკალური პაკეტი"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1971
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1986
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:864
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "appstream-ის არასწორი URL \"%1\""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2085
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2100
 #, kde-format
 msgid "Source “%1” already exists"
 msgstr "წყარო \"%1\" უკვე არსებობს"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2102
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2117
 #, kde-format
 msgid "Failed to add source “%1”: %2"
 msgstr "წყაროს \"%1\" დამატების შეცდომა: %2"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2229
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2244
 #, kde-format
 msgid "There are no Flatpak sources."
 msgstr "FlatPak-ის წყარო არ არსებობს."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2233
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2248
 #, kde-format
 msgid "Failed to load \"%1\" source"
 msgstr "\"%1\"-ის წყაროს ჩატვირთვის შეცდომა"
@@ -963,7 +963,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info %1 is a flatpak id e.g. org.kde.krita"
 msgid "<icode>%1</icode>"
-msgstr ""
+msgstr "<icode>%1</icode>"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:470
 #, kde-kuit-format
@@ -971,7 +971,7 @@ msgctxt ""
 "@info %1 is an application name e.g. Krita, %2 is its flatpak id e.g. org."
 "kde.krita"
 msgid "<resource>%1</resource> (<icode>%2</icode>)"
-msgstr ""
+msgstr "<resource>%1</resource> (<icode>%2</icode>)"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:476
 #, kde-format
@@ -980,17 +980,7 @@ msgid "Replacement Available"
 msgstr "ხელმისაწვდომია შემცვლელი"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:478
-#, fuzzy, kde-kuit-format
-#| msgctxt ""
-#| "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
-#| "though)"
-#| msgid ""
-#| "<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace "
-#| "it with the supported version provided by <resource>%2</resource>?<nl/"
-#| "><nl/>Your settings and data will be automatically transferred to the new "
-#| "application.<nl/><nl/>If the old application is in your panel or "
-#| "Application Launcher favorites, you will need to remove it and manually "
-#| "add the new one there."
+#, kde-kuit-format
 msgctxt ""
 "@info %1 is an application e.g. “Krita (org.kde.krita)”, %2 is a flatpak id "
 "e.g. org.kde.krita"
@@ -1001,11 +991,10 @@ msgid ""
 "application is in your panel or Application Launcher favorites, you will "
 "need to remove it and manually add the new one there."
 msgstr ""
-"<resource>%1</resource> განახლებებს აღარ იღებს.<nl/><nl/>ჩავანაცვლო ის "
-"მხარდაჭერილი ვერსიით, რომელსაც მოგაწოდებთ ID <resource>%2</resource>?<nl/"
-"><nl/>თქვენი პარამეტრები და მონაცემები ახალ აპლიკაციას გადაეცემა.<nl/><nl/"
-">თუ ძველი პანელი თქვენს პანელზე, ან აპლიკაციების გამშვების რჩეულებშია, ის "
-"იქიდან ხელით უნდა წაშალოთ."
+"%1 განახლებებს აღარ იღებს.<nl/><nl/>ჩავანაცვლო ის მხარდაჭერილი ვერსიით, "
+"რომელსაც მოგაწოდებთ ID <icode>%2</icode>?<nl/><nl/>თქვენი პარამეტრები და "
+"მონაცემები ახალ აპლიკაციას გადაეცემა.<nl/><nl/>თუ ძველი პანელი თქვენს "
+"პანელზე, ან აპლიკაციების გამშვების რჩეულებშია, ის იქიდან ხელით უნდა წაშალოთ."
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:486
 #, kde-format
@@ -1023,6 +1012,9 @@ msgid ""
 "><message>%2</message><nl/><nl/>Your settings and data will be kept.<nl/><nl/"
 ">Remove the application now?"
 msgstr ""
+"%1 განახლებებს აღარ იღებს.<nl/><nl/>შეტყობინება მისი რეპოზიტორიიდან:<nl/"
+"><message>%2</message><nl/><nl/>თქვენი პარამეტრები და მონაცემები "
+"შენარჩუნებული იქნება.<nl/><nl/>გნებავთ აპლიკაციის ახლა წაშლა?"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:30
 #, kde-format

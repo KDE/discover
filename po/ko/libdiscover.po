@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:02+0000\n"
+"POT-Creation-Date: 2026-12-18 01:06+0000\n"
 "PO-Revision-Date: 2026-11-21 23:34+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -509,39 +509,39 @@ msgctxt "Category"
 msgid "System"
 msgstr "시스템"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:208
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:209
 #, kde-format
 msgctxt "user denotes this as user-scoped flatpak repo"
 msgid "%1 (user)"
 msgstr "%1(사용자)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:818
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:819
 #, kde-format
 msgid "Local bundle"
 msgstr "로컬 번들"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1971
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1986
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:864
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "잘못된 AppStream URL “%1”"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2085
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2100
 #, kde-format
 msgid "Source “%1” already exists"
 msgstr "“%1” 원본이 이미 존재함"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2102
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2117
 #, kde-format
 msgid "Failed to add source “%1”: %2"
 msgstr "“%1” 원본을 추가할 수 없음: %2"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2229
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2244
 #, kde-format
 msgid "There are no Flatpak sources."
 msgstr "Flatpak 원본이 없습니다."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2233
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2248
 #, kde-format
 msgid "Failed to load \"%1\" source"
 msgstr "\"%1\" 원본을 불러올 수 없음"

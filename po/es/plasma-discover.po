@@ -10,14 +10,14 @@ msgstr ""
 "Project-Id-Version: plasma-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:29+0000\n"
-"PO-Revision-Date: 2026-12-12 18:13+0100\n"
+"PO-Revision-Date: 2026-12-17 15:12+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #: discover/bigscreen/qml/AppPage.qml:21
@@ -1961,12 +1961,10 @@ msgid "Settings"
 msgstr "Preferencias"
 
 #: discover/qml/SourcesPage.qml:98
-#, fuzzy, kde-format
-#| msgctxt "@action:button mark source as default"
-#| msgid "Make Default"
+#, kde-format
 msgctxt "@info:status this software backend is the default one"
 msgid "Default"
-msgstr "Hacer predeterminada"
+msgstr "Predeterminado"
 
 #: discover/qml/SourcesPage.qml:118
 #, kde-format
@@ -1987,11 +1985,10 @@ msgid "Missing Backends"
 msgstr "Motores ausentes"
 
 #: discover/qml/SourcesPage.qml:259
-#, fuzzy, kde-format
-#| msgid "Unable to load apps"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Unable to load sources"
-msgstr "No se pueden cargar aplicaciones"
+msgstr "No se pueden cargar las fuentes"
 
 #: discover/qml/SourcesPage.qml:264
 #, kde-format
@@ -2221,15 +2218,3 @@ msgstr "Tiempo desconocido desde la última actualización"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Cancelar"
-
-#~ msgctxt "@info this source is the default"
-#~ msgid "Default Source"
-#~ msgstr "Fuente predeterminada"
-
-#~ msgctxt "@info:tooltip rank repository higher"
-#~ msgid "Increase priority"
-#~ msgstr "Aumentar la prioridad"
-
-#~ msgctxt "@info:tooltip rank repository lower"
-#~ msgid "Decrease priority"
-#~ msgstr "Disminuir la prioridad"

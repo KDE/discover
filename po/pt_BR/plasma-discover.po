@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:29+0000\n"
-"PO-Revision-Date: 2026-12-12 07:07-0300\n"
+"PO-Revision-Date: 2026-12-17 07:29-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -1965,11 +1965,10 @@ msgid "Settings"
 msgstr "Configurações"
 
 #: discover/qml/SourcesPage.qml:98
-#, fuzzy, kde-format
-#| msgid "%1 (Default)"
+#, kde-format
 msgctxt "@info:status this software backend is the default one"
 msgid "Default"
-msgstr "%1 (Padrão)"
+msgstr "Padrão"
 
 #: discover/qml/SourcesPage.qml:118
 #, kde-format
@@ -1990,11 +1989,10 @@ msgid "Missing Backends"
 msgstr "Infraestruturas faltantes"
 
 #: discover/qml/SourcesPage.qml:259
-#, fuzzy, kde-format
-#| msgid "Unable to load apps"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Unable to load sources"
-msgstr "Não foi possível carregar os aplicativos"
+msgstr "Não foi possível carregar as fontes"
 
 #: discover/qml/SourcesPage.qml:264
 #, kde-format

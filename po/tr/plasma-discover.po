@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: extragear-sysadmin-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:29+0000\n"
-"PO-Revision-Date: 2026-12-12 17:36+0300\n"
+"PO-Revision-Date: 2026-12-17 21:04+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1960,12 +1960,10 @@ msgid "Settings"
 msgstr "Ayarlar"
 
 #: discover/qml/SourcesPage.qml:98
-#, fuzzy, kde-format
-#| msgctxt "@action:button mark source as default"
-#| msgid "Make Default"
+#, kde-format
 msgctxt "@info:status this software backend is the default one"
 msgid "Default"
-msgstr "Varsayılan Yap"
+msgstr "Varsayılan"
 
 #: discover/qml/SourcesPage.qml:118
 #, kde-format
@@ -1986,11 +1984,10 @@ msgid "Missing Backends"
 msgstr "Eksik Arka Uçlar"
 
 #: discover/qml/SourcesPage.qml:259
-#, fuzzy, kde-format
-#| msgid "Unable to load apps"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Unable to load sources"
-msgstr "Uygulamalar yüklenemiyor"
+msgstr "Kaynaklar yüklenemiyor"
 
 #: discover/qml/SourcesPage.qml:264
 #, kde-format

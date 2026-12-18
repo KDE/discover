@@ -10,15 +10,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libdiscover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:02+0000\n"
-"PO-Revision-Date: 2026-11-26 23:54+0100\n"
+"POT-Creation-Date: 2026-12-18 01:06+0000\n"
+"PO-Revision-Date: 2026-12-17 15:12+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -513,39 +513,39 @@ msgctxt "Category"
 msgid "System"
 msgstr "Sistema"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:208
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:209
 #, kde-format
 msgctxt "user denotes this as user-scoped flatpak repo"
 msgid "%1 (user)"
 msgstr "%1 (usuario)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:818
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:819
 #, kde-format
 msgid "Local bundle"
 msgstr "Paquete local"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1971
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1986
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:864
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "URL de «appstream» mal formada «%1»"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2085
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2100
 #, kde-format
 msgid "Source “%1” already exists"
 msgstr "La fuente «%1» ya existe"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2102
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2117
 #, kde-format
 msgid "Failed to add source “%1”: %2"
 msgstr "No se ha podido añadir la fuente «%1»: %2"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2229
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2244
 #, kde-format
 msgid "There are no Flatpak sources."
 msgstr "No hay fuentes Flatpak."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2233
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2248
 #, kde-format
 msgid "Failed to load \"%1\" source"
 msgstr "No se ha podido cargar la fuente «%1»"
@@ -969,7 +969,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info %1 is a flatpak id e.g. org.kde.krita"
 msgid "<icode>%1</icode>"
-msgstr ""
+msgstr "<icode>%1</icode>"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:470
 #, kde-kuit-format
@@ -977,7 +977,7 @@ msgctxt ""
 "@info %1 is an application name e.g. Krita, %2 is its flatpak id e.g. org."
 "kde.krita"
 msgid "<resource>%1</resource> (<icode>%2</icode>)"
-msgstr ""
+msgstr "<resource>%1</resource> (<icode>%2</icode>)"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:476
 #, kde-format
@@ -986,17 +986,7 @@ msgid "Replacement Available"
 msgstr "Sustitución disponible"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:478
-#, fuzzy, kde-kuit-format
-#| msgctxt ""
-#| "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
-#| "though)"
-#| msgid ""
-#| "<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace "
-#| "it with the supported version provided by <resource>%2</resource>?<nl/"
-#| "><nl/>Your settings and data will be automatically transferred to the new "
-#| "application.<nl/><nl/>If the old application is in your panel or "
-#| "Application Launcher favorites, you will need to remove it and manually "
-#| "add the new one there."
+#, kde-kuit-format
 msgctxt ""
 "@info %1 is an application e.g. “Krita (org.kde.krita)”, %2 is a flatpak id "
 "e.g. org.kde.krita"
@@ -1007,12 +997,12 @@ msgid ""
 "application is in your panel or Application Launcher favorites, you will "
 "need to remove it and manually add the new one there."
 msgstr ""
-"<resource>%1</resource> ha dejado de recibir actualizaciones.<nl/><nl/"
-">¿Desea sustituirla con la versión mantenida que proporciona <resource>%2</"
-"resource>?<nl/><nl/>Sus ajustes y sus datos se transferirán automáticamente "
-"a la nueva aplicación.<nl/><nl/>Si la aplicación antigua reside en el panel "
-"o en los favoritos del lanzador de aplicaciones, tendrá que eliminarla y "
-"volver a añadir la nueva manualmente a dichos lugares."
+"%1 ha dejado de recibir actualizaciones.<nl/><nl/>¿Desea sustituirla con la "
+"versión mantenida que proporciona <icode>%2</icode>?<nl/><nl/>Sus ajustes y "
+"sus datos se transferirán automáticamente a la nueva aplicación.<nl/><nl/>Si "
+"la aplicación antigua reside en el panel o en los favoritos del lanzador de "
+"aplicaciones, tendrá que eliminarla y volver a añadir la nueva manualmente a "
+"dichos lugares."
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:486
 #, kde-format
@@ -1030,6 +1020,9 @@ msgid ""
 "><message>%2</message><nl/><nl/>Your settings and data will be kept.<nl/><nl/"
 ">Remove the application now?"
 msgstr ""
+"%1 ha dejado de recibir actualizaciones.<nl/><nl/>Mensaje de su repositorio:"
+"<nl/><message>%2</message><nl/><nl/>Sus ajustes y sus datos se conservarán."
+"<nl/><nl/>¿Desea eliminar la aplicación ahora?"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:30
 #, kde-format
@@ -2915,54 +2908,3 @@ msgstr "Software del sistema"
 msgctxt "@item:inlistbox"
 msgid "Addons"
 msgstr "Complementos"
-
-#~ msgctxt ""
-#~ "@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)"
-#~ msgid ""
-#~ "<resource>%1</resource> is no longer receiving updates.<nl/><p>The reason "
-#~ "given is: <message>%2</message></p><nl/><p>Automatically remove it?</p>"
-#~ msgstr ""
-#~ "<resource>%1</resource> ha dejado de recibir actualizaciones.<nl/><p>El "
-#~ "motivo proporcionado es: <message>%2</message></p><nl/><p>¿Desea "
-#~ "eliminarla automáticamente?</p>"
-
-#~ msgid "Package management"
-#~ msgstr "Gestión de paquetes"
-
-#~ msgid "Loading, please wait..."
-#~ msgstr "Cargando. Espere…"
-
-#~ msgctxt "Root category name"
-#~ msgid "Alpine Linux packages"
-#~ msgstr "Paquetes de Alpine Linux"
-
-#~ msgctxt "Backend plugin display name"
-#~ msgid "Alpine APK"
-#~ msgstr "APK de Alpine"
-
-#~ msgid "Authorization denied"
-#~ msgstr "Autorización denegada"
-
-#~ msgid "Error: "
-#~ msgstr "Error: "
-
-#~ msgctxt "Adding repo"
-#~ msgid ""
-#~ "Enter Alpine repository URL, for example: http://dl-cdn.alpinelinux.org/"
-#~ "alpine/edge/testing/"
-#~ msgstr ""
-#~ "Introduzca la URL del repositorio de Alpine (por ejemplo, http://dl-cdn."
-#~ "alpinelinux.org/alpine/edge/testing/)"
-
-#~ msgid "Error: Authorization denied"
-#~ msgstr "Error: Autorización denegada"
-
-#~ msgid "Error"
-#~ msgstr "Error"
-
-#~ msgid "Failed to open APK database!"
-#~ msgstr "No se ha podido abrir la base de datos de APK."
-
-#~ msgid "Failed to get a list of packages to upgrade!"
-#~ msgstr ""
-#~ "No se ha podido obtener la lista de los paquetes que se deben renovar."

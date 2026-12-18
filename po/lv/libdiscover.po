@@ -8,8 +8,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:02+0000\n"
-"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"POT-Creation-Date: 2026-12-18 01:06+0000\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -512,39 +512,39 @@ msgctxt "Category"
 msgid "System"
 msgstr "Sistēma"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:208
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:209
 #, kde-format
 msgctxt "user denotes this as user-scoped flatpak repo"
 msgid "%1 (user)"
 msgstr "%1 (lietotājs)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:818
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:819
 #, kde-format
 msgid "Local bundle"
 msgstr "Vietējs komplekts"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1971
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1986
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:864
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "Nepareizi noformēts „AppStream“ URL „%1“"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2085
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2100
 #, kde-format
 msgid "Source “%1” already exists"
 msgstr "Avots „%1“ jau pastāv"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2102
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2117
 #, kde-format
 msgid "Failed to add source “%1”: %2"
 msgstr "Neizdevās pievienot avotu „%1“: %2"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2229
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2244
 #, kde-format
 msgid "There are no Flatpak sources."
 msgstr "Nav „Flatpak“ pakotņu avotu."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2233
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2248
 #, kde-format
 msgid "Failed to load \"%1\" source"
 msgstr "Neizdevās ielādēt „%1“ avotu"
@@ -656,13 +656,13 @@ msgstr "Var sazināties ar visām citām programmām un procesiem sistēmā"
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:893
 #, kde-format
 msgid "Remote Login Access"
-msgstr "Attālinātas ierakstīšanās piekļuve"
+msgstr "Attālās pieteikšanās piekļuve"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:894
 #, kde-format
 msgid "Can initiate remote login requests using the SSH protocol"
 msgstr ""
-"Var uzsākt attālinātas ierakstīšanās pieprasījumus, izmantojot SSH protokolu"
+"Var uzsākt attālās pieteikšanās pieprasījumus, izmantojot SSH protokolu"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:898
 #, kde-format
@@ -1085,7 +1085,7 @@ msgid ""
 "The remote %1 require that you accept their license:\n"
 " %2"
 msgstr ""
-"Attālinātais %1 pieprasa piekrišanu licencei:\n"
+"Attālais repozitorijs %1 pieprasa piekrišanu licencei:\n"
 " %2"
 
 #: libdiscover/backends/FwupdBackend/FwupdSourcesBackend.cpp:41
@@ -1291,8 +1291,8 @@ msgid ""
 "The PackageKit background service stopped unexpectedly.<nl/></nl/>Please "
 "<link url='%1'>report this issue to %2</link>"
 msgstr ""
-"„PackageKit“ fona serviss negaidīti beidza darbu.<nl/></nl/>Ziņojiet <link "
-"url='%1'>par problēmu „%2“ veidotājiem</link>"
+"„PackageKit“ fona pakalpojums negaidīti beidza darbu.<nl/></nl/>Ziņojiet "
+"<link url='%1'>par problēmu „%2“ veidotājiem</link>"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:18
 #, kde-format
@@ -1707,7 +1707,7 @@ msgstr "Gaida…"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:210
 #, kde-format
 msgid "Refreshing Cache…"
-msgstr "Pārlādē kešatmiņu…"
+msgstr "Atsvaidzina kešatmiņu…"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:212
 #, kde-format
@@ -1886,7 +1886,7 @@ msgstr "Notiek datņu kopēšana…"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:297
 #, kde-format
 msgid "Currently refreshing the repository cache…"
-msgstr "Notiek krātuves kešatmiņas pārlādēšana…"
+msgstr "Notiek krātuves kešatmiņas atsvaidzināšana…"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:302
 #, kde-format
@@ -1935,7 +1935,7 @@ msgstr "Uzlabojums"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:336
 #, kde-format
 msgid "Normal"
-msgstr "Normāls"
+msgstr "Parasts"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:338
 #, kde-format
@@ -2409,8 +2409,7 @@ msgstr ""
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:529
 #, kde-format
 msgid "Missing remote ref for rebase operation. Please file a bug."
-msgstr ""
-"Trūkst attālinātas atsauces bāzes nomaiņas operācijai. Ziņojiet par kļūdu."
+msgstr "Trūkst attālās atsauces bāzes nomaiņas operācijai. Ziņojiet par kļūdu."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:547
 #, kde-format
@@ -2763,13 +2762,13 @@ msgstr "Pārbaudiet interneta savienojumu"
 #: libdiscover/resources/ResourcesModel.cpp:104
 #, kde-format
 msgid "Refresh"
-msgstr "Pārlādēt"
+msgstr "Atsvaidzināt"
 
 #: libdiscover/resources/ResourcesModel.cpp:392
 #, kde-format
 msgctxt "@info:status %1 is the name of a source of updates"
 msgid "Refreshing %1"
-msgstr "Pārlādē „%1“"
+msgstr "Atsvaidzina „%1“"
 
 #: libdiscover/resources/ResourcesProxyModel.cpp:561
 #, kde-format

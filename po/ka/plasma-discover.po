@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:29+0000\n"
-"PO-Revision-Date: 2026-12-12 06:56+0100\n"
+"PO-Revision-Date: 2026-12-17 06:11+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -1945,12 +1945,10 @@ msgid "Settings"
 msgstr "მორგება"
 
 #: discover/qml/SourcesPage.qml:98
-#, fuzzy, kde-format
-#| msgctxt "@action:button mark source as default"
-#| msgid "Make Default"
+#, kde-format
 msgctxt "@info:status this software backend is the default one"
 msgid "Default"
-msgstr "ნაგულისხმევად დაყენება"
+msgstr "ნაგულისხმევი"
 
 #: discover/qml/SourcesPage.qml:118
 #, kde-format
@@ -1971,11 +1969,10 @@ msgid "Missing Backends"
 msgstr "უკანაბოლოები ხელმიუწვდომელია"
 
 #: discover/qml/SourcesPage.qml:259
-#, fuzzy, kde-format
-#| msgid "Unable to load apps"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Unable to load sources"
-msgstr "აპლიკაციების ჩატვირთვის შეცდომა"
+msgstr "წყაროების ჩატვირთვა შეუძლებელია"
 
 #: discover/qml/SourcesPage.qml:264
 #, kde-format

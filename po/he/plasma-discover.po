@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: plasma-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:29+0000\n"
-"PO-Revision-Date: 2026-11-19 10:31+0200\n"
+"PO-Revision-Date: 2026-12-17 09:36+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -22,11 +22,9 @@ msgstr ""
 "X-Generator: Lokalize 26.08.3\n"
 
 #: discover/bigscreen/qml/AppPage.qml:21
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip for badge with update counts"
-#| msgid "Updates available"
+#, kde-format
 msgid "Update available"
-msgstr "יש עדכונים"
+msgstr "יש עדכון"
 
 #: discover/bigscreen/qml/AppPage.qml:22
 #, fuzzy, kde-format
@@ -195,7 +193,7 @@ msgstr ""
 #, kde-format
 msgctxt "%1 is a status such as Downloading, %2 is a percentage"
 msgid "%1 %2%"
-msgstr ""
+msgstr "%1 %2%"
 
 #: discover/bigscreen/qml/InstallButton.qml:30
 #, fuzzy, kde-format
@@ -287,7 +285,7 @@ msgstr "הגדרות"
 #, kde-format
 msgctxt "%1 is the current screenshot, %2 how many there are"
 msgid "%1 / %2"
-msgstr ""
+msgstr "%1 / %2"
 
 #: discover/bigscreen/qml/SearchPage.qml:28
 #, fuzzy, kde-format
@@ -331,13 +329,13 @@ msgstr[3] "יש עדכונים"
 #: discover/bigscreen/qml/SettingsPage.qml:38
 #, kde-format
 msgid "Look for new versions of your apps and system"
-msgstr ""
+msgstr "לחפש גרסאות חדשות של היישומים והמערכת שלך"
 
 #: discover/bigscreen/qml/SettingsPage.qml:48
 #, kde-format
 msgctxt "@title"
 msgid "Appearance"
-msgstr ""
+msgstr "מראה"
 
 #: discover/bigscreen/qml/StateBadge.qml:32
 #, fuzzy, kde-format
@@ -381,7 +379,7 @@ msgstr "אין עדכונים"
 #, kde-format
 msgctxt "@info:status %1 is a time"
 msgid "%1 left"
-msgstr ""
+msgstr "%1 נותרו"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:93
 #, fuzzy, kde-format
@@ -394,10 +392,10 @@ msgstr "טוען..."
 msgctxt "@info %2 is a size like 20 MB"
 msgid "1 update · %2"
 msgid_plural "%1 updates · %2"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "עדכון · %2"
+msgstr[1] "שני עדכונים · %2"
+msgstr[2] "%1 עדכונים · %2"
+msgstr[3] "%1 עדכונים · %2"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:108
 #, fuzzy, kde-format

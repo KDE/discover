@@ -507,7 +507,7 @@ msgstr "自动开始更新，无人值守模式"
 #: discover/main.cpp:46
 #, kde-format
 msgid "Interface to show: \"desktop\" or \"bigscreen\""
-msgstr ""
+msgstr "显示界面：“桌面”或“大屏幕”"
 
 #: discover/main.cpp:47
 #, kde-format
@@ -567,7 +567,7 @@ msgstr ""
 #: discover/main.cpp:168
 #, kde-format
 msgid "Unknown interface \"%1\", expected \"desktop\" or \"bigscreen\"."
-msgstr ""
+msgstr "未知界面“%1”，应为“桌面”或“大屏幕”。"
 
 #: discover/main.cpp:174
 #, kde-format
@@ -1908,12 +1908,10 @@ msgid "Settings"
 msgstr "设置"
 
 #: discover/qml/SourcesPage.qml:98
-#, fuzzy, kde-format
-#| msgctxt "@action:button mark source as default"
-#| msgid "Make Default"
+#, kde-format
 msgctxt "@info:status this software backend is the default one"
 msgid "Default"
-msgstr "设为默认"
+msgstr "默认"
 
 #: discover/qml/SourcesPage.qml:118
 #, kde-format
@@ -1934,11 +1932,10 @@ msgid "Missing Backends"
 msgstr "缺少后端程序"
 
 #: discover/qml/SourcesPage.qml:259
-#, fuzzy, kde-format
-#| msgid "Unable to load apps"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Unable to load sources"
-msgstr "无法加载应用"
+msgstr "无法加载软件源"
 
 #: discover/qml/SourcesPage.qml:264
 #, kde-format
@@ -2163,15 +2160,3 @@ msgstr "上次更新时间未知"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "取消"
-
-#~ msgctxt "@info this source is the default"
-#~ msgid "Default Source"
-#~ msgstr "默认来源"
-
-#~ msgctxt "@info:tooltip rank repository higher"
-#~ msgid "Increase priority"
-#~ msgstr "提高优先级"
-
-#~ msgctxt "@info:tooltip rank repository lower"
-#~ msgid "Decrease priority"
-#~ msgstr "降低优先级"
