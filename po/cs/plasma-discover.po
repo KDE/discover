@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:29+0000\n"
-"PO-Revision-Date: 2026-12-13 22:35+0100\n"
+"PO-Revision-Date: 2026-12-17 23:45+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -1964,12 +1964,10 @@ msgid "Settings"
 msgstr "Nastavení"
 
 #: discover/qml/SourcesPage.qml:98
-#, fuzzy, kde-format
-#| msgctxt "@action:button mark source as default"
-#| msgid "Make Default"
+#, kde-format
 msgctxt "@info:status this software backend is the default one"
 msgid "Default"
-msgstr "Nastavit jako výchozí"
+msgstr "Výchozí"
 
 #: discover/qml/SourcesPage.qml:118
 #, kde-format
@@ -1990,11 +1988,10 @@ msgid "Missing Backends"
 msgstr "Chybějící podpůrné vrstvy"
 
 #: discover/qml/SourcesPage.qml:259
-#, fuzzy, kde-format
-#| msgid "Unable to load apps"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Unable to load sources"
-msgstr "Aplikace nelze načíst"
+msgstr "Zdroje nelze načíst"
 
 #: discover/qml/SourcesPage.qml:264
 #, kde-format
