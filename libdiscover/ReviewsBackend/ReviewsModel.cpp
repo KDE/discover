@@ -230,10 +230,6 @@ bool ReviewsModel::canFetchMore(const QModelIndex & /*parent*/) const
 void ReviewsModel::markUseful(int row, bool useful)
 {
     Review *r = m_reviews[row].data();
-    if (r->usefulChoice() != None) {
-        return;
-    }
-
     const auto vote = useful ? Yes : No;
     r->setUsefulChoice(vote);
     persistVote(r->id(), vote);
