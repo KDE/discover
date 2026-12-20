@@ -57,6 +57,15 @@ Kirigami.ApplicationWindow {
         }
     }
 
+    Connections {
+        target: NetworkInformation
+        function onReachabilityChanged() {
+            if (NetworkInformation.reachability === NetworkInformation.Reachability.Online) {
+                connectionDialog.close();
+            }
+        }
+    }
+
     // This property is queried from C++, do not remove it
     readonly property string describeSources: feedbackLoader.item?.describeDataSources ?? ""
     Loader {
