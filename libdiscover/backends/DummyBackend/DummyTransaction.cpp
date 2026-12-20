@@ -13,8 +13,65 @@
 
 // #define TEST_PROCEED
 
-static int m_concurrentTransactions = 0;
-constexpr int MAX_CONCURRENT_TRANSACTIONS = 2;
+constexpr int MAX_CONCURRENT_TRANSACTIONS = 5;
+
+class OverseeTransactions : public QObject
+{
+public:
+    static OverseeTransactions *self()
+    {
+        static OverseeTransactions *m_self = nullptr;
+        if (!m_self) {
+            m_self = new OverseeTransactions;
+        }
+        return m_self;
+    }
+    int m_concurrentTransactions = 0;
+
+    void scheduleNext()
+    {
+        if (m_transactions.isEmpty()) {
+            return;
+        }
+
+        if (m_concurrentTransactions < MAX_CONCURRENT_TRANSACTIONS) {
+            auto x = m_transactions.takeFirst();
+            Q_ASSERT(x->status() == Transaction::QueuedStatus);
+
+            m_concurrentTransactions++;
+            x->iterateTransaction();
+        }
+    }
+
+    void scheduleTransaction(DummyTransaction *t)
+    {
+        t->setStatus(DummyTransaction::QueuedStatus);
+        m_transactions += t;
+        scheduleNext();
+    }
+
+    void transactionFinished(DummyTransaction *t)
+    {
+        m_concurrentTransactions--;
+        Q_ASSERT(!m_transactions.contains(t));
+        scheduleNext();
+    }
+
+    void cancel(DummyTransaction *t)
+    {
+        const int removed = m_transactions.removeAll(t);
+        Q_ASSERT(removed == 1 || t->status() == Transaction::DownloadingStatus);
+
+        const DummyTransaction::Status oldStatus = t->status();
+        t->setStatus(DummyTransaction::CancelledStatus);
+        if (oldStatus != DummyTransaction::QueuedStatus) {
+            scheduleNext();
+        }
+    }
+
+private:
+    QList<DummyTransaction *> m_transactions;
+};
 
 DummyTransaction::DummyTransaction(DummyResource *app, Role role)
     : DummyTransaction(app, {}, role)
@@ -27,20 +84,7 @@ DummyTransaction::DummyTransaction(DummyResource *app, const AddonList &addons, 
 {
     setCancellable(true);
 
-    considerStarting();
-}
-
-void DummyTransaction::considerStarting()
-{
-    // We can limit the concurrent jobs. Added to test the ProgressView with mixed statuses
-    if (m_concurrentTransactions < MAX_CONCURRENT_TRANSACTIONS) {
-        disconnect(OverseeTransactions::self(), &OverseeTransactions::transactionFinished, this, &DummyTransaction::considerStarting);
-        m_concurrentTransactions++;
-        iterateTransaction();
-    } else {
-        connect(OverseeTransactions::self(), &OverseeTransactions::transactionFinished, this, &DummyTransaction::considerStarting);
-        setStatus(QueuedStatus);
-    }
+    OverseeTransactions::self()->scheduleTransaction(this);
 }
 
 void DummyTransaction::iterateTransaction()
@@ -51,10 +95,10 @@ void DummyTransaction::iterateTransaction()
     if (progress() < 100) {
         setStatus(DownloadingStatus);
         setProgress(qBound(0, progress() + QRandomGenerator::global()->bounded(5), 100));
-        QTimer::singleShot(/*KRandom::random()%*/ 100, this, &DummyTransaction::iterateTransaction);
+        QTimer::singleShot(/*KRandom::random()%*/ 10, this, &DummyTransaction::iterateTransaction);
     } else if (status() == DownloadingStatus) {
         setStatus(CommittingStatus);
-        QTimer::singleShot(/*KRandom::random()%*/ 100, this, &DummyTransaction::iterateTransaction);
+        QTimer::singleShot(/*KRandom::random()%*/ 10, this, &DummyTransaction::iterateTransaction);
 #ifdef TEST_PROCEED
     } else if (resource()->name() == "Dummy 101") {
         Q_EMIT proceedRequest(QStringLiteral("yadda yadda"),
@@ -74,16 +118,12 @@ void DummyTransaction::proceed()
 void DummyTransaction::cancel()
 {
     m_iterate = false;
-
-    setStatus(CancelledStatus);
-    m_concurrentTransactions--;
-    Q_EMIT OverseeTransactions::self()->transactionFinished();
+    OverseeTransactions::self()->cancel(this);
 }
 
 void DummyTransaction::finishTransaction()
 {
-    m_concurrentTransactions--;
-    Q_EMIT OverseeTransactions::self()->transactionFinished();
+    OverseeTransactions::self()->transactionFinished(this);
     AbstractResource::State newState = AbstractResource::State::Broken;
     switch (role()) {
     case InstallRole:
@@ -97,7 +137,6 @@ void DummyTransaction::finishTransaction()
     m_app->setAddons(addons());
     m_app->setState(newState);
     setStatus(DoneStatus);
-    deleteLater();
 }
 
 #include "moc_DummyTransaction.cpp"
