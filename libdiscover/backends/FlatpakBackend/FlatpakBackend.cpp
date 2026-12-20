@@ -79,7 +79,8 @@ class ProgressCollector : public QObject
     Q_OBJECT
 public:
     ProgressCollector(FlatpakBackend *backend)
-        : m_backend(backend)
+        : QObject(backend)
+        , m_backend(backend)
     {
         connect(m_backend->m_updater, &StandardBackendUpdater::settingUpChanged, this, &ProgressCollector::progressChanged);
     }
@@ -98,12 +99,21 @@ public:
                     })) {
                     m_backend->loadLocalUpdates();
                 }
-                qDeleteAll(m_jobs);
-                m_jobs.clear();
-                Q_EMIT progressChanged();
+                finish();
             }
         });
         Q_EMIT progressChanged();
+    }
+
+    void stop()
+    {
+        for (auto *job : std::as_const(m_jobs)) {
+            job->cancel();
+        }
+        for (auto *job : std::as_const(m_jobs)) {
+            job->wait();
+        }
+        finish();
     }
 
     uint progress()
@@ -124,6 +134,13 @@ Q_SIGNALS:
     void progressChanged();
 
 private:
+    void finish()
+    {
+        qDeleteAll(m_jobs);
+        m_jobs.clear();
+        Q_EMIT progressChanged();
+    }
+
     uint m_lastProgress = 0;
     FlatpakBackend *const m_backend;
     QList<FlatpakRefreshAppstreamMetadataJob *> m_jobs;
@@ -385,6 +402,7 @@ FlatpakBackend::FlatpakBackend(QObject *parent)
 FlatpakBackend::~FlatpakBackend()
 {
     g_cancellable_cancel(m_cancellable);
+    m_collector->stop();
     if (!m_threadPool.waitForDone(200)) {
         qCDebug(LIBDISCOVER_BACKEND_FLATPAK_LOG) << "could not kill them all" << m_threadPool.activeThreadCount();
     }
