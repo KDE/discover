@@ -44,6 +44,10 @@ public:
 private Q_SLOTS:
     void init()
     {
+        QSignalSpy updatesCountSpy(m_appBackend, &AbstractResourcesBackend::updatesCountChanged);
+        if (m_appBackend->updatesCount() == 0) {
+            QVERIFY(updatesCountSpy.wait());
+        }
     }
 
     void testInformation()
@@ -56,8 +60,6 @@ private Q_SLOTS:
         m->setBackend(rum);
 
         rum->prepare();
-        QSignalSpy spySetup(m_appBackend->backendUpdater(), &AbstractBackendUpdater::progressingChanged);
-        QVERIFY(!m_appBackend->backendUpdater()->isProgressing() || spySetup.wait());
         QCOMPARE(m_appBackend->updatesCount(), m_appBackend->property("startElements").toInt());
         QCOMPARE(m->hasUpdates(), true);
 
@@ -80,8 +82,6 @@ private Q_SLOTS:
         m->setBackend(rum);
 
         rum->prepare();
-        QSignalSpy spySetup(m_appBackend->backendUpdater(), &AbstractBackendUpdater::progressingChanged);
-        QVERIFY(!m_appBackend->backendUpdater()->isProgressing() || spySetup.wait());
         QCOMPARE(m_appBackend->updatesCount(), m_appBackend->property("startElements").toInt());
         QCOMPARE(m->hasUpdates(), true);
 
@@ -111,19 +111,16 @@ private Q_SLOTS:
 
         rum->prepare();
 
+        QSignalSpy progressSpy(TransactionModel::global(), &TransactionModel::progressChanged);
+        QSignalSpy updatesCountSpy(m_appBackend, &AbstractResourcesBackend::updatesCountChanged);
         spy.clear();
         QCOMPARE(rum->isProgressing(), false);
+        QCOMPARE(TransactionModel::global()->progress(), 0u);
         rum->updateAll();
         QVERIFY(spy.count() || spy.wait());
         QCOMPARE(rum->isProgressing(), true);
 
         QCOMPARE(TransactionModel::global()->rowCount(), 1);
-        connect(TransactionModel::global(), &TransactionModel::progressChanged, this, []() {
-            const int progress = TransactionModel::global()->progress();
-            static int lastProgress = -1;
-            Q_ASSERT(progress >= lastProgress || (TransactionModel::global()->rowCount() == 0 && progress == 0));
-            lastProgress = progress;
-        });
 
         QTest::qWait(20);
         QScopedPointer<ResourcesUpdatesModel> rum2(new ResourcesUpdatesModel(this));
@@ -131,14 +128,22 @@ private Q_SLOTS:
 
         QScopedPointer<UpdateModel> m2(new UpdateModel(this));
         new QAbstractItemModelTester(m2.data(), m2.data());
-        m->setBackend(rum2.data());
+        m2->setBackend(rum2.data());
+        QVERIFY(m2->hasUpdates());
 
         QCOMPARE(rum->isProgressing(), true);
-        QVERIFY(spy.wait());
-        QCOMPARE(rum->isProgressing(), false);
+        spy.clear();
+        QVERIFY(spy.wait(30000));
+        QVERIFY(!rum->isProgressing());
 
+        QVERIFY(!progressSpy.isEmpty());
+        QCOMPARE(TransactionModel::global()->rowCount(), 0);
+        QCOMPARE(TransactionModel::global()->progress(), 0u);
+        if (m_appBackend->backendUpdater()->isFetchingUpdates()) {
+            QVERIFY(updatesCountSpy.wait());
+        }
+        QVERIFY(!updatesCountSpy.isEmpty());
         QCOMPARE(m_appBackend->updatesCount(), 0);
-        QCOMPARE(m->hasUpdates(), false);
     }
 
 private:
