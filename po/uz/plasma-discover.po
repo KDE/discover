@@ -1965,12 +1965,10 @@ msgid "Settings"
 msgstr "Sozlamalar"
 
 #: discover/qml/SourcesPage.qml:98
-#, fuzzy, kde-format
-#| msgctxt "@action:button mark source as default"
-#| msgid "Make Default"
+#, kde-format
 msgctxt "@info:status this software backend is the default one"
 msgid "Default"
-msgstr "Standart qiliş"
+msgstr "Standart"
 
 #: discover/qml/SourcesPage.qml:118
 #, kde-format
@@ -1991,11 +1989,10 @@ msgid "Missing Backends"
 msgstr "Yetişmayotgan tizimlar"
 
 #: discover/qml/SourcesPage.qml:259
-#, fuzzy, kde-format
-#| msgid "Unable to load apps"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Unable to load sources"
-msgstr "Ilovalarni yuklab bölmadi"
+msgstr "Manbalarni yuklab bölmadi"
 
 #: discover/qml/SourcesPage.qml:264
 #, kde-format

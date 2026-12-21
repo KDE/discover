@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: extragear-sysadmin-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 06:50+0000\n"
-"PO-Revision-Date: 2026-12-17 21:06+0300\n"
+"PO-Revision-Date: 2026-12-20 13:30+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -2376,14 +2376,14 @@ msgstr "İşletim Sistemi"
 msgid ""
 "rpm-ostree backend: Multiple booted deployments found. Please file a bug."
 msgstr ""
-"rpm-ostree arka ucu: Birden çok önyüklenmiş dağıtım bulundu. Lütfen bir hata "
-"bildirin."
+"rpm-ostree arka ucu: Birden çok ön yüklenmiş dağıtım bulundu. Lütfen bir "
+"hata bildirin."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:184
 #, kde-format
 msgid "rpm-ostree backend: No booted deployment found. Please file a bug."
 msgstr ""
-"rpm-ostree arka ucu: Bir önyüklenmiş dağıtım bulunamadı. Lütfen bir hata "
+"rpm-ostree arka ucu: Bir ön yüklenmiş dağıtım bulunamadı. Lütfen bir hata "
 "bildirin."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:371
@@ -2465,12 +2465,12 @@ msgstr "Fedora Projesi"
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:398
 #, kde-format
 msgid "Currently booted version (pinned)"
-msgstr "Geçerli önyüklenmiş sürüm (sabitlenmiş)"
+msgstr "Geçerli ön yüklenmiş sürüm (sabitlenmiş)"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:400
 #, kde-format
 msgid "Currently booted version"
-msgstr "Geçerli önyüklenmiş sürüm"
+msgstr "Geçerli ön yüklenmiş sürüm"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:403
 #, kde-format
