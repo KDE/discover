@@ -13,8 +13,13 @@ if(BUILD_DummyBackend)
     add_test(NAME packageArgument COMMAND Plasma::Discover --test "${CMAKE_CURRENT_SOURCE_DIR}/packageArgument.qml"
                                                            --local-filename "${CMAKE_CURRENT_SOURCE_DIR}/CMakeLists.txt")
     add_test(NAME updateandinstall COMMAND Plasma::Discover --test "${CMAKE_CURRENT_SOURCE_DIR}/updateandinstall.qml")
+    add_test(NAME restoreWindow COMMAND Plasma::Discover --test "${CMAKE_CURRENT_SOURCE_DIR}/restoreWindow.qml")
+    add_test(NAME restoreHeadless COMMAND Plasma::Discover --test "${CMAKE_CURRENT_SOURCE_DIR}/restoreHeadless.qml" --headless-update)
     set_tests_properties(toplevels install updateandinstall PROPERTIES
                          ENVIRONMENT DISCOVER_DUMMY_FAST_TRANSACTIONS=1)
+    set_tests_properties(restoreHeadless PROPERTIES
+                         ENVIRONMENT DISCOVER_DUMMY_FAST_TRANSACTIONS=1
+                         TIMEOUT 30)
 
 #   Just make sure they exit successfully
     add_test(NAME listbackends COMMAND Plasma::Discover --listbackends)
