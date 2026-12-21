@@ -447,12 +447,12 @@ public:
         // no-op, this is just observing
 
         setTotalAmount(Items, to_unsigned<qulonglong>(TransactionModel::global()->visibleTransactionCount()));
-        setPercent(to_unsigned<unsigned long>(TransactionModel::global()->progress()));
+        setPercent(TransactionModel::global()->progress());
         connect(TransactionModel::global(), &TransactionModel::lastTransactionFinished, this, &TransactionsJob::emitResult);
         connect(TransactionModel::global(), &TransactionModel::transactionAdded, this, &TransactionsJob::onTransactionAdded);
         connect(TransactionModel::global(), &TransactionModel::transactionRemoved, this, &TransactionsJob::onTransactionRemoved);
         connect(TransactionModel::global(), &TransactionModel::progressChanged, this, [this] {
-            setPercent(to_unsigned<unsigned long>(TransactionModel::global()->progress()));
+            setPercent(TransactionModel::global()->progress());
         });
         updateDescription();
     }
@@ -462,11 +462,11 @@ public:
         if (!newTransaction->isVisible()) {
             return;
         }
-        const auto oldAmount = totalAmount(Items);
         // Very unlikely to happen but let's be safe. We don't want to overflow.
-        Q_ASSERT(oldAmount < std::numeric_limits<qulonglong>::max());
-        const auto newAmount = oldAmount + 1;
-        setTotalAmount(Items, newAmount);
+        if (totalAmount(Items) == std::numeric_limits<qulonglong>::max()) {
+            return;
+        }
+        setTotalAmount(Items, totalAmount(Items) + 1);
     }
 
     void onTransactionRemoved(Transaction *transaction)
@@ -474,15 +474,11 @@ public:
         if (!transaction->isVisible()) {
             return;
         }
-        const auto oldAmount = totalAmount(Items);
-        // In an ideal world we'd not do subtractions on unsigned values as they could underflow. Unfortunately we deal
-        // with 64bit unsigned here, so doing a safe subtraction is difficult. Be assertive instead.
-        Q_ASSERT(oldAmount > 0);
-        // We get called with a single transaction. Subtract exactly one! Do not query the model again to avoid
-        // unexpectedly increasing the amount implicitly.
-        const auto newAmount = oldAmount - 1;
-        setProcessedAmount(Items, newAmount);
-
+        // Very unlikely to happen but let's be safe. We don't want to overflow.
+        if (processedAmount(Items) == std::numeric_limits<qulonglong>::max()) {
+            return;
+        }
+        setProcessedAmount(Items, processedAmount(Items) + 1);
         updateDescription();
     }
 

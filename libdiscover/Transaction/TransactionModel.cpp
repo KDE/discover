@@ -186,6 +186,11 @@ void TransactionModel::removeTransaction(Transaction *transaction)
 
     beginRemoveRows(QModelIndex(), index, index);
     m_transactions.removeAt(index);
+    if (m_transactions.isEmpty()) {
+        m_finishedTransactions = 0;
+    } else if (transaction->isVisible()) {
+        ++m_finishedTransactions;
+    }
     endRemoveRows();
 
     Q_EMIT transactionRemoved(transaction);
@@ -204,16 +209,17 @@ void TransactionModel::transactionChanged(Transaction *transaction, int role)
     Q_EMIT dataChanged(index, index, {role});
 }
 
-int TransactionModel::progress() const
+uint TransactionModel::progress() const
 {
-    int sum = 0;
-    int count = 0;
+    uint sum = m_finishedTransactions * 100;
+    uint count = m_finishedTransactions;
     for (const auto transaction : std::as_const(m_transactions)) {
-        if (transaction->isActive() && transaction->isVisible()) {
+        if (transaction->isVisible()) {
             sum += transaction->progress();
             ++count;
         }
     }
+
     return count == 0 ? 0 : sum / count;
 }
 

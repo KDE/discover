@@ -51,7 +51,7 @@ public:
     {
         return m_transactions.contains(transaction);
     }
-    int progress() const;
+    uint progress() const;
     bool hasActiveTransactions() const;
     QVector<Transaction *> transactions() const
     {
@@ -62,8 +62,14 @@ public:
 
     int visibleTransactionCount() const;
 
+    uint finishedTransactions() const
+    {
+        return m_finishedTransactions;
+    }
+
 private:
     QVector<Transaction *> m_transactions;
+    uint m_finishedTransactions = 0;
 
 Q_SIGNALS:
     void startingFirstTransaction();
