@@ -37,4 +37,4 @@ RuntimeDependencies:
 
 Options:
  require-passing-tests-on: ['@all']
- cmake-options: -DBUILD_RpmOstreeBackend=ON -DBUILD_HoloBackend=ON
+ cmake-options: -DBUILD_RpmOstreeBackend=ON -DBUILD_HoloBackend=ON -DBUILD_DummyBackend=ON
