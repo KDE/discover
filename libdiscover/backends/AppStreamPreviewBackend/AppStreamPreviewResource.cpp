@@ -224,3 +224,5 @@ QStringList AppStreamPreviewResource::topObjects() const
     static QStringList s_objects{QStringLiteral("qrc:/qml/AppStreamPreviewMessage.qml")};
     return s_objects;
 }
+
+#include "moc_AppStreamPreviewResource.cpp"

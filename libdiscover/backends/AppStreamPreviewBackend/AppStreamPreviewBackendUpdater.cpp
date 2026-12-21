@@ -82,3 +82,4 @@ bool AppStreamPreviewBackendUpdater::isFetchingUpdates() const
 void AppStreamPreviewBackendUpdater::start()
 {
 }
+#include "moc_AppStreamPreviewBackendUpdater.cpp"

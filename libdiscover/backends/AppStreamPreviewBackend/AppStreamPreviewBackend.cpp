@@ -103,3 +103,5 @@ void AppStreamPreviewBackend::checkForUpdates()
 }
 
 #include "AppStreamPreviewBackend.moc"
+
+#include "moc_AppStreamPreviewBackend.cpp"
