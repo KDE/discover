@@ -10,10 +10,17 @@
 #include <KRandom>
 #include <QDebug>
 #include <QTimer>
+#include <chrono>
 
 // #define TEST_PROCEED
 
 constexpr int MAX_CONCURRENT_TRANSACTIONS = 5;
+
+static std::chrono::milliseconds stepInterval()
+{
+    static const std::chrono::milliseconds interval(qEnvironmentVariableIsSet("DISCOVER_DUMMY_FAST_TRANSACTIONS") ? 1 : 10);
+    return interval;
+}
 
 class OverseeTransactions : public QObject
 {
@@ -59,12 +66,14 @@ public:
 
     void cancel(DummyTransaction *t)
     {
-        const int removed = m_transactions.removeAll(t);
-        Q_ASSERT(removed == 1 || t->status() == Transaction::DownloadingStatus);
+        if (t->status() >= Transaction::DoneStatus) {
+            return;
+        }
 
-        const DummyTransaction::Status oldStatus = t->status();
+        const bool wasQueued = m_transactions.removeAll(t) > 0;
         t->setStatus(DummyTransaction::CancelledStatus);
-        if (oldStatus != DummyTransaction::QueuedStatus) {
+        if (!wasQueued) {
+            m_concurrentTransactions--;
             scheduleNext();
         }
     }
@@ -95,10 +104,10 @@ void DummyTransaction::iterateTransaction()
     if (progress() < 100) {
         setStatus(DownloadingStatus);
         setProgress(qBound(0, progress() + QRandomGenerator::global()->bounded(5), 100));
-        QTimer::singleShot(/*KRandom::random()%*/ 10, this, &DummyTransaction::iterateTransaction);
+        QTimer::singleShot(stepInterval(), this, &DummyTransaction::iterateTransaction);
     } else if (status() == DownloadingStatus) {
         setStatus(CommittingStatus);
-        QTimer::singleShot(/*KRandom::random()%*/ 10, this, &DummyTransaction::iterateTransaction);
+        QTimer::singleShot(stepInterval(), this, &DummyTransaction::iterateTransaction);
 #ifdef TEST_PROCEED
     } else if (resource()->name() == "Dummy 101") {
         Q_EMIT proceedRequest(QStringLiteral("yadda yadda"),

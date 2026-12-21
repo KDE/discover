@@ -13,6 +13,8 @@ if(BUILD_DummyBackend)
     add_test(NAME packageArgument COMMAND Plasma::Discover --test "${CMAKE_CURRENT_SOURCE_DIR}/packageArgument.qml"
                                                            --local-filename "${CMAKE_CURRENT_SOURCE_DIR}/CMakeLists.txt")
     add_test(NAME updateandinstall COMMAND Plasma::Discover --test "${CMAKE_CURRENT_SOURCE_DIR}/updateandinstall.qml")
+    set_tests_properties(toplevels install updateandinstall PROPERTIES
+                         ENVIRONMENT DISCOVER_DUMMY_FAST_TRANSACTIONS=1)
 
 #   Just make sure they exit successfully
     add_test(NAME listbackends COMMAND Plasma::Discover --listbackends)

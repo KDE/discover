@@ -37,6 +37,7 @@ public:
     UpdateDummyTest(QObject *parent = nullptr)
         : QObject(parent)
     {
+        qputenv("DISCOVER_DUMMY_FAST_TRANSACTIONS", "1");
         m_model = new ResourcesModel(QStringLiteral("dummy-backend"), this);
         m_appBackend = backendByName(m_model, QStringLiteral("DummyBackend"));
     }

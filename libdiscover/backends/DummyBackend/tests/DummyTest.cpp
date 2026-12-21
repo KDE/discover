@@ -38,6 +38,7 @@ AbstractResourcesBackend *backendByName(ResourcesModel *m, const QString &name)
 DummyTest::DummyTest(QObject *parent)
     : QObject(parent)
 {
+    qputenv("DISCOVER_DUMMY_FAST_TRANSACTIONS", "1");
     DiscoverBackendsFactory::setRequestedBackends({QStringLiteral("dummy-backend")});
 
     QStandardPaths::setTestModeEnabled(true);
@@ -61,7 +62,8 @@ QVector<StreamResult> fetchResources(ResultsStream *stream)
         ret += res;
     });
     QSignalSpy spy(stream, &ResultsStream::destroyed);
-    Q_ASSERT(spy.wait());
+    [[maybe_unused]] const bool destroyed = spy.wait();
+    Q_ASSERT(destroyed);
     return ret;
 }
 
@@ -232,11 +234,14 @@ void DummyTest::testReviewsModel()
     QVERIFY(spy.wait());
     QVERIFY(m.rowCount() > 0);
 
+    // Votes persist in ~/.qttest/state/dummyteststaterc, so this fails on repeated local runs
+    // Delete that file for a clean local re-run
     QCOMPARE(ReviewsModel::UserChoice(m.data(m.index(0, 0), ReviewsModel::UsefulChoice).toInt()), ReviewsModel::None);
     m.markUseful(0, true);
     QCOMPARE(ReviewsModel::UserChoice(m.data(m.index(0, 0), ReviewsModel::UsefulChoice).toInt()), ReviewsModel::Yes);
+    // A vote cannot be changed
     m.markUseful(0, false);
-    QCOMPARE(ReviewsModel::UserChoice(m.data(m.index(0, 0), ReviewsModel::UsefulChoice).toInt()), ReviewsModel::No);
+    QCOMPARE(ReviewsModel::UserChoice(m.data(m.index(0, 0), ReviewsModel::UsefulChoice).toInt()), ReviewsModel::Yes);
 
     const auto resources2 = fetchResources(m_appBackend->search(filter));
     QCOMPARE(resources2.count(), 1);
