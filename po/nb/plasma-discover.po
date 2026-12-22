@@ -2354,21 +2354,3 @@ msgstr "Tid for sist oppdatering er ukjent"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Avbryt"
-
-#, fuzzy
-#~| msgid "Default Source"
-#~ msgctxt "@info this source is the default"
-#~ msgid "Default Source"
-#~ msgstr "Standardkilde:"
-
-#, fuzzy
-#~| msgid "Increase priority"
-#~ msgctxt "@info:tooltip rank repository higher"
-#~ msgid "Increase priority"
-#~ msgstr "Høyere prioritet"
-
-#, fuzzy
-#~| msgid "Decrease priority"
-#~ msgctxt "@info:tooltip rank repository lower"
-#~ msgid "Decrease priority"
-#~ msgstr "Lavere prioritet"
