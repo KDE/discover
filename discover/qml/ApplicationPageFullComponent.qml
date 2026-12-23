@@ -161,10 +161,18 @@ Kirigami.Padding {
                 }
 
                 InstallApplicationButton {
+                    id: installButton
                     application: fullComponent.application
                     buttonActiveFocusOnTab: true
                     availableFromOnlySingleSource: fullComponent.availableFromOnlySingleSource
                     hideInvokeButton: false
+                }
+
+                QQC2.Button {
+                    text: i18n("Update")
+                    icon.name: "software-updates-release"
+                    visible: fullComponent.application.state === Discover.AbstractResource.Upgradeable && !installButton.isActive
+                    onClicked: Discover.ResourcesModel.installApplication(fullComponent.application);
                 }
             }
         }

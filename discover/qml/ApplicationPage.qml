@@ -357,6 +357,31 @@ DiscoverPage {
                 onTriggered: topObjectsLayout.bindVisibility()
             }
 
+            Kirigami.InlineMessage {
+                Layout.fillWidth: true
+
+                text: i18nd("libdiscover", "New version available")
+                icon.name: "software-updates-release"
+                Discover.TransactionListener {
+                    id: listener
+                    resource: appInfo.application
+                }
+                visible: appInfo.application.state === Discover.AbstractResource.Upgradeable && !listener.isActive
+                Layout.bottomMargin: visible ? appInfo.padding : 0
+                Layout.preferredHeight: visible ? implicitHeight : 0
+                height: visible ? implicitHeight : 0
+
+                actions: [
+                    Kirigami.Action {
+                        text: i18nd("libdiscover", "Update")
+                        onTriggered: {
+                            Discover.ResourcesModel.installApplication(appInfo.application);
+                        }
+                    }
+                ]
+            }
+
+
             Repeater {
                 id: topObjectsRepeater
 
