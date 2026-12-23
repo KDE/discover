@@ -134,6 +134,25 @@ DiscoverPage {
         exclusive: true
     }
 
+    footer: Kirigami.InlineMessage {
+        text: i18n("New version available: %1", appInfo.application.upgradeText.split("\u009C")[0])
+        icon.name: "software-updates-release"
+        position: Kirigami.InlineMessage.Position.Footer
+        visible: appInfo.application.state === Discover.AbstractResource.Upgradeable && !transactionListener.isActive
+        Layout.bottomMargin: visible ? appInfo.padding : 0
+        Layout.preferredHeight: visible ? implicitHeight : 0
+        height: visible ? implicitHeight : 0
+
+        actions: [
+            Kirigami.Action {
+                text: i18nd("libdiscover", "Update")
+                onTriggered: {
+                    Discover.ResourcesModel.installApplication(appInfo.application);
+                }
+            }
+        ]
+    }
+
     Kirigami.Action {
         id: shareAction
         text: KI18n.i18nc("@action:button share a link to this app", "Share")
