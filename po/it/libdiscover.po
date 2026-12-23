@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: libmuon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 06:50+0000\n"
-"PO-Revision-Date: 2026-11-27 09:58+0100\n"
+"PO-Revision-Date: 2026-12-18 16:17+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -964,7 +964,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info %1 is a flatpak id e.g. org.kde.krita"
 msgid "<icode>%1</icode>"
-msgstr ""
+msgstr "<icode>%1</icode>"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:470
 #, kde-kuit-format
@@ -972,7 +972,7 @@ msgctxt ""
 "@info %1 is an application name e.g. Krita, %2 is its flatpak id e.g. org."
 "kde.krita"
 msgid "<resource>%1</resource> (<icode>%2</icode>)"
-msgstr ""
+msgstr "<resource>%1</resource> (<icode>%2</icode>)"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:476
 #, kde-format
@@ -981,17 +981,7 @@ msgid "Replacement Available"
 msgstr "Sostituzione disponibile"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:478
-#, fuzzy, kde-kuit-format
-#| msgctxt ""
-#| "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
-#| "though)"
-#| msgid ""
-#| "<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace "
-#| "it with the supported version provided by <resource>%2</resource>?<nl/"
-#| "><nl/>Your settings and data will be automatically transferred to the new "
-#| "application.<nl/><nl/>If the old application is in your panel or "
-#| "Application Launcher favorites, you will need to remove it and manually "
-#| "add the new one there."
+#, kde-kuit-format
 msgctxt ""
 "@info %1 is an application e.g. “Krita (org.kde.krita)”, %2 is a flatpak id "
 "e.g. org.kde.krita"
@@ -1002,12 +992,12 @@ msgid ""
 "application is in your panel or Application Launcher favorites, you will "
 "need to remove it and manually add the new one there."
 msgstr ""
-"<resource>%1</resource> non riceve più aggiornamenti.<nl/><nl/>Sostituiscilo "
-"con la versione supportata fornita da <resource>%2</resource>?<nl/><nl/>Le "
-"tue impostazioni e i tuoi dati saranno trasferiti alla nuova applicazione."
-"<nl/><nl/>Se la vecchia applicazione è presente nel pannello o nei preferiti "
-"di Avviatore applicazioni, dovrai rimuoverla e aggiungere manualmente la "
-"nuova."
+"%1 non riceve più aggiornamenti.<nl/><nl/>Vuoi sostituirlo con la versione "
+"supportata fornita da <icode>%2</icode>?<nl/><nl/>Le tue impostazioni e i "
+"tuoi dati saranno trasferiti automaticamente alla nuova applicazione.<nl/"
+"><nl/>Se la vecchia applicazione si trova nel pannello o tra i preferiti "
+"dell'avviatore delle applicazioni, dovrai rimuoverla e aggiungere "
+"manualmente quella nuova al suo posto."
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:486
 #, kde-format
@@ -1025,6 +1015,9 @@ msgid ""
 "><message>%2</message><nl/><nl/>Your settings and data will be kept.<nl/><nl/"
 ">Remove the application now?"
 msgstr ""
+"%1 non riceve più aggiornamenti.<nl/><nl/>Messaggio dal relativo deposito:"
+"<nl/><message>%2</message><nl/><nl/>Le impostazioni e i dati saranno "
+"conservati.<nl/><nl/>Vuoi rimuovere l'applicazione ora?"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:30
 #, kde-format

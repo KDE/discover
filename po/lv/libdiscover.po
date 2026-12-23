@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 06:50+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-20 10:32+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -903,12 +903,13 @@ msgid ""
 "To remove this repository, the following applications must be uninstalled:"
 "<ul><li>%1</li></ul>"
 msgstr ""
-"Lai noņemtu šo krātuvi, ir jāatinstalē šīs programmas: <ul><li>%1</li></ul>"
+"Lai noņemtu šo repozitoriju, ir jāatinstalē šīs programmas: <ul><li>%1</li></"
+"ul>"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:315
 #, kde-format
 msgid "Failed to remove %1 remote repository: %2"
-msgstr "Neizdevās noņemt %1 attālināto krātuvi: %2"
+msgstr "Neizdevās noņemt %1 attālo repozitoriju: %2"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:319
 #, kde-format
@@ -954,7 +955,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info %1 is a flatpak id e.g. org.kde.krita"
 msgid "<icode>%1</icode>"
-msgstr ""
+msgstr "<icode>%1</icode>"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:470
 #, kde-kuit-format
@@ -962,7 +963,7 @@ msgctxt ""
 "@info %1 is an application name e.g. Krita, %2 is its flatpak id e.g. org."
 "kde.krita"
 msgid "<resource>%1</resource> (<icode>%2</icode>)"
-msgstr ""
+msgstr "<resource>%1</resource> (<icode>%2</icode>)"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:476
 #, kde-format
@@ -971,17 +972,7 @@ msgid "Replacement Available"
 msgstr "Pieejams aizstājējs"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:478
-#, fuzzy, kde-kuit-format
-#| msgctxt ""
-#| "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
-#| "though)"
-#| msgid ""
-#| "<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace "
-#| "it with the supported version provided by <resource>%2</resource>?<nl/"
-#| "><nl/>Your settings and data will be automatically transferred to the new "
-#| "application.<nl/><nl/>If the old application is in your panel or "
-#| "Application Launcher favorites, you will need to remove it and manually "
-#| "add the new one there."
+#, kde-kuit-format
 msgctxt ""
 "@info %1 is an application e.g. “Krita (org.kde.krita)”, %2 is a flatpak id "
 "e.g. org.kde.krita"
@@ -992,12 +983,11 @@ msgid ""
 "application is in your panel or Application Launcher favorites, you will "
 "need to remove it and manually add the new one there."
 msgstr ""
-"<resource>%1</resource> vairs nesaņem atjauninājumus.<nl/><nl/>Vai to "
-"aizstāt ar atbalstītu versiju, ko nodrošina <resource>%2</resource>?<nl/><nl/"
-">Jūsu iestatījumi un dati tiks automātiski pārsūtīti uz jauno "
-"lietojumprogrammu.<nl/><nl/>Ja vecā lietojumprogramma atrodas panelī vai "
-"starp programmu palaidēja izlases vienumiem, tā būs manuāli jānoņem un "
-"jāpievieno jaunā."
+"%1 vairs nesaņem atjauninājumus.<nl/><nl/>Vai to aizstāt ar atbalstītu "
+"versiju, ko nodrošina <icode>%2</icode>?<nl/><nl/>Jūsu iestatījumi un dati "
+"tiks automātiski pārsūtīti uz jauno lietojumprogrammu.<nl/><nl/>Ja vecā "
+"lietojumprogramma atrodas panelī vai starp programmu palaidēja izlases "
+"vienumiem, tā būs manuāli jānoņem un jāpievieno jaunā."
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:486
 #, kde-format
@@ -1015,6 +1005,9 @@ msgid ""
 "><message>%2</message><nl/><nl/>Your settings and data will be kept.<nl/><nl/"
 ">Remove the application now?"
 msgstr ""
+"%1 vairs nesaņem atjauninājumus.<nl/><nl/>Tās repozitorija ziņojums:<nl/"
+"><message>%2</message><nl/><nl/>Jūsu iestatījumi un dati tiks saglabāti.<nl/"
+"><nl/>Vai noņemt lietojumprogrammu tagad?"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:30
 #, kde-format
@@ -1096,7 +1089,7 @@ msgstr "Pārskatīt EULA"
 #: libdiscover/backends/FwupdBackend/FwupdSourcesBackend.cpp:139
 #, kde-format
 msgid "Could not enable remote %1: %2"
-msgstr "Neizdevās ieslēgt attālināto %1: %2"
+msgstr "Neizdevās ieslēgt attālo %1: %2"
 
 #: libdiscover/backends/HoloBackend/HoloBackend.cpp:71
 #, kde-format
@@ -1392,7 +1385,7 @@ msgstr "Kešatmiņa nav pieejama"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:59
 #, kde-format
 msgid "Cannot find repository"
-msgstr "Neizdodas atrast krātuvi"
+msgstr "Neizdodas atrast repozitoriju"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:61
 #, kde-format
@@ -1437,7 +1430,7 @@ msgstr "Nav atjaunināmu pakotņu"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:77
 #, kde-format
 msgid "Cannot write repo config"
-msgstr "Neizdodas ierakstīt krātuves konfigurāciju"
+msgstr "Neizdodas ierakstīt repozitorija konfigurāciju"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:79
 #, kde-format
@@ -1462,7 +1455,7 @@ msgstr "Neizdodas ieinstalēt avota pakotni"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:87
 #, kde-format
 msgid "Repo configuration error"
-msgstr "Krātuves konfigurācijas kļūda"
+msgstr "Repozitorija konfigurācijas kļūda"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:89
 #, kde-format
@@ -1482,7 +1475,7 @@ msgstr "Atrasts pakotnes konflikts"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:95
 #, kde-format
 msgid "Repo not available"
-msgstr "Krātuve nav pieejama"
+msgstr "Repozitorijs nav pieejams"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:97
 #, kde-format
@@ -1547,12 +1540,12 @@ msgstr "Atjauninājums nav atrasts"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:121
 #, kde-format
 msgid "Cannot install from unsigned repo"
-msgstr "Neizdodas instalēt no neparakstītas krātuves"
+msgstr "Neizdodas instalēt no neparakstīta repozitorija"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:123
 #, kde-format
 msgid "Cannot update from unsigned repo"
-msgstr "Neizdodas atjaunināt no neparakstītas krātuves"
+msgstr "Neizdodas atjaunināt no neparakstīta repozitorija"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:125
 #, kde-format
@@ -1567,7 +1560,7 @@ msgstr "Neizdodas iegūt vajadzīgos vienumus"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:129
 #, kde-format
 msgid "Cannot disable repository"
-msgstr "Neizdodas izslēgt krātuvi"
+msgstr "Neizdodas izslēgt repozitoriju"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:131
 #, kde-format
@@ -1886,7 +1879,7 @@ msgstr "Notiek datņu kopēšana…"
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:297
 #, kde-format
 msgid "Currently refreshing the repository cache…"
-msgstr "Notiek krātuves kešatmiņas atsvaidzināšana…"
+msgstr "Notiek repozitorija kešatmiņas atsvaidzināšana…"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:302
 #, kde-format
@@ -2178,7 +2171,7 @@ msgstr "Izdevējs:"
 #: libdiscover/backends/PackageKitBackend/PackageKitSourcesBackend.cpp:105
 #, kde-format
 msgid "Repository URL:"
-msgstr "Krātuves URL adrese:"
+msgstr "Repozitorija URL:"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:96
 #, kde-format
@@ -2290,7 +2283,7 @@ msgstr ""
 #: libdiscover/backends/PackageKitBackend/PKTransaction.cpp:344
 #, kde-format
 msgid "Missing signature for %1 in %2"
-msgstr "Trūkst paraksts pakotnei „%1“, kas atrodas krātuvē „%2“"
+msgstr "Trūkst paraksta pakotnei „%1“, kas atrodas repozitorijā „%2“"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:928
 #: libdiscover/backends/PackageKitBackend/PKTransaction.cpp:345

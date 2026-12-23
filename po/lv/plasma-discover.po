@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:29+0000\n"
-"PO-Revision-Date: 2026-12-13 10:39+0200\n"
+"PO-Revision-Date: 2026-12-20 10:32+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -449,7 +449,8 @@ msgstr "Pārliecinieties, ka ir instalēts „Snap“ atbalsts"
 msgid ""
 "The requested application could not be found in any available software "
 "repositories"
-msgstr "Pieprasīto programmu neizdevās atrast nevienā programmatūras krātuvē"
+msgstr ""
+"Pieprasīto programmu neizdevās atrast nevienā programmatūras repozitorijā"
 
 #: discover/DiscoverObject.cpp:424
 #, kde-kuit-format
@@ -622,7 +623,7 @@ msgstr "Atiestatīt"
 #, kde-format
 msgctxt "@title:window page title %1 is display name e.g. Flatpak"
 msgid "Add New %1 Repository"
-msgstr "Pievienot jaunu „%1“ krātuvi"
+msgstr "Pievienot jaunu „%1“ repozitoriju"
 
 #: discover/qml/AddSourceDialog.qml:46
 #, kde-format
@@ -1948,7 +1949,7 @@ msgstr "Ieslēgt šo avotu"
 #, kde-format
 msgctxt "@info;tooltip for button"
 msgid "Remove repository"
-msgstr "Noņemt krātuvi"
+msgstr "Noņemt repozitoriju"
 
 #: discover/qml/SourceDelegate.qml:119
 #, kde-format
@@ -1963,12 +1964,10 @@ msgid "Settings"
 msgstr "Iestatījumi"
 
 #: discover/qml/SourcesPage.qml:98
-#, fuzzy, kde-format
-#| msgctxt "@action:button mark source as default"
-#| msgid "Make Default"
+#, kde-format
 msgctxt "@info:status this software backend is the default one"
 msgid "Default"
-msgstr "Padarīt par noklusējumu"
+msgstr "Noklusējuma"
 
 #: discover/qml/SourcesPage.qml:118
 #, kde-format
@@ -1989,11 +1988,10 @@ msgid "Missing Backends"
 msgstr "Trūkst aizmugursistēmu"
 
 #: discover/qml/SourcesPage.qml:259
-#, fuzzy, kde-format
-#| msgid "Unable to load apps"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Unable to load sources"
-msgstr "Neizdodas ielādēt lietotnes"
+msgstr "Neizdodas ielādēt avotus"
 
 #: discover/qml/SourcesPage.qml:264
 #, kde-format

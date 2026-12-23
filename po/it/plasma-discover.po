@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: muon-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:29+0000\n"
-"PO-Revision-Date: 2026-12-09 07:08+0100\n"
+"PO-Revision-Date: 2026-12-18 14:37+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: discover/bigscreen/qml/AppPage.qml:21
 #, kde-format
@@ -528,7 +528,7 @@ msgstr "Avvia un aggiornamento automaticamente, senza interfaccia"
 #: discover/main.cpp:46
 #, kde-format
 msgid "Interface to show: \"desktop\" or \"bigscreen\""
-msgstr ""
+msgstr "Interfaccia da mostrare: «desktop» o «bigscreen»"
 
 #: discover/main.cpp:47
 #, kde-format
@@ -585,7 +585,7 @@ msgstr "smart2128vr@gmail.com"
 #: discover/main.cpp:168
 #, kde-format
 msgid "Unknown interface \"%1\", expected \"desktop\" or \"bigscreen\"."
-msgstr ""
+msgstr "Interfaccia «%1» sconosciuta; sono previste «desktop» o «bigscreen»."
 
 #: discover/main.cpp:174
 #, kde-format
@@ -1964,11 +1964,10 @@ msgid "Settings"
 msgstr "Impostazioni"
 
 #: discover/qml/SourcesPage.qml:98
-#, fuzzy, kde-format
-#| msgid "%1 (Default)"
+#, kde-format
 msgctxt "@info:status this software backend is the default one"
 msgid "Default"
-msgstr "%1 (Predefinito)"
+msgstr "Predefinito"
 
 #: discover/qml/SourcesPage.qml:118
 #, kde-format
@@ -1989,11 +1988,10 @@ msgid "Missing Backends"
 msgstr "Motori mancanti"
 
 #: discover/qml/SourcesPage.qml:259
-#, fuzzy, kde-format
-#| msgid "Unable to load apps"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Unable to load sources"
-msgstr "Impossibile caricare le applicazioni"
+msgstr "Impossibile caricare le fonti"
 
 #: discover/qml/SourcesPage.qml:264
 #, kde-format
