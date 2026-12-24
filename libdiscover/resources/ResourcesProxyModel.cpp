@@ -171,6 +171,7 @@ void ResourcesProxyModel::removeDuplicates(QVector<StreamResult> &resources)
         }
     }
 
+    QVector<AbstractResource *> resourcesToRemove;
     QHash<QString, QVector<StreamResult>::iterator> ids;
     for (auto it = resources.begin(); it != resources.end();) {
         const auto appstreamid = it->resource->appstreamId();
@@ -242,13 +243,19 @@ void ResourcesProxyModel::removeDuplicates(QVector<StreamResult> &resources)
                 it = resources.erase(it);
             }
         } else {
-            if (it->resource->backend() == currentApplicationBackend && it->resource->backend() != (**at).resource->backend()) {
-                **at = *it;
-                auto pos = index(*at - m_displayedResources.begin(), 0);
-                Q_EMIT dataChanged(pos, pos);
+            const auto storedResource = (*at)->resource;
+            if (it->resource->backend() == currentApplicationBackend && it->resource->backend() != storedResource->backend()
+                && !resourcesToRemove.contains(storedResource)) {
+                resourcesToRemove += storedResource;
+                ++it;
+            } else {
+                it = resources.erase(it);
             }
-            it = resources.erase(it);
         }
+    }
+
+    for (auto resource : std::as_const(resourcesToRemove)) {
+        removeResource(resource);
     }
 }
 
@@ -266,6 +273,9 @@ void ResourcesProxyModel::addResources(const QVector<StreamResult> &results)
     }
 
     if (!resultsCopy.isEmpty()) {
+        for (auto &result : resultsCopy) {
+            result.sortValue = roleToOrderedValue(result, m_sortRole);
+        }
         std::stable_sort(resultsCopy.begin(), resultsCopy.end(), [this](const auto &left, const auto &right) {
             return orderedLessThan(left, right);
         });
@@ -282,6 +292,9 @@ void ResourcesProxyModel::invalidateSorting()
     }
 
     beginResetModel();
+    for (auto &result : m_displayedResources) {
+        result.sortValue = roleToOrderedValue(result, m_sortRole);
+    }
     std::stable_sort(m_displayedResources.begin(), m_displayedResources.end(), [this](const auto &left, const auto &right) {
         return orderedLessThan(left, right);
     });
@@ -420,8 +433,9 @@ bool ResourcesProxyModel::orderedLessThan(const StreamResult &left, const Stream
     }
 
     for (const auto &[role, order] : sortFallbackChain) {
-        QVariant leftValue = roleToOrderedValue(left, role);
-        QVariant rightValue = roleToOrderedValue(right, role);
+        const bool stored = role == m_sortRole;
+        const QVariant leftValue = stored ? left.sortValue : roleToOrderedValue(left, role);
+        const QVariant rightValue = stored ? right.sortValue : roleToOrderedValue(right, role);
 
         if (leftValue == rightValue) {
             continue;
@@ -722,14 +736,20 @@ void ResourcesProxyModel::refreshResource(AbstractResource *resource, const QVec
     Q_ASSERT(idx.isValid());
     const auto roles = propertiesToRoles(properties);
     if (roles.contains(m_sortRole)) {
-        beginRemoveRows({}, row, row);
-        m_displayedResources.removeAt(row);
-        endRemoveRows();
+        const StreamResult current = m_displayedResources.at(row);
+        StreamResult updated = current;
+        updated.sortValue = roleToOrderedValue(updated, m_sortRole);
 
-        sortedInsertion({{resource, 0}});
-    } else {
-        Q_EMIT dataChanged(idx, idx, roles);
+        if (orderedLessThan(current, updated) || orderedLessThan(updated, current)) {
+            beginRemoveRows({}, row, row);
+            m_displayedResources.removeAt(row);
+            endRemoveRows();
+
+            sortedInsertion({updated});
+            return;
+        }
     }
+    Q_EMIT dataChanged(idx, idx, roles);
 }
 
 void ResourcesProxyModel::removeResource(AbstractResource *resource)

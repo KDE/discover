@@ -33,6 +33,8 @@ struct StreamResult {
 
     AbstractResource *resource = nullptr;
     uint sortScore = 0;
+    // Sort role value the row was last positioned by
+    QVariant sortValue;
 
     bool operator==(const StreamResult &other) const
     {
