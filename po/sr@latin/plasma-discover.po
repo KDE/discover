@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: plasma-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:29+0000\n"
-"PO-Revision-Date: 2026-12-13 15:12+0100\n"
+"PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
@@ -1981,12 +1981,10 @@ msgid "Settings"
 msgstr "Postavke"
 
 #: discover/qml/SourcesPage.qml:98
-#, fuzzy, kde-format
-#| msgctxt "@action:button mark source as default"
-#| msgid "Make Default"
+#, kde-format
 msgctxt "@info:status this software backend is the default one"
 msgid "Default"
-msgstr "Učini podrazumevanim"
+msgstr "Podrazumevani"
 
 #: discover/qml/SourcesPage.qml:118
 #, kde-format
@@ -2007,11 +2005,10 @@ msgid "Missing Backends"
 msgstr "Nedostajuće pozadine"
 
 #: discover/qml/SourcesPage.qml:259
-#, fuzzy, kde-format
-#| msgid "Unable to load apps"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Unable to load sources"
-msgstr "Ne mogu da učitam programe"
+msgstr "Ne mogu da učitam izvore"
 
 #: discover/qml/SourcesPage.qml:264
 #, kde-format
@@ -2243,15 +2240,3 @@ msgstr "Vreme poslednjeg ažuriranja nije poznato"
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Odustani"
-
-#~ msgctxt "@info this source is the default"
-#~ msgid "Default Source"
-#~ msgstr "Podrazumevani izvor"
-
-#~ msgctxt "@info:tooltip rank repository higher"
-#~ msgid "Increase priority"
-#~ msgstr "Povećaj prioritet"
-
-#~ msgctxt "@info:tooltip rank repository lower"
-#~ msgid "Decrease priority"
-#~ msgstr "Smanji prioritet"

@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: libdiscover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 06:50+0000\n"
-"PO-Revision-Date: 2026-12-11 18:18+0100\n"
+"PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -973,7 +973,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info %1 is a flatpak id e.g. org.kde.krita"
 msgid "<icode>%1</icode>"
-msgstr ""
+msgstr "<icode>%1</icode>"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:470
 #, kde-kuit-format
@@ -981,7 +981,7 @@ msgctxt ""
 "@info %1 is an application name e.g. Krita, %2 is its flatpak id e.g. org."
 "kde.krita"
 msgid "<resource>%1</resource> (<icode>%2</icode>)"
-msgstr ""
+msgstr "<resource>%1</resource> (<icode>%2</icode>)"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:476
 #, kde-format
@@ -990,17 +990,7 @@ msgid "Replacement Available"
 msgstr "Доступна замена"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:478
-#, fuzzy, kde-kuit-format
-#| msgctxt ""
-#| "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
-#| "though)"
-#| msgid ""
-#| "<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace "
-#| "it with the supported version provided by <resource>%2</resource>?<nl/"
-#| "><nl/>Your settings and data will be automatically transferred to the new "
-#| "application.<nl/><nl/>If the old application is in your panel or "
-#| "Application Launcher favorites, you will need to remove it and manually "
-#| "add the new one there."
+#, kde-kuit-format
 msgctxt ""
 "@info %1 is an application e.g. “Krita (org.kde.krita)”, %2 is a flatpak id "
 "e.g. org.kde.krita"
@@ -1011,11 +1001,11 @@ msgid ""
 "application is in your panel or Application Launcher favorites, you will "
 "need to remove it and manually add the new one there."
 msgstr ""
-"<resource>%1</resource> више не прима допуне.<nl/><nl/>Заменити га подржаним "
-"издањем које пружа <resource>%2</resource>?<nl/><nl/>Ваше поставке и подаци "
-"биће аутоматски пренесени у нови програм.<nl/><nl/>Ако је стари програм на "
-"вашем панелу или међу омиљенима у покретачу програма, мораћете да га "
-"уклоните и тамо ручно додате нови."
+"%1 више не прима допуне.<nl/><nl/>Заменити га подржаним издањем које пружа "
+"<icode>%2</icode>?<nl/><nl/>Ваше поставке и подаци биће аутоматски пренесени "
+"у нови програм.<nl/><nl/>Ако је стари програм на вашем панелу или међу "
+"омиљенима у покретачу програма, мораћете да га уклоните и тамо ручно додате "
+"нови."
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:486
 #, kde-format
@@ -1033,6 +1023,9 @@ msgid ""
 "><message>%2</message><nl/><nl/>Your settings and data will be kept.<nl/><nl/"
 ">Remove the application now?"
 msgstr ""
+"%1 више не прима допуне.<nl/><nl/>Порука из његове ризнице:<nl/><message>%2</"
+"message><nl/><nl/>Ваше поставке и подаци биће задржани.<nl/><nl/>Уклонити "
+"програм сада?"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:30
 #, kde-format
@@ -2900,12 +2893,3 @@ msgstr "Системски софтвер"
 msgctxt "@item:inlistbox"
 msgid "Addons"
 msgstr "Додаци"
-
-#~ msgctxt ""
-#~ "@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)"
-#~ msgid ""
-#~ "<resource>%1</resource> is no longer receiving updates.<nl/><p>The reason "
-#~ "given is: <message>%2</message></p><nl/><p>Automatically remove it?</p>"
-#~ msgstr ""
-#~ "<resource>%1</resource> више не прима допуне.<nl/><p>Наведени разлог: "
-#~ "<message>%2</message></p><nl/><p>Аутоматски га уклонити?</p>"

@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: libmuon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-20 06:50+0000\n"
-"PO-Revision-Date: 2026-10-16 15:27+0300\n"
+"PO-Revision-Date: 2026-12-23 23:41+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
@@ -591,11 +591,10 @@ msgid "All Files"
 msgstr "Όλα τα αρχεία"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:768
-#, fuzzy, kde-format
-#| msgid "Home"
+#, kde-format
 msgctxt "the user's home directory"
 msgid "Home"
-msgstr "Αρχική"
+msgstr "Προσωπικός φάκελος"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:770
 #, kde-format
@@ -873,6 +872,8 @@ msgstr ""
 msgctxt "@info:status"
 msgid "Failed to move data for <application>%1</application> to the trash: %2"
 msgstr ""
+"Αποτυχία μετακίνησης των δεδομένων της εφαρμογής <application>%1</"
+"application> στα απορρίμματα: %2"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1338
 #, kde-format
@@ -905,7 +906,8 @@ msgid ""
 "Makes it possible to easily install the applications listed in https://"
 "flathub.org"
 msgstr ""
-"Κάνει δυνατή, την εύκολη εγκατάσταση εφαρμογών από το https:// flathub.org "
+"Επιτρέπει την εύκολη εγκατάσταση των εφαρμογών που παρατίθενται στο https://"
+"flathub.org"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:175
 #, kde-format
@@ -975,7 +977,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info %1 is a flatpak id e.g. org.kde.krita"
 msgid "<icode>%1</icode>"
-msgstr ""
+msgstr "<icode>%1</icode>"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:470
 #, kde-kuit-format
@@ -983,7 +985,7 @@ msgctxt ""
 "@info %1 is an application name e.g. Krita, %2 is its flatpak id e.g. org."
 "kde.krita"
 msgid "<resource>%1</resource> (<icode>%2</icode>)"
-msgstr ""
+msgstr "<resource>%1</resource> (<icode>%2</icode>)"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:476
 #, kde-format
@@ -992,17 +994,7 @@ msgid "Replacement Available"
 msgstr "Διαθέσιμη Αντικατάσταση"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:478
-#, fuzzy, kde-kuit-format
-#| msgctxt ""
-#| "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
-#| "though)"
-#| msgid ""
-#| "<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace "
-#| "it with the supported version provided by <resource>%2</resource>?<nl/"
-#| "><nl/>Your settings and data will be automatically transferred to the new "
-#| "application.<nl/><nl/>If the old application is in your panel or "
-#| "Application Launcher favorites, you will need to remove it and manually "
-#| "add the new one there."
+#, kde-kuit-format
 msgctxt ""
 "@info %1 is an application e.g. “Krita (org.kde.krita)”, %2 is a flatpak id "
 "e.g. org.kde.krita"
@@ -1013,12 +1005,12 @@ msgid ""
 "application is in your panel or Application Launcher favorites, you will "
 "need to remove it and manually add the new one there."
 msgstr ""
-"Το <resource>%1</resource> δεν λαμβάνει πλέον ενημερώσεις.<nl/><nl/>Θέλετε "
-"να το αντικαταστήσετε με υποστηριζόμενη έκδοση που παρέχεται από το "
-"<resource>%2</resource>;<nl/><nl/>Οι ρυθμίσεις και τα δεδομένα σας "
-"μεταφέρονται αυτόματα στην νέα εφαρμογή.<nl/><nl/>Αν η παλιά εφαρμογή σου "
-"είναι στο πανέλ σου ή στα αγαπημένα του Εκκινητή Εφαρμογών, θα χρειαστεί να "
-"την αφαιρέσετε και να προσθέσετε ξανά."
+"Η εφαρμογή %1 δεν λαμβάνει πλέον ενημερώσεις.<nl/><nl/>Να αντικατασταθεί με "
+"την υποστηριζόμενη έκδοση που παρέχει το <icode>%2</icode>;<nl/><nl/>Οι "
+"ρυθμίσεις και τα δεδομένα σας θα μεταφερθούν αυτόματα στη νέα εφαρμογή.<nl/"
+"><nl/>Αν η παλιά εφαρμογή βρίσκεται στον πίνακα ή στα αγαπημένα του εκκινητή "
+"εφαρμογών, θα χρειαστεί να την αφαιρέσετε και να προσθέσετε εκεί τη νέα "
+"εφαρμογή χειροκίνητα."
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:486
 #, kde-format
@@ -1036,6 +1028,9 @@ msgid ""
 "><message>%2</message><nl/><nl/>Your settings and data will be kept.<nl/><nl/"
 ">Remove the application now?"
 msgstr ""
+"Η εφαρμογή %1 δεν λαμβάνει πλέον ενημερώσεις.<nl/><nl/>Μήνυμα από το "
+"αποθετήριό της:<nl/><message>%2</message><nl/><nl/>Οι ρυθμίσεις και τα "
+"δεδομένα σας θα διατηρηθούν.<nl/><nl/>Να αφαιρεθεί η εφαρμογή τώρα;"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:30
 #, kde-format
@@ -1130,8 +1125,7 @@ msgid "Holo"
 msgstr "Holo"
 
 #: libdiscover/backends/HoloBackend/HoloBackend.cpp:113
-#, fuzzy, kde-format
-#| msgid "SteamOS: Unable to query atomupd for SteamOS Updates..."
+#, kde-format
 msgctxt "%1 is the pretty name of the distro e.g. Holo or SteamOS"
 msgid "Holo: Unable to query atomupd for %1 Updates..."
 msgstr "Holo: Αδυναμία ελέγχου για ενημερώσεις του %1 μέσω του atomupd..."
@@ -1274,10 +1268,9 @@ msgstr ""
 "ενδεχόμενο αναβάθμισης σε υποστηριζόμενη έκδοση."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:968
-#, fuzzy, kde-format
-#| msgid "Cannot remove “%1”"
+#, kde-format
 msgid "Cannot install “%1”"
-msgstr "Αδυναμία αφαίρεσης \"%1\""
+msgstr "Αδυναμία εγκατάστασης του «%1»"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:978
 #, kde-format
@@ -2278,8 +2271,8 @@ msgid ""
 "The following packages will be removed by the update:<ul><li>%1</li></ul><br/"
 ">in order to install:<ul><li>%2</li></ul>"
 msgstr ""
-"Τα ακόλουθα πακέτα θα αφαιρεθούν με την ενημέρωση:<ul><li>%1</li></ul><br/ "
-">ώστε να εγκατασταθεί:<ul><li>%2</li></ul>"
+"Κατά την ενημέρωση θα αφαιρεθούν τα ακόλουθα πακέτα:<ul><li>%1</li></ul><br/"
+">για να εγκατασταθούν τα εξής:<ul><li>%2</li></ul>"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:735
 #, kde-kuit-format
@@ -2617,43 +2610,44 @@ msgstr "Άγνωστος τύπος συναλλαγής"
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:14
 #, kde-format
 msgid "Dialog"
-msgstr ""
+msgstr "Παράθυρο διαλόγου"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:22
 #, kde-format
 msgid "Log in to the <a href=\"https://login.ubuntu.com/\">Snap store</a>:"
 msgstr ""
+"Συνδεθείτε στο <a href=\"https://login.ubuntu.com/\">Κατάστημα Snap</a>:"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:29
 #, kde-format
 msgid "Username:"
-msgstr ""
+msgstr "Όνομα χρήστη:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, username)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:36
 #, kde-format
 msgid "Username"
-msgstr ""
+msgstr "Όνομα χρήστη"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:43
 #, kde-format
 msgid "Password:"
-msgstr ""
+msgstr "Κωδικός πρόσβασης:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, password)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:53
 #, kde-format
 msgid "Password"
-msgstr ""
+msgstr "Κωδικός πρόσβασης"
 
 #. i18n: ectx: property (text), widget (QLabel, otpLabel)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:60
 #, kde-format
 msgid "Two-Factor:"
-msgstr ""
+msgstr "Κωδικός ελέγχου ταυτότητας δύο παραγόντων:"
 
 #: libdiscover/backends/SnapBackend/qml/ChannelsButton.qml:22
 #, kde-format
@@ -2744,7 +2738,7 @@ msgstr "Δε βρέθηκαν συστατικά στα μεταδεδομένα
 #, kde-format
 msgctxt "Upgrade status: A system update that has to be downloaded again"
 msgid "Previous installation was incomplete, trying again"
-msgstr ""
+msgstr "Η προηγούμενη εγκατάσταση δεν ολοκληρώθηκε. Γίνεται νέα προσπάθεια"
 
 #: libdiscover/DiscoverBackendsFactory.cpp:128
 #, kde-format
