@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: libmuon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 03:02+0000\n"
-"PO-Revision-Date: 2026-10-16 15:27+0300\n"
+"PO-Revision-Date: 2026-12-24 00:01+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
@@ -138,7 +138,7 @@ msgstr "Αποτυχία λήψης λίστας πακέτων προς ανα�
 #, kde-format
 msgctxt "@info"
 msgid "This is a preview of an AppStream file"
-msgstr ""
+msgstr "Προεπισκόπηση αρχείου AppStream"
 
 #: libdiscover/backends/DummyBackend/dummy-backend-categories.xml:4
 #, kde-format
@@ -204,14 +204,10 @@ msgstr "Όλες οι Εφαρμογές"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:29
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:29
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Human-readable name for the Debian package section \"utils"
-#| "\""
-#| msgid "Utilities"
+#, kde-format
 msgctxt "Category"
 msgid "Utilities"
-msgstr "Βοηθήματα"
+msgstr "Εργαλεία"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:40
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:40
@@ -222,11 +218,7 @@ msgstr "Προσβασιμότητα"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:51
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:51
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Human-readable name for the Debian package section \"devel"
-#| "\""
-#| msgid "Development"
+#, kde-format
 msgctxt "Category"
 msgid "Development"
 msgstr "Ανάπτυξη"
@@ -282,14 +274,10 @@ msgstr "Εκπαίδευση"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:131
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:130
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Human-readable name for the Debian package section "
-#| "\"science\""
-#| msgid "Science"
+#, kde-format
 msgctxt "Category"
 msgid "Science & Math"
-msgstr "Επιστήμη"
+msgstr "Επιστήμη & Μαθηματικά"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:140
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:139
@@ -440,18 +428,17 @@ msgstr "Εξομοιωτές"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:334
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:333
-#, fuzzy, kde-format
-#| msgid "Launch"
+#, kde-format
 msgctxt "Category"
 msgid "Launchers"
-msgstr "Εκκίνηση"
+msgstr "Εκκινητές"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:343
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:342
 #, kde-format
 msgctxt "Category"
 msgid "Tools"
-msgstr ""
+msgstr "Εργαλεία"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:355
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:355
@@ -588,12 +575,10 @@ msgstr "Γραφείο"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:564
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:564
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Repair System"
+#, kde-format
 msgctxt "Category"
 msgid "System"
-msgstr "Επισκευή συστήματος"
+msgstr "Σύστημα"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:208
 #, kde-format
@@ -608,21 +593,19 @@ msgstr "Τοπικό πακέτο"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1963
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:852
-#, fuzzy, kde-format
-#| msgid "Malformed appstream url '%1'"
+#, kde-format
 msgid "Malformed appstream url “%1”"
-msgstr "Κακοδιατυπωμένο appstream url '%1'"
+msgstr "Μη έγκυρη διεύθυνση URL του AppStream «%1»"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2077
 #, kde-format
 msgid "Source “%1” already exists"
-msgstr ""
+msgstr "Η πηγή «%1» υπάρχει ήδη"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2094
-#, fuzzy, kde-format
-#| msgid "Failed to add source '%1': %2"
+#, kde-format
 msgid "Failed to add source “%1”: %2"
-msgstr "Αποτυχία προσθήκης πηγής '%1': %2"
+msgstr "Αποτυχία προσθήκης της πηγής «%1»: %2"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2221
 #, kde-format
@@ -656,10 +639,9 @@ msgstr "Άγνωστο"
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:524
 #: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:467
 #: libdiscover/backends/PackageKitBackend/PackageKitSourcesBackend.cpp:70
-#, fuzzy, kde-format
-#| msgid "Failed to start '%1': %2"
+#, kde-format
 msgid "Failed to start “%1”: %2"
-msgstr "Αποτυχία εκκίνησης '%1': %2"
+msgstr "Αποτυχία εκκίνησης του «%1»: %2"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:765
 #, kde-format
@@ -703,10 +685,9 @@ msgid "Sound system access"
 msgstr "Πρόσβαση στο σύστημα ήχου"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:878
-#, fuzzy, kde-format
-#| msgid "Can play audio"
+#, kde-format
 msgid "Can play and record audio"
-msgstr "Μπορεί να αναπαράγει ήχο"
+msgstr "Μπορεί να αναπαράγει και να καταγράφει ήχο"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:882
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1026
@@ -948,11 +929,13 @@ msgstr ""
 msgctxt "@info:status"
 msgid "Failed to move data for <application>%1</application> to the trash: %2"
 msgstr ""
+"Αποτυχία μετακίνησης των δεδομένων της εφαρμογής <application>%1</"
+"application> στα απορρίμματα: %2"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1138
 #, kde-format
 msgid "App Verified on %1 as shipped by its author %2"
-msgstr ""
+msgstr "Επαληθεύτηκε (%1) ότι η εφαρμογή διανέμεται από τον δημιουργό της, %2"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:98
 #, kde-format
@@ -987,10 +970,9 @@ msgid "Could not add the source %1"
 msgstr "Αδυναμία προσθήκης της πηγής %1"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:296
-#, fuzzy, kde-format
-#| msgid "Removing '%1'"
+#, kde-format
 msgid "Removing “%1”"
-msgstr "Αφαίρεση '%1'"
+msgstr "Αφαίρεση του «%1»"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:297
 #, kde-format
@@ -1022,10 +1004,9 @@ msgid "Enter a Flatpak repository URI (*.flatpakrepo):"
 msgstr "Δώστε το URI ενός αποθετηρίου Flatpak (*.flatpakrepo):"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:35
-#, fuzzy, kde-format
-#| msgid "Adding remote '%1' in %2 from %3"
+#, kde-format
 msgid "Adding remote “%1” in %2 from %3"
-msgstr "Προσθήκη απομακρυσμένου %1 στο %2 από %3"
+msgstr "Προσθήκη του απομακρυσμένου αποθετηρίου «%1» στο %2 από το %3"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:338
 #, kde-format
@@ -1034,6 +1015,8 @@ msgid ""
 "Cannot create transaction for “%1”:<nl/>%2<nl/><nl/>Please report this to <a "
 "href='%3'>%3</a>"
 msgstr ""
+"Αδυναμία δημιουργίας συναλλαγής για «%1»:<nl/>%2<nl/><nl/>Αναφέρετε το "
+"πρόβλημα στο <a href='%3'>%3</a>"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:424
 #, kde-format
@@ -1052,13 +1035,7 @@ msgid "Replacement Available"
 msgstr "Διαθέσιμη Αντικατάσταση"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:464
-#, fuzzy, kde-kuit-format
-#| msgctxt ""
-#| "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
-#| "though)"
-#| msgid ""
-#| "<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace "
-#| "it with the supported version provided by <resource>%2</resource>?"
+#, kde-kuit-format
 msgctxt ""
 "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
 "though)"
@@ -1070,9 +1047,12 @@ msgid ""
 "Launcher favorites, you will need to remove it and manually add the new one "
 "there."
 msgstr ""
-"Το <resource>%1</resource> δεν λαμβάνει πλέον ενημερώσεις.<nl/><nl/>Θέλετε "
-"να το αντικαταστήσετε με την υποστηριζόμενη έκδοση που παρέχεται από το "
-"<resource>%2</resource>;"
+"Η εφαρμογή <resource>%1</resource> δεν λαμβάνει πλέον ενημερώσεις.<nl/><nl/"
+">Να αντικατασταθεί με την υποστηριζόμενη έκδοση που παρέχει το <resource>%2</"
+"resource>;<nl/><nl/>Οι ρυθμίσεις και τα δεδομένα σας θα μεταφερθούν αυτόματα "
+"στη νέα εφαρμογή.<nl/><nl/>Αν η παλιά εφαρμογή βρίσκεται στον πίνακα ή στα "
+"αγαπημένα του εκκινητή εφαρμογών, θα χρειαστεί να την αφαιρέσετε και να "
+"προσθέσετε εκεί τη νέα εφαρμογή χειροκίνητα."
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:472
 #, kde-format
@@ -1115,15 +1095,16 @@ msgid "View Stable Version on %1"
 msgstr "Προβολή Σταθερής Έκδοσης στο %1"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:19
-#, fuzzy, kde-format
-#| msgid "%1 is not installed but it still has data present."
+#, kde-format
 msgid "%1 is not installed but it still has user data and settings present."
-msgstr "%1 δεν έχει εγκατασταθεί, αλλά εξακολουθεί να έχει δεδομένα."
+msgstr ""
+"Η εφαρμογή %1 δεν είναι εγκατεστημένη, αλλά εξακολουθούν να υπάρχουν "
+"δεδομένα χρήστη και ρυθμίσεις της."
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:45
 #, kde-format
 msgid "Move to Trash"
-msgstr ""
+msgstr "Μετακίνηση στα απορρίμματα"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:48
 #, kde-format
@@ -1176,16 +1157,13 @@ msgstr "SteamOS"
 #: libdiscover/backends/HoloBackend/HoloBackend.cpp:73
 #, kde-format
 msgid "Holo"
-msgstr ""
+msgstr "Holo"
 
 #: libdiscover/backends/HoloBackend/HoloBackend.cpp:113
-#, fuzzy, kde-format
-#| msgid "SteamOS: Unable to query atomupd for SteamOS Updates..."
+#, kde-format
 msgctxt "%1 is the pretty name of the distro e.g. Holo or SteamOS"
 msgid "Holo: Unable to query atomupd for %1 Updates..."
-msgstr ""
-"SteamOS: Δεν είναι δυνατή η υποβολή ερωτήματος στο atomupd για ενημερώσεις "
-"SteamOS..."
+msgstr "Holo: Αδυναμία ελέγχου για ενημερώσεις του %1 μέσω του atomupd..."
 
 #: libdiscover/backends/KNSBackend/KNSBackend.cpp:65
 #, kde-format
@@ -1295,7 +1273,7 @@ msgstr "Γραμματοσειρές"
 #, kde-format
 msgctxt "Category"
 msgid "Hardware Drivers"
-msgstr ""
+msgstr "Οδηγοί υλικού"
 
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:597
 #, kde-format
@@ -1325,10 +1303,9 @@ msgstr ""
 "ενδεχόμενο αναβάθμισης σε υποστηριζόμενη έκδοση."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:958
-#, fuzzy, kde-format
-#| msgid "Cannot remove '%1'"
+#, kde-format
 msgid "Cannot remove “%1”"
-msgstr "Αδυναμία αφαίρεσης '%1'"
+msgstr "Αδυναμία αφαίρεσης του «%1»"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1042
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:363
@@ -1364,6 +1341,8 @@ msgid ""
 "The PackageKit background service stopped unexpectedly.<nl/></nl/>Please "
 "<link url='%1'>report this issue to %2</link>"
 msgstr ""
+"Η υπηρεσία παρασκηνίου του PackageKit σταμάτησε απροσδόκητα.<nl/></nl/"
+">Παρακαλούμε <link url='%1'>αναφέρετε το πρόβλημα στο %2</link>"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:18
 #, kde-format
@@ -1713,46 +1692,40 @@ msgid "Unknown error %1."
 msgstr "Άγνωστο σφάλμα %1."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:169
-#, fuzzy, kde-format
-#| msgid "'%1' was changed and suggests to be restarted."
+#, kde-format
 msgid "“%1” was changed and suggests to be restarted."
-msgstr "το '%1' άλλαξε και συνίσταται η επανεκκίνησή του."
+msgstr "Το «%1» άλλαξε και συνιστάται η επανεκκίνησή του."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:171
-#, fuzzy, kde-format
-#| msgid "A change by '%1' suggests your session to be restarted."
+#, kde-format
 msgid "A change by “%1” suggests your session to be restarted."
-msgstr "Μια αλλαγή από το '%1' συνιστά την επανεκκίνηση της συνεδρίας σας."
+msgstr ""
+"Μετά από αλλαγή που έκανε το «%1», συνιστάται επανεκκίνηση της συνεδρίας σας."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:173
-#, fuzzy, kde-format
-#| msgid ""
-#| "'%1' was updated for security reasons, a restart of the session is "
-#| "recommended."
+#, kde-format
 msgid ""
 "“%1” was updated for security reasons, a restart of the session is "
 "recommended."
 msgstr ""
-"Το '%1' ενημερώθηκε για λόγους ασφαλείας, συνίσταται η επανεκκίνηση της "
+"Το «%1» ενημερώθηκε για λόγους ασφαλείας. Συνιστάται επανεκκίνηση της "
 "συνεδρίας."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:175
-#, fuzzy, kde-format
-#| msgid ""
-#| "'%1' was updated for security reasons, a restart of the system is "
-#| "recommended."
+#, kde-format
 msgid ""
 "“%1” was updated for security reasons, a restart of the system is "
 "recommended."
 msgstr ""
-"Το '%1' ενημερώθηκε για λόγους ασφαλείας, συνίσταται η επανεκκίνηση του "
+"Το «%1» ενημερώθηκε για λόγους ασφαλείας. Συνιστάται επανεκκίνηση του "
 "συστήματος."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:180
-#, fuzzy, kde-format
-#| msgid "A change by '%1' suggests your system to be restarted."
+#, kde-format
 msgid "A change by “%1” suggests your system to be restarted."
-msgstr "Μια αλλαγή από το '%1' συνιστά την επανεκκίνηση του συστήματός σας."
+msgstr ""
+"Μετά από αλλαγή που έκανε το «%1», συνιστάται επανεκκίνηση του συστήματός "
+"σας."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:188
 #, kde-format
@@ -2184,13 +2157,12 @@ msgid "Repair Failed"
 msgstr "Αποτυχία Επισκευής"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitNotifier.cpp:156
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid "%1<nl/>Please report this error to your distribution."
+#, kde-kuit-format
 msgctxt ""
 "@info %1 is an error message and %3 is the name of the operating system"
 msgid "%1<nl/>Please <link url='%2'>report this error to %3</link>."
-msgstr "%1<nl/>Παρακαλούμε αναφέρετε αυτό το σφάλμα στη διανομή σας."
+msgstr ""
+"%1<nl/>Παρακαλούμε <link url='%2'>αναφέρετε αυτό το σφάλμα στο %3</link>."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitNotifier.cpp:169
 #, kde-format
@@ -2229,7 +2201,7 @@ msgstr ", "
 #: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:358
 #, kde-format
 msgid "Software verified by %1"
-msgstr ""
+msgstr "Το λογισμικό επαληθεύτηκε από %1"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitResource.cpp:413
 #, kde-format
@@ -2314,22 +2286,17 @@ msgstr ""
 "διαθέσιμος."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:603
-#, fuzzy, kde-format
-#| msgid ""
-#| "This update cannot be completed as it would remove the following software "
-#| "which is critical to the system's operation:<nl/><ul><li>%1</li></ul><nl/"
-#| ">If you believe this is an error, please report it as a bug to the "
-#| "packagers of your distribution."
+#, kde-format
 msgid ""
 "This update cannot be completed as it would remove the following software "
 "which is critical to the system’s operation:<nl/><ul><li>%1</li></ul><nl/>If "
 "you believe this is an error, please report it as a bug to the packagers of "
 "your distribution."
 msgstr ""
-"Αυτή η ενημέρωση δεν μπορεί να ολοκληρωθεί, καθώς θα αφαιρούσε το ακόλουθο "
-"λογισμικό το οποίο είναι κρίσιμο για τη λειτουργία του συστήματος:<nl/"
-"><ul><li>%1</li></ul><nl/>Εάν πιστεύετε ότι πρόκειται για σφάλμα, αναφέρετέ "
-"το ως σφάλμα στους διαχειριστές του πακέτου διανομής σας."
+"Η ενημέρωση δεν μπορεί να ολοκληρωθεί, καθώς θα αφαιρούσε το ακόλουθο "
+"λογισμικό που είναι απαραίτητο για τη λειτουργία του συστήματος:<nl/><ul><li>"
+"%1</li></ul><nl/>Αν πιστεύετε ότι πρόκειται για σφάλμα, αναφέρετέ το στους "
+"υπεύθυνους για τη δημιουργία των πακέτων της διανομής σας."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:610
 #, kde-format
@@ -2353,15 +2320,12 @@ msgstr "%1:<nl/><nl/>%2"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:745
 #: libdiscover/backends/PackageKitBackend/PKTransaction.cpp:328
-#, fuzzy, kde-format
-#| msgid ""
-#| "Media Change of type '%1' is requested.\n"
-#| "%2"
+#, kde-format
 msgid ""
 "Media Change of type “%1” is requested.\n"
 "%2"
 msgstr ""
-"Ζητήθηκε αλλαγή μέσου τύπου '%1'.\n"
+"Ζητήθηκε αλλαγή μέσου τύπου «%1».\n"
 "%2"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitUpdater.cpp:778
@@ -2408,22 +2372,17 @@ msgstr ""
 "Χρονοσφραγίδα: %4\n"
 
 #: libdiscover/backends/PackageKitBackend/PKTransaction.cpp:202
-#, fuzzy, kde-format
-#| msgid ""
-#| "This action cannot be completed as it would remove the following software "
-#| "which is critical to the system's operation:<nl/><ul><li>%1</li></ul><nl/"
-#| ">If you believe this is an error, please report it as a bug to the "
-#| "packagers of your distribution."
+#, kde-format
 msgid ""
 "This action cannot be completed as it would remove the following software "
 "which is critical to the system’s operation:<nl/><ul><li>%1</li></ul><nl/>If "
 "you believe this is an error, please report it as a bug to the packagers of "
 "your distribution."
 msgstr ""
-"Αυτή η ενέργεια δεν μπορεί να ολοκληρωθεί, καθώς θα αφαιρούσε το ακόλουθο "
-"λογισμικό το οποίο είναι κρίσιμο για τη λειτουργία του συστήματος:<nl/"
-"><ul><li>%1</li></ul><nl/>Εάν πιστεύετε ότι πρόκειται για σφάλμα, αναφέρετέ "
-"το ως σφάλμα στους διαχειριστές του πακέτου διανομής σας."
+"Η ενέργεια δεν μπορεί να ολοκληρωθεί, καθώς θα αφαιρούσε το ακόλουθο "
+"λογισμικό που είναι απαραίτητο για τη λειτουργία του συστήματος:<nl/><ul><li>"
+"%1</li></ul><nl/>Αν πιστεύετε ότι πρόκειται για σφάλμα, αναφέρετέ το στους "
+"υπεύθυνους για τη δημιουργία των πακέτων της διανομής σας."
 
 #: libdiscover/backends/PackageKitBackend/PKTransaction.cpp:215
 #, kde-format
@@ -2472,21 +2431,19 @@ msgid "Operating System"
 msgstr "Λειτουργικό σύστημα"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:172
-#, fuzzy, kde-format
-#| msgid "rpm-ostree: Multiple booted deployments found. Please file a bug."
+#, kde-format
 msgid ""
 "rpm-ostree backend: Multiple booted deployments found. Please file a bug."
 msgstr ""
-"rpm-ostree: Βρέθηκαν πολλαπλά εκκινήσιμα deployments. Παρακαλώ υποβάλετε ένα "
-"σφάλμα."
+"Σύστημα υποστήριξης rpm-ostree: Βρέθηκαν περισσότερες από μία εκδόσεις του "
+"συστήματος από τις οποίες έγινε εκκίνηση. Υποβάλετε αναφορά σφάλματος."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:184
-#, fuzzy, kde-format
-#| msgid "rpm-ostree: No booted deployment found. Please file a bug."
+#, kde-format
 msgid "rpm-ostree backend: No booted deployment found. Please file a bug."
 msgstr ""
-"rpm-ostree: Δεν βρέθηκε εκκινήσιμη εγκατάσταση. Παρακαλώ καταθέστε ένα "
-"σφάλμα."
+"Σύστημα υποστήριξης rpm-ostree: Δεν βρέθηκε έκδοση του συστήματος από την "
+"οποία έγινε εκκίνηση. Υποβάλετε αναφορά σφάλματος."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:371
 #, kde-format
@@ -2515,9 +2472,7 @@ msgstr ""
 "καταθέστε ένα σφάλμα."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:547
-#, fuzzy, kde-format
-#| msgctxt "Category"
-#| msgid "Operating System"
+#, kde-format
 msgid "Operating System"
 msgstr "Λειτουργικό σύστημα"
 
@@ -2557,6 +2512,8 @@ msgctxt "@label OS updater message"
 msgid ""
 "<br/>This version is pinned and won’t be automatically removed on updates."
 msgstr ""
+"<br/>Αυτή η έκδοση έχει καρφιτσωθεί και δεν θα αφαιρεθεί αυτόματα κατά τις "
+"ενημερώσεις."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:358
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:371
@@ -2564,7 +2521,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label OS vendor"
 msgid "Fedora Project"
-msgstr ""
+msgstr "Έργο Fedora"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:398
 #, kde-format
@@ -2592,47 +2549,37 @@ msgid "Fallback version"
 msgstr "Έκδοση εφεδρείας"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:36
-#, fuzzy, kde-format
-#| msgid ""
-#| "rpm-ostree-backend: Error: No DBus interface provided. Please file a bug."
+#, kde-format
 msgid ""
 "rpm-ostree backend: Error: No DBus interface provided. Please file a bug."
 msgstr ""
-"rpm-ostree-backend: Σφάλμα: Δεν παρέχεται διεπαφή DBus. Παρακαλώ καταθέστε "
-"ένα σφάλμα."
+"Σφάλμα στο σύστημα υποστήριξης rpm-ostree: Δεν δόθηκε διεπαφή D-Bus. "
+"Υποβάλετε αναφορά σφάλματος."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:56
-#, fuzzy, kde-format
-#| msgid ""
-#| "rpm-ostree-backend: Error: Can not start a transaction for resource with "
-#| "an invalid format. Please file a bug."
+#, kde-format
 msgid ""
 "rpm-ostree backend: Error: Can not start a transaction for resource with an "
 "invalid format. Please file a bug."
 msgstr ""
-"rpm-ostree-backend: Σφάλμα: Δεν μπορώ να ξεκινήσω μια συναλλαγή με "
-"λανθασμένη μορφή πόρου. Παρακαλώ καταθέστε ένα σφάλμα."
+"Σφάλμα στο σύστημα υποστήριξης rpm-ostree: Δεν είναι δυνατή η έναρξη "
+"συναλλαγής για πόρο με μη έγκυρη μορφή. Υποβάλετε αναφορά σφάλματος."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:76
-#, fuzzy, kde-format
-#| msgid ""
-#| "rpm-ostree-backend: Error: Can not rebase to an empty ref. Please file a "
-#| "bug."
+#, kde-format
 msgid ""
 "rpm-ostree backend: Error: Can not rebase to an empty ref. Please file a bug."
 msgstr ""
-"rpm-ostree-backend: Σφάλμα: Δεν μπορώ να βασιστώ σε άδειο ref. Παρακαλώ "
-"καταθέστε ένα σφάλμα."
+"Σφάλμα στο σύστημα υποστήριξης rpm-ostree: Δεν είναι δυνατό το rebase σε "
+"κενό ref. Υποβάλετε αναφορά σφάλματος."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:94
-#, fuzzy, kde-format
-#| msgid ""
-#| "rpm-ostree-backend: Error: Unknown operation requested. Please file a bug."
+#, kde-format
 msgid ""
 "rpm-ostree backend: Error: Unknown operation requested. Please file a bug."
 msgstr ""
-"rpm-ostree-backend: Σφάλμα: Άγνωστη ζητούμενη λειτουργία. Παρακαλούμε "
-"καταθέστε ένα σφάλμα."
+"Σφάλμα στο σύστημα υποστήριξης rpm-ostree: Ζητήθηκε άγνωστη λειτουργία. "
+"Υποβάλετε αναφορά σφάλματος."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:156
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:179
@@ -2645,13 +2592,11 @@ msgstr ""
 "%1"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:240
-#, fuzzy, kde-format
-#| msgid ""
-#| "rpm-ostree-backend: Error: Unknown resource format. Please file a bug."
+#, kde-format
 msgid "rpm-ostree backend: Error: Unknown resource format. Please file a bug."
 msgstr ""
-"rpm-ostree-backend: Σφάλμα: Άγνωστη μορφή πόρου. Παρακαλούμε καταθέστε ένα "
-"σφάλμα."
+"Σφάλμα στο σύστημα υποστήριξης rpm-ostree: Άγνωστη μορφή πόρου. Υποβάλετε "
+"αναφορά σφάλματος."
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:362
 #, kde-format
@@ -2701,16 +2646,14 @@ msgid "Unknown transaction type"
 msgstr "Άγνωστος τύπος συναλλαγής"
 
 #: libdiscover/backends/SnapBackend/qml/ChannelsButton.qml:22
-#, fuzzy, kde-format
-#| msgid "Channels…"
+#, kde-format
 msgid "Channel: %1"
-msgstr "Κανάλια…"
+msgstr "Κανάλι: %1"
 
 #: libdiscover/backends/SnapBackend/qml/ChannelsButton.qml:31
-#, fuzzy, kde-format
-#| msgid "Channels…"
+#, kde-format
 msgid "Channels for %1"
-msgstr "Κανάλια…"
+msgstr "Κανάλια για %1"
 
 #: libdiscover/backends/SnapBackend/qml/ChannelsButton.qml:45
 #: libdiscover/backends/SnapBackend/SnapResource.cpp:384
@@ -2736,36 +2679,35 @@ msgstr "Snap"
 #: libdiscover/backends/SnapBackend/SnapResource.cpp:579
 #, kde-format
 msgid "Verified Publisher on snapcraft.io"
-msgstr ""
+msgstr "Επαληθευμένος εκδότης στο snapcraft.io"
 
 #: libdiscover/backends/SnapBackend/SnapResource.cpp:581
 #, kde-format
 msgid "Starred Publisher on snapcraft.io"
-msgstr ""
+msgstr "Αγαπημένος εκδότης στο snapcraft.io"
 
 #: libdiscover/backends/SnapBackend/SnapTransaction.cpp:57
-#, fuzzy, kde-format
-#| msgid ""
-#| "This Snap application is not compatible with security sandboxing and will "
-#| "have full access to this computer. Install it anyway?"
+#, kde-format
 msgid ""
 "This Snap application is not compatible with security sandboxing and will "
 "have full access to this system. Install it anyway?"
 msgstr ""
-"Αυτή η εφαρμογή Snap δεν είναι συμβατή με ασφαλές sandboxing και θα έχει "
-"πλήρη πρόσβαση στον υπολογιστή σας. Να εγκατασταθεί ούτως ή άλλως;"
+"Αυτή η εφαρμογή Snap δεν υποστηρίζει εκτέλεση σε απομονωμένο περιβάλλον "
+"ασφαλείας και θα έχει πλήρη πρόσβαση στο σύστημά σας. Να εγκατασταθεί ούτως "
+"ή άλλως;"
 
 #: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:149
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Failed to get appstream data for “%1”.<nl/><nl/>Error message: %2"
 msgstr ""
+"Αποτυχία λήψης δεδομένων AppStream για «%1».<nl/><nl/>Μήνυμα σφάλματος: %2"
 
 #: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:154
 #, kde-format
 msgctxt "@info:status"
 msgid "No appstream URLs found for target “%1”"
-msgstr ""
+msgstr "Δεν βρέθηκαν διευθύνσεις URL του AppStream για τον στόχο «%1»"
 
 #: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:165
 #, kde-kuit-format
@@ -2774,28 +2716,30 @@ msgid ""
 "Failed to fetch the updates from <a href='%1'>%1</a>.<nl/><nl/>Error "
 "message: %2"
 msgstr ""
+"Αποτυχία ανάκτησης ενημερώσεων από <a href='%1'>%1</a>.<nl/><nl/>Μήνυμα "
+"σφάλματος: %2"
 
 #: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:178
 #, kde-kuit-format
 msgctxt "@info:status"
 msgid "Failed to parse update metadata.<nl/><nl/>Error message: %1"
 msgstr ""
+"Αποτυχία ανάλυσης των μεταδεδομένων ενημέρωσης.<nl/><nl/>Μήνυμα σφάλματος: %1"
 
 #: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateBackend.cpp:187
 #, kde-format
 msgctxt "@info:status"
 msgid "No components found in appstream metadata for target “%1”"
 msgstr ""
+"Δεν βρέθηκαν συστατικά στα μεταδεδομένα του AppStream για τον στόχο «%1»"
 
 #: libdiscover/DiscoverBackendsFactory.cpp:128
-#, fuzzy, kde-format
-#| msgid ""
-#| "List all the backends we'll want to have loaded, separated by comma ','."
+#, kde-format
 msgid ""
 "List all the backends we’ll want to have loaded, separated by comma “,”."
 msgstr ""
-"Εμφάνιση όλων των backends που θα θέλαμε να φορτωθούν, χωρισμένα με κόμμα "
-"','."
+"Λίστα όλων των συστημάτων υποστήριξης που θα φορτωθούν, με διαχωριστικό το "
+"κόμμα «,»."
 
 #: libdiscover/resources/AbstractResource.cpp:113
 #, kde-format
@@ -2818,10 +2762,7 @@ msgid "Launch"
 msgstr "Εκκίνηση"
 
 #: libdiscover/resources/AbstractResource.cpp:270
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@info 'Refresh' is used as a noun here, and %1 is an app's version number"
-#| msgid "Refresh of version %1"
+#, kde-format
 msgctxt ""
 "@info 'Refresh' is used as a noun here. An app or runtime got updated "
 "without changing the user-facing version number %1"
@@ -2845,44 +2786,34 @@ msgid "Refresh"
 msgstr "Ανανέωση"
 
 #: libdiscover/resources/ResourcesModel.cpp:392
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@info 'Refresh' is used as a noun here, and %1 is an app's version number"
-#| msgid "Refresh of version %1"
+#, kde-format
 msgctxt "@info:status %1 is the name of a source of updates"
 msgid "Refreshing %1"
-msgstr "Ανανέωση της έκδοσης %1"
+msgstr "Ανανέωση της πηγής «%1»"
 
 #: libdiscover/resources/ResourcesProxyModel.cpp:561
-#, fuzzy, kde-format
-#| msgid "Applications"
+#, kde-format
 msgctxt "@label"
 msgid "Applications"
 msgstr "Εφαρμογές"
 
 #: libdiscover/resources/ResourcesProxyModel.cpp:563
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox"
-#| msgid "Addons"
+#, kde-format
 msgctxt "@label"
 msgid "Addons"
 msgstr "Πρόσθετα"
 
 #: libdiscover/resources/ResourcesProxyModel.cpp:565
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox"
-#| msgid "Application Support"
+#, kde-format
 msgctxt "@label"
 msgid "Application Support"
 msgstr "Υποστήριξη Εφαρμογών"
 
 #: libdiscover/resources/ResourcesProxyModel.cpp:567
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Repair System"
+#, kde-format
 msgctxt "@label"
 msgid "System"
-msgstr "Επισκευή συστήματος"
+msgstr "Σύστημα"
 
 #: libdiscover/resources/ResourcesProxyModel.cpp:809
 #, kde-format

@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: muon-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-15 15:59+0000\n"
-"PO-Revision-Date: 2026-10-16 15:34+0300\n"
+"PO-Revision-Date: 2026-12-24 00:00+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
@@ -408,6 +408,19 @@ msgid ""
 "url='%4'>the application’s website</link>.<nl/><nl/>Learn more at <link "
 "url='%5'>%5</link>."
 msgstr ""
+"Η εφαρμογή %1 χρησιμοποιεί μία ή περισσότερες άδειες που δεν έχουν "
+"πιστοποιηθεί ως άδειες «Ελεύθερου λογισμικού» ούτε από το <link "
+"url='%2'>Ίδρυμα Ελεύθερου Λογισμικού</link> ούτε από την <link "
+"url='%3'>Πρωτοβουλία Ανοικτού Κώδικα</link>. Συνεπώς, ενδέχεται να υπάρχουν "
+"περιορισμοί στην ελευθερία σας να τη χρησιμοποιείτε, να τη μελετάτε, να την "
+"τροποποιείτε και να τη διανέμετε.<nl/><nl/>Πριν χρησιμοποιήσετε το "
+"λογισμικό, διαβάστε το κείμενο της άδειας και βεβαιωθείτε ότι κατανοείτε "
+"τους περιορισμούς.<nl/><nl/>Αν η άδεια δεν επιτρέπει ούτε την ανάγνωση του "
+"πηγαίου κώδικα, βεβαιωθείτε ότι εμπιστεύεστε πλήρως τους δημιουργούς. Κανείς "
+"άλλος δεν μπορεί να ελέγξει την αξιοπιστία και την ασφάλεια του κώδικα ώστε "
+"να διαπιστώσει αν η εφαρμογή ενεργεί κρυφά εις βάρος σας. Ίσως βρείτε "
+"περισσότερες πληροφορίες στον <link url='%4'>ιστότοπο της εφαρμογής</link>."
+"<nl/><nl/>Μάθετε περισσότερα στο <link url='%5'>%5</link>."
 
 #: discover/qml/ApplicationPage.qml:86
 #, kde-kuit-format
@@ -423,6 +436,18 @@ msgid ""
 "trustworthiness and security of its code to ensure that it is not acting "
 "against you in hidden ways.<nl/><nl/>Learn more at <link url='%4'>%4</link>."
 msgstr ""
+"Η εφαρμογή %1 χρησιμοποιεί μία ή περισσότερες άδειες που δεν έχουν "
+"πιστοποιηθεί ως άδειες «Ελεύθερου λογισμικού» ούτε από το <link "
+"url='%2'>Ίδρυμα Ελεύθερου Λογισμικού</link> ούτε από την <link "
+"url='%3'>Πρωτοβουλία Ανοικτού Κώδικα</link>. Συνεπώς, ενδέχεται να υπάρχουν "
+"περιορισμοί στην ελευθερία σας να τη χρησιμοποιείτε, να τη μελετάτε, να την "
+"τροποποιείτε και να τη διανέμετε.<nl/><nl/>Πριν χρησιμοποιήσετε το "
+"λογισμικό, διαβάστε το κείμενο της άδειας και βεβαιωθείτε ότι κατανοείτε "
+"τους περιορισμούς.<nl/><nl/>Αν η άδεια δεν επιτρέπει ούτε την ανάγνωση του "
+"πηγαίου κώδικα, βεβαιωθείτε ότι εμπιστεύεστε πλήρως τους δημιουργούς. Κανείς "
+"άλλος δεν μπορεί να ελέγξει την αξιοπιστία και την ασφάλεια του κώδικα ώστε "
+"να διαπιστώσει αν η εφαρμογή ενεργεί κρυφά εις βάρος σας.<nl/><nl/>Μάθετε "
+"περισσότερα στο <link url='%4'>%4</link>."
 
 #: discover/qml/ApplicationPage.qml:95
 #, kde-kuit-format
@@ -568,11 +593,10 @@ msgstr "Επισκεφτείτε τον ιστότοπο  του έργου"
 #, kde-format
 msgctxt "@info text of a web URL"
 msgid "Donate to the project"
-msgstr ""
+msgstr "Κάντε δωρεά στο έργο"
 
 #: discover/qml/ApplicationPage.qml:631
-#, fuzzy, kde-format
-#| msgid "Report Bug"
+#, kde-format
 msgctxt "@info text of a web URL"
 msgid "Report a bug"
 msgstr "Αναφορά σφάλματος"
@@ -581,19 +605,19 @@ msgstr "Αναφορά σφάλματος"
 #, kde-format
 msgctxt "@info text of a web URL"
 msgid "Start contributing"
-msgstr ""
+msgstr "Αρχίστε να συνεισφέρετε"
 
 #: discover/qml/ApplicationPage.qml:651
 #, kde-format
 msgctxt "@info text of a web URL"
 msgid "Help with translations"
-msgstr ""
+msgstr "Βοηθήστε με τη μετάφραση"
 
 #: discover/qml/ApplicationPage.qml:661
 #, kde-format
 msgctxt "@info text of a web URL"
 msgid "Contact the developers"
-msgstr ""
+msgstr "Επικοινωνήστε με τους προγραμματιστές"
 
 #: discover/qml/ApplicationPage.qml:671
 #, fuzzy, kde-format
@@ -645,8 +669,7 @@ msgid "No ratings yet"
 msgstr "Δεν υπάρχουν, ακόμα, αξιολογήσεις"
 
 #: discover/qml/ApplicationPageFullComponent.qml:196
-#, fuzzy, kde-format
-#| msgid "Version:"
+#, kde-format
 msgctxt "@info"
 msgid "Version:"
 msgstr "Έκδοση:"
@@ -657,9 +680,7 @@ msgid "Size:"
 msgstr "Μέγεθος:"
 
 #: discover/qml/ApplicationPageFullComponent.qml:242
-#, fuzzy, kde-format
-#| msgid "License:"
-#| msgid_plural "Licenses:"
+#, kde-format
 msgctxt "@info"
 msgid "License:"
 msgid_plural "Licenses:"
@@ -687,10 +708,7 @@ msgid "All licenses…"
 msgstr "Όλες οι Άδειες"
 
 #: discover/qml/ApplicationPageFullComponent.qml:361
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@label The app is suitable for people of the following ages or older"
-#| msgid "Ages:"
+#, kde-format
 msgctxt "@info The app is suitable for people of the following ages or older"
 msgid "Ages:"
 msgstr "Ηλικίες:"
@@ -795,7 +813,7 @@ msgstr "Ημερομηνία έκδοσης"
 #, kde-format
 msgctxt "@info"
 msgid "Group by Type"
-msgstr ""
+msgstr "Ομαδοποίηση ανά τύπο"
 
 #: discover/qml/ApplicationsListPage.qml:248
 #, kde-format
@@ -975,7 +993,7 @@ msgstr "&Εγκατεστημένο"
 #: discover/qml/DiscoverWindow.qml:104
 #, kde-format
 msgid "&Updates (Fetching…)"
-msgstr ""
+msgstr "Ενη&μερώσεις (ανάκτηση…)"
 
 #: discover/qml/DiscoverWindow.qml:105
 #, fuzzy, kde-format
@@ -1113,6 +1131,8 @@ msgid ""
 "You can help KDE improve Discover by sharing anonymous information on how "
 "you use it."
 msgstr ""
+"Μπορείτε να βοηθήσετε το KDE να βελτιώσει την Ανακάλυψη, στέλνοντας ανώνυμες "
+"πληροφορίες για το πώς τη χρησιμοποιείτε."
 
 #: discover/qml/Feedback.qml:60
 #, kde-format
@@ -1185,7 +1205,7 @@ msgstr "%1 - %2: %3, %4 απομένει"
 #, kde-format
 msgctxt "TransactioName - TransactionStatus: speed"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
 
 #: discover/qml/Rating.qml:119
 #, kde-format
@@ -1255,6 +1275,9 @@ msgid ""
 "If you love %1, tell people what’s great about it! Focus on functionality, "
 "usability, and appearance. If the app didn’t meet your needs, explain why."
 msgstr ""
+"Αν σας αρέσει πολύ η εφαρμογή %1, πείτε στους άλλους τι ξεχωρίζετε σε αυτή! "
+"Εστιάστε στη λειτουργικότητα, την ευχρηστία και την εμφάνιση. Αν η εφαρμογή "
+"δεν κάλυψε τις ανάγκες σας, εξηγήστε γιατί."
 
 #: discover/qml/ReviewDialog.qml:72
 #, kde-kuit-format
