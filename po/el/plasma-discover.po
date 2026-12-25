@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: muon-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-15 15:59+0000\n"
-"PO-Revision-Date: 2026-12-24 00:00+0200\n"
+"PO-Revision-Date: 2026-12-24 10:50+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
@@ -24,33 +24,26 @@ msgstr ""
 "X-Generator: Lokalize 25.12.3\n"
 
 #: discover/DiscoverObject.cpp:197
-#, fuzzy, kde-format
-#| msgctxt "@title %1 is the distro name"
-#| msgid ""
-#| "%1 is not configured for installing apps through Discover—only app add-ons"
+#, kde-format
 msgctxt "@title %1 is the name"
 msgid ""
 "%1 is not configured for installing apps through Discover—only app add-ons"
 msgstr ""
-"%1 δεν είναι ρυθμισμένο για εγκατάσταση εφαρμογών μέσο του Discover—μόνο "
-"πρόσθετα εφαρμογών"
+"Το %1 έχει ρυθμιστεί ώστε μέσω του Discover να εγκαθίστανται μόνο πρόσθετα "
+"εφαρμογών και όχι εφαρμογές"
 
 #: discover/DiscoverObject.cpp:199
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info:usagetip %1 is the distro name"
-#| msgid ""
-#| "To use Discover for apps, install your preferred module on the "
-#| "<interface>Settings</interface> page, under <interface>Missing Backends</"
-#| "interface>."
+#, kde-kuit-format
 msgctxt "@info:usagetip %2 is the name of the operating system"
 msgid ""
 "To use Discover for apps, install your preferred module on the "
 "<interface>Settings</interface> page, under <interface>Missing Backends</"
 "interface>.<nl/><nl/>Please <link url='%1'>report this issue to %2.</link>"
 msgstr ""
-"Για να χρησιμοποιήσετε το Discover για εφαρμογές, εγκαταστήστε το "
-"προτιμώμενο άρθρωμα στην σελίδα <interface>Ρυθμίσεις</interface>, στο "
-"<interface>Απόντα Backends</interface>."
+"Για να χρησιμοποιήσετε το Discover για εφαρμογές, εγκαταστήστε το άρθρωμα "
+"που προτιμάτε από την ενότητα <interface>Έλλειψη Backends</interface> στη "
+"σελίδα <interface>Ρυθμίσεις</interface>.<nl/><nl/><link url='%1'>Αναφέρετε "
+"το πρόβλημα στο %2.</link>"
 
 #: discover/DiscoverObject.cpp:206
 #, kde-kuit-format
@@ -118,16 +111,12 @@ msgid "Please make sure Snap support is installed"
 msgstr "Παρακαλώ βεβαιωθείτε ότι η υποστήριξη για Snap είναι εγκατεστημένη"
 
 #: discover/DiscoverObject.cpp:421
-#, fuzzy, kde-format
-#| msgid ""
-#| "Could not open %1 because it was not found in any available software "
-#| "repositories."
+#, kde-format
 msgid ""
 "The requested application could not be found in any available software "
 "repositories"
 msgstr ""
-"Αδυναμία ανοίγματος του %1 επειδή δεν βρέθηκε σε κανένα διαθέσιμο αποθετήριο "
-"λογισμικών."
+"Η εφαρμογή που ζητήσατε δεν βρέθηκε σε κανένα διαθέσιμο αποθετήριο λογισμικού"
 
 #: discover/DiscoverObject.cpp:424
 #, kde-kuit-format
@@ -138,6 +127,8 @@ msgid ""
 "(No entry for %1)<nl/><nl/>Please <link url='%2'>report this issue to %3.</"
 "link>"
 msgstr ""
+"(Δεν υπάρχει καταχώρηση για %1)<nl/><nl/><link url='%2'>Αναφέρετε το "
+"πρόβλημα στο %3.</link>"
 
 #: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
 #: discover/main.cpp:120
@@ -206,7 +197,7 @@ msgstr ""
 #: discover/main.cpp:43
 #, kde-format
 msgid "Starts an update automatically, headless"
-msgstr ""
+msgstr "Ξεκινά αυτόματα μια ενημέρωση χωρίς γραφικό περιβάλλον"
 
 #: discover/main.cpp:45
 #, kde-format
@@ -219,10 +210,9 @@ msgid "An application explorer"
 msgstr "Ένας εξερευνητής εφαρμογών"
 
 #: discover/main.cpp:124
-#, fuzzy, kde-format
-#| msgid "© 2010-2024 Plasma Development Team"
+#, kde-format
 msgid "© 2010-2026 Plasma Development Team"
-msgstr "© 2010-2024 Η ομάδα ανάπτυξης του Plasma"
+msgstr "© 2010-2026 Η ομάδα ανάπτυξης του Plasma"
 
 #: discover/main.cpp:125
 #, kde-format
@@ -235,10 +225,9 @@ msgid "Nate Graham"
 msgstr "Nate Graham"
 
 #: discover/main.cpp:127
-#, fuzzy, kde-format
-#| msgid "Quality Assurance, Design and Usability"
+#, kde-format
 msgid "Quality Assurance, Design, and Usability"
-msgstr "Διασφάλιση Ποιότητας, Σχεδιασμός και Χρηστικότητας"
+msgstr "Διασφάλιση ποιότητας, σχεδιασμός και ευχρηστία"
 
 #: discover/main.cpp:131
 #, kde-format
@@ -311,24 +300,12 @@ msgid "Cancel"
 msgstr "Ακύρωση"
 
 #: discover/qml/ApplicationDelegate.qml:169
-#, fuzzy, kde-format
-#| msgid "No ratings yet"
+#, kde-format
 msgid "No ratings"
-msgstr "Δεν υπάρχουν, ακόμα, αξιολογήσεις"
+msgstr "Δεν υπάρχουν βαθμολογίες"
 
 #: discover/qml/ApplicationPage.qml:67
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Only install this application if you fully trust its authors (%1).<nl/"
-#| "><nl/>This application's source code is partially or entirely closed to "
-#| "public inspection and improvement. That means third parties and users "
-#| "like you cannot verify its operation, security, and trustworthiness, or "
-#| "modify and redistribute it without the authors' express permission.<nl/"
-#| "><nl/>The application may be perfectly safe to use, or it may be acting "
-#| "against you in various ways—such as harvesting your personal information, "
-#| "tracking your location, or transmitting the contents of your files to "
-#| "someone else.<nl/><nl/>You can learn more at <link url='%2'>%2</link>."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "Only install %1 if you fully trust its authors because it is <emphasis "
@@ -344,30 +321,23 @@ msgid ""
 "url='%2'>the application’s website</link>.<nl/><nl/>Learn more at <link "
 "url='%3'>%3</link>."
 msgstr ""
-"Εγκαταστήστε αυτήν την εφαρμογή μόνο εάν εμπιστεύεστε πλήρως τους "
-"δημιουργούς της (%1).<nl/><nl/>Ο πηγαίος κώδικας αυτής της εφαρμογής είναι "
-"εν μέρει ή πλήρως κλειστός στο κοινόεπιθεώρηση και βελτίωση. Αυτό σημαίνει "
-"τρίτα μέρη και χρήστες σαν εσάςδεν μπορεί να επαληθεύσει τη λειτουργία, την "
-"ασφάλεια και την αξιοπιστία του ή να τροποποιήσει καιαναδιανείμετε το χωρίς "
-"ρητή άδεια των συγγραφέων.<nl/><nl/>ΤοΗ εφαρμογή μπορεί να είναι απολύτως "
-"ασφαλής στη χρήση ή μπορεί να ενεργεί εναντίον σαςμε διάφορους τρόπους—όπως "
-"η συλλογή των προσωπικών σας στοιχείων, η παρακολούθησητοποθεσία ή μετάδοση "
-"των περιεχομένων των αρχείων σας σε κάποιον άλλο.<nl/><nl/>Μπορείτε να "
-"μάθετε περισσότερα στη διεύθυνση <link url='%2'>%2</link>."
+"Εγκαταστήστε την εφαρμογή %1 μόνο αν εμπιστεύεστε πλήρως τους δημιουργούς "
+"της, επειδή είναι <emphasis strong='true'>ιδιόκτητη</emphasis>. Η ελευθερία "
+"σας να χρησιμοποιείτε, να τροποποιείτε και να αναδιανέμετε την εφαρμογή "
+"είναι περιορισμένη. Το κοινό δεν έχει πρόσβαση σε μέρος ή στο σύνολο του "
+"πηγαίου κώδικά της για να τον ελέγξει και να τον βελτιώσει. Αυτό σημαίνει "
+"ότι ούτε τρίτοι ούτε χρήστες όπως εσείς μπορούν να επαληθεύσουν τη "
+"λειτουργία, την ασφάλεια και την αξιοπιστία της.<nl/><nl/>Η εφαρμογή "
+"ενδέχεται να είναι απολύτως ασφαλής. Ενδέχεται όμως και να ενεργεί εις βάρος "
+"σας με διάφορους τρόπους, όπως να συλλέγει προσωπικά σας στοιχεία, να "
+"παρακολουθεί την τοποθεσία σας ή να μεταδίδει το περιεχόμενο των δεδομένων "
+"σας σε τρίτους. Χρησιμοποιήστε την μόνο αν εμπιστεύεστε πλήρως τους "
+"δημιουργούς της. Ενδέχεται να βρείτε περισσότερες πληροφορίες στον <link "
+"url='%2'>ιστότοπο της εφαρμογής</link>.<nl/><nl/>Μάθετε περισσότερα στη "
+"διεύθυνση <link url='%3'>%3</link>."
 
 #: discover/qml/ApplicationPage.qml:72
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Only install this application if you fully trust its authors (%1).<nl/"
-#| "><nl/>This application's source code is partially or entirely closed to "
-#| "public inspection and improvement. That means third parties and users "
-#| "like you cannot verify its operation, security, and trustworthiness, or "
-#| "modify and redistribute it without the authors' express permission.<nl/"
-#| "><nl/>The application may be perfectly safe to use, or it may be acting "
-#| "against you in various ways—such as harvesting your personal information, "
-#| "tracking your location, or transmitting the contents of your files to "
-#| "someone else.<nl/><nl/>You can learn more at <link url='%2'>%2</link>."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "Only install %1 if you fully trust its authors because it is <emphasis "
@@ -381,16 +351,18 @@ msgid ""
 "transmitting the contents of your data to someone else. Only use it if you "
 "fully trust its authors. Learn more at <link url='%2'>%2</link>."
 msgstr ""
-"Εγκαταστήστε αυτήν την εφαρμογή μόνο εάν εμπιστεύεστε πλήρως τους "
-"δημιουργούς της (%1).<nl/><nl/>Ο πηγαίος κώδικας αυτής της εφαρμογής είναι "
-"εν μέρει ή πλήρως κλειστός στο κοινόεπιθεώρηση και βελτίωση. Αυτό σημαίνει "
-"τρίτα μέρη και χρήστες σαν εσάςδεν μπορεί να επαληθεύσει τη λειτουργία, την "
-"ασφάλεια και την αξιοπιστία του ή να τροποποιήσει καιαναδιανείμετε το χωρίς "
-"ρητή άδεια των συγγραφέων.<nl/><nl/>ΤοΗ εφαρμογή μπορεί να είναι απολύτως "
-"ασφαλής στη χρήση ή μπορεί να ενεργεί εναντίον σαςμε διάφορους τρόπους—όπως "
-"η συλλογή των προσωπικών σας στοιχείων, η παρακολούθησητοποθεσία ή μετάδοση "
-"των περιεχομένων των αρχείων σας σε κάποιον άλλο.<nl/><nl/>Μπορείτε να "
-"μάθετε περισσότερα στη διεύθυνση <link url='%2'>%2</link>."
+"Εγκαταστήστε την εφαρμογή %1 μόνο αν εμπιστεύεστε πλήρως τους δημιουργούς "
+"της, επειδή είναι <emphasis strong='true'>ιδιόκτητη</emphasis>. Η ελευθερία "
+"σας να χρησιμοποιείτε, να τροποποιείτε και να αναδιανέμετε την εφαρμογή "
+"είναι περιορισμένη. Το κοινό δεν έχει πρόσβαση σε μέρος ή στο σύνολο του "
+"πηγαίου κώδικά της για να τον ελέγξει και να τον βελτιώσει. Αυτό σημαίνει "
+"ότι ούτε τρίτοι ούτε χρήστες όπως εσείς μπορούν να επαληθεύσουν τη "
+"λειτουργία, την ασφάλεια και την αξιοπιστία της.<nl/><nl/>Η εφαρμογή "
+"ενδέχεται να είναι απολύτως ασφαλής. Ενδέχεται όμως και να ενεργεί εις βάρος "
+"σας με διάφορους τρόπους, όπως να συλλέγει προσωπικά σας στοιχεία, να "
+"παρακολουθεί την τοποθεσία σας ή να μεταδίδει το περιεχόμενο των δεδομένων "
+"σας σε τρίτους. Χρησιμοποιήστε την μόνο αν εμπιστεύεστε πλήρως τους "
+"δημιουργούς της. Μάθετε περισσότερα στη διεύθυνση <link url='%2'>%2</link>."
 
 #: discover/qml/ApplicationPage.qml:79
 #, kde-kuit-format
@@ -458,6 +430,10 @@ msgid ""
 "it there or contact the author if you want to use this application for "
 "anything other than private personal use."
 msgstr ""
+"Δεν αναφέρεται με ποια άδεια χρήσης διανέμεται η εφαρμογή %1. Ίσως βρείτε "
+"την άδεια στον <link url='%2'>ιστότοπο της εφαρμογής</link>. Αν θέλετε να "
+"χρησιμοποιήσετε την εφαρμογή για σκοπό πέρα από την προσωπική σας χρήση, "
+"αναζητήστε την άδεια εκεί ή επικοινωνήστε με τον δημιουργό της."
 
 #: discover/qml/ApplicationPage.qml:99
 #, kde-format
@@ -467,6 +443,9 @@ msgid ""
 "application’s author if you want to use it for anything other than private "
 "personal use."
 msgstr ""
+"Δεν αναφέρεται με ποια άδεια χρήσης διανέμεται η εφαρμογή %1. Αν θέλετε να "
+"χρησιμοποιήσετε την εφαρμογή για σκοπό πέρα από την προσωπική σας χρήση, "
+"επικοινωνήστε με τον δημιουργό της."
 
 #: discover/qml/ApplicationPage.qml:138
 #, kde-format
@@ -512,10 +491,9 @@ msgid "Screenshots not available for %1"
 msgstr "Δεν υπάρχουν διαθέσιμα στιγμιότυπα για το %1"
 
 #: discover/qml/ApplicationPage.qml:436
-#, fuzzy, kde-format
-#| msgid "What's New"
+#, kde-format
 msgid "What’s New"
-msgstr "Τι Νέο υπάρχει"
+msgstr "Τι νέο υπάρχει"
 
 #: discover/qml/ApplicationPage.qml:469
 #, kde-format
@@ -537,14 +515,13 @@ msgstr "Οι αξιολογήσεις για το %1 είναι προσωριν
 #, kde-format
 msgctxt "@Info placeholder message"
 msgid "No reviews posted yet"
-msgstr ""
+msgstr "Δεν έχουν αναρτηθεί ακόμη αξιολογήσεις"
 
 #: discover/qml/ApplicationPage.qml:497
-#, fuzzy, kde-format
-#| msgid "Install to Write a Review"
+#, kde-format
 msgctxt "@info placeholder explanation"
 msgid "Install to write a review"
-msgstr "Εγκαταστήστε για να γράψετε μια αξιολόγηση"
+msgstr "Εγκαταστήστε την εφαρμογή για να γράψετε μια αξιολόγηση"
 
 #: discover/qml/ApplicationPage.qml:501 discover/qml/ApplicationPage.qml:545
 #, kde-format
@@ -572,22 +549,19 @@ msgstr "Εξωτερικοί σύνδεσμοι"
 #, kde-format
 msgctxt "@info text of a web URL"
 msgid "Read the FAQ"
-msgstr ""
+msgstr "Διαβάστε τις συχνές ερωτήσεις"
 
 #: discover/qml/ApplicationPage.qml:600
-#, fuzzy, kde-format
-#| msgid "Read the project's official documentation"
+#, kde-format
 msgctxt "@info text of a web URL"
 msgid "Read the full documentation"
-msgstr "Διαβάστε την επίσημη τεκμηρίωση του έργου"
+msgstr "Διαβάστε την πλήρη τεκμηρίωση"
 
 #: discover/qml/ApplicationPage.qml:611
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Visit the project's website"
+#, kde-format
 msgctxt "@info text of a web URL"
 msgid "Visit the project’s website"
-msgstr "Επισκεφτείτε τον ιστότοπο  του έργου"
+msgstr "Επισκεφτείτε τον ιστότοπο του έργου"
 
 #: discover/qml/ApplicationPage.qml:621
 #, kde-format
@@ -620,11 +594,10 @@ msgid "Contact the developers"
 msgstr "Επικοινωνήστε με τους προγραμματιστές"
 
 #: discover/qml/ApplicationPage.qml:671
-#, fuzzy, kde-format
-#| msgid "Browse the origin's resources"
+#, kde-format
 msgctxt "@info text of a web URL"
 msgid "Browse the source code"
-msgstr "Περιήγηση στους πόρους της πηγής"
+msgstr "Περιηγηθείτε στον πηγαίο κώδικα"
 
 #: discover/qml/ApplicationPage.qml:700
 #, kde-format
@@ -637,36 +610,31 @@ msgid "Content Rating"
 msgstr "Αξιολόγηση περιεχομένου"
 
 #: discover/qml/ApplicationPage.qml:761
-#, fuzzy, kde-format
-#| msgid "Submit Usage Information"
+#, kde-format
 msgctxt "@title:window"
 msgid "License Information"
-msgstr "Υποβολή πληροφοριών χρήσης"
+msgstr "Πληροφορίες άδειας χρήσης"
 
 #: discover/qml/ApplicationPageFullComponent.qml:114
 #: discover/qml/ApplicationPageStickyComponent.qml:46
-#, fuzzy, kde-format
-#| msgid "Unknown author"
+#, kde-format
 msgctxt "As in 'this app is made by an unknown author'"
 msgid "Unknown author"
-msgstr "Άγνωστος συγγραφέας"
+msgstr "Άγνωστος δημιουργός"
 
 #: discover/qml/ApplicationPageFullComponent.qml:148
-#, fuzzy, kde-format
-#| msgid "%1 rating"
-#| msgid_plural "%1 ratings"
+#, kde-format
 msgctxt "@info as in the number of ratings an application has"
 msgid "%1 rating"
 msgid_plural "%1 ratings"
-msgstr[0] "%1 Αξιολόγηση"
-msgstr[1] "%1 Αξιολογήσεις"
+msgstr[0] "%1 βαθμολογία"
+msgstr[1] "%1 βαθμολογίες"
 
 #: discover/qml/ApplicationPageFullComponent.qml:148
-#, fuzzy, kde-format
-#| msgid "No ratings yet"
+#, kde-format
 msgctxt "@info"
 msgid "No ratings yet"
-msgstr "Δεν υπάρχουν, ακόμα, αξιολογήσεις"
+msgstr "Δεν υπάρχουν ακόμη βαθμολογίες"
 
 #: discover/qml/ApplicationPageFullComponent.qml:196
 #, kde-format
@@ -701,11 +669,10 @@ msgid "What does this mean?"
 msgstr "Τι σημαίνει αυτό;"
 
 #: discover/qml/ApplicationPageFullComponent.qml:348
-#, fuzzy, kde-format
-#| msgid "All Licenses"
+#, kde-format
 msgctxt "Show all licenses of the package"
 msgid "All licenses…"
-msgstr "Όλες οι Άδειες"
+msgstr "Όλες οι άδειες χρήσης…"
 
 #: discover/qml/ApplicationPageFullComponent.qml:361
 #, kde-format
@@ -726,8 +693,7 @@ msgid "%1+"
 msgstr "%1+"
 
 #: discover/qml/ApplicationPageFullComponent.qml:391
-#, fuzzy, kde-format
-#| msgid "See details"
+#, kde-format
 msgctxt "@action:button See content rating details"
 msgid "See details"
 msgstr "Δείτε λεπτομέρειες"
@@ -736,7 +702,7 @@ msgstr "Δείτε λεπτομέρειες"
 #, kde-format
 msgctxt "@action:button"
 msgid "Scroll to top"
-msgstr ""
+msgstr "Κύλιση στην κορυφή"
 
 #: discover/qml/ApplicationsListPage.qml:57
 #, kde-format
@@ -787,17 +753,15 @@ msgid "Name"
 msgstr "Όνομα"
 
 #: discover/qml/ApplicationsListPage.qml:129
-#, fuzzy, kde-format
-#| msgid "Submit review"
+#, kde-format
 msgid "Number of reviews"
-msgstr "Υποβολή Αξιολόγησης"
+msgstr "Αριθμός αξιολογήσεων"
 
 #: discover/qml/ApplicationsListPage.qml:140
-#, fuzzy, kde-format
-#| msgid "Rating"
+#, kde-format
 msgctxt "@item:inmenu sort by highest-rated apps"
 msgid "Rating"
-msgstr "Αξιολόγηση"
+msgstr "Βαθμολογία"
 
 #: discover/qml/ApplicationsListPage.qml:151
 #, kde-format
@@ -888,12 +852,10 @@ msgid "See More"
 msgstr "Δείτε περισσότερα"
 
 #: discover/qml/BrowsingPage.qml:141
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Editor's Choice"
+#, kde-format
 msgctxt "@title:group"
 msgid "Editor’s Choice"
-msgstr "Επιλογή Συντακτών"
+msgstr "Επιλογή συντακτών"
 
 #: discover/qml/BrowsingPage.qml:165
 #, kde-format
@@ -957,18 +919,14 @@ msgid "Next Screenshot"
 msgstr "Επόμενο στιγμιότυπο"
 
 #: discover/qml/DiscoverDrawer.qml:163
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "No updates are available"
+#, kde-format
 msgid "Security updates available"
-msgstr "Δεν υπάρχουν διαθέσιμες ενημερώσεις"
+msgstr "Υπάρχουν διαθέσιμες ενημερώσεις ασφαλείας"
 
 #: discover/qml/DiscoverDrawer.qml:164
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "No updates are available"
+#, kde-format
 msgid "Updates available"
-msgstr "Δεν υπάρχουν διαθέσιμες ενημερώσεις"
+msgstr "Υπάρχουν διαθέσιμες ενημερώσεις"
 
 #: discover/qml/DiscoverWindow.qml:51
 #, kde-format
@@ -996,10 +954,9 @@ msgid "&Updates (Fetching…)"
 msgstr "Ενη&μερώσεις (ανάκτηση…)"
 
 #: discover/qml/DiscoverWindow.qml:105
-#, fuzzy, kde-format
-#| msgid "Updates"
+#, kde-format
 msgid "&Updates"
-msgstr "Ενημερώσεις"
+msgstr "Ενη&μερώσεις"
 
 #: discover/qml/DiscoverWindow.qml:113
 #, kde-format
@@ -1028,9 +985,7 @@ msgid "Proceed"
 msgstr "Συνέχεια"
 
 #: discover/qml/DiscoverWindow.qml:335
-#, fuzzy, kde-format
-#| msgctxt "@action:button %1 is the distro name"
-#| msgid "Report This Issue to %1"
+#, kde-format
 msgctxt "@info %1 is the name of the operating system"
 msgid "Report this issue to %1"
 msgstr "Αναφορά προβλήματος στο %1"
@@ -1039,7 +994,7 @@ msgstr "Αναφορά προβλήματος στο %1"
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Discover is Offline"
-msgstr ""
+msgstr "Το Discover είναι εκτός σύνδεσης"
 
 #: discover/qml/DiscoverWindow.qml:352
 #, kde-format
@@ -1047,6 +1002,8 @@ msgctxt "@info"
 msgid ""
 "Please connect to a network to install applications and update the system."
 msgstr ""
+"Συνδεθείτε σε ένα δίκτυο για να εγκαταστήσετε εφαρμογές και να ενημερώσετε "
+"το σύστημα."
 
 #: discover/qml/DiscoverWindow.qml:369
 #, kde-format
@@ -1059,14 +1016,13 @@ msgid "Update Issue"
 msgstr "Πρόβλημα ενημέρωσης"
 
 #: discover/qml/DiscoverWindow.qml:380
-#, fuzzy, kde-format
-#| msgid "There was an issue installing this update. Please try again later."
+#, kde-format
 msgid ""
 "There was an issue during the update or installation process. Please try "
 "again later."
 msgstr ""
-"Υπήρξε ένα πρόβλημα κατά την εγκατάσταση αυτής της ενημέρωσης. Παρακαλώ "
-"δοκιμάστε αργότερα."
+"Παρουσιάστηκε πρόβλημα κατά την ενημέρωση ή την εγκατάσταση. Δοκιμάστε ξανά "
+"αργότερα."
 
 #: discover/qml/DiscoverWindow.qml:416
 #, kde-format
@@ -1178,10 +1134,9 @@ msgid "Installed"
 msgstr "Εγκατεστημένο"
 
 #: discover/qml/Navigation.qml:36
-#, fuzzy, kde-format
-#| msgid "Resources for '%1'"
+#, kde-format
 msgid "Resources for “%1”"
-msgstr "Πόροι για το '%1'"
+msgstr "Πόροι για το «%1»"
 
 #: discover/qml/ProgressView.qml:29
 #, kde-format
@@ -1194,12 +1149,10 @@ msgid "Tasks"
 msgstr "Εργασίες"
 
 #: discover/qml/ProgressView.qml:145
-#, fuzzy, kde-format
-#| msgctxt "TransactioName - TransactionStatus: speed, remaining time"
-#| msgid "%1 - %2: %3, %4 remaining"
+#, kde-format
 msgctxt "TransactioName - TransactionStatus: speed, remaining time"
 msgid "%1: %2, %3 remaining"
-msgstr "%1 - %2: %3, %4 απομένει"
+msgstr "%1: %2, υπολειπόμενος χρόνος: %3"
 
 #: discover/qml/ProgressView.qml:152
 #, kde-format
@@ -1312,6 +1265,8 @@ msgid ""
 "If the app is crashing a lot, consider reporting this to its developers at "
 "<link url='%1'>%1</link> instead."
 msgstr ""
+"Αν η εφαρμογή καταρρέει συχνά, μπορείτε να το αναφέρετε στους δημιουργούς "
+"της στη διεύθυνση <link url='%1'>%1</link> αντί να γράψετε αξιολόγηση."
 
 #: discover/qml/ReviewDialog.qml:85
 #, kde-kuit-format
@@ -1321,6 +1276,9 @@ msgid ""
 "developers at <link url='%1'>%1</link> instead, or else describe the problem "
 "here in greater detail."
 msgstr ""
+"Αν αντιμετωπίζετε πρόβλημα με την εφαρμογή, μπορείτε να το αναφέρετε στους "
+"δημιουργούς της στη διεύθυνση <link url='%1'>%1</link> ή να το περιγράψετε "
+"εδώ με περισσότερες λεπτομέρειες."
 
 #: discover/qml/ReviewDialog.qml:120
 #, kde-format
@@ -1345,7 +1303,7 @@ msgctxt ""
 "in your language and/or shorten to common stems contained by multiple forms "
 "of the words."
 msgid "launch,run,start"
-msgstr ""
+msgstr "εκκίνηση,εκτέλεση,έναρξη,ανοίγει,ξεκινά,τρέχει"
 
 #: discover/qml/ReviewDialog.qml:164
 #, kde-format
@@ -1355,7 +1313,7 @@ msgctxt ""
 "language and/or shorten to common stems contained by multiple forms of the "
 "words"
 msgid "crash,segfault"
-msgstr ""
+msgstr "διακοπή,segfault,καταρρέει,κρασάρει,κλείνει μόνη της"
 
 #: discover/qml/ReviewDialog.qml:171
 #, kde-format
@@ -1365,7 +1323,7 @@ msgctxt ""
 "your language and/or shorten to common stems contained by multiple forms of "
 "the words,"
 msgid "doesn't work,dumb,stupid,crap,junk,suck,terrible,hate"
-msgstr ""
+msgstr "δεν δουλεύει,βλακεία,χαζομάρα,ανοησία,σκουπίδι,χάλι,απαίσιο,μισώ"
 
 #: discover/qml/ReviewDialog.qml:193
 #, kde-format
@@ -1466,10 +1424,9 @@ msgid "Search…"
 msgstr "Αναζήτηση…"
 
 #: discover/qml/SearchField.qml:26
-#, fuzzy, kde-format
-#| msgid "Search in '%1'…"
+#, kde-format
 msgid "Search in “%1”…"
-msgstr "Αναζήτηση στο '%1'..."
+msgstr "Αναζήτηση στο «%1»…"
 
 #: discover/qml/SourcesPage.qml:19
 #, kde-format
@@ -1497,10 +1454,9 @@ msgid "Increase priority"
 msgstr "Αυξάνει την προτεραιότητα"
 
 #: discover/qml/SourcesPage.qml:258
-#, fuzzy, kde-format
-#| msgid "Failed to increase '%1' preference"
+#, kde-format
 msgid "Failed to increase “%1” preference"
-msgstr "Απέτυχε η αύξηση της προτίμησης '%1'"
+msgstr "Αποτυχία αύξησης της προτεραιότητας της πηγής «%1»"
 
 #: discover/qml/SourcesPage.qml:264
 #, kde-format
@@ -1508,10 +1464,9 @@ msgid "Decrease priority"
 msgstr "Μείωση προτεραιότητας"
 
 #: discover/qml/SourcesPage.qml:270
-#, fuzzy, kde-format
-#| msgid "Failed to decrease '%1' preference"
+#, kde-format
 msgid "Failed to decrease “%1” preference"
-msgstr "Απέτυχε η μείωση της προτίμησης '%1'"
+msgstr "Αποτυχία μείωσης της προτεραιότητας της πηγής «%1»"
 
 #: discover/qml/SourcesPage.qml:276
 #, kde-format
@@ -1524,11 +1479,10 @@ msgid "Show contents"
 msgstr "Εμφάνιση περιεχομένου"
 
 #: discover/qml/SourcesPage.qml:309
-#, fuzzy, kde-format
-#| msgid "Unable to find resource: %1"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Enable this source"
-msgstr "Αδυναμία εύρεσης της πηγής: %1"
+msgstr "Ενεργοποίηση της πηγής"
 
 #: discover/qml/SourcesPage.qml:330
 #, kde-format
@@ -1598,6 +1552,7 @@ msgstr "Ενημέρωση όλων"
 msgctxt "@info"
 msgid "A pending update will be installed when restarting the system."
 msgstr ""
+"Μια εκκρεμής ενημέρωση θα εγκατασταθεί κατά την επανεκκίνηση του συστήματος."
 
 #: discover/qml/UpdatesPage.qml:211
 #, kde-format
@@ -1615,22 +1570,19 @@ msgid "Select None"
 msgstr "Επιλογή κανενός"
 
 #: discover/qml/UpdatesPage.qml:288
-#, fuzzy, kde-format
-#| msgid "updates not selected"
+#, kde-format
 msgctxt "@info After updates complete, shut down/restart/quit"
 msgid "After updates complete:"
-msgstr "μη επιλεγμένες ενημερώσεις"
+msgstr "Μόλις ολοκληρωθούν οι ενημερώσεις:"
 
 #: discover/qml/UpdatesPage.qml:294
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, do nothing"
 msgid "Do nothing"
-msgstr ""
+msgstr "Να μη γίνει τίποτα"
 
 #: discover/qml/UpdatesPage.qml:295
-#, fuzzy, kde-format
-#| msgctxt "@item:inlistbox"
-#| msgid "Restart"
+#, kde-format
 msgctxt "@item:inlistbox after updates complete, restart"
 msgid "Restart"
 msgstr "Επανεκκίνηση"
@@ -1639,14 +1591,13 @@ msgstr "Επανεκκίνηση"
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, shut down"
 msgid "Shut down"
-msgstr ""
+msgstr "Τερματισμός λειτουργίας"
 
 #: discover/qml/UpdatesPage.qml:297
-#, fuzzy, kde-format
-#| msgid "Muon Discover"
+#, kde-format
 msgctxt "@item:inlistbox after updates complete, quit Discover"
 msgid "Quit Discover"
-msgstr "Muon Discover"
+msgstr "Έξοδος από το Discover"
 
 #: discover/qml/UpdatesPage.qml:307
 #, kde-format
@@ -1657,7 +1608,7 @@ msgstr "Συνολικό μέγεθος: %1"
 #, kde-format
 msgctxt "@action:button"
 msgid "Restart and Install Updates"
-msgstr ""
+msgstr "Επανεκκίνηση και εγκατάσταση ενημερώσεων"
 
 #: discover/qml/UpdatesPage.qml:529
 #, kde-format
@@ -1665,14 +1616,10 @@ msgid "Installing"
 msgstr "Γίνεται εγκατάσταση"
 
 #: discover/qml/UpdatesPage.qml:545
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox %1 is the name of an app source e.g. \"Flathub\" or "
-#| "\"Ubuntu\""
-#| msgid "From %1"
+#, kde-format
 msgctxt "@info This update is from the following source"
 msgid "From:"
-msgstr "Από %1"
+msgstr "Από:"
 
 #: discover/qml/UpdatesPage.qml:562
 #, kde-format
@@ -1683,11 +1630,10 @@ msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
 #: discover/qml/UpdatesPage.qml:574
-#, fuzzy, kde-format
-#| msgid "More Information…"
+#, kde-format
 msgctxt "@action:button minimize the length of this label"
 msgid "More Info…"
-msgstr "Περισσότερες Πληροφορίες..."
+msgstr "Περισσότερα…"
 
 #: discover/qml/UpdatesPage.qml:647
 #, kde-format
@@ -1705,13 +1651,15 @@ msgstr "Ενημερώσεις"
 #, kde-format
 msgctxt "@info"
 msgid "Updates will be installed after the system is restarted"
-msgstr ""
+msgstr "Οι ενημερώσεις θα εγκατασταθούν μετά την επανεκκίνηση του συστήματος"
 
 #: discover/qml/UpdatesPage.qml:674
 #, kde-format
 msgctxt "@info"
 msgid "You can keep using the system if you’re not ready to restart yet."
 msgstr ""
+"Αν δεν είστε ακόμη έτοιμοι για επανεκκίνηση, μπορείτε να συνεχίσετε να "
+"χρησιμοποιείτε το σύστημα."
 
 #: discover/qml/UpdatesPage.qml:679 discover/qml/UpdatesPage.qml:686
 #: discover/qml/UpdatesPage.qml:693
