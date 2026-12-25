@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-20 06:50+0000\n"
+"POT-Creation-Date: 2026-12-25 01:04+0000\n"
 "PO-Revision-Date: 2024-12-24 20:39+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -528,7 +528,7 @@ msgid "Local bundle"
 msgstr "स्थानीय पोटलिका"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1785
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:864
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:879
 #, fuzzy, kde-format
 #| msgid "Malformed appstream url '%1'"
 msgid "Malformed appstream url “%1”"
@@ -1228,12 +1228,12 @@ msgctxt "Category"
 msgid "Plasma Widgets"
 msgstr "प्लाज्मा विजेट्स्"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:327
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:330
 #, kde-format
 msgid "Please make sure that Appstream is properly set up on your system"
 msgstr "कृपया सुनिश्चितं कुर्वन्तु यत् एप्स्ट्रीम् भवतः प्रणाल्यां सम्यक् स्थापितः अस्ति"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:363
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:366
 #, kde-format
 msgctxt "%1 is the date as formatted by the locale"
 msgid ""
@@ -1243,19 +1243,19 @@ msgstr ""
 "भवतः प्रचालनतन्त्रं %1 इत्यत्र समर्थनं समाप्तवान् । समर्थितसंस्करणं प्रति उन्नयनं कर्तुं "
 "विचारयन्तु ।."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:968
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:983
 #, fuzzy, kde-format
 #| msgid "Cannot remove '%1'"
 msgid "Cannot install “%1”"
 msgstr "'%1' अपसारयितुं न शक्यते ।"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:978
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:993
 #, fuzzy, kde-format
 #| msgid "Cannot remove '%1'"
 msgid "Cannot remove “%1”"
 msgstr "'%1' अपसारयितुं न शक्यते ।"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1062
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1079
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:363
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
@@ -1268,7 +1268,7 @@ msgstr ""
 "अस्मिन् नूतने संस्करणे उन्नयनं कर्तुं शक्नुवन्तु, प्रथमं सर्वाणि उपलब्धानि अद्यतनं प्रयोजयन्तु, ततः "
 "प्रणालीं पुनः आरभत ।"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1071
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1088
 #, fuzzy, kde-format
 #| msgctxt "@action: button"
 #| msgid "Upgrade Now"
@@ -1276,14 +1276,14 @@ msgctxt "@action:button Upgrade to new distro release"
 msgid "Upgrade Now"
 msgstr "अधुना उन्नयनं कुर्वन्तु"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1093
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1110
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:373
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
 msgid "%1 is now available."
 msgstr "%1 इदानीं उपलभ्यते ।"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1211
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1228
 #, kde-format
 msgctxt "@info %2 is the name of the operating system"
 msgid ""

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:29+0000\n"
+"POT-Creation-Date: 2026-12-23 17:44+0000\n"
 "PO-Revision-Date: 2026-11-21 23:36+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -232,7 +232,7 @@ msgid "No apps installed yet"
 msgstr "별점 없음"
 
 #: discover/bigscreen/qml/Main.qml:16 discover/bigscreen/qml/Main.qml:82
-#: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
+#: discover/DiscoverObject.cpp:511 discover/DiscoverObject.cpp:513
 #: discover/main.cpp:122
 #, kde-format
 msgid "Discover"
@@ -528,7 +528,7 @@ msgstr ""
 "(%1에 대한 항목 없음)<nl/><nl/><link url='%2'>%3에 이 오류를 보고해 주십시오."
 "</link>"
 
-#: discover/DiscoverObject.cpp:518
+#: discover/DiscoverObject.cpp:514
 #, kde-format
 msgid ""
 "Discover was closed before certain tasks were done, waiting for it to finish."

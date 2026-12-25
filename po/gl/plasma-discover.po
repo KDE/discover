@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:29+0000\n"
+"POT-Creation-Date: 2026-12-23 17:44+0000\n"
 "PO-Revision-Date: 2025-05-22 13:02+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -227,7 +227,7 @@ msgid "No apps installed yet"
 msgstr "Aínda non ten valoracións."
 
 #: discover/bigscreen/qml/Main.qml:16 discover/bigscreen/qml/Main.qml:82
-#: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
+#: discover/DiscoverObject.cpp:511 discover/DiscoverObject.cpp:513
 #: discover/main.cpp:122
 #, kde-format
 msgid "Discover"
@@ -528,7 +528,7 @@ msgid ""
 "link>"
 msgstr ""
 
-#: discover/DiscoverObject.cpp:518
+#: discover/DiscoverObject.cpp:514
 #, kde-format
 msgid ""
 "Discover was closed before certain tasks were done, waiting for it to finish."

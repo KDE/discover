@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:29+0000\n"
+"POT-Creation-Date: 2026-12-23 17:44+0000\n"
 "PO-Revision-Date: 2026-12-19 08:02+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -195,7 +195,7 @@ msgid "No apps installed yet"
 msgstr "لا يوجد تطبيقات مثبّتة بعد"
 
 #: discover/bigscreen/qml/Main.qml:16 discover/bigscreen/qml/Main.qml:82
-#: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
+#: discover/DiscoverObject.cpp:511 discover/DiscoverObject.cpp:513
 #: discover/main.cpp:122
 #, kde-format
 msgid "Discover"
@@ -466,7 +466,7 @@ msgstr ""
 "(لا يوجد إدخال لـ %1)<nl/><nl/>يرجى <link url='%2'>الإبلاغ عن هذه المشكلة "
 "إلى %3.</link>"
 
-#: discover/DiscoverObject.cpp:518
+#: discover/DiscoverObject.cpp:514
 #, kde-format
 msgid ""
 "Discover was closed before certain tasks were done, waiting for it to finish."

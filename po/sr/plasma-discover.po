@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 00:29+0000\n"
+"POT-Creation-Date: 2026-12-23 17:44+0000\n"
 "PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -198,7 +198,7 @@ msgid "No apps installed yet"
 msgstr "Још нема инсталираних програма"
 
 #: discover/bigscreen/qml/Main.qml:16 discover/bigscreen/qml/Main.qml:82
-#: discover/DiscoverObject.cpp:515 discover/DiscoverObject.cpp:517
+#: discover/DiscoverObject.cpp:511 discover/DiscoverObject.cpp:513
 #: discover/main.cpp:122
 #, kde-format
 msgid "Discover"
@@ -473,7 +473,7 @@ msgstr ""
 "(Нема уноса за %1)<nl/><nl/><link url='%2'>Пријавите овај проблем "
 "дистрибуцији %3.</link>"
 
-#: discover/DiscoverObject.cpp:518
+#: discover/DiscoverObject.cpp:514
 #, kde-format
 msgid ""
 "Discover was closed before certain tasks were done, waiting for it to finish."

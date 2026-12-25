@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libdiscover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-20 06:50+0000\n"
-"PO-Revision-Date: 2026-12-17 09:24+0200\n"
+"POT-Creation-Date: 2026-12-25 01:04+0000\n"
+"PO-Revision-Date: 2026-12-24 09:33+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -525,7 +525,7 @@ msgid "Local bundle"
 msgstr "מאגד מקומי"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1785
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:864
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:879
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "כתובת ה־appstream‏ „%1” משובשת"
@@ -962,17 +962,7 @@ msgid "Replacement Available"
 msgstr "החלפה זמינה"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:478
-#, fuzzy, kde-kuit-format
-#| msgctxt ""
-#| "@info %1 and 2 are flatpak ids e.g. org.kde.krita (can be rather lengthy "
-#| "though)"
-#| msgid ""
-#| "<resource>%1</resource> is no longer receiving updates.<nl/><nl/>Replace "
-#| "it with the supported version provided by <resource>%2</resource>?<nl/"
-#| "><nl/>Your settings and data will be automatically transferred to the new "
-#| "application.<nl/><nl/>If the old application is in your panel or "
-#| "Application Launcher favorites, you will need to remove it and manually "
-#| "add the new one there."
+#, kde-kuit-format
 msgctxt ""
 "@info %1 is an application e.g. “Krita (org.kde.krita)”, %2 is a flatpak id "
 "e.g. org.kde.krita"
@@ -983,10 +973,10 @@ msgid ""
 "application is in your panel or Application Launcher favorites, you will "
 "need to remove it and manually add the new one there."
 msgstr ""
-"<resource>%1</resource> לא תקבל עוד עדכונים.<nl/><nl/>להחליף אותה בגרסה "
-"הנתמכת שמסופקת על ידי <resource>%2</resource>?<nl/><nl/>ההגדרות והנתונים שלך "
-"יעברו ליישום החדש אוטומטית.<nl/><nl/>אם היישום הישן נמצא בלוח או מועדפים "
-"במשגר היישומים, צריך להסיר אותו ולהוסיף לשם את החדש במקום."
+"%1 לא תקבל עוד עדכונים.<nl/><nl/>להחליף אותה בגרסה הנתמכת שמסופקת על ידי "
+"<icode>%2</icode>?<nl/><nl/>ההגדרות והנתונים שלך יעברו ליישום החדש אוטומטית."
+"<nl/><nl/>אם היישום הישן נמצא בלוח או מועדפים במשגר היישומים, צריך להסיר "
+"אותו ולהוסיף לשם את החדש במקום."
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:486
 #, kde-format
@@ -1004,6 +994,8 @@ msgid ""
 "><message>%2</message><nl/><nl/>Your settings and data will be kept.<nl/><nl/"
 ">Remove the application now?"
 msgstr ""
+"%1 לא תקבל יותר עדכונים.<nl/><nl/>מסר מהמאגר שלה:<nl/><message>%2</"
+"message><nl/><nl/>ההגדרות והנתונים שלך יישמרו.<nl/><nl/>להסיר את היישום כעת?"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakOldBeta.qml:30
 #, kde-format
@@ -1216,12 +1208,12 @@ msgctxt "Category"
 msgid "Plasma Widgets"
 msgstr "יישומוני פלזמה"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:327
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:330
 #, kde-format
 msgid "Please make sure that Appstream is properly set up on your system"
 msgstr "נא לוודא ש־Appstream מותקן כראוי במערכת שלך"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:363
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:366
 #, kde-format
 msgctxt "%1 is the date as formatted by the locale"
 msgid ""
@@ -1229,17 +1221,17 @@ msgid ""
 "version."
 msgstr "התמיכה במערכת ההפעלה שלך הסתיימה ב־%1. מוטב לשקול לשדרג לגרסה נתמכת."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:968
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:983
 #, kde-format
 msgid "Cannot install “%1”"
 msgstr "לא ניתן להתקין את „%1”"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:978
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:993
 #, kde-format
 msgid "Cannot remove “%1”"
 msgstr "לא ניתן להסיר את „%1”"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1062
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1079
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:363
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
@@ -1252,20 +1244,20 @@ msgstr ""
 "כדי שיתאפשר לעדכן לגרסה הזאת, רצוי להחיל את כל העדכונים הזמינים ולאחר מכן "
 "להפעיל את המערכת מחדש."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1071
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1088
 #, kde-format
 msgctxt "@action:button Upgrade to new distro release"
 msgid "Upgrade Now"
 msgstr "שדרוג כעת"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1093
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1110
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:373
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
 msgid "%1 is now available."
 msgstr "%1 יצאה לאור."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1211
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1228
 #, kde-format
 msgctxt "@info %2 is the name of the operating system"
 msgid ""

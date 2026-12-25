@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libdiscover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-20 06:50+0000\n"
+"POT-Creation-Date: 2026-12-25 01:04+0000\n"
 "PO-Revision-Date: 2026-12-17 18:57+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -524,7 +524,7 @@ msgid "Local bundle"
 msgstr "Локальний пакунок"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1785
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:864
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:879
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "Помилкове форматування адреси appstream «%1»"
@@ -1243,14 +1243,14 @@ msgctxt "Category"
 msgid "Plasma Widgets"
 msgstr "Віджети Плазми"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:327
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:330
 #, kde-format
 msgid "Please make sure that Appstream is properly set up on your system"
 msgstr ""
 "Будь ласка, переконайтеся, що у вашій системі належним чином налаштовано "
 "Appstream"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:363
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:366
 #, kde-format
 msgctxt "%1 is the date as formatted by the locale"
 msgid ""
@@ -1260,17 +1260,17 @@ msgstr ""
 "Супровід вашої операційної системи припинено %1. Вам варто оновити систему "
 "до супроводжуваної версії."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:968
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:983
 #, kde-format
 msgid "Cannot install “%1”"
 msgstr "Не вдалося встановити «%1»"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:978
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:993
 #, kde-format
 msgid "Cannot remove “%1”"
 msgstr "Не вдалося вилучити «%1»"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1062
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1079
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:363
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
@@ -1283,20 +1283,20 @@ msgstr ""
 "Щоб мати змогу оновитися до цієї нової версії, спочатку застосуйте усі "
 "оновлення і перезавантажте вашу систему."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1071
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1088
 #, kde-format
 msgctxt "@action:button Upgrade to new distro release"
 msgid "Upgrade Now"
 msgstr "Оновити зараз"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1093
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1110
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:373
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
 msgid "%1 is now available."
 msgstr "Випущено %1."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1211
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1228
 #, kde-format
 msgctxt "@info %2 is the name of the operating system"
 msgid ""

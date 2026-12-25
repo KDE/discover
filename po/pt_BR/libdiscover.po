@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libdiscover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-20 06:50+0000\n"
+"POT-Creation-Date: 2026-12-25 01:04+0000\n"
 "PO-Revision-Date: 2026-12-17 07:29-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -528,7 +528,7 @@ msgid "Local bundle"
 msgstr "Pacote local"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1785
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:864
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:879
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "URL do Appstream mal formada ”%1”"
@@ -1243,12 +1243,12 @@ msgctxt "Category"
 msgid "Plasma Widgets"
 msgstr "Widgets do Plasma"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:327
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:330
 #, kde-format
 msgid "Please make sure that Appstream is properly set up on your system"
 msgstr "Verifique se o Appstream está corretamente configurado no seu sistema"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:363
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:366
 #, kde-format
 msgctxt "%1 is the date as formatted by the locale"
 msgid ""
@@ -1258,17 +1258,17 @@ msgstr ""
 "O suporte do seu sistema operacional encerrou em %1. Considere atualizar "
 "para uma versão suportada."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:968
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:983
 #, kde-format
 msgid "Cannot install “%1”"
 msgstr "Não foi possível instalar ”%1”"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:978
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:993
 #, kde-format
 msgid "Cannot remove “%1”"
 msgstr "Não foi possível remover ”%1”"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1062
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1079
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:363
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
@@ -1281,20 +1281,20 @@ msgstr ""
 "Para poder atualizar para esta nova versão, primeiramente aplique todas as "
 "atualizações disponíveis e, em seguida, reinicie o sistema."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1071
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1088
 #, kde-format
 msgctxt "@action:button Upgrade to new distro release"
 msgid "Upgrade Now"
 msgstr "Atualizar agora"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1093
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1110
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:373
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
 msgid "%1 is now available."
 msgstr "%1 está disponível agora."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1211
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1228
 #, kde-format
 msgctxt "@info %2 is the name of the operating system"
 msgid ""
