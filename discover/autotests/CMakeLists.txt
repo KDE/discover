@@ -15,6 +15,7 @@ if(BUILD_DummyBackend)
     add_test(NAME packageArgument COMMAND ${discover_test} --test "${CMAKE_CURRENT_SOURCE_DIR}/packageArgument.qml"
                                                            --local-filename "${CMAKE_CURRENT_SOURCE_DIR}/CMakeLists.txt")
     add_test(NAME updateandinstall COMMAND ${discover_test} --test "${CMAKE_CURRENT_SOURCE_DIR}/updateandinstall.qml")
+    add_test(NAME proceedDialog COMMAND ${discover_test} --test "${CMAKE_CURRENT_SOURCE_DIR}/proceedDialog.qml")
     add_test(NAME restoreWindow COMMAND ${discover_test} --test "${CMAKE_CURRENT_SOURCE_DIR}/restoreWindow.qml")
     add_test(NAME restoreHeadless COMMAND ${discover_test} --test "${CMAKE_CURRENT_SOURCE_DIR}/restoreHeadless.qml" --headless-update)
     set_tests_properties(toplevels install updateandinstall PROPERTIES

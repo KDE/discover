@@ -244,6 +244,13 @@ Kirigami.ApplicationWindow {
         }
     }
 
+    function showProceedDialog(transaction, title, description) {
+        const dialog = proceedDialog.createObject(window, { transaction, title, description })
+        dialog.open()
+        app.restore()
+        return dialog
+    }
+
     Component {
         id: proceedDialog
         Kirigami.OverlaySheet {
@@ -252,6 +259,12 @@ Kirigami.ApplicationWindow {
             property QtObject transaction
             property alias description: descriptionLabel.text
             property bool acted: false
+
+            onTransactionChanged: {
+                if (!transaction) {
+                    close()
+                }
+            }
 
             // No need to add our own ScrollView since OverlaySheet includes
             // one automatically.
@@ -278,8 +291,8 @@ Kirigami.ApplicationWindow {
                     text: KI18n.i18nc("@action:button generic proceed dialog for various situations with custom message", "Proceed")
                     icon.name: "dialog-ok"
                     onClicked: {
-                        transaction.proceed()
                         sheet.acted = true
+                        sheet.transaction?.proceed()
                         sheet.close()
                     }
                     Keys.onEnterPressed: clicked()
@@ -291,8 +304,8 @@ Kirigami.ApplicationWindow {
                     text: KI18n.i18nc("@action:button generic proceed dialog for various situations with custom message", "Cancel")
                     icon.name: "dialog-cancel"
                     onClicked: {
-                        transaction.cancel()
                         sheet.acted = true
+                        sheet.transaction?.cancel()
                         sheet.close()
                     }
                     Keys.onEscapePressed: clicked()
@@ -301,7 +314,7 @@ Kirigami.ApplicationWindow {
 
             onVisibleChanged: if(!visible) {
                 sheet.destroy(1000)
-                if (!sheet.acted) {
+                if (!sheet.acted && sheet.transaction) {
                     transaction.cancel()
                 }
             }
@@ -480,9 +493,7 @@ Kirigami.ApplicationWindow {
             target: transaction
 
             function onProceedRequest(title, description) {
-                const dialog = proceedDialog.createObject(window, { transaction, title, description })
-                dialog.open()
-                app.restore()
+                window.showProceedDialog(transaction, title, description)
             }
 
             function onPassiveMessage(message) {
