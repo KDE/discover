@@ -364,8 +364,8 @@ msgctxt "@title %1 is the name"
 msgid ""
 "%1 is not configured for installing apps through Discover—only app add-ons"
 msgstr ""
-"„%1“ operētājsistēma nav konfigurēta programmu instalēšanai caur „Discover“, "
-"bet tikai programmu pielikumiem"
+"„%1“ operētājsistēma nav konfigurēta lietotņu instalēšanai caur „Discover“, "
+"bet tikai lietotņu pielikumiem"
 
 #: discover/DiscoverObject.cpp:199
 #, kde-kuit-format
@@ -375,7 +375,7 @@ msgid ""
 "<interface>Settings</interface> page, under <interface>Missing Backends</"
 "interface>.<nl/><nl/>Please <link url='%1'>report this issue to %2.</link>"
 msgstr ""
-"Lai izmantotu „Discover“ programmu instalēšanai, instalējiet vēlamo moduli "
+"Lai izmantotu „Discover“ lietotņu instalēšanai, instalējiet vēlamo moduli "
 "<interface>Iestatījumi</interface> lapā sadaļā <interface>Trūkstošās "
 "aizmugursistēmas</interface>.<nl/><nl/>Lūdzu, <link url='%1'>ziņojiet par šo "
 "problēmu „%2“ izstrādātājiem.</link>"
@@ -391,11 +391,11 @@ msgid ""
 "command> package manager.<nl/><nl/> Review <link url='https://archlinux.org/"
 "packages/extra/x86_64/discover/'>%1's packaging for Discover</link>"
 msgstr ""
-"Lai programmu pārvaldībai izmantotu „Discover“, instalējiet <link "
+"Lai lietotņu pārvaldībai izmantotu „Discover“, instalējiet <link "
 "url='https://wiki.archlinux.org/title/Flatpak#Installation'>„Flatpak“</"
 "link>, izmantojot „<command>pacman</command>“ pakotņu pārvaldnieku.<nl/><nl/"
 "> Skatiet <link url='https://archlinux.org/packages/extra/x86_64/"
-"discover/'>„%1“ pakotnes „Discover“ programmai</link>"
+"discover/'>„%1“ pakotnes „Discover“ lietotnei</link>"
 
 #: discover/DiscoverObject.cpp:216
 #, kde-kuit-format
@@ -450,7 +450,7 @@ msgid ""
 "The requested application could not be found in any available software "
 "repositories"
 msgstr ""
-"Pieprasīto programmu neizdevās atrast nevienā programmatūras repozitorijā"
+"Pieprasīto lietotni neizdevās atrast nevienā programmatūras repozitorijā"
 
 #: discover/DiscoverObject.cpp:424
 #, kde-kuit-format
@@ -475,8 +475,7 @@ msgstr ""
 #: discover/main.cpp:35
 #, kde-format
 msgid "Directly open the specified application by its appstream:// URI."
-msgstr ""
-"Tiešā veidā atvērt noteiktu programmu, izmantojot tās appstream:// URI."
+msgstr "Tiešā veidā atvērt noteiktu lietotni, izmantojot tās appstream:// URI."
 
 #: discover/main.cpp:36
 #, kde-format
@@ -536,7 +535,7 @@ msgstr "Atbalsta appstream: url shēmu"
 #: discover/main.cpp:124
 #, kde-format
 msgid "An application explorer"
-msgstr "Programmu pārlūks"
+msgstr "Lietotņu pārlūks"
 
 #: discover/main.cpp:126
 #, kde-format
@@ -611,7 +610,7 @@ msgstr "Vairāk…"
 #, kde-format
 msgctxt "@action:button install/remove addons"
 msgid "Apply Changes"
-msgstr "Apstiprināt izmaiņas"
+msgstr "Lietot izmaiņas"
 
 #: discover/qml/AddonsView.qml:98
 #, kde-format
@@ -668,14 +667,14 @@ msgid ""
 msgstr ""
 "Instalējiet „%1“ tikai tad, ja pilnībā uzticaties tās autoriem, jo šī ir "
 "<emphasis strong='true'>īpašniekprogrammatūra</emphasis>. Jūsu brīvības "
-"izmantot, mainīt un izplatīt tālāk šo programmu ir ierobežotas, bet citiem "
+"izmantot, mainīt un izplatīt tālāk šo lietotni ir ierobežotas, bet citiem "
 "tās pirmkodu ir daļēji vai pilnībā aizliegts apskatīt un pilnveidot. Tas "
 "nozīmē, ka trešās puses un lietotāji kā jūs nevar pārliecināties par tās "
-"darbību, drošību un uzticamību.<nl/><nl/>Programmu var būt droši lietot, bet "
+"darbību, drošību un uzticamību.<nl/><nl/>Lietotni var būt droši lietot, bet "
 "tā var arī darboties pret jūsu interesēm, piemēram, vākt jūsu personas "
 "datus, izsekot jūsu atrašanās vietai vai pārsūtīt jūsu datņu saturu citām "
-"personām. Izmantojiet šo programmu tikai tad, ja pilnībā uzticaties tās "
-"autoriem. Vairāk, iespējams, varat uzzināt <link url='%2'>programmas tīmekļa "
+"personām. Izmantojiet šo lietotni tikai tad, ja pilnībā uzticaties tās "
+"autoriem. Vairāk, iespējams, varat uzzināt <link url='%2'>lietotnes tīmekļa "
 "vietnē</link>.<nl/><nl/>Uzziniet vairāk <link url='%3'>%3</link>."
 
 #: discover/qml/ApplicationPage.qml:73
@@ -695,13 +694,13 @@ msgid ""
 msgstr ""
 "Instalējiet „%1“ tikai tad, ja pilnībā uzticaties tās autoriem, jo šī ir "
 "<emphasis strong='true'>īpašniekprogrammatūra</emphasis>. Jūsu brīvības "
-"izmantot, mainīt un izplatīt tālāk šo programmu ir ierobežotas, bet tās "
+"izmantot, mainīt un izplatīt tālāk šo lietotni ir ierobežotas, bet tās "
 "pirmkodu ir daļēji vai pilnībā aizliegts citiem apskatīt un uzlabot. Tas "
 "nozīmē, ka trešās puses un lietotāji kā jūs nevar pārliecināties par tās "
-"darbību, drošību un uzticamību.<nl/><nl/>Programmu var būt droši lietot, bet "
+"darbību, drošību un uzticamību.<nl/><nl/>Lietotni var būt droši lietot, bet "
 "tā var arī darboties pret jūsu interesēm, piemēram, vākt jūsu personas "
 "datus, izsekot jūsu atrašanās vietai vai pārsūtīt jūsu datņu saturu citām "
-"personām. Izmantojiet šo programmu tikai tad, ja pilnībā uzticaties tās "
+"personām. Izmantojiet šo lietotni tikai tad, ja pilnībā uzticaties tās "
 "autoriem. Uzziniet vairāk, ejot uz <link url='%2'>%2</link>."
 
 #: discover/qml/ApplicationPage.qml:80
@@ -722,16 +721,16 @@ msgid ""
 msgstr ""
 "„%1“ izmanto vienu vai vairākas licences, ko kā „Brīvo programmatūru“ nav "
 "apstiprinājis <link url='%2'>Brīvās programmatūras fonds</link> vai „<link "
-"url='%3'>Open Source Initiative</link>“. Tas nozīmē, ka brīvība šo programmu "
+"url='%3'>Open Source Initiative</link>“. Tas nozīmē, ka brīvība šo lietotni "
 "izmantot, pētīt, mainīt vai ar to dalīties var būt ierobežota.<nl/><nl/"
-">Pirms šīs programmas lietošanas pārskatiet tās licences tekstu un "
+">Pirms šīs lietotnes lietošanas pārskatiet tās licences tekstu un "
 "noskaidrojiet, vai tas nesatur kādus ierobežojumus.<nl/><nl/>Ja licence pat "
-"nesniedz pieeju lasīt programmas pirmkodu, tad to instalējiet tikai tad, ja "
-"uzticaties programmas autoriem, jo neviens cits, izņemot pašus "
-"izstrādātājus, nevar pārliecināties par tās uzticamību un drošību, kā arī "
-"nevar zināt, vai programmai nav kādas slepenas funkcijas, kas var darboties "
-"pret jūsu interesēm. Vairāk informācijas, iespējams, varat atrast <link "
-"url='%4'>programmas tīmekļa vietnē</link>.<nl/><nl/>Uzziniet vairāk <link "
+"nesniedz pieeju lasīt lietotnes pirmkodu, tad to instalējiet tikai tad, ja "
+"uzticaties lietotnes autoriem, jo neviens cits, izņemot pašus izstrādātājus, "
+"nevar pārliecināties par tās uzticamību un drošību, kā arī nevar zināt, vai "
+"lietotnei nav kādas slepenas funkcijas, kas var darboties pret jūsu "
+"interesēm. Vairāk informācijas, iespējams, varat atrast <link "
+"url='%4'>lietotnes tīmekļa vietnē</link>.<nl/><nl/>Uzziniet vairāk <link "
 "url='%5'>%5</link>."
 
 #: discover/qml/ApplicationPage.qml:87
@@ -769,10 +768,10 @@ msgid ""
 "it there or contact the author if you want to use this application for "
 "anything other than private personal use."
 msgstr ""
-"„%1“ programma nenorāda, ar kādu licenci tiek izplatīta. To, iespējams, "
-"varat uzzināt <link url='%2'>programmas tīmekļa vietnē</link>. Ja šo "
-"informāciju neatrodat un to grasāties izmantot jebkam citam, kas nav "
-"personīga lietošana, sazinieties ar programmas autoru."
+"„%1“ lietotne nenorāda, ar kādu licenci tiek izplatīta. To, iespējams, varat "
+"uzzināt <link url='%2'>lietotnes tīmekļa vietnē</link>. Ja šo informāciju "
+"neatrodat un to grasāties izmantot jebkam citam, kas nav personīga "
+"lietošana, sazinieties ar lietotnes autoru."
 
 #: discover/qml/ApplicationPage.qml:100
 #, kde-format
@@ -782,8 +781,8 @@ msgid ""
 "application’s author if you want to use it for anything other than private "
 "personal use."
 msgstr ""
-"„%1“ programma nenorāda, ar kādu licenci tiek izplatīta. Sazinieties ar "
-"programmas autoru, ja grasāties to izmantot jebkam citam, kas nav personīga "
+"„%1“ lietotne nenorāda, ar kādu licenci tiek izplatīta. Sazinieties ar "
+"lietotnes autoru, ja grasāties to izmantot jebkam citam, kas nav personīga "
 "lietošana."
 
 #: discover/qml/ApplicationPage.qml:139
@@ -822,7 +821,7 @@ msgstr "Kopīgot saiti uz lietotni"
 #, kde-format
 msgctxt "The subject line for an email. %1 is the name of an application"
 msgid "Check out the %1 app!"
-msgstr "Apskatiet programmu „%1“!"
+msgstr "Apskatiet lietotni „%1“!"
 
 #: discover/qml/ApplicationPage.qml:292
 #, kde-format
@@ -1027,7 +1026,7 @@ msgstr[2] "Licences:"
 #, kde-format
 msgctxt "@info"
 msgid "The app does not provide any licenses"
-msgstr "Programmai nav norādīta neviena licence"
+msgstr "Lietotnei nav norādīta neviena licence"
 
 #: discover/qml/ApplicationPageFullComponent.qml:269
 #: discover/qml/ApplicationPageFullComponent.qml:326
@@ -1225,7 +1224,7 @@ msgstr "Mājas"
 #, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Unable to load applications"
-msgstr "Neizdodas ielādēt programmas"
+msgstr "Neizdodas ielādēt lietotnes"
 
 #: discover/qml/BrowsingPage.qml:91
 #, kde-format
@@ -1416,7 +1415,7 @@ msgctxt "@info"
 msgid ""
 "Please connect to a network to install applications and update the system."
 msgstr ""
-"Lai instalētu programmas un atjauninātu sistēmu, savienojieties ar tīklu."
+"Lai instalētu lietotnes un atjauninātu sistēmu, savienojieties ar tīklu."
 
 #: discover/qml/DiscoverWindow.qml:374
 #, kde-format
@@ -1711,7 +1710,7 @@ msgid ""
 msgstr ""
 "Ja jums patīk „%1“, pastāstiet arī citiem, kas tajā ir labs! Īpaši "
 "pastāstiet par tās funkcionalitāti, lietojamību un izskatu. Ja kaut kas "
-"programmā neatbilda jūsu gaidām, pastāstiet arī par to."
+"lietotnē neatbilda jūsu gaidām, pastāstiet arī par to."
 
 #: discover/qml/ReviewDialog.qml:73
 #, kde-kuit-format
@@ -1723,7 +1722,7 @@ msgid ""
 msgstr ""
 "Ja „%1“ neizdodas palaist, apsveriet atsauksmes vietā par to ziņot pakotņu "
 "veidotājiem „%2“ vietnē (<link url='%3'>%3</link>), jo tā varētu būt viegli "
-"novēršama pakošanas problēma, bet ne kļūda pašā programmā."
+"novēršama pakošanas problēma, bet ne kļūda pašā lietotnē."
 
 #: discover/qml/ReviewDialog.qml:78
 #, kde-kuit-format
@@ -1733,9 +1732,9 @@ msgid ""
 "url='%2'>%2</link> instead, as it may be an easily fixable packaging issue "
 "rather than a flaw in the app itself."
 msgstr ""
-"Ja „%1“ neizdodas palaist, apsveriet atsauksmes vietā par to ziņot "
-"programmas izstrādātājiem saitē <link url='%2'>%2</link>, jo tā varētu būt "
-"viegli novēršama pakošanas problēma, bet ne kļūda pašā programmā."
+"Ja „%1“ neizdodas palaist, apsveriet atsauksmes vietā par to ziņot lietotnes "
+"izstrādātājiem saitē <link url='%2'>%2</link>, jo tā varētu būt viegli "
+"novēršama pakošanas problēma, bet ne kļūda pašā lietotnē."
 
 #: discover/qml/ReviewDialog.qml:83
 #, kde-kuit-format
@@ -1744,7 +1743,7 @@ msgid ""
 "If the app is crashing a lot, consider reporting this to its developers at "
 "<link url='%1'>%1</link> instead."
 msgstr ""
-"Ja programma bieži avarē, apsveriet atsauksmes vietā par to ziņot "
+"Ja lietotne bieži avarē, apsveriet atsauksmes vietā par to ziņot "
 "izstrādātājiem vietnē <link url='%1'>%1</link>."
 
 #: discover/qml/ReviewDialog.qml:86
@@ -1755,9 +1754,9 @@ msgid ""
 "developers at <link url='%1'>%1</link> instead, or else describe the problem "
 "here in greater detail."
 msgstr ""
-"Ja jums ir problēmas ar programmas darbību, apsveriet atsauksmes vietā par "
-"to tiešā veidā informēt izstrādātājus vietnē <link url='%1'>%1</link> vai "
-"arī rūpīgi aprakstiet problēmu te."
+"Ja jums ir problēmas ar lietotnes darbību, apsveriet atsauksmes vietā par to "
+"tiešā veidā informēt izstrādātājus vietnē <link url='%1'>%1</link> vai arī "
+"rūpīgi aprakstiet problēmu te."
 
 #: discover/qml/ReviewDialog.qml:121
 #, kde-format
@@ -1859,7 +1858,7 @@ msgstr "Rakstīt atsauksmi…"
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Install this app to write a review"
-msgstr "Ieinstalējiet šo programmu, lai rakstītu atsauksmi"
+msgstr "Ieinstalējiet šo lietotni, lai rakstītu atsauksmi"
 
 #: discover/qml/ReviewsPage.qml:142
 #, kde-format
@@ -2235,7 +2234,6 @@ msgstr "Atcelt"
 #~ msgstr "Samazināt prioritāti"
 
 #, fuzzy
-#~| msgid "An application explorer"
 #~ msgid "An application explorer for Plasma Bigscreen"
 #~ msgstr "Programmu pārlūks"
 
@@ -2286,8 +2284,6 @@ msgstr "Atcelt"
 #~ msgstr "Atlasiet darbību"
 
 #, fuzzy
-#~| msgctxt "@title:group"
-#~| msgid "Most Popular"
 #~ msgid "Popularity"
 #~ msgstr "Populārākās"
 
@@ -2295,7 +2291,6 @@ msgstr "Atcelt"
 #~ msgstr "Atjauninājumu avots:"
 
 #, fuzzy
-#~| msgid "Please report this issue to the packagers of your distribution."
 #~ msgctxt "@info %1 is an additional error reference"
 #~ msgid ""
 #~ "Please report this issue to the packagers of your distribution.<nl/>(%1)"

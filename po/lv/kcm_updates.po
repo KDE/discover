@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the discover package.
 #
 # SPDX-FileCopyrightText: 2023-2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-07 09:42+0000\n"
-"PO-Revision-Date: 2026-11-11 10:41+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -44,9 +45,9 @@ msgid ""
 "available. Updates for applications will be installed immediately, while "
 "updates for the system will be installed the next time it’s restarted."
 msgstr ""
-"Atjauninājumi tiks automātiski lejupielādēti, tiklīdz būs pieejami. "
-"Programmu atjauninājumu instalēšana notiks nekavējoties, bet sistēmas "
-"atjauninājumi tiks ieinstalēti nākamajā reizē pēc ierīces pārstartēšanas."
+"Atjauninājumi tiks automātiski lejupielādēti, tiklīdz būs pieejami. Lietotņu "
+"atjauninājumu instalēšana notiks nekavējoties, bet sistēmas atjauninājumi "
+"tiks ieinstalēti nākamajā reizē pēc ierīces pārstartēšanas."
 
 #: kcm/ui/main.qml:71
 #, kde-format

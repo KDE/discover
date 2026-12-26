@@ -202,7 +202,7 @@ msgstr "Још нема инсталираних програма"
 #: discover/main.cpp:122
 #, kde-format
 msgid "Discover"
-msgstr "Oткривач"
+msgstr "Откривач"
 
 #: discover/bigscreen/qml/Main.qml:19
 #, kde-format
@@ -374,7 +374,7 @@ msgctxt "@title %1 is the name"
 msgid ""
 "%1 is not configured for installing apps through Discover—only app add-ons"
 msgstr ""
-"Дистрибуција %1 није подешена за инсталирање програма кроз Oткривач, само "
+"Дистрибуција %1 није подешена за инсталирање програма кроз Откривач, само "
 "додатака програма"
 
 #: discover/DiscoverObject.cpp:199
@@ -385,7 +385,7 @@ msgid ""
 "<interface>Settings</interface> page, under <interface>Missing Backends</"
 "interface>.<nl/><nl/>Please <link url='%1'>report this issue to %2.</link>"
 msgstr ""
-"Да бисте Oткривач користили за програме, инсталирајте жељени модул на "
+"Да бисте Откривач користили за програме, инсталирајте жељени модул на "
 "страници <interface>Поставке</interface>, под <interface>Недостајуће "
 "позадине</interface>.<nl/><nl/><link url='%1'>Пријавите овај проблем "
 "дистрибуцији %2.</link>"
@@ -401,10 +401,10 @@ msgid ""
 "command> package manager.<nl/><nl/> Review <link url='https://archlinux.org/"
 "packages/extra/x86_64/discover/'>%1's packaging for Discover</link>"
 msgstr ""
-"Да бисте Oткривач користили за програме, инсталирајте <link url='https://"
+"Да бисте Откривач користили за програме, инсталирајте <link url='https://"
 "wiki.archlinux.org/title/Flatpak#Installation'>флатпак</link> менаџером "
 "пакета <command>pacman</command>.<nl/><nl/> Погледајте <link url='https://"
-"archlinux.org/packages/extra/x86_64/discover/'>паковање Oткривача у "
+"archlinux.org/packages/extra/x86_64/discover/'>паковање Откривача у "
 "дистрибуцији %1</link>"
 
 #: discover/DiscoverObject.cpp:216
@@ -420,7 +420,7 @@ msgid ""
 msgstr ""
 "Подршка за управљање пакетима из дистрибуције %1 није потпуна; можете наићи "
 "на разне проблеме. Не пријављујте грешке КДЕ‑у. Изричито се препоручује да "
-"деинсталирате пакет <resource>packagekit-qt6</resource> и Oткривач користите "
+"деинсталирате пакет <resource>packagekit-qt6</resource> и Откривач користите "
 "само за управљање додацима и флатпак и снап пакетима.<para>Одржаваоци "
 "дистрибуције %1 препоручују да се уместо тога пакетима управља алатком "
 "командне линије <command>pacman</command>.</para>"
@@ -478,7 +478,7 @@ msgstr ""
 msgid ""
 "Discover was closed before certain tasks were done, waiting for it to finish."
 msgstr ""
-"Oткривач је затворен пре него што су неки задаци завршени, чекам да се "
+"Откривач је затворен пре него што су неки задаци завршени, чекам да се "
 "заврше."
 
 #: discover/main.cpp:35
@@ -500,7 +500,7 @@ msgstr "Прикажи списак уноса са категоријом"
 #, kde-format
 msgid "Open Discover in a said mode. Modes correspond to the toolbar buttons."
 msgstr ""
-"Отвори Oткривач у датом режиму. Режими одговарају дугмадима траке алатки."
+"Отвори Откривач у датом режиму. Режими одговарају дугмадима траке алатки."
 
 #: discover/main.cpp:39
 #, kde-format
@@ -1421,7 +1421,7 @@ msgstr "Пријавите овај проблем дистрибуцији %1"
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Discover is Offline"
-msgstr "Oткривач је ван везе"
+msgstr "Откривач је ван везе"
 
 #: discover/qml/DiscoverWindow.qml:354
 #, kde-format
@@ -1539,7 +1539,7 @@ msgid ""
 "You can help KDE improve Discover by sharing anonymous information on how "
 "you use it."
 msgstr ""
-"Можете помоћи КДЕ‑у да побољша Oткривач тако што ћете делити анонимне "
+"Можете помоћи КДЕ‑у да побољша Откривач тако што ћете делити анонимне "
 "податке о томе како га користите."
 
 #: discover/qml/Feedback.qml:66
@@ -2147,7 +2147,7 @@ msgstr "угаси"
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, quit Discover"
 msgid "Quit Discover"
-msgstr "напусти Oткривач"
+msgstr "напусти Откривач"
 
 #: discover/qml/UpdatesPage.qml:314
 #, kde-format
