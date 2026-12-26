@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: libdiscover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 03:02+0000\n"
-"PO-Revision-Date: 2026-11-14 16:15+0100\n"
+"PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -627,7 +627,7 @@ msgid ""
 "the application is installed.</para>"
 msgstr ""
 "<para>Овај програм потиче из ризнице „%1“ (смештене на <link>%2</link>). "
-"Када се програм инсталира, у Oткривачу ће бити доступан и остали софтвер из "
+"Када се програм инсталира, у Откривачу ће бити доступан и остали софтвер из "
 "ове ризнице.</para>"
 
 # >> @item unknown licence
@@ -2137,7 +2137,7 @@ msgstr[3] ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Open Discover"
-msgstr "Отвори Oткривач"
+msgstr "Отвори Откривач"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitNotifier.cpp:142
 #, kde-format
@@ -2620,7 +2620,7 @@ msgstr ""
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:403
 #, kde-format
 msgid "Operation in progress (started outside of Discover)"
-msgstr "Поступак у току (покренут ван Oткривача)"
+msgstr "Поступак у току (покренут ван Откривача)"
 
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeTransaction.cpp:409
 #, kde-format

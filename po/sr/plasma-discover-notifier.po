@@ -96,7 +96,7 @@ msgstr "Надогради"
 #: notifier/main.cpp:39
 #, kde-format
 msgid "Discover Notifier"
-msgstr "Извештавач Oткривача"
+msgstr "Извештавач Откривача"
 
 #: notifier/main.cpp:41
 #, kde-format
@@ -144,7 +144,7 @@ msgstr "Допуне"
 #, kde-format
 msgctxt "@action:button Opens Discover's main UI to analyze the updates"
 msgid "Open Discover…"
-msgstr "Отвори Oткривач…"
+msgstr "Отвори Откривач…"
 
 #: notifier/NotifierItem.cpp:47
 #, kde-format
