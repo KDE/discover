@@ -94,7 +94,7 @@
   <summary xml:lang="ka">Discover-ში Flatpak-ის ინტეგრაცია</summary>
   <summary xml:lang="ko">Flatpak 앱을 Discover에 통합</summary>
   <summary xml:lang="lt">Integruoja Flatpak programas į Discover</summary>
-  <summary xml:lang="lv">Ļauj „Discover“ pārvaldīt „Flatpak“ programmas</summary>
+  <summary xml:lang="lv">Ļauj „Discover“ pārvaldīt „Flatpak“ lietotnes</summary>
   <summary xml:lang="ml">ഡിസ്കവറിൽ ഫ്ലാറ്റ്പ്പാക്ക് ആപ്ലിക്കേഷൻ സംയോജിപ്പിക്കുന്നു</summary>
   <summary xml:lang="my">ဖလက်ပတ်ခ် အပ္ပလီကေးရှင်းများကို ဒစ်(စ)ကာဗာနှင့် ပူးပေါင်းဆက်နွယ်ပေးသည်</summary>
   <summary xml:lang="nb">Integrerer Flatpak-programmer i Discover</summary>
@@ -109,9 +109,9 @@
   <summary xml:lang="sa">डिस्कवर् इत्यस्मिन् सपाटपैक् अनुप्रयोगानाम् एकीकरणं करोति</summary>
   <summary xml:lang="sk">Integruje aplikácie Flatpad do aplikácie Discover</summary>
   <summary xml:lang="sl">V Discover vgradi programe Flatpack</summary>
-  <summary xml:lang="sr">Уклапа флатпак програме у Oткривач</summary>
+  <summary xml:lang="sr">Уклапа флатпак програме у Откривач</summary>
   <summary xml:lang="sr-Latn">Uklapa Flatpak programe u Otkrivač</summary>
-  <summary xml:lang="sr-ijekavian">Уклапа флатпак програме у Oткривач</summary>
+  <summary xml:lang="sr-ijekavian">Уклапа флатпак програме у Откривач</summary>
   <summary xml:lang="sr-ijekavianlatin">Uklapa Flatpak programe u Otkrivač</summary>
   <summary xml:lang="sv">Integrerar Flatpak-program i Upptäck</summary>
   <summary xml:lang="ta">ஃபலாட்பாக் செயலிகளை டிஸ்கவருக்குள் ஒருங்கிணைக்கும்</summary>

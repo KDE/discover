@@ -54,9 +54,9 @@
   <name xml:lang="sa">डिस्कवर्</name>
   <name xml:lang="sk">Discover</name>
   <name xml:lang="sl">Discover</name>
-  <name xml:lang="sr">Oткривач</name>
+  <name xml:lang="sr">Откривач</name>
   <name xml:lang="sr-Latn">Otkrivač</name>
-  <name xml:lang="sr-ijekavian">Oткривач</name>
+  <name xml:lang="sr-ijekavian">Откривач</name>
   <name xml:lang="sr-ijekavianlatin">Otkrivač</name>
   <name xml:lang="sv">Upptäck</name>
   <name xml:lang="ta">டிஸ்கவர்</name>
@@ -92,7 +92,7 @@
   <summary xml:lang="ka">დააყენეთ და წაშალეთ აპები და დამატებები</summary>
   <summary xml:lang="ko">앱과 추가 기능 설치 및 삭제</summary>
   <summary xml:lang="lt">Įdiegti ir šalinti programas bei papildinius</summary>
-  <summary xml:lang="lv">Instalējiet un noņemiet programmas un pielikumus</summary>
+  <summary xml:lang="lv">Instalējiet un noņemiet lietotnes un pielikumus</summary>
   <summary xml:lang="nl">Installeer en verwijder toepassingen en add-ons</summary>
   <summary xml:lang="nn">Installer og fjern program og programtillegg</summary>
   <summary xml:lang="pa">ਐਪਾਂ ਤੇ ਐਡ-ਆਨ ਨੂੰ ਇੰਸਟਾਲ ਕਰੋ ਅਤੇ ਹਟਾਓ</summary>
@@ -149,7 +149,7 @@
     <p xml:lang="ka">Discover გეხმარებად იპოვოთ და დააყენოთ აპლიკაციები, თამაშები და საჭირო პგორამები. შეგიძლიათ მოძებნოთ კატეგორიის მიხედვით, დაათვალიეროთ ეკრანის ანაბეჭდები და წაიკითხოთ კომენტარები, რათა თქვენთვის იდეალური აპი აარჩიოთ.</p>
     <p xml:lang="ko">Discover를 사용하여 앱, 게임, 도구를 찾고 설치할 수 있습니다. 분류별로 검색 및 탐색하고, 스크린샷과 리뷰를 참조하여 꼭 필요한 앱을 찾으십시오.</p>
     <p xml:lang="lt">Discover padeda jums rasti ir įdiegti programas, žaidimus bei įrankius. Galite ieškoti ar naršyti pagal kategoriją ir žiūrėti ekrano kopijas bei skaityti apžvalgas, kurios padeda jums išsirinkti tobulą programą.</p>
-    <p xml:lang="lv">„Discover“ palīdz atrast un instalēt spēles, rīkus un citas programmas. Šī programma ļauj pārlūkot pēc kategorijām, aplūkot ekrānattēlus un lasīt atsauksmes, kas palīdz izvēlēties piemērotāko programmu.</p>
+    <p xml:lang="lv">„Discover“ palīdz atrast un instalēt spēles, rīkus un citas lietotnes. Šī lietotne ļauj pārlūkot pēc kategorijām, aplūkot ekrānattēlus un lasīt atsauksmes, kas palīdz izvēlēties piemērotāko lietotni.</p>
     <p xml:lang="ml">ആപ്ലിക്കേഷൻ, ഗെയിമുകൾ, ഉപകരണങ്ങൾ എന്നിവ കണ്ടെത്താനും ഇൻസ്റ്റാൾ ചെയ്യാനും ഡിസ്കവർ നിങ്ങളെ സഹായിക്കുന്നു. നിങ്ങൾക്ക് വിഭാഗം അനുസരിച്ച് തിരയാനോ ബ്രൗസുചെയ്യാനോ കഴിയും, കൂടാതെ മികച്ച ആപ്ലിക്കേഷൻ തിരഞ്ഞെടുക്കാൻ സഹായിക്കുന്നതിന് സ്‌ക്രീൻഷോട്ടുകൾ കാണാനും അവലോകനങ്ങൾ വായിക്കാനും കഴിയും.</p>
     <p xml:lang="my">ဒစ်(စ)ကာဗာက သင်ကို အပ္ပလီကေးရှင်း၊ ဂိမ်းနှင့် ကိရိယာများ ရှာဖွေတပ်ဆင်ရန် ကူညီပေးသည်။ သင်အနေဖြင့် ရှာဖွေနိုင်သည် သို့မဟုတ် အမျိုးအစားအလိုက် ရှောက်ကြည့်နိုင်သည်။ ထို့ပြင် စခရင်ရှော့များနှင့် သုံးသပ်ချက်များကို ကြည့်၍ ကြိုက်နှစ်သက်ရာ အပ်များ ရွေးနိုင်သည်။</p>
     <p xml:lang="nb">Discover hjelper deg å finne og installere programmer, spill og verktøy. Du kan søke etter programmer eller bla gjennom programkategorierer, se skjermbilder og lese brukeromtaler for å finne det perfekte programmet.</p>
@@ -164,9 +164,9 @@
     <p xml:lang="sa">डिस्कवर् भवन्तं अनुप्रयोगाः, क्रीडाः, साधनानि च अन्वेष्टुं संस्थापयितुं च सहायं करोति । भवान् श्रेणीनुसारं अन्वेष्टुं वा गवेषयत कर्तुं वा शक्नोति, तथा च पटलछवि अवलोकयितुं समीक्षां च पठितुं शक्नोति यत् भवान् सम्यक् अनुप्रयोगं चिन्वितुं साहाय्यं करोति।.</p>
     <p xml:lang="sk">Aplikácia Discover vám pomôže nájsť a nainštalovať aplikácie, hry a nástroje. Môžete vyhľadávať alebo prehliadať podľa kategórií, prezerať si snímky obrazoviek a čítať recenzie, ktoré vám pomôžu vybrať si perfektnú aplikáciu.</p>
     <p xml:lang="sl">Discover vam pomaga najti in namestiti programe, igre in orodja. Lahko iščete ali brskate po kategorijah in si ogledate posnetke zaslona in preberete ocene, ki vam pomagajo izbrati popoln program.</p>
-    <p xml:lang="sr">Oткривач вам помаже да нађете и инсталирате програме, игре и алатке. Можете тражити или прегледати по категоријама, гледати снимке екрана и читати рецензије, како бисте изабрали савршен програм.</p>
+    <p xml:lang="sr">Откривач вам помаже да нађете и инсталирате програме, игре и алатке. Можете тражити или прегледати по категоријама, гледати снимке екрана и читати рецензије, како бисте изабрали савршен програм.</p>
     <p xml:lang="sr-Latn">Otkrivač vam pomaže da nađete i instalirate programe, igre i alatke. Možete tražiti ili pregledati po kategorijama, gledati snimke ekrana i čitati recenzije, kako biste izabrali savršen program.</p>
-    <p xml:lang="sr-ijekavian">Oткривач вам помаже да нађете и инсталирате програме, игре и алатке. Можете тражити или прегледати по категоријама, гледати снимке екрана и читати рецензије, како бисте изабрали савршен програм.</p>
+    <p xml:lang="sr-ijekavian">Откривач вам помаже да нађете и инсталирате програме, игре и алатке. Можете тражити или прегледати по категоријама, гледати снимке екрана и читати рецензије, како бисте изабрали савршен програм.</p>
     <p xml:lang="sr-ijekavianlatin">Otkrivač vam pomaže da nađete i instalirate programe, igre i alatke. Možete tražiti ili pregledati po kategorijama, gledati snimke ekrana i čitati recenzije, kako biste izabrali savršen program.</p>
     <p xml:lang="sv">Upptäck hjälper till att hitta och installera program, spel och verktyg. Man kan söka eller bläddra enligt kategori, och titta på skärmbilder och läsa recensioner för att hjälpa till att välja det perfekta programmet.</p>
     <p xml:lang="tg">Кашфиёт ба шумо барои ёфтан ва насб кардани барномаҳо, бозиҳо ва абзорҳо кумак мерасонад. Шумо метавонед барномаҳоро аз рӯи навъ ҷустуҷӯ карда, аз назар гузаронед, аксҳои барномаҳоро бинед ва барои кумак ҳангоми интихоб намудани барномаҳои беҳтарин тақризҳоро хонед.</p>
@@ -221,9 +221,9 @@
     <p xml:lang="sa">डिस्कवर् इत्यनेन भवान् बहुभ्यः स्रोतेभ्यः तन्त्रांशं प्रबन्धयितुं शक्नोति, यत्र स्वस्य प्रचालन प्रणाली इत्यस्य तन्त्रांश भण्डारः, फ्लैटपैक् भण्डाराः, स्नैप स्टोर, अथवा store.kde.org तः एपइमेजेज अपि सन्ति.</p>
     <p xml:lang="sk">S Discover môžete spravovať softvér z viacerých zdrojov vrátane úložiska softvéru vášho operačného systému, úložiska Flatpak, úložiska Snap alebo dokonca AppImages z obchodu store.kde.org.</p>
     <p xml:lang="sl">S programom Discover lahko upravljate programsko opremo iz več virov, vključno s svojo shrambo programske opreme operacijskega sistema, programske pakete Flatpak, trgovina Snap ali celo programe AppImages iz store.kde.org.</p>
-    <p xml:lang="sr">Помоћу Oткривача можете управљати софтвером из више извора, укључујући софтверску ризницу вашег оперативног система, флатпак ризнице, снап продавницу, па чак и ап‑имејџ пакете са store.kde.org.</p>
+    <p xml:lang="sr">Помоћу Откривача можете управљати софтвером из више извора, укључујући софтверску ризницу вашег оперативног система, флатпак ризнице, снап продавницу, па чак и ап‑имејџ пакете са store.kde.org.</p>
     <p xml:lang="sr-Latn">Pomoću Otkrivača možete upravljati softverom iz više izvora, uključujući softversku riznicu vašeg operativnog sistema, Flatpak riznice, snap prodavnicu, pa čak i AppImage pakete sa store.kde.org.</p>
-    <p xml:lang="sr-ijekavian">Помоћу Oткривача можете управљати софтвером из више извора, укључујући софтверску ризницу вашег оперативног система, флатпак ризнице, снап продавницу, па чак и ап‑имејџ пакете са store.kde.org.</p>
+    <p xml:lang="sr-ijekavian">Помоћу Откривача можете управљати софтвером из више извора, укључујући софтверску ризницу вашег оперативног система, флатпак ризнице, снап продавницу, па чак и ап‑имејџ пакете са store.kde.org.</p>
     <p xml:lang="sr-ijekavianlatin">Pomoću Otkrivača možete upravljati softverom iz više izvora, uključujući softversku riznicu vašeg operativnog sistema, Flatpak riznice, snap prodavnicu, pa čak i AppImage pakete sa store.kde.org.</p>
     <p xml:lang="sv">Man kan hantera programvara från flera olika källor med Upptäck, inklusive operativsystemets programvaruarkiv, Flatpak-arkiv, Snap-butiken eller till och med programavbilder från store.kde.org.</p>
     <p xml:lang="tg">Ба воситаи Кашфиёт шумо метавонед нармафзорро аз якчанд манбаъ идора намоед, аз он ҷумла тавассути анбори додаҳои нармафзори низоми шумо, анборҳои додаҳои Flatpak, дукони Snap ё ҳатто файлҳои AppImages аз сомонаи store.kde.org.</p>
@@ -265,7 +265,7 @@
     <p xml:lang="ka">და ბოლოს, Discover -ი ასევე საშუალებას გაძლევთ მოძებნოთ, დააყენოთ და მართოთ Plasma-ის და ყველა თქვენი საყვარელი KDE-ის აპების დამატებები!</p>
     <p xml:lang="ko">또한 Discover를 사용하면 Plasma와 KDE 앱의 추가 기능을 찾고, 설치하고, 관리할 수 있습니다!</p>
     <p xml:lang="lt">Pagaliau, Discover taip pat leidžia jums rasti, įdiegti ir tvarkyti Plasma papildinius ir visas jūsų mėgstamas KDE programas!</p>
-    <p xml:lang="lv">Turklāt „Discover“ ļauj atrast, instalēt un pārvaldīt „Plasma“ un jūsu iecienītāko KDE programmu pielikumus!</p>
+    <p xml:lang="lv">Turklāt „Discover“ ļauj atrast, instalēt un pārvaldīt „Plasma“ un jūsu iecienītāko KDE lietotņu pielikumus!</p>
     <p xml:lang="ml">അവസാനമായി, പ്ലാസ്മയ്ക്കും നിങ്ങളുടെ പ്രിയപ്പെട്ട എല്ലാ കെ‌ഡി‌ഇ അപ്ലിക്കേഷനുകൾക്കുമായുള്ള ആഡ്-ഓണുകൾ കണ്ടെത്താനും ഇൻസ്റ്റാൾ ചെയ്യാനും നിയന്ത്രിക്കാനും ഡിസ്കവർ നിങ്ങളെ അനുവദിക്കുന്നു!</p>
     <p xml:lang="my">နောက်ဆုံးအားဖြင့် ဒစ်(စ)ကာဗာသည် သင့်အား ပလက်စမာနှင့် ကေဒီအီးအပ်များ၏ အက်အွန်များကို ရှာဖွေ၊ တပ်ဆင်၊ စီမံခြင်း လုပ်ငန်းများကို လုပ်ဆောင်စေနိုင်သည်။</p>
     <p xml:lang="nb">Discover lar deg også finne, installere og håndtere programtillegg for Plasma og andre KDE-programmer.</p>
@@ -280,9 +280,9 @@
     <p xml:lang="sa">अन्ते, डिस्कवर् भवन्तं प्लाज्मा तथा च भवतः सर्वेषां प्रिय KDE अनुप्रयोगानाम् कृते ऐड-ऑन् अन्वेष्टुं, संस्थापयितुं, प्रबन्धयितुं च अनुमतिं ददाति!</p>
     <p xml:lang="sk">Konečne aplikácia Discover tiež umožňuje nájsť, nainštalovať a spravovať doplnky pre Plasmu a všetky vaše obľúbené aplikácie prostredia KDE!</p>
     <p xml:lang="sl">Končno Discover vam omogoča iskanje, namestitev in upravljanje dodatkov za Plasmo in vse vaše najljubše programe za KDE!</p>
-    <p xml:lang="sr">И на крају, Oткривач вам омогућава и да нађете и инсталирате додатке за Плазму и све ваше омиљене КДЕ програме, и да управљате њима!</p>
+    <p xml:lang="sr">И на крају, Откривач вам омогућава и да нађете и инсталирате додатке за Плазму и све ваше омиљене КДЕ програме, и да управљате њима!</p>
     <p xml:lang="sr-Latn">I na kraju, Otkrivač vam omogućava i da nađete i instalirate dodatke za Plasmu i sve vaše omiljene KDE programe, i da upravljate njima!</p>
-    <p xml:lang="sr-ijekavian">И на крају, Oткривач вам омогућава и да нађете и инсталирате додатке за Плазму и све ваше омиљене КДЕ програме, и да управљате њима!</p>
+    <p xml:lang="sr-ijekavian">И на крају, Откривач вам омогућава и да нађете и инсталирате додатке за Плазму и све ваше омиљене КДЕ програме, и да управљате њима!</p>
     <p xml:lang="sr-ijekavianlatin">I na kraju, Otkrivač vam omogućava i da nađete i instalirate dodatke za Plasmu i sve vaše omiljene KDE programe, i da upravljate njima!</p>
     <p xml:lang="sv">Slutligen låter Upptäck dig söka efter, installera och hantera tilläggsprogram för Plasma och alla favoritprogram i KDE.</p>
     <p xml:lang="tg">Дар охир, Кашфиёт ба шумо барои ёфтан, насб ва идора кардани барномаҳои иловагӣ барои Плазма ва ҳамаи барномаҳои пазируфтаи шумо аз KDE имкон медиҳад!</p>
