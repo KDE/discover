@@ -219,10 +219,27 @@ public:
     void addResource(FlatpakResource *resource)
     {
         Q_ASSERT(!resource->packageName().isEmpty());
+        if (const auto size = m_installedSizes.value(resource->ref())) {
+            resource->setInstalledSize(size);
+        }
         resource->updateAppState();
 
         Q_ASSERT(!m_resources.contains(resource->uniqueId()) || m_resources.value(resource->uniqueId()) == resource);
         m_resources.insert(resource->uniqueId(), resource);
+    }
+
+    void setInstalledSizes(const QHash<QString, quint64> &sizes)
+    {
+        m_installedSizes = sizes;
+        m_backend->m_isFetching++;
+        for (auto resource : std::as_const(m_resources)) {
+            const auto size = sizes.value(resource->ref());
+            if (size > 0 && resource->installedSize() == 0) {
+                resource->setInstalledSize(size);
+            }
+        }
+        m_backend->m_isFetching--;
+        Q_EMIT m_backend->allDataChanged({"size", "sizeDescription"});
     }
 
     FlatpakRemote *remote() const
@@ -242,6 +259,7 @@ public:
 
     std::unique_ptr<AppStream::ConcurrentPool> m_pool;
     QHash<FlatpakResource::Id, FlatpakResource *> m_resources;
+    QHash<QString, quint64> m_installedSizes;
 
 private:
     FlatpakRemote *const m_remote;
@@ -1184,6 +1202,22 @@ void FlatpakBackend::createPool(QSharedPointer<FlatpakSource> source)
             Qt::QueuedConnection);
     });
     pool->loadAsync();
+
+    // We want to load the sizes before creating resources for sorting by size to work
+    acquireFetching(true);
+    const auto fetchSizes = [this, source](FlatpakQueryFlags flags) {
+        return QtConcurrent::run(&m_threadPool, &FlatpakRunnables::fetchInstalledSizes, source->installation(), source->name().toUtf8(), flags, m_cancellable);
+    };
+    fetchSizes(FLATPAK_QUERY_FLAGS_ONLY_CACHED).then(this, [this, source, fetchSizes](const QHash<QString, quint64> &sizes) {
+        source->m_installedSizes = sizes;
+        if (sizes.isEmpty()) {
+            // We don't have cache on the cold start, get sizes without delay
+            fetchSizes(FLATPAK_QUERY_FLAGS_NONE).then(this, [source](const QHash<QString, quint64> &remoteSizes) {
+                source->setInstalledSizes(remoteSizes);
+            });
+        }
+        acquireFetching(false);
+    });
 }
 
 QSharedPointer<FlatpakSource> FlatpakBackend::integrateRemote(GLibHolder<FlatpakInstallation> flatpakInstallation, GLibHolder<FlatpakRemote> remote)

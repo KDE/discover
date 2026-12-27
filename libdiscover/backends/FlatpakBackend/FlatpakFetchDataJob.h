@@ -17,4 +17,7 @@ namespace FlatpakRunnables
 FlatpakRemoteRef *findRemoteRef(FlatpakResource *app, GCancellable *cancellable);
 
 QByteArray fetchMetadata(FlatpakResource *app, GCancellable *cancellable);
+
+QHash<QString, quint64>
+fetchInstalledSizes(FlatpakInstallation *installation, const QByteArray &remoteName, FlatpakQueryFlags flags, GCancellable *cancellable);
 }

@@ -58,4 +58,24 @@ QByteArray fetchMetadata(FlatpakResource *app, GCancellable *cancellable)
     return metadataContent;
 }
 
+QHash<QString, quint64> fetchInstalledSizes(FlatpakInstallation *installation, const QByteArray &remoteName, FlatpakQueryFlags flags, GCancellable *cancellable)
+{
+    g_autoptr(GError) localError = nullptr;
+    g_autoptr(GPtrArray) refs = flatpak_installation_list_remote_refs_sync_full(installation, remoteName.constData(), flags, cancellable, &localError);
+    if (!refs) {
+        qCWarning(LIBDISCOVER_BACKEND_FLATPAK_LOG) << "Failed to list sizes for" << remoteName << localError->message;
+        return {};
+    }
+
+    QHash<QString, quint64> sizes;
+    for (uint i = 0; i < refs->len; i++) {
+        FlatpakRef *ref = FLATPAK_REF(g_ptr_array_index(refs, i));
+        if (flatpak_ref_get_kind(ref) == FLATPAK_REF_KIND_APP) {
+            const auto refString = QString::fromUtf8(flatpak_ref_format_ref_cached(ref));
+            const auto installedSize = flatpak_remote_ref_get_installed_size(FLATPAK_REMOTE_REF(ref));
+            sizes.insert(refString, installedSize);
+        }
+    }
+    return sizes;
+}
 }

@@ -449,7 +449,7 @@ QString FlatpakResource::section()
 
 quint64 FlatpakResource::size()
 {
-    if (m_state == Installed) {
+    if (m_state != Upgradeable) {
         return m_installedSize;
     } else {
         return m_downloadSize;

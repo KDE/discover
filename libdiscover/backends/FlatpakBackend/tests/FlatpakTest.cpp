@@ -119,6 +119,16 @@ private Q_SLOTS:
         QVERIFY2(std::ranges::any_of(getResources(m_appBackend->search(filter)), isLibreOffice), "LibreOffice is missing from the filtered desktop results");
     }
 
+    void testSizeOfNotInstalledApp()
+    {
+        AbstractResourcesBackend::Filters f;
+        f.resourceUrl = QUrl(QStringLiteral("appstream://") + s_testId);
+        const auto res = getResources(m_appBackend->search(f));
+        QCOMPARE(res.count(), 1);
+        QCOMPARE(res.constFirst()->state(), AbstractResource::None);
+        QTRY_VERIFY_WITH_TIMEOUT(res.constFirst()->size() > 0, 60000);
+    }
+
     void testFlatpakrefWithoutExistingRemote()
     {
         QString flatpakRefPath;
