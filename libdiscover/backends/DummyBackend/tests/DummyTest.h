@@ -23,6 +23,7 @@ private Q_SLOTS:
     void testReadData();
     void testProxy();
     void testProxySorting();
+    void testModelSortsOnSizeChange();
     void testFetch();
     void testSort();
     void testInstallAddons();

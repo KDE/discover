@@ -51,7 +51,7 @@ public:
         return QStringLiteral("BananaPerson");
     }
     void setState(State state);
-    void setSize(quint64 size)
+    Q_INVOKABLE void setSize(quint64 size)
     {
         m_size = size;
     }

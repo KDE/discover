@@ -732,23 +732,29 @@ void ResourcesProxyModel::refreshResource(AbstractResource *resource, const QVec
         return;
     }
 
-    const QModelIndex idx = index(row, 0);
-    Q_ASSERT(idx.isValid());
     const auto roles = propertiesToRoles(properties);
+    int newRow = row;
     if (roles.contains(m_sortRole)) {
-        const StreamResult current = m_displayedResources.at(row);
-        StreamResult updated = current;
+        // We need a copy, so the list stays sorted for the search
+        StreamResult updated = m_displayedResources.at(row);
         updated.sortValue = roleToOrderedValue(updated, m_sortRole);
 
-        if (orderedLessThan(current, updated) || orderedLessThan(updated, current)) {
-            beginRemoveRows({}, row, row);
-            m_displayedResources.removeAt(row);
-            endRemoveRows();
-
-            sortedInsertion({updated});
-            return;
+        const auto finder = [this](const StreamResult &left, const StreamResult &right) {
+            return orderedLessThan(left, right);
+        };
+        const auto it = std::ranges::upper_bound(std::as_const(m_displayedResources), updated, finder);
+        const int insertBefore = it - m_displayedResources.cbegin();
+        newRow = insertBefore > row ? insertBefore - 1 : insertBefore;
+        m_displayedResources[row] = updated;
+        if (newRow != row) {
+            beginMoveRows({}, row, row, {}, insertBefore);
+            m_displayedResources.move(row, newRow);
+            endMoveRows();
         }
     }
+
+    const QModelIndex idx = index(newRow, 0);
+    Q_ASSERT(idx.isValid());
     Q_EMIT dataChanged(idx, idx, roles);
 }
 

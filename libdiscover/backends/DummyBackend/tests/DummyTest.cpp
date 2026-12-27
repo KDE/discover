@@ -133,6 +133,30 @@ void DummyTest::testProxySorting()
     }
 }
 
+void DummyTest::testModelSortsOnSizeChange()
+{
+    ResourcesProxyModel pm;
+    QSignalSpy spy(&pm, &ResourcesProxyModel::busyChanged);
+    pm.setFiltersFromCategory(CategoryModel::global()->rootCategories().first());
+    pm.setSortRole(ResourcesProxyModel::SizeRole);
+    pm.componentComplete();
+    QVERIFY(pm.isBusy());
+    QVERIFY(spy.wait());
+    QVERIFY(!pm.isBusy());
+
+    const int lastRow = pm.rowCount() - 1;
+    QVERIFY(lastRow > 0);
+
+    QSignalSpy changedSpy(&pm, &ResourcesProxyModel::dataChanged);
+    AbstractResource *res = pm.resourceAt(0);
+    QVERIFY(QMetaObject::invokeMethod(res, "setSize", Q_ARG(quint64, 1000000)));
+    Q_EMIT m_appBackend->resourcesChanged(res, {"size"});
+
+    QCOMPARE(pm.indexOf(res), lastRow);
+    QCOMPARE(changedSpy.count(), 1);
+    QCOMPARE(changedSpy.first().first().toModelIndex().row(), lastRow);
+}
+
 void DummyTest::testFetch()
 {
     const auto resources = fetchResources(m_appBackend->search({}));
