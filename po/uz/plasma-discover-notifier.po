@@ -133,7 +133,7 @@ msgstr "Bildirişnoma körsatilmasin"
 #: notifier/main.cpp:58
 #, kde-format
 msgid "hidden"
-msgstr "yarişirilgan"
+msgstr "yaşirilgan"
 
 #: notifier/NotifierItem.cpp:22 notifier/NotifierItem.cpp:23
 #, kde-format

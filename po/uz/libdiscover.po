@@ -347,7 +347,7 @@ msgstr "Sport öyinlari"
 #, kde-format
 msgctxt "Category"
 msgid "Action"
-msgstr "Amal"
+msgstr "Ekşn öyinlari"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:325
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:324
@@ -368,7 +368,7 @@ msgstr "Işga tuşiruvçilar"
 #, kde-format
 msgctxt "Category"
 msgid "Tools"
-msgstr "Asboblar"
+msgstr "Vositalar"
 
 #: libdiscover/backends/FlatpakBackend/flatpak-backend-categories.xml:355
 #: libdiscover/backends/PackageKitBackend/packagekit-backend-categories.xml:355
@@ -587,7 +587,7 @@ msgstr "Barça fayllar"
 #, kde-format
 msgctxt "the user's home directory"
 msgid "Home"
-msgstr "Home"
+msgstr "Uy jildi"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:770
 #, kde-format
@@ -865,7 +865,8 @@ msgstr ""
 msgctxt "@info:status"
 msgid "Failed to move data for <application>%1</application> to the trash: %2"
 msgstr ""
-"<application>%1</application> maʼlumotlarini savatga köçirib bölmadi: %2"
+"<application>%1</application> maʼlumotlarini çiqindilar qutisiga köçirib "
+"bölmadi: %2"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1338
 #, kde-format
@@ -1055,7 +1056,7 @@ msgstr ""
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:45
 #, kde-format
 msgid "Move to Trash"
-msgstr "Çiqindi qutisiga taşlaş"
+msgstr "Çiqindilar qutisiga köçiriş"
 
 #: libdiscover/backends/FlatpakBackend/qml/FlatpakRemoveData.qml:48
 #, kde-format

@@ -68,13 +68,13 @@ msgstr "Çiqarilgan sana"
 #, kde-format
 msgctxt "@title"
 msgid "Screenshots"
-msgstr "Ekran rasmlari"
+msgstr "Skrinşotlar"
 
 #: discover/bigscreen/qml/AppPage.qml:116
 #, kde-format
 msgctxt "@info"
 msgid "Screenshot %1 of %2"
-msgstr "%2 tadan %1-ekran rasmi"
+msgstr "%2 tadan %1-skrinşot"
 
 #: discover/bigscreen/qml/AppPage.qml:141
 #: discover/bigscreen/qml/SettingsPage.qml:61
@@ -409,7 +409,7 @@ msgstr ""
 "qt6</resource> paketini öçiriş va Discover dan faqat Flatpak, Snap hamda "
 "qöşimçalarni boşqariş uçun foydalaniş qatʼiy tavsiya etiladi.<para>%1 "
 "taʼminotçilari paketlarni boşqariş uçun buning örniga <command>pacman</"
-"command> buyruq qatori vositasidan foydalanişni tavsiya qiladi.</para>"
+"command> buyruq satri vositasidan foydalanişni tavsiya qiladi.</para>"
 
 #: discover/DiscoverObject.cpp:305
 #, kde-format
@@ -467,7 +467,7 @@ msgid ""
 "Discover was closed before certain tasks were done, waiting for it to finish."
 msgstr ""
 "Discover baʼzi vazifalar bajarilib bölmasidan oldin yopildi, ularning "
-"tugallaşi kutilmoqda."
+"tugallanişi kutilmoqda."
 
 #: discover/main.cpp:35
 #, kde-format
@@ -590,7 +590,7 @@ msgstr ""
 #: discover/main.cpp:174
 #, kde-format
 msgid "Available backends:\n"
-msgstr "Mavjud orqa fonlar:\n"
+msgstr "Mavjud modullar (bekendlar):\n"
 
 #: discover/main.cpp:233
 #, kde-format
@@ -833,7 +833,7 @@ msgstr "%1 ilovasini sinab köring!"
 #, kde-format
 msgctxt "@info placeholder message"
 msgid "Screenshots not available for %1"
-msgstr "%1 uçun ekran rasmlari mavjud emas"
+msgstr "%1 uçun skrinşotlar mavjud emas"
 
 #: discover/qml/ApplicationPage.qml:436
 #, kde-format
@@ -1073,7 +1073,7 @@ msgstr "Tafsilotlarni köriş"
 #, kde-format
 msgctxt "@action:button"
 msgid "Scroll to top"
-msgstr "Yuqoriga aylanib çiqiş"
+msgstr "Yuqoriga aylantiriş"
 
 #: discover/qml/ApplicationsListPage.qml:58
 #, kde-format
@@ -1219,7 +1219,7 @@ msgstr "Hali qidirilmoqda…"
 #, kde-format
 msgctxt "@title:window the name of a top-level 'home' page"
 msgid "Home"
-msgstr "Home"
+msgstr "Asosiy"
 
 #: discover/qml/BrowsingPage.qml:55
 #, kde-format
@@ -1299,13 +1299,13 @@ msgstr "Yopiş"
 #, kde-format
 msgctxt "@action:button"
 msgid "Previous Screenshot"
-msgstr "Oldingi ekran rasmi"
+msgstr "Oldingi skrinşot"
 
 #: discover/qml/CarouselNavigationButton.qml:57
 #, kde-format
 msgctxt "@action:button"
 msgid "Next Screenshot"
-msgstr "Keyingi ekran rasmi"
+msgstr "Keyingi skrinşot"
 
 #: discover/qml/DiscoverDrawer.qml:164
 #, kde-format
@@ -1469,7 +1469,7 @@ msgstr "Texnik tafsilotlarni köriş"
 #, kde-format
 msgctxt "@action:button copy error"
 msgid "Copy to Clipboard"
-msgstr "Almaşuv buferiga nusxalaş"
+msgstr "Almaşiş buferiga nusxalaş"
 
 #: discover/qml/DiscoverWindow.qml:493
 #, kde-format
@@ -2129,7 +2129,7 @@ msgstr "Qayta işga tuşiriş"
 #, kde-format
 msgctxt "@item:inlistbox after updates complete, shut down"
 msgid "Shut down"
-msgstr "Öçiriş"
+msgstr "Tizimni öçiriş"
 
 #: discover/qml/UpdatesPage.qml:304
 #, kde-format
@@ -2159,7 +2159,7 @@ msgstr "Örnatilmoqda"
 #, kde-format
 msgctxt "@info This update is from the following source"
 msgid "From:"
-msgstr "Dan:"
+msgstr "Manba:"
 
 #: discover/qml/UpdatesPage.qml:569
 #, kde-format
