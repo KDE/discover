@@ -322,7 +322,11 @@ void PackageKitBackend::reloadPackageList()
 {
     acquireFetching(true);
 
-    m_appdata->reset(new AppStream::Pool, &m_threadPool);
+    // Flatpak metadata is the Flatpak backend's business. Loading it here costs time and memory,
+    // and its components can hide packages that share their AppStream id from search results.
+    auto pool = new AppStream::Pool;
+    pool->removeFlags(AppStream::Pool::FlagLoadFlatpak);
+    m_appdata->reset(pool, &m_threadPool);
 
     const auto loadDone = [this](bool correct) {
         if (!correct && m_packages.packages.isEmpty()) {
