@@ -416,8 +416,8 @@ DiscoverPage {
 
             // type: roles of Discover.UpdateModel
             required property var model
-            required property int index
-            required property bool extended
+
+            readonly property Discover.AbstractResource expandedResource: model.extended ? model.resource : null
 
             width: updatesView.width
 
@@ -451,16 +451,14 @@ DiscoverPage {
                 }
             }
 
-            Component.onCompleted: {
-                if (extended) {
-                    updateModel.fetchUpdateDetails(index)
-                    if (ListView.isCurrentItem) {
-                        forceActiveFocus(Qt.OtherFocusReason)
-                    }
-                }
+            // Update the row height before ListView positions the reused delegate.
+            ListView.onReused: delegateLayout.ensurePolished()
+
+            Component.onCompleted: if (expandedResource && ListView.isCurrentItem) {
+                forceActiveFocus(Qt.OtherFocusReason)
             }
-            onExtendedChanged: if (extended) {
-                updateModel.fetchUpdateDetails(index)
+            onExpandedResourceChanged: if (expandedResource) {
+                expandedResource.fetchUpdateDetails()
             } else {
                 moreInformationButton.focus = false
             }
@@ -586,6 +584,8 @@ DiscoverPage {
                 QQC2.Frame {
                     Layout.fillWidth: true
                     Layout.leftMargin: delegateLayout.extraContentLeadingMargin
+                    // Wrap the notes at the available width even before the layout positions the frame.
+                    implicitWidth: delegateLayout.width - Layout.leftMargin
                     implicitHeight: view.implicitHeight + topPadding + bottomPadding
                     visible: listItem.model.extended && listItem.model.changelog.length > 0
                     QQC2.Label {

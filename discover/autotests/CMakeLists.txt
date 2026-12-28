@@ -14,6 +14,7 @@ if(BUILD_DummyBackend)
     add_test(NAME wrongInput COMMAND ${discover_test} --test "${CMAKE_CURRENT_SOURCE_DIR}/wrongInput.qml" "CMakeLists.txt")
     add_test(NAME packageArgument COMMAND ${discover_test} --test "${CMAKE_CURRENT_SOURCE_DIR}/packageArgument.qml"
                                                            --local-filename "${CMAKE_CURRENT_SOURCE_DIR}/CMakeLists.txt")
+    add_test(NAME updatedetails COMMAND ${discover_test} --test "${CMAKE_CURRENT_SOURCE_DIR}/updatedetails.qml")
     add_test(NAME updateandinstall COMMAND ${discover_test} --test "${CMAKE_CURRENT_SOURCE_DIR}/updateandinstall.qml")
     add_test(NAME proceedDialog COMMAND ${discover_test} --test "${CMAKE_CURRENT_SOURCE_DIR}/proceedDialog.qml")
     add_test(NAME restoreWindow COMMAND ${discover_test} --test "${CMAKE_CURRENT_SOURCE_DIR}/restoreWindow.qml")

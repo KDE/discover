@@ -59,8 +59,6 @@ public:
     /// packages marked to upgrade
     int toUpdateCount() const;
 
-    Q_SCRIPTABLE void fetchUpdateDetails(int row);
-
     QString updateSize() const;
 
     ResourcesUpdatesModel *backend() const;

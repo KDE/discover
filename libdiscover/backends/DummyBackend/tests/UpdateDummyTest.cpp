@@ -64,12 +64,16 @@ private Q_SLOTS:
         QCOMPARE(m_appBackend->updatesCount(), m_appBackend->property("startElements").toInt());
         QCOMPARE(m->hasUpdates(), true);
 
-        QCOMPARE(m->index(0, 0).data(UpdateModel::ChangelogRole).toString(), QString{});
+        const QModelIndex index = m->index(0, 0);
+        auto *resource = index.data(UpdateModel::ResourceRole).value<AbstractResource *>();
+        QVERIFY(resource);
+        QCOMPARE(index.data(UpdateModel::ChangelogRole).toString(), QString{});
 
         QSignalSpy spy(m, &QAbstractItemModel::dataChanged);
-        m->fetchUpdateDetails(0);
+        resource->fetchUpdateDetails();
         QVERIFY(spy.count() || spy.wait());
         QCOMPARE(spy.count(), 1);
+        QCOMPARE(index.data(UpdateModel::ChangelogRole).toString(), resource->longDescription());
         delete m;
     }
 

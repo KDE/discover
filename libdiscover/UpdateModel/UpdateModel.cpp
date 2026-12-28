@@ -207,20 +207,10 @@ bool UpdateModel::setData(const QModelIndex &idx, const QVariant &value, int rol
             item->setExtended(value.toBool());
             Q_EMIT dataChanged(idx, idx, {ExtendedRole});
         }
+        return true;
     }
 
     return false;
-}
-
-void UpdateModel::fetchUpdateDetails(int row)
-{
-    UpdateItem *item = itemFromIndex(index(row, 0));
-    Q_ASSERT(item);
-    if (!item) {
-        return;
-    }
-
-    item->app()->fetchUpdateDetails();
 }
 
 void UpdateModel::integrateChangelog(const QString &changelog)
