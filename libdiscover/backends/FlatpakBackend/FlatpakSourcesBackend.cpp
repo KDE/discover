@@ -132,6 +132,18 @@ FlatpakSourcesBackend::~FlatpakSourcesBackend()
     }
 }
 
+QString FlatpakSourcesBackend::disambiguatedSourceId(const QString &id, FlatpakInstallation *installation)
+{
+    if (flatpak_installation_get_is_user(installation)) {
+        return id + u"-user"_s;
+    }
+    const QString instId = QString::fromUtf8(flatpak_installation_get_id(installation));
+    if (instId.isEmpty() || instId == u"default"_s) {
+        return id + u"-system"_s;
+    }
+    return id + u"-system-"_s + instId;
+}
+
 void FlatpakSourcesBackend::save()
 {
     int last = INT_MIN;
@@ -230,7 +242,7 @@ bool FlatpakSourcesBackend::removeSource(const QString &disambiguatedSourceId)
         g_autoptr(GError) error = nullptr;
         const auto installation = sourceItem->flatpakInstallation();
 
-        auto id = disambiguatedSourceId.left(disambiguatedSourceId.lastIndexOf(u'-'));
+        const QString id = sourceIt->data(IdRole).toString();
 
         g_autoptr(GPtrArray) refs = flatpak_installation_list_remote_refs_sync(installation, id.toUtf8().constData(), cancellable, &error);
         if (refs) {
@@ -250,7 +262,8 @@ bool FlatpakSourcesBackend::removeSource(const QString &disambiguatedSourceId)
                                                                                            flatpak_ref_get_branch(ref),
                                                                                            cancellable,
                                                                                            &error);
-                if (installedRef) {
+                // The same ref may be offered by several remotes; only consider what was installed from this one.
+                if (installedRef && QString::fromUtf8(flatpak_installed_ref_get_origin(installedRef)) == id) {
                     auto res = backend->getAppForInstalledRef(installation, installedRef);
                     const auto name = QString::fromUtf8(flatpak_ref_get_name(ref));
                     const auto refString = QString::fromUtf8(flatpak_ref_format_ref_cached(ref));
@@ -276,7 +289,7 @@ bool FlatpakSourcesBackend::removeSource(const QString &disambiguatedSourceId)
             toRemove.sort();
 
             if (!toRemove.isEmpty()) {
-                m_proceedFunctions.push([this, toRemoveRefs, installation, id] {
+                m_proceedFunctions.push([this, toRemoveRefs, installation, disambiguatedSourceId] {
                     g_autoptr(GError) localError = nullptr;
                     g_autoptr(GCancellable) cancellable = g_cancellable_new();
                     g_autoptr(FlatpakTransaction) transaction = flatpak_transaction_new_for_installation(installation, cancellable, &localError);
@@ -289,7 +302,7 @@ bool FlatpakSourcesBackend::removeSource(const QString &disambiguatedSourceId)
                     }
 
                     if (flatpak_transaction_run(transaction, cancellable, &localError)) {
-                        removeSource(id);
+                        removeSource(disambiguatedSourceId);
                     }
                 });
 
@@ -335,8 +348,7 @@ void FlatpakSourcesBackend::addRemote(FlatpakRemote *remote, FlatpakInstallation
     }
     const QString id = QString::fromUtf8(flatpak_remote_get_name(remote));
     const QString title = copyAndFree(flatpak_remote_get_title(remote));
-    const QString disambiguatedId =
-        QString::fromUtf8(flatpak_remote_get_name(remote)) + (flatpak_installation_get_is_user(installation) ? u"-user"_s : u"-system"_s);
+    const QString disambiguatedId = disambiguatedSourceId(id, installation);
     const QUrl remoteUrl(copyAndFree(flatpak_remote_get_url(remote)));
 
     const auto theActions = actions();
@@ -353,17 +365,9 @@ void FlatpakSourcesBackend::addRemote(FlatpakRemote *remote, FlatpakInstallation
         label = i18n("%1 (user)", label);
     }
 
-    for (int i = 0, c = m_sources->rowCount(); i < c; ++i) {
-        auto genItem = m_sources->item(i);
-        if (genItem == m_noSourcesItem) {
-            continue;
-        }
-
-        auto item = static_cast<FlatpakSourceItem *>(m_sources->item(i));
-        if (item->data(Qt::StatusTipRole) == remoteUrl && item->flatpakInstallation() == installation) {
-            qCDebug(LIBDISCOVER_BACKEND_FLATPAK_LOG) << "we already have an item for this" << remoteUrl;
-            return;
-        }
+    if (sourceByDisambiguatedId(disambiguatedId)) {
+        qCDebug(LIBDISCOVER_BACKEND_FLATPAK_LOG) << "we already have an item for this" << disambiguatedId;
+        return;
     }
 
     auto backend = qobject_cast<FlatpakBackend *>(parent());

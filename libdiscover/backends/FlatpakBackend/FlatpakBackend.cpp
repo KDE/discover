@@ -193,7 +193,7 @@ public:
     QString disambiguatedName() const
     {
         if (m_remote) {
-            return QString::fromUtf8(flatpak_remote_get_name(m_remote)) + (flatpak_installation_get_is_user(m_installation) ? u"-user"_s : u"-system"_s);
+            return FlatpakSourcesBackend::disambiguatedSourceId(name(), m_installation);
         }
         return {};
     }
@@ -1120,8 +1120,9 @@ void FlatpakBackend::loadRemote(FlatpakInstallation *installation, FlatpakRemote
 void FlatpakBackend::unloadRemote(FlatpakInstallation *installation, FlatpakRemote *remote)
 {
     acquireFetching(true);
+    const QString name = QString::fromUtf8(flatpak_remote_get_name(remote));
     for (auto it = m_flatpakSources.begin(); it != m_flatpakSources.end();) {
-        if ((*it)->url() == copyAndFree(flatpak_remote_get_url(remote)) && (*it)->installation() == installation) {
+        if ((*it)->url() == copyAndFree(flatpak_remote_get_url(remote)) && (*it)->installation() == installation && (*it)->name() == name) {
             qCDebug(LIBDISCOVER_BACKEND_FLATPAK_LOG) << "unloading remote" << (*it) << remote;
             it = m_flatpakSources.erase(it);
         } else {
@@ -1976,7 +1977,7 @@ Transaction *FlatpakBackend::removeApplication(AbstractResource *app)
 
     if (resource->resourceType() == FlatpakResource::Source) {
         // Let source backend handle this
-        if (m_sources->removeSource(resource->flatpakName())) {
+        if (m_sources->removeSource(FlatpakSourcesBackend::disambiguatedSourceId(resource->flatpakName(), resource->installation()))) {
             resource->setState(AbstractResource::None);
         }
         return nullptr;

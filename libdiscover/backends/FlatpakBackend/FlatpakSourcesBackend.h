@@ -62,6 +62,7 @@ public:
 
     void save();
     void addRemote(FlatpakRemote *remote, FlatpakInstallation *installation);
+    static QString disambiguatedSourceId(const QString &id, FlatpakInstallation *installation);
 
 private:
     FlatpakInstallation *m_preferredInstallation;

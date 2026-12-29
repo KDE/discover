@@ -1,0 +1,309 @@
+/*
+ *   SPDX-FileCopyrightText: 2026 Muhtasham Nawr al-Mahmud <muhtaseem2005@gmail.com>
+ *
+ *   SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
+ */
+
+#include <KConfigGroup>
+#include <KSharedConfig>
+
+#include <QDir>
+#include <QFile>
+#include <QPointer>
+#include <QProcess>
+#include <QSignalSpy>
+#include <QStandardPaths>
+#include <QTemporaryDir>
+#include <QTest>
+#include <QUrl>
+
+#include <flatpak.h>
+
+#include <resources/AbstractResource.h>
+#include <resources/AbstractResourcesBackend.h>
+#include <resources/AbstractSourcesBackend.h>
+#include <resources/ResourcesModel.h>
+#include <resources/SourcesModel.h>
+
+using namespace Qt::StringLiterals;
+
+namespace
+{
+struct Remote {
+    QString name;
+    QString url;
+    int prio = 1;
+    bool user = false;
+    QStringList appIds = {};
+    QString releaseDate = {};
+};
+
+bool writeFile(const QString &path, const QByteArray &data)
+{
+    QFile f(path);
+    return f.open(QIODevice::WriteOnly | QIODevice::Truncate) && f.write(data) == data.size();
+}
+
+bool createInstallation(const QString &dir, const QList<Remote> &remotes)
+{
+    const QString arch = QString::fromUtf8(flatpak_get_default_arch());
+    for (const auto &sub : {u"/repo/objects"_s,
+                            u"/repo/refs/heads"_s,
+                            u"/repo/refs/mirrors"_s,
+                            u"/repo/refs/remotes"_s,
+                            u"/repo/state"_s,
+                            u"/repo/extensions"_s,
+                            u"/repo/tmp/cache"_s}) {
+        if (!QDir().mkpath(dir + sub)) {
+            return false;
+        }
+    }
+
+    QString cfg = u"[core]\nrepo_version=1\nmode=bare-user-only\n"_s;
+    for (const Remote &r : remotes) {
+        cfg += u"\n[remote \"%1\"]\nurl=%2\ngpg-verify=false\nxa.title=%1\nxa.prio=%3\n"_s.arg(r.name, r.url).arg(r.prio);
+        const QString base = dir + u"/appstream/"_s + r.name + u'/' + arch;
+        if (!QDir().mkpath(base + u"/active"_s) || !writeFile(base + u"/.timestamp"_s, "0\n")) {
+            return false;
+        }
+        QString xml = u"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<components version=\"0.8\" origin=\"%1\">\n"_s.arg(r.name);
+        const QString releases = r.releaseDate.isEmpty() ? QString() : u"<releases><release version=\"1.0\" date=\"%1\"/></releases>"_s.arg(r.releaseDate);
+        for (const QString &id : r.appIds) {
+            xml +=
+                u"<component type=\"desktop-application\"><id>%1</id><name>Pomodoro %1</name>%2<bundle type=\"flatpak\">app/%1/%3/stable</bundle></component>\n"_s
+                    .arg(id, releases, arch);
+        }
+        xml += u"</components>\n"_s;
+        if (!writeFile(base + u"/active/appstream.xml"_s, xml.toUtf8())) {
+            return false;
+        }
+    }
+    return writeFile(dir + u"/repo/config"_s, cfg.toUtf8());
+}
+}
+
+class FlatpakPriorityTest : public QObject
+{
+    Q_OBJECT
+private:
+    QTemporaryDir m_root;
+    std::unique_ptr<ResourcesModel> m_model;
+    AbstractResourcesBackend *m_backend = nullptr;
+    AbstractSourcesBackend *m_sources = nullptr;
+
+    void resetBackend()
+    {
+        if (m_sources) {
+            SourcesModel::global()->removeSourceModel(m_sources->sources());
+            m_sources = nullptr;
+        }
+        m_backend = nullptr;
+        m_model.reset();
+    }
+
+    bool loadRemotes(const QList<Remote> &remotes, const QList<Remote> &extraSystemRemotes = {})
+    {
+        resetBackend();
+        const QString sys = m_root.path() + u"/system"_s;
+        const QString usr = m_root.path() + u"/user"_s;
+        const QString extra = m_root.path() + u"/extra-system"_s;
+        QDir(sys).removeRecursively();
+        QDir(usr).removeRecursively();
+        QDir(extra).removeRecursively();
+        QDir(m_root.path() + u"/xdg-cache/appstream"_s).removeRecursively();
+
+        QList<Remote> sysRemotes, usrRemotes;
+        for (const Remote &r : remotes) {
+            (r.user ? usrRemotes : sysRemotes).append(r);
+        }
+        if (!createInstallation(sys, sysRemotes) || !createInstallation(usr, usrRemotes) || !createInstallation(extra, extraSystemRemotes)) {
+            return false;
+        }
+
+        m_model = std::make_unique<ResourcesModel>(u"flatpak-backend"_s);
+        m_backend = m_model->backends().value(0);
+        if (!m_backend) {
+            return false;
+        }
+
+        QSignalSpy initSpy(m_backend, SIGNAL(initialized()));
+        if (!remotes.isEmpty()) {
+            initSpy.wait(10000);
+        }
+        for (auto *sb : SourcesModel::global()->sources()) {
+            if (sb->resourcesBackend() == m_backend) {
+                m_sources = sb;
+                break;
+            }
+        }
+        return m_sources != nullptr;
+    }
+
+    QStringList sourceOrder() const
+    {
+        QStringList ids;
+        auto *m = m_sources->sources();
+        for (int i = 0; i < m->rowCount(); ++i) {
+            ids << m->index(i, 0).data(AbstractSourcesBackend::DisambiguatedIdRole).toString();
+        }
+        return ids;
+    }
+
+    QVector<AbstractResource *> search(const AbstractResourcesBackend::Filters &filter)
+    {
+        auto *stream = m_backend->search(filter);
+        QPointer<ResultsStream> guard(stream);
+        QVector<AbstractResource *> res;
+        connect(stream, &ResultsStream::resourcesFound, this, [&res](const QVector<StreamResult> &batch) {
+            for (const auto &r : batch) {
+                res.append(r.resource);
+            }
+        });
+        Q_ASSERT(QTest::qWaitFor(
+            [&] {
+                return guard.isNull();
+            },
+            10000));
+        return res;
+    }
+
+private Q_SLOTS:
+    void initTestCase()
+    {
+        QStandardPaths::setTestModeEnabled(true);
+        QVERIFY(m_root.isValid());
+        for (const auto &sub : {u"/config/installations.d"_s, u"/cache"_s, u"/xdg-cache"_s}) {
+            QVERIFY(QDir().mkpath(m_root.path() + sub));
+        }
+        QVERIFY(writeFile(m_root.path() + u"/config/installations.d/extra.conf"_s,
+                          u"[Installation \"extra\"]\nPath=%1/extra-system\nDisplayName=Extra\n"_s.arg(m_root.path()).toUtf8()));
+        qunsetenv("FLATPAK_TEST_MODE");
+        qputenv("FLATPAK_SYSTEM_DIR", (m_root.path() + u"/system"_s).toUtf8());
+        qputenv("FLATPAK_USER_DIR", (m_root.path() + u"/user"_s).toUtf8());
+        qputenv("FLATPAK_CONFIG_DIR", (m_root.path() + u"/config"_s).toUtf8());
+        qputenv("FLATPAK_SYSTEM_CACHE_DIR", (m_root.path() + u"/cache"_s).toUtf8());
+        qputenv("XDG_CACHE_HOME", (m_root.path() + u"/xdg-cache"_s).toUtf8());
+    }
+
+    void init()
+    {
+        KSharedConfig::openConfig()->deleteGroup(u"FlatpakSources"_s);
+        KSharedConfig::openConfig()->sync();
+    }
+
+    void cleanup()
+    {
+        resetBackend();
+    }
+
+    void testDisambiguatedSourceIds()
+    {
+        // Multiple system installations and same-URL remotes must stay distinct
+        QVERIFY(loadRemotes(
+            {
+                {u"flathub"_s, u"https://dl.flathub.org/repo/"_s, 5, false},
+                {u"flathub"_s, u"https://dl.flathub.org/repo/"_s, 3, true, {u"org.kde.UserApp"_s}},
+                {u"flathub-alt"_s, u"https://dl.flathub.org/repo/"_s, 1, true, {u"org.kde.AltApp"_s}},
+            },
+            {
+                {u"flathub"_s, u"https://dl.flathub.org/repo/"_s, 10, false},
+            }));
+        QStringList actual = sourceOrder();
+        actual.sort();
+        QCOMPARE(actual, QStringList({u"flathub-alt-user"_s, u"flathub-system"_s, u"flathub-system-extra"_s, u"flathub-user"_s}));
+
+        // Removing a same-URL remote must leave its sibling intact and loaded
+        QVERIFY(m_sources->removeSource(u"flathub-alt-user"_s));
+        actual = sourceOrder();
+        actual.sort();
+        QCOMPARE(actual, QStringList({u"flathub-system"_s, u"flathub-system-extra"_s, u"flathub-user"_s}));
+        AbstractResourcesBackend::Filters f;
+        f.resourceUrl = QUrl(u"appstream://org.kde.UserApp"_s);
+        const auto kept = search(f);
+        QCOMPARE(kept.count(), 1);
+        QCOMPARE(kept[0]->disambiguatedOrigin(), u"flathub-user"_s);
+    }
+
+    void testRemoveSourceOriginCheck()
+    {
+        const QString arch = QString::fromUtf8(flatpak_get_default_arch());
+        const QString mockRoot = m_root.path() + u"/mock-repo-root"_s;
+        const QString repo = mockRoot + u"/repo"_s;
+        const QString buildDir = mockRoot + u"/build"_s;
+        QDir(mockRoot).removeRecursively();
+        QVERIFY(QDir().mkpath(buildDir + u"/files"_s));
+        QVERIFY(QDir().mkpath(buildDir + u"/usr"_s));
+        QVERIFY(writeFile(
+            buildDir + u"/metadata"_s,
+            u"[Runtime]\nname=org.kde.DiscoverMock\nruntime=org.kde.DiscoverMock/%1/stable\nsdk=org.kde.DiscoverMock/%1/stable\n"_s.arg(arch).toUtf8()));
+
+        const auto runFlatpak = [](const QStringList &args) {
+            QProcess p;
+            p.setProcessChannelMode(QProcess::MergedChannels);
+            p.start(u"flatpak"_s, args);
+            if (!p.waitForStarted() || !p.waitForFinished(30000) || p.exitCode() != 0) {
+                qWarning() << "flatpak failed:" << args << p.readAll();
+                return false;
+            }
+            return true;
+        };
+        QVERIFY(runFlatpak({u"build-export"_s, u"--runtime"_s, u"--disable-sandbox"_s, u"--arch="_s + arch, repo, buildDir, u"stable"_s}));
+        QVERIFY(runFlatpak({u"build-update-repo"_s, repo}));
+
+        const QString repoUrl = QUrl::fromLocalFile(repo).toString();
+        const QString refStr = u"runtime/org.kde.DiscoverMock/"_s + arch + u"/stable"_s;
+        const auto isInstalled = [&arch]() {
+            g_autoptr(FlatpakInstallation) user = flatpak_installation_new_user(nullptr, nullptr);
+            if (!user) {
+                return false;
+            }
+            g_autoptr(FlatpakInstalledRef) ref = flatpak_installation_get_installed_ref(user,
+                                                                                        FLATPAK_REF_KIND_RUNTIME,
+                                                                                        "org.kde.DiscoverMock",
+                                                                                        arch.toUtf8().constData(),
+                                                                                        "stable",
+                                                                                        nullptr,
+                                                                                        nullptr);
+            return ref != nullptr;
+        };
+
+        // Case 1: ref installed from flathub; removing same-URL flathub-alt must not prompt or uninstall it
+        const QList<Remote> pair = {
+            {u"flathub"_s, repoUrl, 5, true, {u"org.kde.UserApp"_s}},
+            {u"flathub-alt"_s, repoUrl, 1, true, {u"org.kde.AltApp"_s}},
+        };
+        QVERIFY(loadRemotes(pair));
+        QVERIFY(runFlatpak({u"install"_s, u"--user"_s, u"--noninteractive"_s, u"flathub"_s, refStr}));
+        QVERIFY(isInstalled());
+        {
+            QSignalSpy proceedSpy(m_sources, &AbstractSourcesBackend::proceedRequest);
+            QVERIFY(m_sources->removeSource(u"flathub-alt-user"_s));
+            QCOMPARE(proceedSpy.count(), 0);
+            QCOMPARE(sourceOrder(), QStringList({u"flathub-user"_s}));
+            QVERIFY(isInstalled());
+        }
+
+        // Case 2: ref installed from flathub-alt; removing flathub-alt prompts, and confirming uninstalls it while keeping flathub
+        QVERIFY(loadRemotes(pair));
+        QVERIFY(runFlatpak({u"install"_s, u"--user"_s, u"--noninteractive"_s, u"flathub-alt"_s, refStr}));
+        QVERIFY(isInstalled());
+        {
+            QSignalSpy proceedSpy(m_sources, &AbstractSourcesBackend::proceedRequest);
+            QVERIFY(!m_sources->removeSource(u"flathub-alt-user"_s));
+            QCOMPARE(proceedSpy.count(), 1);
+            m_sources->proceed();
+            QCOMPARE(sourceOrder(), QStringList({u"flathub-user"_s}));
+            QVERIFY(!isInstalled());
+
+            AbstractResourcesBackend::Filters f;
+            f.resourceUrl = QUrl(u"appstream://org.kde.UserApp"_s);
+            const auto kept = search(f);
+            QCOMPARE(kept.count(), 1);
+            QCOMPARE(kept[0]->disambiguatedOrigin(), u"flathub-user"_s);
+        }
+    }
+};
+
+QTEST_GUILESS_MAIN(FlatpakPriorityTest)
+
+#include "FlatpakPriorityTest.moc"

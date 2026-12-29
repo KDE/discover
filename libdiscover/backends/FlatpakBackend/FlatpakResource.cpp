@@ -1344,7 +1344,7 @@ QString FlatpakResource::verifiedMessage() const
 
 QString FlatpakResource::disambiguatedOrigin() const
 {
-    return origin() + (flatpak_installation_get_is_user(m_installation) ? u"-user"_s : u"-system"_s);
+    return FlatpakSourcesBackend::disambiguatedSourceId(origin(), m_installation);
 }
 
 #include "moc_FlatpakResource.cpp"
