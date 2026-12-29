@@ -70,5 +70,7 @@ private:
     DiscoverAction *const m_flathubAction;
     DiscoverAction *const m_saveAction;
     QStandardItem *m_noSourcesItem;
+    QStringList m_savedSources;
+    bool m_sourcesOrderChanged = false;
     QStack<std::function<void()>> m_proceedFunctions;
 };

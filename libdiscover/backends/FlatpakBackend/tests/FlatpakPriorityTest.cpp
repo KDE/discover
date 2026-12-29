@@ -196,9 +196,19 @@ private Q_SLOTS:
         resetBackend();
     }
 
-    void testDisambiguatedSourceIds()
+    void testCrossScopePriorities()
     {
-        // Multiple system installations and same-URL remotes must stay distinct
+        QVERIFY(loadRemotes({
+            {u"sys-high"_s, u"https://dl.flathub.org/repo/"_s, 8, false},
+            {u"sys-low"_s, u"https://dl.flathub.org/repo/"_s, 2, false},
+            {u"user-top"_s, u"https://dl.flathub.org/repo/"_s, 10, true},
+            {u"user-mid"_s, u"https://dl.flathub.org/repo/"_s, 5, true},
+        }));
+        QCOMPARE(sourceOrder(), QStringList({u"user-top-user"_s, u"sys-high-system"_s, u"user-mid-user"_s, u"sys-low-system"_s}));
+        QCOMPARE(m_sources->firstDisambiguatedSourceId(), u"user-top-user"_s);
+        QCOMPARE(m_sources->lastDisambiguatedSourceId(), u"sys-low-system"_s);
+
+        // Multiple system installations with the same remote name must stay distinct
         QVERIFY(loadRemotes(
             {
                 {u"flathub"_s, u"https://dl.flathub.org/repo/"_s, 5, false},
@@ -208,20 +218,119 @@ private Q_SLOTS:
             {
                 {u"flathub"_s, u"https://dl.flathub.org/repo/"_s, 10, false},
             }));
-        QStringList actual = sourceOrder();
-        actual.sort();
-        QCOMPARE(actual, QStringList({u"flathub-alt-user"_s, u"flathub-system"_s, u"flathub-system-extra"_s, u"flathub-user"_s}));
+        QCOMPARE(sourceOrder(), QStringList({u"flathub-system-extra"_s, u"flathub-system"_s, u"flathub-user"_s, u"flathub-alt-user"_s}));
 
         // Removing a same-URL remote must leave its sibling intact and loaded
         QVERIFY(m_sources->removeSource(u"flathub-alt-user"_s));
-        actual = sourceOrder();
-        actual.sort();
-        QCOMPARE(actual, QStringList({u"flathub-system"_s, u"flathub-system-extra"_s, u"flathub-user"_s}));
+        QCOMPARE(sourceOrder(), QStringList({u"flathub-system-extra"_s, u"flathub-system"_s, u"flathub-user"_s}));
         AbstractResourcesBackend::Filters f;
         f.resourceUrl = QUrl(u"appstream://org.kde.UserApp"_s);
         const auto kept = search(f);
         QCOMPARE(kept.count(), 1);
         QCOMPARE(kept[0]->disambiguatedOrigin(), u"flathub-user"_s);
+    }
+
+    void testPrioOverridesKConfigAndHandlesEqualZero()
+    {
+        KSharedConfig::openConfig()->group(u"FlatpakSources"_s).writeEntry("Sources", QStringList{u"flathub-user"_s, u"flathub-system"_s});
+        QVERIFY(loadRemotes({
+            {u"flathub"_s, u"https://dl.flathub.org/repo/"_s, 10, false},
+            {u"flathub"_s, u"https://dl.flathub.org/repo/"_s, 1, true},
+        }));
+        QCOMPARE(sourceOrder(), QStringList({u"flathub-system"_s, u"flathub-user"_s}));
+
+        resetBackend();
+        KSharedConfig::openConfig()->deleteGroup(u"FlatpakSources"_s);
+        QVERIFY(loadRemotes({
+            {u"zero-usr"_s, u"https://z2.example/"_s, 0, true},
+            {u"zero-b"_s, u"https://zb.example/"_s, 0, false},
+            {u"zero-a"_s, u"https://za.example/"_s, 0, false},
+        }));
+        QCOMPARE(sourceOrder(), QStringList({u"zero-a-system"_s, u"zero-b-system"_s, u"zero-usr-user"_s}));
+    }
+
+    void testEqualPriorityDisambiguationPersists()
+    {
+        const QList<Remote> equal = {
+            {u"flathub"_s, u"https://dl.flathub.org/repo/"_s, 1, false},
+            {u"flathub"_s, u"https://dl.flathub.org/repo/"_s, 1, true},
+        };
+        QVERIFY(loadRemotes(equal));
+        QCOMPARE(sourceOrder(), QStringList({u"flathub-system"_s, u"flathub-user"_s}));
+        QVERIFY(m_sources->moveSource(u"flathub-user"_s, -1));
+
+        // Reload persists disambiguated order; unknown equal-prio remote appends at end
+        auto withExtra = equal;
+        withExtra.append({u"extra"_s, u"https://extra.example/"_s, 1, true});
+        QVERIFY(loadRemotes(withExtra));
+        QCOMPARE(sourceOrder(), QStringList({u"flathub-user"_s, u"flathub-system"_s, u"extra-user"_s}));
+
+        // Reload without moveSource() must not clobber saved order
+        QVERIFY(loadRemotes({equal.constFirst()}));
+        QVERIFY(loadRemotes(withExtra));
+        QCOMPARE(sourceOrder(), QStringList({u"flathub-user"_s, u"flathub-system"_s, u"extra-user"_s}));
+
+        // Legacy undisambiguated KConfig entries are normalised on load
+        resetBackend();
+        KSharedConfig::openConfig()->group(u"FlatpakSources"_s).writeEntry("Sources", QStringList{u"b"_s, u"a"_s});
+        QVERIFY(loadRemotes({
+            {u"a"_s, u"https://a.example/"_s, 1, false},
+            {u"b"_s, u"https://b.example/"_s, 1, true},
+        }));
+        QCOMPARE(sourceOrder(), QStringList({u"b-user"_s, u"a-system"_s}));
+    }
+
+    void testSearchOrdersSameNamedRemotes_data()
+    {
+        QTest::addColumn<int>("sysPrio");
+        QTest::addColumn<int>("usrPrio");
+        QTest::addColumn<QString>("first");
+        QTest::addColumn<QString>("second");
+        QTest::newRow("system-first") << 10 << 1 << u"flathub-system"_s << u"flathub-user"_s;
+        QTest::newRow("user-first") << 1 << 10 << u"flathub-user"_s << u"flathub-system"_s;
+    }
+
+    void testSearchOrdersSameNamedRemotes()
+    {
+        QFETCH(int, sysPrio);
+        QFETCH(int, usrPrio);
+        QFETCH(QString, first);
+        QFETCH(QString, second);
+
+        QStringList apps;
+        for (int i = 0; i < 24; ++i) {
+            apps << u"org.kde.Pomodoro%1"_s.arg(i, 2, 10, QLatin1Char('0'));
+        }
+        const QString arch = QString::fromUtf8(flatpak_get_default_arch());
+
+        QVERIFY(loadRemotes({
+            {u"flathub"_s, u"https://dl.flathub.org/repo/"_s, sysPrio, false, apps},
+            {u"flathub"_s, u"https://dl.flathub.org/repo/"_s, usrPrio, true, apps},
+        }));
+        QCOMPARE(sourceOrder(), QStringList({first, second}));
+
+        AbstractResourcesBackend::Filters f;
+        f.search = u"Pomodoro"_s;
+        const auto textRes = search(f);
+        QCOMPARE(textRes.count(), apps.size() * 2);
+        QHash<QString, QStringList> seen;
+        for (auto *r : textRes) {
+            seen[r->appstreamId()] << r->disambiguatedOrigin();
+        }
+        for (const QString &id : apps) {
+            QCOMPARE(seen.value(id), QStringList({first, second}));
+        }
+
+        for (const QString &id : {apps.constFirst(), apps.constLast()}) {
+            for (const QUrl &url : {QUrl(u"appstream://"_s + id), QUrl(u"flatpak:app/"_s + id + u'/' + arch + u"/stable"_s)}) {
+                AbstractResourcesBackend::Filters urlFilter;
+                urlFilter.resourceUrl = url;
+                const auto res = search(urlFilter);
+                QCOMPARE(res.count(), 2);
+                QCOMPARE(res[0]->disambiguatedOrigin(), first);
+                QCOMPARE(res[1]->disambiguatedOrigin(), second);
+            }
+        }
     }
 
     void testRemoveSourceOriginCheck()

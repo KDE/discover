@@ -113,19 +113,38 @@ FlatpakSourcesBackend::FlatpakSourcesBackend(const QVector<FlatpakInstallation *
     if (m_sources->rowCount() == 0) {
         m_sources->appendRow(m_noSourcesItem);
     }
+
+    const auto conf = KSharedConfig::openConfig();
+    const KConfigGroup group = conf->group(u"FlatpakSources"_s);
+    const QStringList saved = group.readEntry<QStringList>("Sources", QStringList());
+    for (const QString &entry : saved) {
+        if (entry.isEmpty()) {
+            continue;
+        }
+        if (entry.endsWith(u"-system"_s) || entry.endsWith(u"-user"_s) || entry.contains(u"-system-"_s)) {
+            m_savedSources << entry;
+        } else {
+            m_savedSources << (entry + u"-system"_s) << (entry + u"-user"_s);
+        }
+    }
 }
 
 FlatpakSourcesBackend::~FlatpakSourcesBackend()
 {
-    QStringList ids;
-    for (int i = 0, c = m_sources->rowCount(); i < c; ++i) {
-        auto it = m_sources->item(i);
-        ids << it->data(IdRole).toString();
-    }
+    if (m_sourcesOrderChanged) {
+        QStringList ids;
+        for (int i = 0, c = m_sources->rowCount(); i < c; ++i) {
+            auto it = m_sources->item(i);
+            if (it == m_noSourcesItem) {
+                continue;
+            }
+            ids << it->data(DisambiguatedIdRole).toString();
+        }
 
-    auto conf = KSharedConfig::openConfig();
-    KConfigGroup group = conf->group(u"FlatpakSources"_s);
-    group.writeEntry("Sources", ids);
+        auto conf = KSharedConfig::openConfig();
+        KConfigGroup group = conf->group(u"FlatpakSources"_s);
+        group.writeEntry("Sources", ids);
+    }
 
     if (!m_noSourcesItem->model()) {
         delete m_noSourcesItem;
@@ -385,33 +404,54 @@ void FlatpakSourcesBackend::addRemote(FlatpakRemote *remote, FlatpakInstallation
     it->setCheckable(true);
     it->setFlatpakInstallation(installation);
 
-    // Add the remotes before those with lower priorities, after the rest.
-    // We disambiguate with internal discover settings
-    const auto conf = KSharedConfig::openConfig();
-    const KConfigGroup group = conf->group(u"FlatpakSources"_s);
-    const auto ids = group.readEntry<QStringList>("Sources", QStringList());
-    const int ourIdx = ids.indexOf(id);
+    if (m_noSourcesItem->model() == m_sources) {
+        m_sources->takeRow(m_noSourcesItem->row());
+    }
 
+    // Add the remotes before those with lower priorities, after the rest.
+    // We disambiguate equal priorities with internal discover settings.
+    const auto savedIndex = [this](const QString &sourceId) {
+        const qsizetype i = m_savedSources.indexOf(sourceId);
+        return i < 0 ? m_savedSources.size() : i;
+    };
+    const qsizetype ourIdx = savedIndex(disambiguatedId);
+
+    const bool isUser = flatpak_installation_get_is_user(installation);
     int idx, c;
     for (c = m_sources->rowCount(), idx = 0; idx < c; ++idx) {
-        const auto compIt = m_sources->item(idx);
-        if (prio > compIt->data(PrioRole).toInt()) {
+        const auto compIt = static_cast<FlatpakSourceItem *>(m_sources->item(idx));
+        const int compPrio = compIt->data(PrioRole).toInt();
+        if (prio > compPrio) {
             break;
         }
-        const int compIdx = ids.indexOf(compIt->data(IdRole).toString());
-        if (compIdx >= ourIdx) {
-            break;
+        if (prio == compPrio) {
+            const QString compId = compIt->data(DisambiguatedIdRole).toString();
+            const qsizetype compIdx = savedIndex(compId);
+            if (compIdx != ourIdx) {
+                if (compIdx > ourIdx) {
+                    break;
+                }
+                continue;
+            }
+            const bool compIsUser = flatpak_installation_get_is_user(compIt->flatpakInstallation());
+            if (isUser != compIsUser) {
+                if (!isUser) {
+                    break;
+                }
+                continue;
+            }
+            if (disambiguatedId < compId) {
+                break;
+            }
         }
     }
 
     m_sources->insertRow(idx, it);
-    if (m_sources->rowCount() == 1) {
+    if (idx == 0) {
         Q_EMIT firstDisambiguatedSourceIdChanged();
     }
-    Q_EMIT lastDisambiguatedSourceIdChanged();
-
-    if (m_sources->rowCount() > 0) {
-        m_sources->takeRow(m_noSourcesItem->row());
+    if (idx == m_sources->rowCount() - 1) {
+        Q_EMIT lastDisambiguatedSourceIdChanged();
     }
 }
 
@@ -438,6 +478,7 @@ bool FlatpakSourcesBackend::moveSource(const QString &sourceId, int delta)
     if (destRow == m_sources->rowCount() - 1 || row == m_sources->rowCount() - 1) {
         Q_EMIT lastDisambiguatedSourceIdChanged();
     }
+    m_sourcesOrderChanged = true;
     m_saveAction->setVisible(true);
     return true;
 }

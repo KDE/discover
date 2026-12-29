@@ -1325,14 +1325,23 @@ bool FlatpakBackend::flatpakResourceLessThan(AbstractResource *left, AbstractRes
     if (left->isInstalled() != right->isInstalled()) {
         return left->isInstalled();
     }
-    if (left->origin() != right->origin()) {
-        return m_sources->originIndex(left->disambiguatedOrigin()) < m_sources->originIndex(right->disambiguatedOrigin());
+    if (left->disambiguatedOrigin() != right->disambiguatedOrigin()) {
+        const int leftOrigin = m_sources->originIndex(left->disambiguatedOrigin());
+        const int rightOrigin = m_sources->originIndex(right->disambiguatedOrigin());
+        if (leftOrigin != rightOrigin) {
+            return leftOrigin < rightOrigin;
+        }
     }
 
     const auto leftPoints = left->rating().ratingPoints();
     const auto rightPoints = right->rating().ratingPoints();
     if (leftPoints != rightPoints) {
         return leftPoints > rightPoints;
+    }
+
+    const int pkgCmp = left->packageName().compare(right->packageName());
+    if (pkgCmp != 0) {
+        return pkgCmp < 0;
     }
 
     return left < right;
@@ -1514,6 +1523,10 @@ ResultsStream *FlatpakBackend::search(const AbstractResourcesBackend::Filters &f
                 FLATPAK_BACKEND_YIELD
 
                 if (!resources.isEmpty()) {
+                    // flatpak: URLs do not specify a remote, so multiple sources may match the same ref.
+                    std::sort(resources.begin(), resources.end(), [self](const StreamResult &left, const StreamResult &right) {
+                        return self->flatpakResourceLessThan(left.resource, right.resource);
+                    });
                     Q_EMIT stream->resourcesFound(resources);
                 }
             }(this, stream, filter);
