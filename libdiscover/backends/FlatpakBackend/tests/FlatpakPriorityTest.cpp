@@ -9,12 +9,14 @@
 
 #include <QDir>
 #include <QFile>
+#include <QJsonArray>
 #include <QPointer>
 #include <QProcess>
 #include <QSignalSpy>
 #include <QStandardPaths>
 #include <QTemporaryDir>
 #include <QTest>
+#include <QTimer>
 #include <QUrl>
 
 #include <flatpak.h>
@@ -23,6 +25,7 @@
 #include <resources/AbstractResourcesBackend.h>
 #include <resources/AbstractSourcesBackend.h>
 #include <resources/ResourcesModel.h>
+#include <resources/ResourcesProxyModel.h>
 #include <resources/SourcesModel.h>
 
 using namespace Qt::StringLiterals;
@@ -80,6 +83,166 @@ bool createInstallation(const QString &dir, const QList<Remote> &remotes)
     }
     return writeFile(dir + u"/repo/config"_s, cfg.toUtf8());
 }
+
+class ForeignResource : public AbstractResource
+{
+    Q_OBJECT
+public:
+    ForeignResource(AbstractResourcesBackend *parent, QString id)
+        : AbstractResource(parent)
+        , m_id(std::move(id))
+    {
+    }
+    QString packageName() const override
+    {
+        return m_id;
+    }
+    QString name() const override
+    {
+        return m_id;
+    }
+    QString comment() override
+    {
+        return {};
+    }
+    QVariant icon() const override
+    {
+        return {};
+    }
+    bool canExecute() const override
+    {
+        return false;
+    }
+    void invokeApplication() const override
+    {
+    }
+    State state() override
+    {
+        return None;
+    }
+    bool hasCategory(const QString &) const override
+    {
+        return false;
+    }
+    Type type() const override
+    {
+        return Application;
+    }
+    quint64 size() override
+    {
+        return 0;
+    }
+    QJsonArray licenses() override
+    {
+        return {};
+    }
+    QString installedVersion() const override
+    {
+        return {};
+    }
+    QString availableVersion() const override
+    {
+        return {};
+    }
+    QString longDescription() override
+    {
+        return {};
+    }
+    QString origin() const override
+    {
+        return u"distro"_s;
+    }
+    QString section() override
+    {
+        return {};
+    }
+    QString author() const override
+    {
+        return {};
+    }
+    QList<PackageState> addonsInformation() override
+    {
+        return {};
+    }
+    QString appstreamId() const override
+    {
+        return m_id;
+    }
+    QString sourceIcon() const override
+    {
+        return {};
+    }
+    QDate releaseDate() const override
+    {
+        return {};
+    }
+    void fetchChangelog() override
+    {
+    }
+
+private:
+    QString m_id;
+};
+
+class BatchReplayBackend : public AbstractResourcesBackend
+{
+    Q_OBJECT
+public:
+    QList<QVector<StreamResult>> batches;
+
+    bool isValid() const override
+    {
+        return true;
+    }
+    bool hasApplications() const override
+    {
+        return true;
+    }
+    AbstractReviewsBackend *reviewsBackend() const override
+    {
+        return nullptr;
+    }
+    AbstractBackendUpdater *backendUpdater() const override
+    {
+        return nullptr;
+    }
+    int updatesCount() const override
+    {
+        return 0;
+    }
+    QString displayName() const override
+    {
+        return {};
+    }
+    int fetchingUpdatesProgress() const override
+    {
+        return 100;
+    }
+    using AbstractResourcesBackend::installApplication;
+    Transaction *installApplication(AbstractResource *, const AddonList &) override
+    {
+        return nullptr;
+    }
+    Transaction *removeApplication(AbstractResource *) override
+    {
+        return nullptr;
+    }
+    void checkForUpdates() override
+    {
+    }
+
+    ResultsStream *search(const Filters &) override
+    {
+        auto *stream = new ResultsStream(u"BatchReplay"_s);
+        QTimer::singleShot(0, stream, [stream, batches = batches]() {
+            for (const auto &batch : batches) {
+                Q_EMIT stream->resourcesFound(batch);
+            }
+            stream->finish();
+        });
+        return stream;
+    }
+};
 }
 
 class FlatpakPriorityTest : public QObject
@@ -308,6 +471,7 @@ private Q_SLOTS:
             {u"flathub"_s, u"https://dl.flathub.org/repo/"_s, usrPrio, true, apps},
         }));
         QCOMPARE(sourceOrder(), QStringList({first, second}));
+        m_model->setCurrentApplicationBackend(m_backend, false);
 
         AbstractResourcesBackend::Filters f;
         f.search = u"Pomodoro"_s;
@@ -321,6 +485,59 @@ private Q_SLOTS:
             QCOMPARE(seen.value(id), QStringList({first, second}));
         }
 
+        // ResourcesProxyModel must preserve priority order through stable_sort and deduplication
+        ResourcesProxyModel dedup;
+        dedup.setSearch(u"Pomodoro"_s);
+        dedup.componentComplete();
+        QVERIFY(QTest::qWaitFor(
+            [&] {
+                return !dedup.isBusy();
+            },
+            10000));
+        QCOMPARE(dedup.rowCount(), apps.size());
+        for (int i = 0; i < apps.size(); ++i) {
+            QCOMPARE(dedup.resourceAt(i)->disambiguatedOrigin(), first);
+        }
+
+        ResourcesProxyModel all;
+        all.setAllBackends(true);
+        all.setSearch(u"Pomodoro"_s);
+        all.componentComplete();
+        QVERIFY(QTest::qWaitFor(
+            [&] {
+                return !all.isBusy();
+            },
+            10000));
+        QCOMPARE(all.rowCount(), apps.size() * 2);
+        all.invalidateSorting();
+        for (int i = 0; i < apps.size(); ++i) {
+            QCOMPARE(all.resourceAt(i * 2)->disambiguatedOrigin(), first);
+            QCOMPARE(all.resourceAt(i * 2 + 1)->disambiguatedOrigin(), second);
+        }
+
+        // When another backend populates an app first, a preferred-backend batch must replace it with its highest-priority copy
+        AbstractResourcesBackend::Filters uf;
+        uf.resourceUrl = QUrl(u"appstream://"_s + apps.constFirst());
+        const auto pair = search(uf);
+        QCOMPARE(pair.count(), 2);
+        QCOMPARE(pair[0]->disambiguatedOrigin(), first);
+        QCOMPARE(pair[1]->disambiguatedOrigin(), second);
+
+        BatchReplayBackend replay;
+        ForeignResource foreign(&replay, apps.constFirst());
+        replay.batches = {{{&foreign, 0}}, {{pair[0], 0}, {pair[1], 0}}};
+        ResourcesProxyModel crossBatch;
+        crossBatch.setBackendFilter(&replay);
+        crossBatch.componentComplete();
+        QVERIFY(QTest::qWaitFor(
+            [&] {
+                return !crossBatch.isBusy();
+            },
+            10000));
+        QCOMPARE(crossBatch.rowCount(), 1);
+        QCOMPARE(crossBatch.resourceAt(0)->backend(), m_backend);
+        QCOMPARE(crossBatch.resourceAt(0)->disambiguatedOrigin(), first);
+
         for (const QString &id : {apps.constFirst(), apps.constLast()}) {
             for (const QUrl &url : {QUrl(u"appstream://"_s + id), QUrl(u"flatpak:app/"_s + id + u'/' + arch + u"/stable"_s)}) {
                 AbstractResourcesBackend::Filters urlFilter;
@@ -331,6 +548,29 @@ private Q_SLOTS:
                 QCOMPARE(res[1]->disambiguatedOrigin(), second);
             }
         }
+    }
+
+    void testDeduplicationRespectsPriorityOverSortRole()
+    {
+        const QStringList apps = {u"org.kde.PomodoroMeta"_s};
+        QVERIFY(loadRemotes({
+            {u"flathub"_s, u"https://dl.flathub.org/repo/"_s, 10, false, apps, u"2025-01-01"_s},
+            {u"flathub"_s, u"https://dl.flathub.org/repo/"_s, 1, true, apps, u"2026-06-01"_s},
+        }));
+        m_model->setCurrentApplicationBackend(m_backend, false);
+
+        ResourcesProxyModel proxy;
+        proxy.setSortRole(ResourcesProxyModel::ReleaseDateRole);
+        proxy.setSortOrder(Qt::DescendingOrder);
+        proxy.setSearch(u"PomodoroMeta"_s);
+        proxy.componentComplete();
+        QVERIFY(QTest::qWaitFor(
+            [&] {
+                return !proxy.isBusy();
+            },
+            10000));
+        QCOMPARE(proxy.rowCount(), 1);
+        QCOMPARE(proxy.resourceAt(0)->disambiguatedOrigin(), u"flathub-system"_s);
     }
 
     void testRemoveSourceOriginCheck()

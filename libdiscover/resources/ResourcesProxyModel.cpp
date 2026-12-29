@@ -242,7 +242,7 @@ void ResourcesProxyModel::removeDuplicates(QVector<StreamResult> &resources)
                 it = resources.erase(it);
             }
         } else {
-            if (it->resource->backend() == currentApplicationBackend) {
+            if (it->resource->backend() == currentApplicationBackend && it->resource->backend() != (**at).resource->backend()) {
                 **at = *it;
                 auto pos = index(*at - m_displayedResources.begin(), 0);
                 Q_EMIT dataChanged(pos, pos);
@@ -261,11 +261,17 @@ void ResourcesProxyModel::addResources(const QVector<StreamResult> &results)
         return;
     }
 
-    std::sort(resultsCopy.begin(), resultsCopy.end(), [this](const auto &left, const auto &right) {
-        return orderedLessThan(left, right);
-    });
+    if (!m_filters.allBackends) {
+        removeDuplicates(resultsCopy);
+    }
 
-    sortedInsertion(resultsCopy);
+    if (!resultsCopy.isEmpty()) {
+        std::stable_sort(resultsCopy.begin(), resultsCopy.end(), [this](const auto &left, const auto &right) {
+            return orderedLessThan(left, right);
+        });
+
+        sortedInsertion(resultsCopy);
+    }
     fetchSubcategories();
 }
 
@@ -276,7 +282,7 @@ void ResourcesProxyModel::invalidateSorting()
     }
 
     beginResetModel();
-    std::sort(m_displayedResources.begin(), m_displayedResources.end(), [this](const auto &left, const auto &right) {
+    std::stable_sort(m_displayedResources.begin(), m_displayedResources.end(), [this](const auto &left, const auto &right) {
         return orderedLessThan(left, right);
     });
     endResetModel();
@@ -655,26 +661,17 @@ bool ResourcesProxyModel::isSorted(const QVector<StreamResult> &results)
 void ResourcesProxyModel::sortedInsertion(const QVector<StreamResult> &results)
 {
     Q_ASSERT(results.size() == QSet(results.constBegin(), results.constEnd()).size());
-
-    auto resultsCopy = results;
-    Q_ASSERT(!resultsCopy.isEmpty());
-
-    if (!m_filters.allBackends) {
-        removeDuplicates(resultsCopy);
-        if (resultsCopy.isEmpty()) {
-            return;
-        }
-    }
+    Q_ASSERT(!results.isEmpty());
 
     if (m_displayedResources.isEmpty()) {
         int rows = rowCount();
-        beginInsertRows({}, rows, rows + resultsCopy.count() - 1);
-        m_displayedResources += resultsCopy;
+        beginInsertRows({}, rows, rows + results.count() - 1);
+        m_displayedResources += results;
         endInsertRows();
         return;
     }
 
-    for (const auto &result : std::as_const(resultsCopy)) {
+    for (const auto &result : results) {
         const auto finder = [this](const StreamResult &left, const StreamResult &right) {
             return orderedLessThan(left, right);
         };
