@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 17:44+0000\n"
+"POT-Creation-Date: 2026-12-28 13:27+0000\n"
 "PO-Revision-Date: 2026-09-27 21:10+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -1532,7 +1532,7 @@ msgctxt "@info:status error message"
 msgid "Unable to find resource: %1"
 msgstr "Nie można znaleźć zasobu: %1"
 
-#: discover/qml/DiscoverWindow.qml:278
+#: discover/qml/DiscoverWindow.qml:291
 #, fuzzy, kde-format
 #| msgid "Proceed"
 msgctxt ""
@@ -1541,7 +1541,7 @@ msgctxt ""
 msgid "Proceed"
 msgstr "Kontynuuj"
 
-#: discover/qml/DiscoverWindow.qml:291
+#: discover/qml/DiscoverWindow.qml:304
 #, fuzzy, kde-format
 #| msgid "Cancel"
 msgctxt ""
@@ -1550,26 +1550,26 @@ msgctxt ""
 msgid "Cancel"
 msgstr "Anuluj"
 
-#: discover/qml/DiscoverWindow.qml:337
+#: discover/qml/DiscoverWindow.qml:350
 #, kde-format
 msgctxt "@info %1 is the name of the operating system"
 msgid "Report this issue to %1"
 msgstr "Zgłoś ten błąd na %1"
 
-#: discover/qml/DiscoverWindow.qml:353
+#: discover/qml/DiscoverWindow.qml:366
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Discover is Offline"
 msgstr "Discover jest odłączony od sieci"
 
-#: discover/qml/DiscoverWindow.qml:354
+#: discover/qml/DiscoverWindow.qml:367
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Please connect to a network to install applications and update the system."
 msgstr "Podłącz się do sieci, aby móc wgrywać aplikacje i uaktualniać system."
 
-#: discover/qml/DiscoverWindow.qml:374
+#: discover/qml/DiscoverWindow.qml:387
 #, fuzzy, kde-format
 #| msgid "Error %1 of %2"
 msgctxt ""
@@ -1578,7 +1578,7 @@ msgctxt ""
 msgid "Error %2 of %1"
 msgstr "Błąd %1 z %2"
 
-#: discover/qml/DiscoverWindow.qml:376
+#: discover/qml/DiscoverWindow.qml:389
 #, fuzzy, kde-format
 #| msgid "Error"
 msgctxt ""
@@ -1586,14 +1586,14 @@ msgctxt ""
 msgid "Error"
 msgstr "Błąd"
 
-#: discover/qml/DiscoverWindow.qml:379
+#: discover/qml/DiscoverWindow.qml:392
 #, fuzzy, kde-format
 #| msgid "Update Issue"
 msgctxt "@title:window error message dialog without technical detail"
 msgid "Update Issue"
 msgstr "Kłopot z uaktualnieniem"
 
-#: discover/qml/DiscoverWindow.qml:392
+#: discover/qml/DiscoverWindow.qml:405
 #, fuzzy, kde-format
 #| msgid ""
 #| "There was an issue during the update or installation process. Please try "
@@ -1605,13 +1605,13 @@ msgid ""
 msgstr ""
 "Napotkano kłopot przy wgrywaniu lub uaktualnianiu. Spróbuj ponownie później."
 
-#: discover/qml/DiscoverWindow.qml:428
+#: discover/qml/DiscoverWindow.qml:441
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Previous"
 msgstr "Pokaż poprzedni"
 
-#: discover/qml/DiscoverWindow.qml:439
+#: discover/qml/DiscoverWindow.qml:452
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Show Next"
@@ -1619,21 +1619,21 @@ msgctxt "@action:button next error if there are multiple"
 msgid "Show Next"
 msgstr "Pokaż następne"
 
-#: discover/qml/DiscoverWindow.qml:451
+#: discover/qml/DiscoverWindow.qml:464
 #, fuzzy, kde-format
 #| msgid "See Technical Details"
 msgctxt "@action:button switches technical details on"
 msgid "See Technical Details"
 msgstr "Obejrzyj szczegóły techniczne"
 
-#: discover/qml/DiscoverWindow.qml:459
+#: discover/qml/DiscoverWindow.qml:472
 #, fuzzy, kde-format
 #| msgid "Copy to Clipboard"
 msgctxt "@action:button copy error"
 msgid "Copy to Clipboard"
 msgstr "Skopiuj do schowka"
 
-#: discover/qml/DiscoverWindow.qml:493
+#: discover/qml/DiscoverWindow.qml:504
 #, fuzzy, kde-format
 #| msgid "Error"
 msgctxt "@title:window error dialog for distribution-related errors"

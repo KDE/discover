@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 17:44+0000\n"
+"POT-Creation-Date: 2026-12-28 13:27+0000\n"
 "PO-Revision-Date: 2026-11-12 20:54+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -1517,7 +1517,7 @@ msgctxt "@info:status error message"
 msgid "Unable to find resource: %1"
 msgstr "Finn ikkje ressurs: %1"
 
-#: discover/qml/DiscoverWindow.qml:278
+#: discover/qml/DiscoverWindow.qml:291
 #, fuzzy, kde-format
 #| msgid "Proceed"
 msgctxt ""
@@ -1526,7 +1526,7 @@ msgctxt ""
 msgid "Proceed"
 msgstr "Hald fram"
 
-#: discover/qml/DiscoverWindow.qml:291
+#: discover/qml/DiscoverWindow.qml:304
 #, fuzzy, kde-format
 #| msgid "Cancel"
 msgctxt ""
@@ -1535,26 +1535,26 @@ msgctxt ""
 msgid "Cancel"
 msgstr "Avbryt"
 
-#: discover/qml/DiscoverWindow.qml:337
+#: discover/qml/DiscoverWindow.qml:350
 #, kde-format
 msgctxt "@info %1 is the name of the operating system"
 msgid "Report this issue to %1"
 msgstr "Meld frå om feilen til %1"
 
-#: discover/qml/DiscoverWindow.qml:353
+#: discover/qml/DiscoverWindow.qml:366
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Discover is Offline"
 msgstr "Disover er fråkopla"
 
-#: discover/qml/DiscoverWindow.qml:354
+#: discover/qml/DiscoverWindow.qml:367
 #, kde-format
 msgctxt "@info"
 msgid ""
 "Please connect to a network to install applications and update the system."
 msgstr "Kopla til eit nettverk for å installera program og oppdatera systemet."
 
-#: discover/qml/DiscoverWindow.qml:374
+#: discover/qml/DiscoverWindow.qml:387
 #, fuzzy, kde-format
 #| msgid "Error %1 of %2"
 msgctxt ""
@@ -1563,7 +1563,7 @@ msgctxt ""
 msgid "Error %2 of %1"
 msgstr "Feil %1 av %2"
 
-#: discover/qml/DiscoverWindow.qml:376
+#: discover/qml/DiscoverWindow.qml:389
 #, fuzzy, kde-format
 #| msgid "Error"
 msgctxt ""
@@ -1571,14 +1571,14 @@ msgctxt ""
 msgid "Error"
 msgstr "Feil"
 
-#: discover/qml/DiscoverWindow.qml:379
+#: discover/qml/DiscoverWindow.qml:392
 #, fuzzy, kde-format
 #| msgid "Update Issue"
 msgctxt "@title:window error message dialog without technical detail"
 msgid "Update Issue"
 msgstr "Oppdateringsproblem"
 
-#: discover/qml/DiscoverWindow.qml:392
+#: discover/qml/DiscoverWindow.qml:405
 #, fuzzy, kde-format
 #| msgid ""
 #| "There was an issue during the update or installation process. Please try "
@@ -1590,13 +1590,13 @@ msgid ""
 msgstr ""
 "Det oppstod ein feil ved installeringa/oppdateringa. Prøv igjen seinare."
 
-#: discover/qml/DiscoverWindow.qml:428
+#: discover/qml/DiscoverWindow.qml:441
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Previous"
 msgstr "Vis førre"
 
-#: discover/qml/DiscoverWindow.qml:439
+#: discover/qml/DiscoverWindow.qml:452
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Show Next"
@@ -1604,21 +1604,21 @@ msgctxt "@action:button next error if there are multiple"
 msgid "Show Next"
 msgstr "Vis neste"
 
-#: discover/qml/DiscoverWindow.qml:451
+#: discover/qml/DiscoverWindow.qml:464
 #, fuzzy, kde-format
 #| msgid "See Technical Details"
 msgctxt "@action:button switches technical details on"
 msgid "See Technical Details"
 msgstr "Vis tekniske detaljar"
 
-#: discover/qml/DiscoverWindow.qml:459
+#: discover/qml/DiscoverWindow.qml:472
 #, fuzzy, kde-format
 #| msgid "Copy to Clipboard"
 msgctxt "@action:button copy error"
 msgid "Copy to Clipboard"
 msgstr "Kopier til utklippstavla"
 
-#: discover/qml/DiscoverWindow.qml:493
+#: discover/qml/DiscoverWindow.qml:504
 #, fuzzy, kde-format
 #| msgid "Error"
 msgctxt "@title:window error dialog for distribution-related errors"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 17:44+0000\n"
+"POT-Creation-Date: 2026-12-28 13:27+0000\n"
 "PO-Revision-Date: 2026-12-17 15:12+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -1378,7 +1378,7 @@ msgctxt "@info:status error message"
 msgid "Unable to find resource: %1"
 msgstr "No se ha podido encontrar el recurso: %1"
 
-#: discover/qml/DiscoverWindow.qml:278
+#: discover/qml/DiscoverWindow.qml:291
 #, kde-format
 msgctxt ""
 "@action:button generic proceed dialog for various situations with custom "
@@ -1386,7 +1386,7 @@ msgctxt ""
 msgid "Proceed"
 msgstr "Continuar"
 
-#: discover/qml/DiscoverWindow.qml:291
+#: discover/qml/DiscoverWindow.qml:304
 #, kde-format
 msgctxt ""
 "@action:button generic proceed dialog for various situations with custom "
@@ -1394,19 +1394,19 @@ msgctxt ""
 msgid "Cancel"
 msgstr "Cancelar"
 
-#: discover/qml/DiscoverWindow.qml:337
+#: discover/qml/DiscoverWindow.qml:350
 #, kde-format
 msgctxt "@info %1 is the name of the operating system"
 msgid "Report this issue to %1"
 msgstr "Informar de este problema a %1"
 
-#: discover/qml/DiscoverWindow.qml:353
+#: discover/qml/DiscoverWindow.qml:366
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Discover is Offline"
 msgstr "Discover no tiene conexión"
 
-#: discover/qml/DiscoverWindow.qml:354
+#: discover/qml/DiscoverWindow.qml:367
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1414,7 +1414,7 @@ msgid ""
 msgstr ""
 "Conéctese a una red para instalar aplicaciones y actualizar el sistema."
 
-#: discover/qml/DiscoverWindow.qml:374
+#: discover/qml/DiscoverWindow.qml:387
 #, kde-format
 msgctxt ""
 "@title:window error message dialog with technical detail, %1 is total number "
@@ -1422,20 +1422,20 @@ msgctxt ""
 msgid "Error %2 of %1"
 msgstr "Error %1 de %2"
 
-#: discover/qml/DiscoverWindow.qml:376
+#: discover/qml/DiscoverWindow.qml:389
 #, kde-format
 msgctxt ""
 "@title:window error message dialog with technical detail, single error"
 msgid "Error"
 msgstr "Error"
 
-#: discover/qml/DiscoverWindow.qml:379
+#: discover/qml/DiscoverWindow.qml:392
 #, kde-format
 msgctxt "@title:window error message dialog without technical detail"
 msgid "Update Issue"
 msgstr "Problema de actualización"
 
-#: discover/qml/DiscoverWindow.qml:392
+#: discover/qml/DiscoverWindow.qml:405
 #, kde-format
 msgctxt "@info error message dialog content without technical detail"
 msgid ""
@@ -1445,31 +1445,31 @@ msgstr ""
 "Ha ocurrido un problema durante el proceso de actualización o de "
 "instalación. Vuelva a intentarlo más tarde."
 
-#: discover/qml/DiscoverWindow.qml:428
+#: discover/qml/DiscoverWindow.qml:441
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Previous"
 msgstr "Mostrar anterior"
 
-#: discover/qml/DiscoverWindow.qml:439
+#: discover/qml/DiscoverWindow.qml:452
 #, kde-format
 msgctxt "@action:button next error if there are multiple"
 msgid "Show Next"
 msgstr "Mostrar siguiente"
 
-#: discover/qml/DiscoverWindow.qml:451
+#: discover/qml/DiscoverWindow.qml:464
 #, kde-format
 msgctxt "@action:button switches technical details on"
 msgid "See Technical Details"
 msgstr "Ver los detalles técnicos"
 
-#: discover/qml/DiscoverWindow.qml:459
+#: discover/qml/DiscoverWindow.qml:472
 #, kde-format
 msgctxt "@action:button copy error"
 msgid "Copy to Clipboard"
 msgstr "Copiar en el portapapeles"
 
-#: discover/qml/DiscoverWindow.qml:493
+#: discover/qml/DiscoverWindow.qml:504
 #, kde-format
 msgctxt "@title:window error dialog for distribution-related errors"
 msgid "Error"

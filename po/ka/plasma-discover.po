@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-23 17:44+0000\n"
+"POT-Creation-Date: 2026-12-28 13:27+0000\n"
 "PO-Revision-Date: 2026-12-17 06:11+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -1367,7 +1367,7 @@ msgctxt "@info:status error message"
 msgid "Unable to find resource: %1"
 msgstr "რესურსის პოვნა შეუძლებელია: %1"
 
-#: discover/qml/DiscoverWindow.qml:278
+#: discover/qml/DiscoverWindow.qml:291
 #, kde-format
 msgctxt ""
 "@action:button generic proceed dialog for various situations with custom "
@@ -1375,7 +1375,7 @@ msgctxt ""
 msgid "Proceed"
 msgstr "გაგრძელება"
 
-#: discover/qml/DiscoverWindow.qml:291
+#: discover/qml/DiscoverWindow.qml:304
 #, kde-format
 msgctxt ""
 "@action:button generic proceed dialog for various situations with custom "
@@ -1383,19 +1383,19 @@ msgctxt ""
 msgid "Cancel"
 msgstr "გაუქმება"
 
-#: discover/qml/DiscoverWindow.qml:337
+#: discover/qml/DiscoverWindow.qml:350
 #, kde-format
 msgctxt "@info %1 is the name of the operating system"
 msgid "Report this issue to %1"
 msgstr "ამ პრობლემის გადაგზავნა %1-სთვის"
 
-#: discover/qml/DiscoverWindow.qml:353
+#: discover/qml/DiscoverWindow.qml:366
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Discover is Offline"
 msgstr "Discover ხაზგარეშეა"
 
-#: discover/qml/DiscoverWindow.qml:354
+#: discover/qml/DiscoverWindow.qml:367
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -1403,7 +1403,7 @@ msgid ""
 msgstr ""
 "აპლიკაციების დასაყენებლად და სისტემის განახლებისთვის დაუკავშირდით ქსელს."
 
-#: discover/qml/DiscoverWindow.qml:374
+#: discover/qml/DiscoverWindow.qml:387
 #, kde-format
 msgctxt ""
 "@title:window error message dialog with technical detail, %1 is total number "
@@ -1411,20 +1411,20 @@ msgctxt ""
 msgid "Error %2 of %1"
 msgstr "შეცდომა %1 %2-დან"
 
-#: discover/qml/DiscoverWindow.qml:376
+#: discover/qml/DiscoverWindow.qml:389
 #, kde-format
 msgctxt ""
 "@title:window error message dialog with technical detail, single error"
 msgid "Error"
 msgstr "შეცდომა"
 
-#: discover/qml/DiscoverWindow.qml:379
+#: discover/qml/DiscoverWindow.qml:392
 #, kde-format
 msgctxt "@title:window error message dialog without technical detail"
 msgid "Update Issue"
 msgstr "განახლების პრობლემა"
 
-#: discover/qml/DiscoverWindow.qml:392
+#: discover/qml/DiscoverWindow.qml:405
 #, kde-format
 msgctxt "@info error message dialog content without technical detail"
 msgid ""
@@ -1432,31 +1432,31 @@ msgid ""
 "again later."
 msgstr "პრობლემა დაყენების ან განახლების მიმდინარეობისას. მოგვიანებით სცადეთ."
 
-#: discover/qml/DiscoverWindow.qml:428
+#: discover/qml/DiscoverWindow.qml:441
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Previous"
 msgstr "წინას ჩვენება"
 
-#: discover/qml/DiscoverWindow.qml:439
+#: discover/qml/DiscoverWindow.qml:452
 #, kde-format
 msgctxt "@action:button next error if there are multiple"
 msgid "Show Next"
 msgstr "შემდეგის ჩვენება"
 
-#: discover/qml/DiscoverWindow.qml:451
+#: discover/qml/DiscoverWindow.qml:464
 #, kde-format
 msgctxt "@action:button switches technical details on"
 msgid "See Technical Details"
 msgstr "იხილეთ ტექნიკური დეტალები"
 
-#: discover/qml/DiscoverWindow.qml:459
+#: discover/qml/DiscoverWindow.qml:472
 #, kde-format
 msgctxt "@action:button copy error"
 msgid "Copy to Clipboard"
 msgstr "ბუფერში კოპირება"
 
-#: discover/qml/DiscoverWindow.qml:493
+#: discover/qml/DiscoverWindow.qml:504
 #, kde-format
 msgctxt "@title:window error dialog for distribution-related errors"
 msgid "Error"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libdiscover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 01:04+0000\n"
+"POT-Creation-Date: 2026-12-29 01:00+0000\n"
 "PO-Revision-Date: 2026-12-24 09:33+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -525,7 +525,7 @@ msgid "Local bundle"
 msgstr "מאגד מקומי"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1785
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:879
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:883
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "כתובת ה־appstream‏ „%1” משובשת"
@@ -1208,12 +1208,12 @@ msgctxt "Category"
 msgid "Plasma Widgets"
 msgstr "יישומוני פלזמה"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:330
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:334
 #, kde-format
 msgid "Please make sure that Appstream is properly set up on your system"
 msgstr "נא לוודא ש־Appstream מותקן כראוי במערכת שלך"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:366
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:370
 #, kde-format
 msgctxt "%1 is the date as formatted by the locale"
 msgid ""
@@ -1221,17 +1221,17 @@ msgid ""
 "version."
 msgstr "התמיכה במערכת ההפעלה שלך הסתיימה ב־%1. מוטב לשקול לשדרג לגרסה נתמכת."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:983
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:987
 #, kde-format
 msgid "Cannot install “%1”"
 msgstr "לא ניתן להתקין את „%1”"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:993
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:997
 #, kde-format
 msgid "Cannot remove “%1”"
 msgstr "לא ניתן להסיר את „%1”"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1079
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1083
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:363
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
@@ -1244,20 +1244,20 @@ msgstr ""
 "כדי שיתאפשר לעדכן לגרסה הזאת, רצוי להחיל את כל העדכונים הזמינים ולאחר מכן "
 "להפעיל את המערכת מחדש."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1088
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1092
 #, kde-format
 msgctxt "@action:button Upgrade to new distro release"
 msgid "Upgrade Now"
 msgstr "שדרוג כעת"
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1110
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1114
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeBackend.cpp:373
 #, kde-format
 msgctxt "@info:status %1 is a new major version of the user's distro"
 msgid "%1 is now available."
 msgstr "%1 יצאה לאור."
 
-#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1228
+#: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:1232
 #, kde-format
 msgctxt "@info %2 is the name of the operating system"
 msgid ""
