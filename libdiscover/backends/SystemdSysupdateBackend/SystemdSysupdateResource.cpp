@@ -9,6 +9,7 @@
 #include "SystemdSysupdateTransaction.h"
 
 #include <AppStreamQt/developer.h>
+#include <appstream/AppStreamUtils.h>
 #include <libdiscover_systemdsysupdate_debug.h>
 #include <sysupdate1.h>
 
@@ -124,7 +125,7 @@ quint64 SystemdSysupdateResource::size()
 
 QJsonArray SystemdSysupdateResource::licenses()
 {
-    return QJsonArray({m_component.projectLicense(), m_component.metadataLicense()});
+    return AppStreamUtils::licenses(m_component);
 }
 
 QString SystemdSysupdateResource::installedVersion() const
