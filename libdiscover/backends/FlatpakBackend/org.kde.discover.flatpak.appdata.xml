@@ -119,7 +119,7 @@
   <summary xml:lang="tr">Flatpak uygulamalarını Keşfet ile bütünleştirir</summary>
   <summary xml:lang="ug">Flatpak پىروگراممىسىنى Discover غا توپلاشتۇرىدۇ</summary>
   <summary xml:lang="uk">Інтеграція програм Flatpak з Discover</summary>
-  <summary xml:lang="uz">Flatpak ilovalarini Discover-ga integratsiya qiladi</summary>
+  <summary xml:lang="uz">Flatpak ilovalarini Discoverga integratsiya qiladi</summary>
   <summary xml:lang="zh-CN">为 Discover 提供 Flatpak 应用程序的集成功能</summary>
   <summary xml:lang="zh-TW">將 Flatpak 應用程式整合進 Discover 商店</summary>
   <extends>org.kde.discover.desktop</extends>

@@ -117,7 +117,7 @@
   <summary xml:lang="tr">Snap uygulamalarını Keşfet ile bütünleştirir</summary>
   <summary xml:lang="ug">Snap پىروگراممىسىنى Discover غا توپلاشتۇرىدۇ</summary>
   <summary xml:lang="uk">Інтегрує програми Snap до Discover</summary>
-  <summary xml:lang="uz">Snap ilovalarini Discover-ga integratsiya qiladi</summary>
+  <summary xml:lang="uz">Snap ilovalarini Discoverga integratsiya qiladi</summary>
   <summary xml:lang="zh-CN">为 Discover 提供 Snap 应用程序的集成功能</summary>
   <summary xml:lang="zh-TW">將 Snap 應用程式整合進 Discover 商店</summary>
   <extends>org.kde.discover.desktop</extends>
