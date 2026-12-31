@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 13:27+0000\n"
+"POT-Creation-Date: 2026-12-30 22:18+0000\n"
 "PO-Revision-Date: 2013-04-01 10:16+0530\n"
 "Last-Translator: Chetan Khona <chetan@kompkin.com>\n"
 "Language-Team: Marathi <kde-i18n-doc@kde.org>\n"
@@ -1218,8 +1218,8 @@ msgctxt "@title:group"
 msgid "Most Popular"
 msgstr "लोकप्रियता"
 
-#: discover/qml/BrowsingPage.qml:114 discover/qml/BrowsingPage.qml:246
-#: discover/qml/BrowsingPage.qml:303
+#: discover/qml/BrowsingPage.qml:114 discover/qml/BrowsingPage.qml:248
+#: discover/qml/BrowsingPage.qml:306
 #, kde-format
 msgctxt "@action:button"
 msgid "See More"
@@ -1237,13 +1237,13 @@ msgctxt "@title:group"
 msgid "Newly Published & Recently Updated"
 msgstr ""
 
-#: discover/qml/BrowsingPage.qml:217
+#: discover/qml/BrowsingPage.qml:218
 #, kde-format
 msgctxt "@title:group"
 msgid "Highest-Rated Games"
 msgstr ""
 
-#: discover/qml/BrowsingPage.qml:272
+#: discover/qml/BrowsingPage.qml:274
 #, kde-format
 msgctxt "@title:group"
 msgid "Highest-Rated Developer Tools"
@@ -2153,20 +2153,20 @@ msgctxt "@action:button"
 msgid "Restart and Install Updates"
 msgstr ""
 
-#: discover/qml/UpdatesPage.qml:536
+#: discover/qml/UpdatesPage.qml:534
 #, fuzzy, kde-format
 #| msgid "Install"
 msgctxt "@info:status progress indicator, updates are being installed"
 msgid "Installing"
 msgstr "प्रतिष्ठापीत करा"
 
-#: discover/qml/UpdatesPage.qml:552
+#: discover/qml/UpdatesPage.qml:550
 #, kde-format
 msgctxt "@info This update is from the following source"
 msgid "From:"
 msgstr ""
 
-#: discover/qml/UpdatesPage.qml:569
+#: discover/qml/UpdatesPage.qml:567
 #, kde-format
 msgctxt ""
 "%1 is the backend that provides this app, %2 is the specific repository or "
@@ -2174,7 +2174,7 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr ""
 
-#: discover/qml/UpdatesPage.qml:581
+#: discover/qml/UpdatesPage.qml:579
 #, kde-format
 msgctxt "@action:button minimize the length of this label"
 msgid "More Info…"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:00+0000\n"
+"POT-Creation-Date: 2026-12-31 01:02+0000\n"
 "PO-Revision-Date: 2026-12-17 18:29+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -27,28 +27,28 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "mkondarev@yahoo.de"
 
-#: libdiscover/appstream/AppStreamUtils.cpp:135
+#: libdiscover/appstream/AppStreamUtils.cpp:138
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:326
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:302
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:365
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:391
 #: libdiscover/UpdateModel/UpdateModel.cpp:125
-#: libdiscover/UpdateModel/UpdateModel.cpp:395
+#: libdiscover/UpdateModel/UpdateModel.cpp:385
 #, kde-format
 msgid "Unknown"
 msgstr "Неизвестно"
 
-#: libdiscover/appstream/AppStreamUtils.cpp:137
+#: libdiscover/appstream/AppStreamUtils.cpp:140
 #, kde-format
 msgid "Proprietary"
 msgstr "Патентован"
 
-#: libdiscover/appstream/AppStreamUtils.cpp:141
+#: libdiscover/appstream/AppStreamUtils.cpp:144
 #, kde-format
 msgid "Public Domain"
 msgstr "Публичен домейн"
 
-#: libdiscover/appstream/OdrsReviewsBackend.cpp:206
+#: libdiscover/appstream/OdrsReviewsBackend.cpp:207
 #, kde-format
 msgid "Error while submitting usefulness: %1"
 msgstr "Грешка при изпращане на полезност: %1"
@@ -520,28 +520,28 @@ msgstr "%1 (потребител)"
 msgid "Local bundle"
 msgstr "Локален пакет"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1785
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1825
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:883
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "Неправилен URL адрес на потока на приложението „%1“"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1899
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1939
 #, kde-format
 msgid "Source “%1” already exists"
 msgstr "Източникът „%1“ вече съществува"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1916
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1956
 #, kde-format
 msgid "Failed to add source “%1”: %2"
 msgstr "Неуспешно добавяне на източник „%1“: %2"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2043
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2083
 #, kde-format
 msgid "There are no Flatpak sources."
 msgstr "Няма източници на Flatpak."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2047
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2087
 #, kde-format
 msgid "Failed to load \"%1\" source"
 msgstr "Неуспешно зареждане на източник „%1“"
@@ -896,17 +896,17 @@ msgid ""
 msgstr ""
 "Позволява лесно да се инсталират приложенията, изброени в https://flathub.org"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:175
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:206
 #, kde-format
 msgid "Could not add the source %1"
 msgstr "Не може да се добави източникът %1"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:296
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:328
 #, kde-format
 msgid "Removing “%1”"
 msgstr "Премахване „%1“"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:297
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:329
 #, kde-format
 msgid ""
 "To remove this repository, the following applications must be uninstalled:"
@@ -915,22 +915,22 @@ msgstr ""
 "За да премахнете това хранилище, трябва да се деинсталират следните "
 "приложения:<ul><li> %1</li></ul>"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:315
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:347
 #, kde-format
 msgid "Failed to remove %1 remote repository: %2"
 msgstr "Неуспешно премахване на %1 отдалечено хранилище: %2"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:319
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:351
 #, kde-format
 msgid "Could not find %1"
 msgstr "Неуспешно намиране на %1"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:353
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:384
 #, kde-format
 msgid "%1 (user)"
 msgstr "%1 (прихващане)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:416
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:460
 #, kde-format
 msgid "Enter a Flatpak repository URI (*.flatpakrepo):"
 msgstr "Въведете адрес на хранилището Flatpak (* .flatpakrepo):"
@@ -2714,7 +2714,7 @@ msgctxt "@info:status"
 msgid "No components found in appstream metadata for target “%1”"
 msgstr "Не са намерени компоненти в метаданните на appstream за целта „%1“"
 
-#: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateResource.cpp:148
+#: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateResource.cpp:149
 #, kde-format
 msgctxt "Upgrade status: A system update that has to be downloaded again"
 msgid "Previous installation was incomplete, trying again"
@@ -2779,31 +2779,31 @@ msgctxt "@info:status %1 is the name of a source of updates"
 msgid "Refreshing %1"
 msgstr "Обновяване на %1"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:561
+#: libdiscover/resources/ResourcesProxyModel.cpp:581
 #, kde-format
 msgctxt "@label"
 msgid "Applications"
 msgstr "Приложения"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:563
+#: libdiscover/resources/ResourcesProxyModel.cpp:583
 #, kde-format
 msgctxt "@label"
 msgid "Addons"
 msgstr "Добавки"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:565
+#: libdiscover/resources/ResourcesProxyModel.cpp:585
 #, kde-format
 msgctxt "@label"
 msgid "Application Support"
 msgstr "Поддръжка за приложения"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:567
+#: libdiscover/resources/ResourcesProxyModel.cpp:587
 #, kde-format
 msgctxt "@label"
 msgid "System"
 msgstr "Система"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:809
+#: libdiscover/resources/ResourcesProxyModel.cpp:820
 #, kde-format
 msgctxt "an approximation number, like 3000+"
 msgid "%1+"
@@ -2891,12 +2891,3 @@ msgstr "Системен софтуер"
 msgctxt "@item:inlistbox"
 msgid "Addons"
 msgstr "Добавки"
-
-#~ msgctxt ""
-#~ "@info %1 is a flatpak id e.g. org.kde.krita (can be rather lengthy though)"
-#~ msgid ""
-#~ "<resource>%1</resource> is no longer receiving updates.<nl/><p>The reason "
-#~ "given is: <message>%2</message></p><nl/><p>Automatically remove it?</p>"
-#~ msgstr ""
-#~ "<resource>%1</resource> вече не получава актуализации.<nl/><p>Причината е "
-#~ "следната: <message>%2</message></p><nl/><p>Автоматично премахване?</p>"

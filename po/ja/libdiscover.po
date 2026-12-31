@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:00+0000\n"
+"POT-Creation-Date: 2026-12-31 01:02+0000\n"
 "PO-Revision-Date: 2026-11-14 12:17+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -30,28 +30,28 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "ryuichi_ya220@outlook.jp,yumasansansan@gmail.com,5602mint@gmail.com"
 
-#: libdiscover/appstream/AppStreamUtils.cpp:135
+#: libdiscover/appstream/AppStreamUtils.cpp:138
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:326
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:302
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:365
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:391
 #: libdiscover/UpdateModel/UpdateModel.cpp:125
-#: libdiscover/UpdateModel/UpdateModel.cpp:395
+#: libdiscover/UpdateModel/UpdateModel.cpp:385
 #, kde-format
 msgid "Unknown"
 msgstr "不明"
 
-#: libdiscover/appstream/AppStreamUtils.cpp:137
+#: libdiscover/appstream/AppStreamUtils.cpp:140
 #, kde-format
 msgid "Proprietary"
 msgstr "プロプライエタリ"
 
-#: libdiscover/appstream/AppStreamUtils.cpp:141
+#: libdiscover/appstream/AppStreamUtils.cpp:144
 #, kde-format
 msgid "Public Domain"
 msgstr "パブリックドメイン"
 
-#: libdiscover/appstream/OdrsReviewsBackend.cpp:206
+#: libdiscover/appstream/OdrsReviewsBackend.cpp:207
 #, kde-format
 msgid "Error while submitting usefulness: %1"
 msgstr "有用性の投稿中にエラーが発生しました: %1"
@@ -523,28 +523,28 @@ msgstr "%1 (ユーザー)"
 msgid "Local bundle"
 msgstr "ローカルパッケージ"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1785
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1825
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:883
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "AppStream の URL が不正です (%1)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1899
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1939
 #, kde-format
 msgid "Source “%1” already exists"
 msgstr "ソース “%1” は既に存在します"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1916
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1956
 #, kde-format
 msgid "Failed to add source “%1”: %2"
 msgstr "ソース “%1” の追加に失敗しました。エラー内容: %2"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2043
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2083
 #, kde-format
 msgid "There are no Flatpak sources."
 msgstr "Flatpak のソースがありません"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2047
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2087
 #, kde-format
 msgid "Failed to load \"%1\" source"
 msgstr "ソース \"%1\" を読み込めませんでした"
@@ -890,17 +890,17 @@ msgstr ""
 "https://flathub.org から簡単にアプリケーションをインストールできるようになり"
 "ます"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:175
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:206
 #, kde-format
 msgid "Could not add the source %1"
 msgstr "ソース %1 を追加できませんでした。"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:296
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:328
 #, kde-format
 msgid "Removing “%1”"
 msgstr "“%1” を削除中"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:297
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:329
 #, kde-format
 msgid ""
 "To remove this repository, the following applications must be uninstalled:"
@@ -909,22 +909,22 @@ msgstr ""
 "このリポジトリを削除するためには、以下のアプリケーションをアンインストールす"
 "る必要があります。<ul><li>%1</li></ul>"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:315
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:347
 #, kde-format
 msgid "Failed to remove %1 remote repository: %2"
 msgstr "リモートリポジトリ %1 の削除に失敗しました: %2"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:319
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:351
 #, kde-format
 msgid "Could not find %1"
 msgstr "%1 を見つけられませんでした"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:353
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:384
 #, kde-format
 msgid "%1 (user)"
 msgstr "%1 (ユーザー)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:416
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:460
 #, kde-format
 msgid "Enter a Flatpak repository URI (*.flatpakrepo):"
 msgstr "Flatpak リポジトリ URI (*.flatpakrepo) を入力:"
@@ -2747,7 +2747,7 @@ msgctxt "@info:status"
 msgid "No components found in appstream metadata for target “%1”"
 msgstr "“%1” の AppStream メタデータ内にコンポーネントが見つかりません"
 
-#: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateResource.cpp:148
+#: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateResource.cpp:149
 #, kde-format
 msgctxt "Upgrade status: A system update that has to be downloaded again"
 msgid "Previous installation was incomplete, trying again"
@@ -2809,31 +2809,31 @@ msgctxt "@info:status %1 is the name of a source of updates"
 msgid "Refreshing %1"
 msgstr "%1 を読み込み中"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:561
+#: libdiscover/resources/ResourcesProxyModel.cpp:581
 #, kde-format
 msgctxt "@label"
 msgid "Applications"
 msgstr "アプリケーション"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:563
+#: libdiscover/resources/ResourcesProxyModel.cpp:583
 #, kde-format
 msgctxt "@label"
 msgid "Addons"
 msgstr "アドオン"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:565
+#: libdiscover/resources/ResourcesProxyModel.cpp:585
 #, kde-format
 msgctxt "@label"
 msgid "Application Support"
 msgstr "アプリケーションサポート"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:567
+#: libdiscover/resources/ResourcesProxyModel.cpp:587
 #, kde-format
 msgctxt "@label"
 msgid "System"
 msgstr "システム"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:809
+#: libdiscover/resources/ResourcesProxyModel.cpp:820
 #, kde-format
 msgctxt "an approximation number, like 3000+"
 msgid "%1+"

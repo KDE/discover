@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KDE Frameworks 5 Applications\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-28 13:27+0000\n"
+"POT-Creation-Date: 2026-12-30 22:18+0000\n"
 "PO-Revision-Date: 2024-11-25 21:34+0700\n"
 "Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
 "Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
@@ -1396,8 +1396,8 @@ msgctxt "@title:group"
 msgid "Most Popular"
 msgstr "Paling Populer"
 
-#: discover/qml/BrowsingPage.qml:114 discover/qml/BrowsingPage.qml:246
-#: discover/qml/BrowsingPage.qml:303
+#: discover/qml/BrowsingPage.qml:114 discover/qml/BrowsingPage.qml:248
+#: discover/qml/BrowsingPage.qml:306
 #, kde-format
 msgctxt "@action:button"
 msgid "See More"
@@ -1417,13 +1417,13 @@ msgctxt "@title:group"
 msgid "Newly Published & Recently Updated"
 msgstr "Baru Dipublikasikan & yang Diperbarui Saat Ini"
 
-#: discover/qml/BrowsingPage.qml:217
+#: discover/qml/BrowsingPage.qml:218
 #, kde-format
 msgctxt "@title:group"
 msgid "Highest-Rated Games"
 msgstr "Game dengan Nilai Tertinggi"
 
-#: discover/qml/BrowsingPage.qml:272
+#: discover/qml/BrowsingPage.qml:274
 #, kde-format
 msgctxt "@title:group"
 msgid "Highest-Rated Developer Tools"
@@ -2448,14 +2448,14 @@ msgctxt "@action:button"
 msgid "Restart and Install Updates"
 msgstr "Nyalakan ulang untuk Menginstal Pembaruan Sekarang"
 
-#: discover/qml/UpdatesPage.qml:536
+#: discover/qml/UpdatesPage.qml:534
 #, fuzzy, kde-format
 #| msgid "Installing"
 msgctxt "@info:status progress indicator, updates are being installed"
 msgid "Installing"
 msgstr "Menginstal..."
 
-#: discover/qml/UpdatesPage.qml:552
+#: discover/qml/UpdatesPage.qml:550
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "@item:inlistbox %1 is the name of an app source e.g. \"Flathub\" or "
@@ -2465,7 +2465,7 @@ msgctxt "@info This update is from the following source"
 msgid "From:"
 msgstr "Dari %1"
 
-#: discover/qml/UpdatesPage.qml:569
+#: discover/qml/UpdatesPage.qml:567
 #, kde-format
 msgctxt ""
 "%1 is the backend that provides this app, %2 is the specific repository or "
@@ -2473,7 +2473,7 @@ msgctxt ""
 msgid "%1 (%2)"
 msgstr "%1 (%2)"
 
-#: discover/qml/UpdatesPage.qml:581
+#: discover/qml/UpdatesPage.qml:579
 #, fuzzy, kde-format
 #| msgid "More Information…"
 msgctxt "@action:button minimize the length of this label"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:00+0000\n"
+"POT-Creation-Date: 2026-12-31 01:02+0000\n"
 "PO-Revision-Date: 2022-02-26 11:47+0530\n"
 "Last-Translator: Raghavendra Kamath <raghu@raghukamath.com>\n"
 "Language-Team: Hindi <kde-l10n-hi@kde.org>\n"
@@ -27,30 +27,30 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "raghu@raghukamath.com"
 
-#: libdiscover/appstream/AppStreamUtils.cpp:135
+#: libdiscover/appstream/AppStreamUtils.cpp:138
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:326
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:302
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:365
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:391
 #: libdiscover/UpdateModel/UpdateModel.cpp:125
-#: libdiscover/UpdateModel/UpdateModel.cpp:395
+#: libdiscover/UpdateModel/UpdateModel.cpp:385
 #, kde-format
 msgid "Unknown"
 msgstr "अज्ञात"
 
-#: libdiscover/appstream/AppStreamUtils.cpp:137
+#: libdiscover/appstream/AppStreamUtils.cpp:140
 #, kde-format
 msgid "Proprietary"
 msgstr "मालिकाना"
 
-#: libdiscover/appstream/AppStreamUtils.cpp:141
+#: libdiscover/appstream/AppStreamUtils.cpp:144
 #, fuzzy, kde-format
 #| msgctxt "Category"
 #| msgid "Publishing"
 msgid "Public Domain"
 msgstr "प्रकाशन"
 
-#: libdiscover/appstream/OdrsReviewsBackend.cpp:206
+#: libdiscover/appstream/OdrsReviewsBackend.cpp:207
 #, kde-format
 msgid "Error while submitting usefulness: %1"
 msgstr ""
@@ -526,28 +526,28 @@ msgstr "%1 (उपयोक्ता)"
 msgid "Local bundle"
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1785
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1825
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:883
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1899
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1939
 #, kde-format
 msgid "Source “%1” already exists"
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1916
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1956
 #, kde-format
 msgid "Failed to add source “%1”: %2"
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2043
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2083
 #, kde-format
 msgid "There are no Flatpak sources."
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2047
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2087
 #, kde-format
 msgid "Failed to load \"%1\" source"
 msgstr ""
@@ -868,40 +868,40 @@ msgid ""
 "flathub.org"
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:175
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:206
 #, kde-format
 msgid "Could not add the source %1"
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:296
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:328
 #, fuzzy, kde-format
 #| msgid "Removing"
 msgid "Removing “%1”"
 msgstr "मिटाया जा रहा है"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:297
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:329
 #, kde-format
 msgid ""
 "To remove this repository, the following applications must be uninstalled:"
 "<ul><li>%1</li></ul>"
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:315
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:347
 #, kde-format
 msgid "Failed to remove %1 remote repository: %2"
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:319
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:351
 #, kde-format
 msgid "Could not find %1"
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:353
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:384
 #, kde-format
 msgid "%1 (user)"
 msgstr "%1 (उपयोक्ता)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:416
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:460
 #, kde-format
 msgid "Enter a Flatpak repository URI (*.flatpakrepo):"
 msgstr ""
@@ -2585,7 +2585,7 @@ msgctxt "@info:status"
 msgid "No components found in appstream metadata for target “%1”"
 msgstr ""
 
-#: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateResource.cpp:148
+#: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateResource.cpp:149
 #, kde-format
 msgctxt "Upgrade status: A system update that has to be downloaded again"
 msgid "Previous installation was incomplete, trying again"
@@ -2647,7 +2647,7 @@ msgctxt "@info:status %1 is the name of a source of updates"
 msgid "Refreshing %1"
 msgstr ""
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:561
+#: libdiscover/resources/ResourcesProxyModel.cpp:581
 #, fuzzy, kde-format
 #| msgctxt "Category"
 #| msgid "Action"
@@ -2655,7 +2655,7 @@ msgctxt "@label"
 msgid "Applications"
 msgstr "क्रिया"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:563
+#: libdiscover/resources/ResourcesProxyModel.cpp:583
 #, fuzzy, kde-format
 #| msgctxt "@item:inlistbox"
 #| msgid "Addons"
@@ -2663,7 +2663,7 @@ msgctxt "@label"
 msgid "Addons"
 msgstr "ऐड-ऑन"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:565
+#: libdiscover/resources/ResourcesProxyModel.cpp:585
 #, fuzzy, kde-format
 #| msgctxt "Category"
 #| msgid "Action"
@@ -2671,13 +2671,13 @@ msgctxt "@label"
 msgid "Application Support"
 msgstr "क्रिया"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:567
+#: libdiscover/resources/ResourcesProxyModel.cpp:587
 #, kde-format
 msgctxt "@label"
 msgid "System"
 msgstr ""
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:809
+#: libdiscover/resources/ResourcesProxyModel.cpp:820
 #, kde-format
 msgctxt "an approximation number, like 3000+"
 msgid "%1+"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-29 01:00+0000\n"
+"POT-Creation-Date: 2026-12-31 01:02+0000\n"
 "PO-Revision-Date: 2024-11-08 14:57+0000\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -28,28 +28,28 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "steve.allewell@gmail.com"
 
-#: libdiscover/appstream/AppStreamUtils.cpp:135
+#: libdiscover/appstream/AppStreamUtils.cpp:138
 #: libdiscover/backends/PackageKitBackend/PackageKitMessages.cpp:326
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:302
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:365
 #: libdiscover/backends/RpmOstreeBackend/RpmOstreeResource.cpp:391
 #: libdiscover/UpdateModel/UpdateModel.cpp:125
-#: libdiscover/UpdateModel/UpdateModel.cpp:395
+#: libdiscover/UpdateModel/UpdateModel.cpp:385
 #, kde-format
 msgid "Unknown"
 msgstr "Unknown"
 
-#: libdiscover/appstream/AppStreamUtils.cpp:137
+#: libdiscover/appstream/AppStreamUtils.cpp:140
 #, kde-format
 msgid "Proprietary"
 msgstr "Proprietary"
 
-#: libdiscover/appstream/AppStreamUtils.cpp:141
+#: libdiscover/appstream/AppStreamUtils.cpp:144
 #, kde-format
 msgid "Public Domain"
 msgstr "Public Domain"
 
-#: libdiscover/appstream/OdrsReviewsBackend.cpp:206
+#: libdiscover/appstream/OdrsReviewsBackend.cpp:207
 #, kde-format
 msgid "Error while submitting usefulness: %1"
 msgstr "Error while submitting usefulness: %1"
@@ -536,30 +536,30 @@ msgstr "%1 (user)"
 msgid "Local bundle"
 msgstr "Local bundle"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1785
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1825
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:883
 #, fuzzy, kde-format
 #| msgid "Malformed appstream url '%1'"
 msgid "Malformed appstream url “%1”"
 msgstr "Malformed appstream URL '%1'"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1899
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1939
 #, kde-format
 msgid "Source “%1” already exists"
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1916
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1956
 #, fuzzy, kde-format
 #| msgid "Failed to add source '%1': %2"
 msgid "Failed to add source “%1”: %2"
 msgstr "Failed to add source '%1': %2"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2043
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2083
 #, kde-format
 msgid "There are no Flatpak sources."
 msgstr "There are no Flatpak sources."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2047
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2087
 #, kde-format
 msgid "Failed to load \"%1\" source"
 msgstr "Failed to load \"%1\" source"
@@ -916,18 +916,18 @@ msgstr ""
 "Makes it possible to easily install the applications listed in https://"
 "flathub.org"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:175
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:206
 #, kde-format
 msgid "Could not add the source %1"
 msgstr "Could not add the source %1"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:296
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:328
 #, fuzzy, kde-format
 #| msgid "Removing '%1'"
 msgid "Removing “%1”"
 msgstr "Removing '%1'"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:297
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:329
 #, kde-format
 msgid ""
 "To remove this repository, the following applications must be uninstalled:"
@@ -936,22 +936,22 @@ msgstr ""
 "To remove this repository, the following applications must be uninstalled:"
 "<ul><li>%1</li></ul>"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:315
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:347
 #, kde-format
 msgid "Failed to remove %1 remote repository: %2"
 msgstr "Failed to remove %1 remote repository: %2"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:319
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:351
 #, kde-format
 msgid "Could not find %1"
 msgstr "Could not find %1"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:353
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:384
 #, kde-format
 msgid "%1 (user)"
 msgstr "%1 (user)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:416
+#: libdiscover/backends/FlatpakBackend/FlatpakSourcesBackend.cpp:460
 #, kde-format
 msgid "Enter a Flatpak repository URI (*.flatpakrepo):"
 msgstr "Enter a Flatpak repository URI (*.flatpakrepo):"
@@ -2765,7 +2765,7 @@ msgctxt "@info:status"
 msgid "No components found in appstream metadata for target “%1”"
 msgstr ""
 
-#: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateResource.cpp:148
+#: libdiscover/backends/SystemdSysupdateBackend/SystemdSysupdateResource.cpp:149
 #, kde-format
 msgctxt "Upgrade status: A system update that has to be downloaded again"
 msgid "Previous installation was incomplete, trying again"
@@ -2836,14 +2836,14 @@ msgctxt "@info:status %1 is the name of a source of updates"
 msgid "Refreshing %1"
 msgstr "Refresh of version %1"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:561
+#: libdiscover/resources/ResourcesProxyModel.cpp:581
 #, fuzzy, kde-format
 #| msgid "Applications"
 msgctxt "@label"
 msgid "Applications"
 msgstr "Applications"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:563
+#: libdiscover/resources/ResourcesProxyModel.cpp:583
 #, fuzzy, kde-format
 #| msgctxt "@item:inlistbox"
 #| msgid "Addons"
@@ -2851,7 +2851,7 @@ msgctxt "@label"
 msgid "Addons"
 msgstr "Addons"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:565
+#: libdiscover/resources/ResourcesProxyModel.cpp:585
 #, fuzzy, kde-format
 #| msgctxt "@item:inlistbox"
 #| msgid "Application Support"
@@ -2859,7 +2859,7 @@ msgctxt "@label"
 msgid "Application Support"
 msgstr "Application Support"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:567
+#: libdiscover/resources/ResourcesProxyModel.cpp:587
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Repair System"
@@ -2867,7 +2867,7 @@ msgctxt "@label"
 msgid "System"
 msgstr "Repair System"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:809
+#: libdiscover/resources/ResourcesProxyModel.cpp:820
 #, kde-format
 msgctxt "an approximation number, like 3000+"
 msgid "%1+"
