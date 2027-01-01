@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-31 01:02+0000\n"
+"POT-Creation-Date: 2027-01-01 01:04+0000\n"
 "PO-Revision-Date: 2026-11-14 12:17+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -518,33 +518,33 @@ msgctxt "user denotes this as user-scoped flatpak repo"
 msgid "%1 (user)"
 msgstr "%1 (ユーザー)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:802
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:820
 #, kde-format
 msgid "Local bundle"
 msgstr "ローカルパッケージ"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1825
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1859
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:883
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "AppStream の URL が不正です (%1)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1939
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1973
 #, kde-format
 msgid "Source “%1” already exists"
 msgstr "ソース “%1” は既に存在します"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1956
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1990
 #, kde-format
 msgid "Failed to add source “%1”: %2"
 msgstr "ソース “%1” の追加に失敗しました。エラー内容: %2"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2083
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2117
 #, kde-format
 msgid "There are no Flatpak sources."
 msgstr "Flatpak のソースがありません"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2087
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2121
 #, kde-format
 msgid "Failed to load \"%1\" source"
 msgstr "ソース \"%1\" を読み込めませんでした"
@@ -2809,31 +2809,31 @@ msgctxt "@info:status %1 is the name of a source of updates"
 msgid "Refreshing %1"
 msgstr "%1 を読み込み中"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:581
+#: libdiscover/resources/ResourcesProxyModel.cpp:595
 #, kde-format
 msgctxt "@label"
 msgid "Applications"
 msgstr "アプリケーション"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:583
+#: libdiscover/resources/ResourcesProxyModel.cpp:597
 #, kde-format
 msgctxt "@label"
 msgid "Addons"
 msgstr "アドオン"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:585
+#: libdiscover/resources/ResourcesProxyModel.cpp:599
 #, kde-format
 msgctxt "@label"
 msgid "Application Support"
 msgstr "アプリケーションサポート"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:587
+#: libdiscover/resources/ResourcesProxyModel.cpp:601
 #, kde-format
 msgctxt "@label"
 msgid "System"
 msgstr "システム"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:820
+#: libdiscover/resources/ResourcesProxyModel.cpp:846
 #, kde-format
 msgctxt "an approximation number, like 3000+"
 msgid "%1+"

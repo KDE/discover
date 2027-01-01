@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: muon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-31 01:02+0000\n"
+"POT-Creation-Date: 2027-01-01 01:04+0000\n"
 "PO-Revision-Date: 2014-07-06 22:08+0200\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -587,23 +587,23 @@ msgctxt "user denotes this as user-scoped flatpak repo"
 msgid "%1 (user)"
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:802
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:820
 #, kde-format
 msgid "Local bundle"
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1825
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1859
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:883
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1939
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1973
 #, kde-format
 msgid "Source “%1” already exists"
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1956
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1990
 #, fuzzy, kde-format
 #| msgctxt "@label"
 #| msgid ""
@@ -616,12 +616,12 @@ msgstr ""
 "%2\n"
 "\n"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2083
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2117
 #, kde-format
 msgid "There are no Flatpak sources."
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2087
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2121
 #, fuzzy, kde-format
 #| msgctxt "@label"
 #| msgid ""
@@ -2995,7 +2995,7 @@ msgctxt "@info:status %1 is the name of a source of updates"
 msgid "Refreshing %1"
 msgstr "Verschoon:"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:581
+#: libdiscover/resources/ResourcesProxyModel.cpp:595
 #, fuzzy, kde-format
 #| msgctxt "@title:column"
 #| msgid "Location"
@@ -3003,13 +3003,13 @@ msgctxt "@label"
 msgid "Applications"
 msgstr "Steed"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:583
+#: libdiscover/resources/ResourcesProxyModel.cpp:597
 #, kde-format
 msgctxt "@label"
 msgid "Addons"
 msgstr ""
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:585
+#: libdiscover/resources/ResourcesProxyModel.cpp:599
 #, fuzzy, kde-format
 #| msgctxt "@title:column"
 #| msgid "Location"
@@ -3017,7 +3017,7 @@ msgctxt "@label"
 msgid "Application Support"
 msgstr "Steed"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:587
+#: libdiscover/resources/ResourcesProxyModel.cpp:601
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "@item:inlistbox Human-readable name for the Debian package section \"base"
@@ -3027,7 +3027,7 @@ msgctxt "@label"
 msgid "System"
 msgstr "Grundsysteem"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:820
+#: libdiscover/resources/ResourcesProxyModel.cpp:846
 #, kde-format
 msgctxt "an approximation number, like 3000+"
 msgid "%1+"

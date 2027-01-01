@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-31 01:02+0000\n"
+"POT-Creation-Date: 2027-01-01 01:04+0000\n"
 "PO-Revision-Date: 2026-06-18 22:23+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -518,35 +518,35 @@ msgctxt "user denotes this as user-scoped flatpak repo"
 msgid "%1 (user)"
 msgstr "%1 (felhasználói)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:802
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:820
 #, kde-format
 msgid "Local bundle"
 msgstr "Helyi csomag"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1825
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1859
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:883
 #, fuzzy, kde-format
 #| msgid "Malformed appstream url '%1'"
 msgid "Malformed appstream url “%1”"
 msgstr "Hibás appstream URL: „%1”"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1939
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1973
 #, kde-format
 msgid "Source “%1” already exists"
 msgstr ""
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1956
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1990
 #, fuzzy, kde-format
 #| msgid "Failed to add source '%1': %2"
 msgid "Failed to add source “%1”: %2"
 msgstr "A(z) „%1” forrás hozzáadása sikertelen: %2"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2083
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2117
 #, kde-format
 msgid "There are no Flatpak sources."
 msgstr "Nincsenek Flatpak források."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2087
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2121
 #, kde-format
 msgid "Failed to load \"%1\" source"
 msgstr "A(z) „%1” forrás betöltése sikertelen"
@@ -2838,31 +2838,31 @@ msgctxt "@info:status %1 is the name of a source of updates"
 msgid "Refreshing %1"
 msgstr "%1 frissítése"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:581
+#: libdiscover/resources/ResourcesProxyModel.cpp:595
 #, kde-format
 msgctxt "@label"
 msgid "Applications"
 msgstr "Alkalmazások"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:583
+#: libdiscover/resources/ResourcesProxyModel.cpp:597
 #, kde-format
 msgctxt "@label"
 msgid "Addons"
 msgstr "Bővítmények"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:585
+#: libdiscover/resources/ResourcesProxyModel.cpp:599
 #, kde-format
 msgctxt "@label"
 msgid "Application Support"
 msgstr "Alkalmazástámogatás"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:587
+#: libdiscover/resources/ResourcesProxyModel.cpp:601
 #, kde-format
 msgctxt "@label"
 msgid "System"
 msgstr "Rendszer"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:820
+#: libdiscover/resources/ResourcesProxyModel.cpp:846
 #, kde-format
 msgctxt "an approximation number, like 3000+"
 msgid "%1+"

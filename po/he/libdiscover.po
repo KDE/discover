@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libdiscover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-31 01:02+0000\n"
+"POT-Creation-Date: 2027-01-01 01:04+0000\n"
 "PO-Revision-Date: 2026-12-24 09:33+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -519,33 +519,33 @@ msgctxt "user denotes this as user-scoped flatpak repo"
 msgid "%1 (user)"
 msgstr "%1 (משתמש)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:802
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:820
 #, kde-format
 msgid "Local bundle"
 msgstr "מאגד מקומי"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1825
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1859
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:883
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "כתובת ה־appstream‏ „%1” משובשת"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1939
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1973
 #, kde-format
 msgid "Source “%1” already exists"
 msgstr "המקור „%1” כבר קיים"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1956
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1990
 #, kde-format
 msgid "Failed to add source “%1”: %2"
 msgstr "הוספת המקור „%1” נכשלה: %2"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2083
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2117
 #, kde-format
 msgid "There are no Flatpak sources."
 msgstr "אין מקורות Flatpak."
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2087
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2121
 #, kde-format
 msgid "Failed to load \"%1\" source"
 msgstr "טעינת המקור „%1” נכשלה"
@@ -2726,31 +2726,31 @@ msgctxt "@info:status %1 is the name of a source of updates"
 msgid "Refreshing %1"
 msgstr "%1 מתרענן"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:581
+#: libdiscover/resources/ResourcesProxyModel.cpp:595
 #, kde-format
 msgctxt "@label"
 msgid "Applications"
 msgstr "יישומים"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:583
+#: libdiscover/resources/ResourcesProxyModel.cpp:597
 #, kde-format
 msgctxt "@label"
 msgid "Addons"
 msgstr "תוספים"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:585
+#: libdiscover/resources/ResourcesProxyModel.cpp:599
 #, kde-format
 msgctxt "@label"
 msgid "Application Support"
 msgstr "תמיכה ביישום"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:587
+#: libdiscover/resources/ResourcesProxyModel.cpp:601
 #, kde-format
 msgctxt "@label"
 msgid "System"
 msgstr "מערכת"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:820
+#: libdiscover/resources/ResourcesProxyModel.cpp:846
 #, kde-format
 msgctxt "an approximation number, like 3000+"
 msgid "%1+"

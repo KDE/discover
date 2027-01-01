@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libdiscover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-31 01:02+0000\n"
+"POT-Creation-Date: 2027-01-01 01:04+0000\n"
 "PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -522,35 +522,35 @@ msgctxt "user denotes this as user-scoped flatpak repo"
 msgid "%1 (user)"
 msgstr "%1 (za korisnika)"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:802
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:820
 #, kde-format
 msgid "Local bundle"
 msgstr "Lokalna sveza"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1825
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1859
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:883
 #, kde-format
 msgid "Malformed appstream url “%1”"
 msgstr "Loš apstrim URL „%1“"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1939
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1973
 #, kde-format
 msgid "Source “%1” already exists"
 msgstr "Izvor „%1“ već postoji"
 
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1956
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:1990
 #, kde-format
 msgid "Failed to add source “%1”: %2"
 msgstr "Ne mogu da dodam izvor „%1“: %2"
 
 # >! Plurals.
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2083
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2117
 #, kde-format
 msgid "There are no Flatpak sources."
 msgstr "Nema Flatpak izvora."
 
 # >! Plurals.
-#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2087
+#: libdiscover/backends/FlatpakBackend/FlatpakBackend.cpp:2121
 #, kde-format
 msgid "Failed to load \"%1\" source"
 msgstr "Ne mogu da učitam izvor „%1“"
@@ -2785,31 +2785,31 @@ msgctxt "@info:status %1 is the name of a source of updates"
 msgid "Refreshing %1"
 msgstr "Osvežavam %1"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:581
+#: libdiscover/resources/ResourcesProxyModel.cpp:595
 #, kde-format
 msgctxt "@label"
 msgid "Applications"
 msgstr "Programi"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:583
+#: libdiscover/resources/ResourcesProxyModel.cpp:597
 #, kde-format
 msgctxt "@label"
 msgid "Addons"
 msgstr "Dodaci"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:585
+#: libdiscover/resources/ResourcesProxyModel.cpp:599
 #, kde-format
 msgctxt "@label"
 msgid "Application Support"
 msgstr "Podrška za programe"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:587
+#: libdiscover/resources/ResourcesProxyModel.cpp:601
 #, kde-format
 msgctxt "@label"
 msgid "System"
 msgstr "Sistem"
 
-#: libdiscover/resources/ResourcesProxyModel.cpp:820
+#: libdiscover/resources/ResourcesProxyModel.cpp:846
 #, kde-format
 msgctxt "an approximation number, like 3000+"
 msgid "%1+"
