@@ -1,16 +1,16 @@
 # Translation for libdiscover.po to Euskara/Basque (eu).
-# Copyright (C) 2017-2026 This file is copyright:
+# Copyright (C) 2017-2027 This file is copyright:
 # This file is distributed under the same license as the discover package.
-# SPDX-FileCopyrightText: 2023-2026 KDE euskaratzeko proiektuko arduraduna <xalba@ni.eus>
+# SPDX-FileCopyrightText: 2023-2027 KDE euskaratzeko proiektuko arduraduna <xalba@ni.eus>
 #
 # Translators:
-# Iñigo Salvador Azurmendi <xalba@ni.eus>, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026.
+# Iñigo Salvador Azurmendi <xalba@ni.eus>, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027.
 msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2027-01-01 01:04+0000\n"
-"PO-Revision-Date: 2026-10-27 20:41+0100\n"
+"PO-Revision-Date: 2027-01-01 11:17+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
 "Language: eu\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -586,8 +586,7 @@ msgid "All Files"
 msgstr "Fitxategi guztiak"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:768
-#, fuzzy, kde-format
-#| msgid "Home"
+#, kde-format
 msgctxt "the user's home directory"
 msgid "Home"
 msgstr "Etxea"
@@ -867,6 +866,8 @@ msgstr ""
 msgctxt "@info:status"
 msgid "Failed to move data for <application>%1</application> to the trash: %2"
 msgstr ""
+"Datuak <application>%1</application>(e)tik zakarrontzira mugitzeak huts egin "
+"du: %2"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakResource.cpp:1338
 #, kde-format
@@ -969,7 +970,7 @@ msgstr ""
 #, kde-kuit-format
 msgctxt "@info %1 is a flatpak id e.g. org.kde.krita"
 msgid "<icode>%1</icode>"
-msgstr ""
+msgstr "<icode>%1</icode>"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:470
 #, kde-kuit-format
@@ -977,7 +978,7 @@ msgctxt ""
 "@info %1 is an application name e.g. Krita, %2 is its flatpak id e.g. org."
 "kde.krita"
 msgid "<resource>%1</resource> (<icode>%2</icode>)"
-msgstr ""
+msgstr "<resource>%1</resource> (<icode>%2</icode>)"
 
 #: libdiscover/backends/FlatpakBackend/FlatpakTransactionThread.cpp:476
 #, kde-format
@@ -1267,10 +1268,9 @@ msgstr ""
 "euskarria duen bertsio batera bertsio-berritzeko aukera."
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:987
-#, fuzzy, kde-format
-#| msgid "Cannot remove “%1”"
+#, kde-format
 msgid "Cannot install “%1”"
-msgstr "Ezin da “%1” kendu"
+msgstr "Ezin da “%1” instalatu"
 
 #: libdiscover/backends/PackageKitBackend/PackageKitBackend.cpp:997
 #, kde-format
@@ -2605,7 +2605,7 @@ msgstr "Transakzioa mota ezezaguna"
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:14
 #, kde-format
 msgid "Dialog"
-msgstr ""
+msgstr "Elkarrizketa-koadroa"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:22
@@ -2617,25 +2617,25 @@ msgstr ""
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:29
 #, kde-format
 msgid "Username:"
-msgstr ""
+msgstr "Erabiltzaile-izena:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, username)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:36
 #, kde-format
 msgid "Username"
-msgstr ""
+msgstr "Erabiltzaile-izena"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:43
 #, kde-format
 msgid "Password:"
-msgstr ""
+msgstr "Pasahitza:"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, password)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:53
 #, kde-format
 msgid "Password"
-msgstr ""
+msgstr "Pasahitza"
 
 #. i18n: ectx: property (text), widget (QLabel, otpLabel)
 #: libdiscover/backends/SnapBackend/libsnapclient/SnapMacaroonDialog.ui:60

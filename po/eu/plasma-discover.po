@@ -1,16 +1,16 @@
 # Translation for plasma-discover.po to Euskara/Basque (eu).
-# Copyright (C) 2017-2026 This file is copyright:
+# Copyright (C) 2017-2027 This file is copyright:
 # This file is distributed under the same license as the discover package.
-# SPDX-FileCopyrightText: 2023-2026 KDE euskaratzeko proiektuko arduraduna <xalba@ni.eus>
+# SPDX-FileCopyrightText: 2023-2027 KDE euskaratzeko proiektuko arduraduna <xalba@ni.eus>
 #
 # Translators:
-# Iñigo Salvador Azurmendi <xalba@ni.eus>, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026.
+# Iñigo Salvador Azurmendi <xalba@ni.eus>, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027.
 msgid ""
 msgstr ""
 "Project-Id-Version: discover\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 22:18+0000\n"
-"PO-Revision-Date: 2026-10-03 12:13+0200\n"
+"PO-Revision-Date: 2027-01-01 12:08+0100\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
 "Language: eu\n"
@@ -18,124 +18,105 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: discover/bigscreen/qml/AppPage.qml:21
-#, fuzzy, kde-format
-#| msgid "Updates available"
+#, kde-format
 msgid "Update available"
-msgstr "Eguneratzeak erabilgarri"
+msgstr "Eguneratzea erabilgarri"
 
 #: discover/bigscreen/qml/AppPage.qml:22
-#, fuzzy, kde-format
-#| msgid "Installed"
+#, kde-format
 msgid "Installed"
 msgstr "Instalatuta"
 
 #: discover/bigscreen/qml/AppPage.qml:23
-#, fuzzy, kde-format
-#| msgctxt "@item %1 is a person's age in number of years"
-#| msgid "%1+"
+#, kde-format
 msgctxt "@info minimum age to use an app"
 msgid "%1+"
 msgstr "%1+"
 
 #: discover/bigscreen/qml/AppPage.qml:27
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Version:"
+#, kde-format
 msgctxt "@label"
 msgid "Version"
-msgstr "Bertsioa:"
+msgstr "Bertsioa"
 
 #: discover/bigscreen/qml/AppPage.qml:28
-#, fuzzy, kde-format
-#| msgid "Size"
+#, kde-format
 msgctxt "@label"
 msgid "Size"
 msgstr "Neurria"
 
 #: discover/bigscreen/qml/AppPage.qml:29
-#, fuzzy, kde-format
-#| msgid "Sources"
+#, kde-format
 msgctxt "@label"
 msgid "Source"
-msgstr "Iturburuak"
+msgstr "Sorburua"
 
 #: discover/bigscreen/qml/AppPage.qml:30
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "License:"
-#| msgid_plural "Licenses:"
+#, kde-format
 msgctxt "@label"
 msgid "License"
-msgstr "Lizentzia:"
+msgstr "Lizentzia"
 
 #: discover/bigscreen/qml/AppPage.qml:31
-#, fuzzy, kde-format
-#| msgid "Release date"
+#, kde-format
 msgctxt "@label"
 msgid "Released"
-msgstr "Kaleratze data"
+msgstr "Argitalpena"
 
 #: discover/bigscreen/qml/AppPage.qml:105
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Next Screenshot"
+#, kde-format
 msgctxt "@title"
 msgid "Screenshots"
-msgstr "Hurrengo pantaila-argazkia"
+msgstr "Pantaila-argazkiak"
 
 #: discover/bigscreen/qml/AppPage.qml:116
 #, kde-format
 msgctxt "@info"
 msgid "Screenshot %1 of %2"
-msgstr ""
+msgstr "%1 / %2 pantaila-argazkia"
 
 #: discover/bigscreen/qml/AppPage.qml:141
 #: discover/bigscreen/qml/SettingsPage.qml:61
-#, fuzzy, kde-format
-#| msgid "&About"
+#, kde-format
 msgctxt "@title"
 msgid "About"
-msgstr "Honi &buruz"
+msgstr "Honi buruz"
 
 #: discover/bigscreen/qml/AppPage.qml:183
-#, fuzzy, kde-format
-#| msgid "Show more..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Show more"
-msgstr "Erakutsi gehiago..."
+msgstr "Erakutsi gehiago"
 
 #: discover/bigscreen/qml/AppPage.qml:234
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@title:window"
 msgid "Remove %1?"
-msgstr "Ezabatu"
+msgstr "%1 kendu?"
 
 #: discover/bigscreen/qml/AppPage.qml:238
 #, kde-format
 msgid "You can install it again later."
-msgstr ""
+msgstr "Aurrerago berriz instalatu dezakezu."
 
 #: discover/bigscreen/qml/AppPage.qml:243
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
-msgstr "Ezabatu"
+msgstr "Kendu"
 
 #: discover/bigscreen/qml/HomePage.qml:42
-#, fuzzy, kde-format
-#| msgid "Unable to load applications"
+#, kde-format
 msgid "Unable to load apps"
 msgstr "Ezin ditu aplikazioak zamatu"
 
 #: discover/bigscreen/qml/HomePage.qml:43
 #, kde-format
 msgid "Check your internet connection, or the sources in settings."
-msgstr ""
+msgstr "Interneterako zure konexioa, edo ezarpenetako sorburuak egiaztatu."
 
 #: discover/bigscreen/qml/HomePage.qml:77
 #, fuzzy, kde-format
@@ -145,9 +126,7 @@ msgid "Featured"
 msgstr "Aipagarria"
 
 #: discover/bigscreen/qml/HomePage.qml:85
-#, fuzzy, kde-format
-#| msgctxt "@title:group"
-#| msgid "Most Popular"
+#, kde-format
 msgctxt "@title"
 msgid "Most popular"
 msgstr "Ezagunena"
@@ -156,39 +135,37 @@ msgstr "Ezagunena"
 #, kde-format
 msgctxt "@title"
 msgid "Watch"
-msgstr ""
+msgstr "Ikusi"
 
 #: discover/bigscreen/qml/HomePage.qml:98
 #, kde-format
 msgctxt "@title"
 msgid "Listen"
-msgstr ""
+msgstr "Entzun"
 
 #: discover/bigscreen/qml/HomePage.qml:103
 #, kde-format
 msgctxt "@title"
 msgid "Games"
-msgstr ""
+msgstr "Jokoak"
 
 #: discover/bigscreen/qml/HomePage.qml:108
 #, kde-format
 msgctxt "@title"
 msgid "Emulators"
-msgstr ""
+msgstr "Emulatzaileak"
 
 #: discover/bigscreen/qml/HomePage.qml:113
 #, kde-format
 msgctxt "@title"
 msgid "Recently updated"
-msgstr ""
+msgstr "Berriki eguneratuta"
 
 #: discover/bigscreen/qml/InstallButton.qml:26
-#, fuzzy, kde-format
-#| msgctxt "TransactioName TransactionStatus"
-#| msgid "%1 %2"
+#, kde-format
 msgctxt "%1 is a status such as Downloading, %2 is a percentage"
 msgid "%1 %2%"
-msgstr "%1 %2"
+msgstr "%1 %%2"
 
 #: discover/bigscreen/qml/InstallButton.qml:30
 #, kde-format
@@ -196,33 +173,27 @@ msgid "Loading…"
 msgstr "Zamatzen..."
 
 #: discover/bigscreen/qml/InstallButton.qml:33
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgid "Remove"
-msgstr "Ezabatu"
+msgstr "Kendu"
 
 #: discover/bigscreen/qml/InstallButton.qml:35
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Install"
+#, kde-format
 msgid "Install"
 msgstr "Instalatu"
 
 #: discover/bigscreen/qml/InstalledPage.qml:14
 #: discover/bigscreen/qml/Main.qml:33
-#, fuzzy, kde-format
-#| msgid "Installed"
+#, kde-format
 msgctxt "@title"
 msgid "Installed"
 msgstr "Instalatuta"
 
 #: discover/bigscreen/qml/InstalledPage.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "No ratings yet"
+#, kde-format
 msgctxt "@info"
 msgid "No apps installed yet"
-msgstr "Oraindik baloraziorik ez"
+msgstr "Oraindik ez da aplikaziorik instalatu"
 
 #: discover/bigscreen/qml/Main.qml:16 discover/bigscreen/qml/Main.qml:82
 #: discover/DiscoverObject.cpp:511 discover/DiscoverObject.cpp:513
@@ -232,40 +203,34 @@ msgid "Discover"
 msgstr "Discover"
 
 #: discover/bigscreen/qml/Main.qml:19
-#, fuzzy, kde-format
-#| msgid "&Updates (%1)"
+#, kde-format
 msgctxt "@title %1 is the number of updates"
 msgid "Updates (%1)"
-msgstr "Eg&uneratzeak (%1)"
+msgstr "Eguneratzeak (%1)"
 
 #: discover/bigscreen/qml/Main.qml:20
 #: discover/bigscreen/qml/SettingsPage.qml:27
 #: discover/bigscreen/qml/UpdatesPage.qml:16
-#, fuzzy, kde-format
-#| msgid "Updates"
+#, kde-format
 msgctxt "@title"
 msgid "Updates"
 msgstr "Eguneratzeak"
 
 #: discover/bigscreen/qml/Main.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@title:window the name of a top-level 'home' page"
-#| msgid "Home"
+#, kde-format
 msgctxt "@title"
 msgid "Home"
 msgstr "Hasiera"
 
 #: discover/bigscreen/qml/Main.qml:44
-#, fuzzy, kde-format
-#| msgid "Search"
+#, kde-format
 msgctxt "@title"
 msgid "Search"
 msgstr "Bilatu"
 
 #: discover/bigscreen/qml/Main.qml:100
 #: discover/bigscreen/qml/SettingsPage.qml:14
-#, fuzzy, kde-format
-#| msgid "Settings"
+#, kde-format
 msgctxt "@title"
 msgid "Settings"
 msgstr "Ezarpenak"
@@ -274,71 +239,62 @@ msgstr "Ezarpenak"
 #, kde-format
 msgctxt "%1 is the current screenshot, %2 how many there are"
 msgid "%1 / %2"
-msgstr ""
+msgstr "%1 / %2"
 
 #: discover/bigscreen/qml/SearchPage.qml:28
-#, fuzzy, kde-format
-#| msgid "Search…"
+#, kde-format
 msgid "Search for apps…"
-msgstr "Bilatu…"
+msgstr "Aplikazioak bilatu…"
 
 #: discover/bigscreen/qml/SearchPage.qml:58
-#, fuzzy, kde-format
-#| msgid "Resources for “%1”"
+#, kde-format
 msgid "No apps found for “%1”"
-msgstr "Honetarako baliabideak: “%1”"
+msgstr "Ez da “%1” aplikaziorik aurkitu"
 
 #: discover/bigscreen/qml/SearchPage.qml:59
-#, fuzzy, kde-format
-#| msgid "Search"
+#, kde-format
 msgid "Search apps"
-msgstr "Bilatu"
+msgstr "Aplikazioak bilatu"
 
 #: discover/bigscreen/qml/SettingsPage.qml:35
 #: discover/bigscreen/qml/UpdatesPage.qml:178
-#, fuzzy, kde-format
-#| msgid "Checking for updates..."
+#, kde-format
 msgctxt "@action:button"
 msgid "Check for updates"
-msgstr "Eguneratzeak egiaztatzen..."
+msgstr "Eguneratzeak dauden egiaztatu"
 
 #: discover/bigscreen/qml/SettingsPage.qml:37
-#, fuzzy, kde-format
-#| msgid "Updates available"
+#, kde-format
 msgid "1 update available"
 msgid_plural "%1 updates available"
-msgstr[0] "Eguneratzeak erabilgarri"
-msgstr[1] "Eguneratzeak erabilgarri"
+msgstr[0] "Eguneratze 1 erabilgarri"
+msgstr[1] "%1 eguneratze erabilgarri"
 
 #: discover/bigscreen/qml/SettingsPage.qml:38
 #, kde-format
 msgid "Look for new versions of your apps and system"
-msgstr ""
+msgstr "Zure aplikazioen eta sistemaren bertsio berriak dauden begiratu"
 
 #: discover/bigscreen/qml/SettingsPage.qml:48
 #, kde-format
 msgctxt "@title"
 msgid "Appearance"
-msgstr ""
+msgstr "Itxura"
 
 #: discover/bigscreen/qml/StateBadge.qml:32
-#, fuzzy, kde-format
-#| msgid "Updates"
+#, kde-format
 msgctxt "@info:status the app has an update"
 msgid "Update"
-msgstr "Eguneratzeak"
+msgstr "Eguneratzea"
 
 #: discover/bigscreen/qml/StateBadge.qml:50
-#, fuzzy, kde-format
-#| msgid "Installed"
+#, kde-format
 msgctxt "@info:status"
 msgid "Installed"
 msgstr "Instalatuta"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@action:button as in, 'update all items'"
-#| msgid "Update All"
+#, kde-format
 msgctxt "@action:button"
 msgid "Update all"
 msgstr "Dena eguneratu"
@@ -346,70 +302,60 @@ msgstr "Dena eguneratu"
 #: discover/bigscreen/qml/UpdatesPage.qml:71
 #: discover/qml/InstallApplicationButton.qml:52
 #: discover/qml/SourcesPage.qml:301 discover/qml/UpdatesPage.qml:324
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#, kde-format
 msgctxt "@action:button"
 msgid "Cancel"
 msgstr "Utzi"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:88
-#, fuzzy, kde-format
-#| msgid "Checking for updates..."
+#, kde-format
 msgctxt "@info:status"
 msgid "Checking for updates…"
-msgstr "Eguneratzeak egiaztatzen..."
+msgstr "Eguneratzeak dauden egiaztatzen…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:92
 #, kde-format
 msgctxt "@info:status %1 is a time"
 msgid "%1 left"
-msgstr ""
+msgstr "%1 falta dira"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:93
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Updating..."
+#, kde-format
 msgctxt "@info:status"
 msgid "Updating…"
-msgstr "Eguneratzen..."
+msgstr "Eguneratzen…"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:96
 #, kde-format
 msgctxt "@info %2 is a size like 20 MB"
 msgid "1 update · %2"
 msgid_plural "%1 updates · %2"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Eguneratze 1 · %2"
+msgstr[1] "%1 eguneratze · %2"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:108
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Restart and Install Updates"
+#, kde-format
 msgctxt "@info"
 msgid "Restart to finish installing updates."
-msgstr "Berrabiarazi eta eguneratzeak instalatu"
+msgstr "Berrabiarazi eguneratzeak instalatzen amaitzeko."
 
 #: discover/bigscreen/qml/UpdatesPage.qml:155
-#, fuzzy, kde-format
-#| msgctxt "@item %1 is a person's age in number of years"
-#| msgid "%1+"
+#, kde-format
 msgctxt "@info a percentage"
 msgid "%1%"
-msgstr "%1+"
+msgstr "%%1"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:175
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "The system is up to date"
+#, kde-format
 msgctxt "@info"
 msgid "Everything is up to date"
-msgstr "Sistema eguneratuta dago"
+msgstr "Dena eguneratuta dago"
 
 #: discover/bigscreen/qml/UpdatesPage.qml:176
 #, kde-format
 msgctxt "@info %1 is a date"
 msgid "Last checked %1"
-msgstr ""
+msgstr "Azken egiaztapena %1"
 
 #: discover/DiscoverObject.cpp:197
 #, kde-format
@@ -417,8 +363,8 @@ msgctxt "@title %1 is the name"
 msgid ""
 "%1 is not configured for installing apps through Discover—only app add-ons"
 msgstr ""
-"%1 ez dago Discoverren bidez aplikazioak instalatzeko konfiguratuta—"
-"aplikazio gehigarrietarako bakarrik"
+"%1 ez dago Discover bidez aplikazioak instalatzeko konfiguratuta—aplikazio "
+"gehigarrietarako bakarrik"
 
 #: discover/DiscoverObject.cpp:199
 #, kde-kuit-format
@@ -579,12 +525,12 @@ msgstr "Automatikoki eguneratzen hasten da"
 #: discover/main.cpp:46
 #, kde-format
 msgid "Interface to show: \"desktop\" or \"bigscreen\""
-msgstr ""
+msgstr "Erakutsi beharreko interfazea: \"mahaigaina\" edo \"bigscreen\""
 
 #: discover/main.cpp:47
 #, kde-format
 msgid "Supports appstream: url scheme"
-msgstr "«appstream:» url antolaera onartzen du"
+msgstr "«appstream: url» antolaera onartzen du"
 
 #: discover/main.cpp:124
 #, kde-format
@@ -637,6 +583,7 @@ msgstr "xalba@euskalnet.net"
 #, kde-format
 msgid "Unknown interface \"%1\", expected \"desktop\" or \"bigscreen\"."
 msgstr ""
+"\"%1\" interfaze ezezaguna, \"mahaigaina\" edo \"bigscreen\" espero zen."
 
 #: discover/main.cpp:174
 #, kde-format
@@ -649,50 +596,43 @@ msgid "Available modes:\n"
 msgstr "Modu erabilgarriak:\n"
 
 #: discover/qml/AddonsView.qml:29
-#, fuzzy, kde-format
-#| msgid "Addons for %1"
+#, kde-format
 msgctxt "@title:window page title, addons page, %1 is app name"
 msgid "Addons for %1"
 msgstr "%1(e)n gehigarriak"
 
 #: discover/qml/AddonsView.qml:81
-#, fuzzy, kde-format
-#| msgid "More…"
+#, kde-format
 msgctxt "@action:button show more"
 msgid "More…"
 msgstr "Gehiago…"
 
 #: discover/qml/AddonsView.qml:90
-#, fuzzy, kde-format
-#| msgid "Apply Changes"
+#, kde-format
 msgctxt "@action:button install/remove addons"
 msgid "Apply Changes"
-msgstr "Ezarri aldaketak"
+msgstr "Aldaketak aplikatu"
 
 #: discover/qml/AddonsView.qml:98
-#, fuzzy, kde-format
-#| msgid "Reset"
+#, kde-format
 msgctxt "@action:button revert changes, don't install/remove addons"
 msgid "Reset"
 msgstr "Berrezarri"
 
 #: discover/qml/AddSourceDialog.qml:22
-#, fuzzy, kde-format
-#| msgid "Add New %1 Repository"
+#, kde-format
 msgctxt "@title:window page title %1 is display name e.g. Flatpak"
 msgid "Add New %1 Repository"
-msgstr "Gehitu %1 gordetegi berri bat"
+msgstr "%1 gordetegi berria gehitu"
 
 #: discover/qml/AddSourceDialog.qml:46
-#, fuzzy, kde-format
-#| msgid "Add"
+#, kde-format
 msgctxt "@action:button add repository"
 msgid "Add"
 msgstr "Gehitu"
 
 #: discover/qml/AddSourceDialog.qml:51
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#, kde-format
 msgctxt "@action:button cancel adding repository"
 msgid "Cancel"
 msgstr "Utzi"
@@ -701,11 +641,10 @@ msgstr "Utzi"
 #, kde-format
 msgctxt "@info %1 is number of ratings"
 msgid "(%1)"
-msgstr ""
+msgstr "(%1)"
 
 #: discover/qml/ApplicationDelegate.qml:172
-#, fuzzy, kde-format
-#| msgid "No ratings"
+#, kde-format
 msgctxt "@info"
 msgid "No ratings"
 msgstr "Baloraziorik ez"
@@ -868,8 +807,7 @@ msgid "From %1"
 msgstr "%1(e)tik"
 
 #: discover/qml/ApplicationPage.qml:209
-#, fuzzy, kde-format
-#| msgid "%1 - %2"
+#, kde-format
 msgctxt "@option:radio %1 is source, %2 is version"
 msgid "%1 - %2"
 msgstr "%1 - %2"
@@ -893,22 +831,19 @@ msgid "Screenshots not available for %1"
 msgstr "Ez dago %1(e)rako pantaila-argazki erabilgarririk"
 
 #: discover/qml/ApplicationPage.qml:436
-#, fuzzy, kde-format
-#| msgid "What’s New"
+#, kde-format
 msgctxt "@title:group heading for changelog"
 msgid "What’s New"
 msgstr "Zer berri"
 
 #: discover/qml/ApplicationPage.qml:469
-#, fuzzy, kde-format
-#| msgid "Reviews"
+#, kde-format
 msgctxt "@title:group heading for reviews"
 msgid "Reviews"
 msgstr "Iritziak"
 
 #: discover/qml/ApplicationPage.qml:480
-#, fuzzy, kde-format
-#| msgid "Loading reviews for %1"
+#, kde-format
 msgctxt "@info:status %1 is app/addon name"
 msgid "Loading reviews for %1"
 msgstr "%1(e)ri buruzko iritziak zamatzen"
@@ -932,43 +867,37 @@ msgid "Install to write a review"
 msgstr "Instalatu iritzia idazteko"
 
 #: discover/qml/ApplicationPage.qml:501
-#, fuzzy, kde-format
-#| msgid "Write a Review"
+#, kde-format
 msgctxt "@action:button placeholdermessage helpfulAction"
 msgid "Write a Review"
-msgstr "Idatzi iritzia"
+msgstr "Iritzi bat idatzi"
 
 #: discover/qml/ApplicationPage.qml:501
-#, fuzzy, kde-format
-#| msgid "Install to Write a Review"
+#, kde-format
 msgctxt "@action:button placeholdermessage helpfulAction installs app"
 msgid "Install to Write a Review"
-msgstr "Instalatu iritzia idazteko"
+msgstr "Iritzi bat idazteko instalatu"
 
 #: discover/qml/ApplicationPage.qml:529
 #, kde-format
 msgctxt "@action:button"
 msgid "Show All Reviews"
-msgstr "Erakutsi iritzi guztiak"
+msgstr "Iritzi guztiak erakutsi"
 
 #: discover/qml/ApplicationPage.qml:545
-#, fuzzy, kde-format
-#| msgid "Write a Review"
+#, kde-format
 msgctxt "@action:button"
 msgid "Write a Review"
-msgstr "Idatzi iritzia"
+msgstr "Iritzi bat idatzi"
 
 #: discover/qml/ApplicationPage.qml:545
-#, fuzzy, kde-format
-#| msgid "Install to Write a Review"
+#, kde-format
 msgctxt "@action:button installs app"
 msgid "Install to Write a Review"
-msgstr "Instalatu iritzia idazteko"
+msgstr "Iritzia bat idazteko instalatu"
 
 #: discover/qml/ApplicationPage.qml:571
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "External Links"
+#, kde-format
 msgctxt "@title:group title for link section"
 msgid "External Links"
 msgstr "Kanpoko estekak"
@@ -980,87 +909,67 @@ msgid "Read the FAQ"
 msgstr "FAQ irakurri"
 
 #: discover/qml/ApplicationPage.qml:600
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Read the full documentation"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Read the full documentation"
 msgstr "Dokumentazio osoa irakurri"
 
 #: discover/qml/ApplicationPage.qml:601
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Read the full documentation"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Read the documentation"
-msgstr "Dokumentazio osoa irakurri"
+msgstr "Dokumentazio irakurri"
 
 #: discover/qml/ApplicationPage.qml:611
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Visit the project’s website"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Visit the project’s website"
-msgstr "Aplikazioaren webgunea bisitatu"
+msgstr "Proiektuaren webgunea bisitatu"
 
 #: discover/qml/ApplicationPage.qml:621
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Donate to the project"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Donate to the project"
 msgstr "Proiektuari dohaintza egin"
 
 #: discover/qml/ApplicationPage.qml:631
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Report a bug"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Report a bug"
 msgstr "Akats baten berri eman"
 
 #: discover/qml/ApplicationPage.qml:641
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Start contributing"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Start contributing"
-msgstr "Ekarpena egiten hasi"
+msgstr "Hasi ekarpena egiten"
 
 #: discover/qml/ApplicationPage.qml:651
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Help with translations"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Help with translations"
-msgstr "Itzulpenetan lagundu"
+msgstr "Itzulpenekin lagundu"
 
 #: discover/qml/ApplicationPage.qml:661
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Contact the developers"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Contact the developers"
 msgstr "Garatzaileekin harremanetan jarri"
 
 #: discover/qml/ApplicationPage.qml:671
-#, fuzzy, kde-format
-#| msgctxt "@info text of a web URL"
-#| msgid "Browse the source code"
+#, kde-format
 msgctxt "@action:button open web URL"
 msgid "Browse the source code"
 msgstr "Sorburu-kodea arakatu"
 
 #: discover/qml/ApplicationPage.qml:700
-#, fuzzy, kde-format
-#| msgid "All Licenses"
+#, kde-format
 msgctxt "title:window overlay title"
 msgid "All Licenses"
 msgstr "Lizentzia guztiak"
 
 #: discover/qml/ApplicationPage.qml:738
-#, fuzzy, kde-format
-#| msgid "Content Rating"
+#, kde-format
 msgctxt "@title:window dialog"
 msgid "Content Rating"
 msgstr "Edukiaren balorazioa"
@@ -1073,9 +982,7 @@ msgstr "Lizentziaren informazioa"
 
 #: discover/qml/ApplicationPageFullComponent.qml:115
 #: discover/qml/ApplicationPageStickyComponent.qml:47
-#, fuzzy, kde-format
-#| msgctxt "As in 'this app is made by an unknown author'"
-#| msgid "Unknown author"
+#, kde-format
 msgctxt "@info As in 'this app is made by an unknown author'"
 msgid "Unknown author"
 msgstr "Egile ezezaguna"
@@ -1095,25 +1002,19 @@ msgid "No ratings yet"
 msgstr "Oraindik baloraziorik ez"
 
 #: discover/qml/ApplicationPageFullComponent.qml:197
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Version:"
+#, kde-format
 msgctxt "@label"
 msgid "Version:"
 msgstr "Bertsioa:"
 
 #: discover/qml/ApplicationPageFullComponent.qml:215
-#, fuzzy, kde-format
-#| msgid "Size:"
+#, kde-format
 msgctxt "@label"
 msgid "Size:"
 msgstr "Neurria:"
 
 #: discover/qml/ApplicationPageFullComponent.qml:243
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "License:"
-#| msgid_plural "Licenses:"
+#, kde-format
 msgctxt "label"
 msgid "License:"
 msgid_plural "Licenses:"
@@ -1124,7 +1025,7 @@ msgstr[1] "Lizentziak:"
 #, kde-format
 msgctxt "@info"
 msgid "The app does not provide any licenses"
-msgstr ""
+msgstr "Aplikazioak ez dakar lizentziarik"
 
 #: discover/qml/ApplicationPageFullComponent.qml:269
 #: discover/qml/ApplicationPageFullComponent.qml:326
@@ -1134,34 +1035,25 @@ msgid "What does this mean?"
 msgstr "Horrek zer esan nahi du?"
 
 #: discover/qml/ApplicationPageFullComponent.qml:349
-#, fuzzy, kde-format
-#| msgctxt "Show all licenses of the package"
-#| msgid "All licenses…"
+#, kde-format
 msgctxt "@action:button Show all licenses of the package"
 msgid "All licenses…"
 msgstr "Lizentzia guztiak…"
 
 #: discover/qml/ApplicationPageFullComponent.qml:362
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@info The app is suitable for people of the following ages or older"
-#| msgid "Ages:"
+#, kde-format
 msgctxt "@label The app is suitable for people of the following ages or older"
 msgid "Ages:"
-msgstr "Adina:"
+msgstr "Adinak:"
 
 #: discover/qml/ApplicationPageFullComponent.qml:381
-#, fuzzy, kde-format
-#| msgctxt "@item As in, the app is suitable for everyone"
-#| msgid "Everyone"
+#, kde-format
 msgctxt "@info As in, the app is suitable for everyone"
 msgid "Everyone"
 msgstr "Guztientzat"
 
 #: discover/qml/ApplicationPageFullComponent.qml:383
-#, fuzzy, kde-format
-#| msgctxt "@item %1 is a person's age in number of years"
-#| msgid "%1+"
+#, kde-format
 msgctxt "@info %1 is a person's age in number of years"
 msgid "%1+"
 msgstr "%1+"
@@ -1170,18 +1062,16 @@ msgstr "%1+"
 #, kde-format
 msgctxt "@action:button See content rating details"
 msgid "See details"
-msgstr "Ikusi xehetasunak"
+msgstr "Xehetasunak ikusi"
 
 #: discover/qml/ApplicationPageStickyComponent.qml:61
 #, kde-format
 msgctxt "@action:button"
 msgid "Scroll to top"
-msgstr "Kiribildu goraino"
+msgstr "Goraino kiribildu"
 
 #: discover/qml/ApplicationsListPage.qml:58
-#, fuzzy, kde-format
-#| msgid "Search: %2 - %3 item"
-#| msgid_plural "Search: %2 - %3 items"
+#, kde-format
 msgctxt "@title:window page title %2 is search term %3 number of results"
 msgid "Search: %2 - %3 item"
 msgid_plural "Search: %2 - %3 items"
@@ -1189,16 +1079,13 @@ msgstr[0] "Bilatu: %2 - elementu %3"
 msgstr[1] "Bilatu: %2 - %3 elementu"
 
 #: discover/qml/ApplicationsListPage.qml:60
-#, fuzzy, kde-format
-#| msgid "Search: %1"
+#, kde-format
 msgctxt "@title:window page title %1 is search term"
 msgid "Search: %1"
 msgstr "Bilatu: %1"
 
 #: discover/qml/ApplicationsListPage.qml:64
-#, fuzzy, kde-format
-#| msgid "%2 - %1 item"
-#| msgid_plural "%2 - %1 items"
+#, kde-format
 msgctxt "@title:window page title %2 is name %1 number of results"
 msgid "%2 - %1 item"
 msgid_plural "%2 - %1 items"
@@ -1206,9 +1093,7 @@ msgstr[0] "%2 - elementu %1"
 msgstr[1] "%2 - %1 elementu"
 
 #: discover/qml/ApplicationsListPage.qml:70
-#, fuzzy, kde-format
-#| msgid "Search - %1 item"
-#| msgid_plural "Search - %1 items"
+#, kde-format
 msgctxt "@title:window page title %1 is number of results"
 msgid "Search - %1 item"
 msgid_plural "Search - %1 items"
@@ -1216,37 +1101,31 @@ msgstr[0] "Bilatu - elementu %1"
 msgstr[1] "Bilatu - %1 elementu"
 
 #: discover/qml/ApplicationsListPage.qml:72
-#, fuzzy, kde-format
-#| msgid "Search"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Search"
 msgstr "Bilatu"
 
 #: discover/qml/ApplicationsListPage.qml:103
-#, fuzzy, kde-format
-#| msgid "Sort: %1"
+#, kde-format
 msgctxt "@label listbox-like menu %1 is current value (e.g. Relevance)"
 msgid "Sort: %1"
 msgstr "Sailkatu: %1"
 
 #: discover/qml/ApplicationsListPage.qml:108
-#, fuzzy, kde-format
-#| msgctxt "Search results most relevant to the search query"
-#| msgid "Relevance"
+#, kde-format
 msgctxt "@item:inmenu Search results most relevant to the search query"
 msgid "Relevance"
 msgstr "Adierazgarritasuna"
 
 #: discover/qml/ApplicationsListPage.qml:119
-#, fuzzy, kde-format
-#| msgid "Name"
+#, kde-format
 msgctxt "@item:inmenu sort by name"
 msgid "Name"
 msgstr "Izena"
 
 #: discover/qml/ApplicationsListPage.qml:130
-#, fuzzy, kde-format
-#| msgid "Number of reviews"
+#, kde-format
 msgctxt "@item:inmenu sort by number of reviews"
 msgid "Number of reviews"
 msgstr "Iritzi kopurua"
@@ -1258,30 +1137,25 @@ msgid "Rating"
 msgstr "Balorazioa"
 
 #: discover/qml/ApplicationsListPage.qml:152
-#, fuzzy, kde-format
-#| msgid "Size"
+#, kde-format
 msgctxt "@item:inmenu sort by size"
 msgid "Size"
 msgstr "Neurria"
 
 #: discover/qml/ApplicationsListPage.qml:163
-#, fuzzy, kde-format
-#| msgid "Release date"
+#, kde-format
 msgctxt "@item:inmenu sort by release date"
 msgid "Release date"
-msgstr "Kaleratze data"
+msgstr "Argitaratze data"
 
 #: discover/qml/ApplicationsListPage.qml:179
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Group by Type"
+#, kde-format
 msgctxt "@item:inmenu"
 msgid "Group by Type"
-msgstr "Taldekatu motaren arabera"
+msgstr "Motaren arabera taldekatu"
 
 #: discover/qml/ApplicationsListPage.qml:249
-#, fuzzy, kde-format
-#| msgid "Nothing found"
+#, kde-format
 msgctxt "@info:status placeholdermessage text"
 msgid "Nothing found"
 msgstr "Ez da ezer aurkitu"
@@ -1296,7 +1170,7 @@ msgstr "Bilatu kategoria guztietan"
 #, kde-format
 msgctxt "@action:button %1 is the name of an application"
 msgid "Search the Web for \"%1\""
-msgstr "Bilatu Webean \"%1\""
+msgstr "Bilatu \"%1\"(e)ren webgunea"
 
 #: discover/qml/ApplicationsListPage.qml:282
 #, kde-format
@@ -1325,15 +1199,13 @@ msgstr ""
 "egin. Kontuz erabili."
 
 #: discover/qml/ApplicationsListPage.qml:303
-#, fuzzy, kde-format
-#| msgid "Search"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Search"
 msgstr "Bilatu"
 
 #: discover/qml/ApplicationsListPage.qml:318
-#, fuzzy, kde-format
-#| msgid "Still looking…"
+#, kde-format
 msgctxt "@info:status"
 msgid "Still looking…"
 msgstr "Oraindik bilatzen…"
@@ -1345,8 +1217,7 @@ msgid "Home"
 msgstr "Hasiera"
 
 #: discover/qml/BrowsingPage.qml:55
-#, fuzzy, kde-format
-#| msgid "Unable to load applications"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Unable to load applications"
 msgstr "Ezin ditu aplikazioak zamatu"
@@ -1432,51 +1303,44 @@ msgid "Next Screenshot"
 msgstr "Hurrengo pantaila-argazkia"
 
 #: discover/qml/DiscoverDrawer.qml:164
-#, fuzzy, kde-format
-#| msgid "Security updates available"
+#, kde-format
 msgctxt "@info:tooltip for badge with update counts"
 msgid "Security updates available"
 msgstr "Segurtasun eguneratzeak erabilgarri"
 
 #: discover/qml/DiscoverDrawer.qml:165
-#, fuzzy, kde-format
-#| msgid "Updates available"
+#, kde-format
 msgctxt "@info:tooltip for badge with update counts"
 msgid "Updates available"
 msgstr "Eguneratzeak erabilgarri"
 
 #: discover/qml/DiscoverWindow.qml:52
-#, fuzzy, kde-format
-#| msgid "Running as <em>root</em> is discouraged and unnecessary."
+#, kde-format
 msgctxt "@info:usagetip"
 msgid "Running as <em>root</em> is discouraged and unnecessary."
 msgstr ""
 "<em>root</em> gisa exekutatzea ez da beharrezkoa ezta gomendagarria ere."
 
 #: discover/qml/DiscoverWindow.qml:75
-#, fuzzy, kde-format
-#| msgid "&Home"
+#, kde-format
 msgctxt "@action in sidebar, opens featured page"
 msgid "&Home"
 msgstr "&Hasiera"
 
 #: discover/qml/DiscoverWindow.qml:85
-#, fuzzy, kde-format
-#| msgid "&Search"
+#, kde-format
 msgctxt "@info:placeholder for search field"
 msgid "&Search"
 msgstr "&Bilatu"
 
 #: discover/qml/DiscoverWindow.qml:93
-#, fuzzy, kde-format
-#| msgid "&Installed"
+#, kde-format
 msgctxt "@action in sidebar, opens page of installed apps"
 msgid "&Installed"
 msgstr "&Instalatuta"
 
 #: discover/qml/DiscoverWindow.qml:105
-#, fuzzy, kde-format
-#| msgid "&Updates (Fetching…)"
+#, kde-format
 msgctxt ""
 "@action and @info:status in sidebar, opens updates page, currently "
 "downloading things"
@@ -1484,43 +1348,37 @@ msgid "&Updates (Fetching…)"
 msgstr "Eg&uneratzeak (Ekartzen…)"
 
 #: discover/qml/DiscoverWindow.qml:106
-#, fuzzy, kde-format
-#| msgid "&Updates"
+#, kde-format
 msgctxt "@action in sidebar, opens updates page"
 msgid "&Updates"
 msgstr "Eg&uneratzeak"
 
 #: discover/qml/DiscoverWindow.qml:114
-#, fuzzy, kde-format
-#| msgid "&About"
+#, kde-format
 msgctxt "@action opens about page"
 msgid "&About"
 msgstr "Honi &buruz"
 
 #: discover/qml/DiscoverWindow.qml:122
-#, fuzzy, kde-format
-#| msgid "S&ettings"
+#, kde-format
 msgctxt "@action opens settings page"
 msgid "S&ettings"
 msgstr "&Ezarpenak"
 
 #: discover/qml/DiscoverWindow.qml:175
-#, fuzzy, kde-format
-#| msgid "Error"
+#, kde-format
 msgctxt "@title:window title for error page"
 msgid "Error"
 msgstr "Errorea"
 
 #: discover/qml/DiscoverWindow.qml:179
-#, fuzzy, kde-format
-#| msgid "Unable to find resource: %1"
+#, kde-format
 msgctxt "@info:status error message"
 msgid "Unable to find resource: %1"
-msgstr "Ezin da aurkitu baliabidea: %1"
+msgstr "Ezin da baliabidea aurkitu: %1"
 
 #: discover/qml/DiscoverWindow.qml:291
-#, fuzzy, kde-format
-#| msgid "Proceed"
+#, kde-format
 msgctxt ""
 "@action:button generic proceed dialog for various situations with custom "
 "message"
@@ -1528,8 +1386,7 @@ msgid "Proceed"
 msgstr "Jarraitu"
 
 #: discover/qml/DiscoverWindow.qml:304
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#, kde-format
 msgctxt ""
 "@action:button generic proceed dialog for various situations with custom "
 "message"
@@ -1558,34 +1415,28 @@ msgstr ""
 "eguneratzeko."
 
 #: discover/qml/DiscoverWindow.qml:387
-#, fuzzy, kde-format
-#| msgid "Error %1 of %2"
+#, kde-format
 msgctxt ""
 "@title:window error message dialog with technical detail, %1 is total number "
 "of errors, %2 is current error"
 msgid "Error %2 of %1"
-msgstr "Errorea %1 / %2"
+msgstr "%1 / %2 errorea"
 
 #: discover/qml/DiscoverWindow.qml:389
-#, fuzzy, kde-format
-#| msgid "Error"
+#, kde-format
 msgctxt ""
 "@title:window error message dialog with technical detail, single error"
 msgid "Error"
 msgstr "Errorea"
 
 #: discover/qml/DiscoverWindow.qml:392
-#, fuzzy, kde-format
-#| msgid "Update Issue"
+#, kde-format
 msgctxt "@title:window error message dialog without technical detail"
 msgid "Update Issue"
 msgstr "Eguneratzeko arazoa"
 
 #: discover/qml/DiscoverWindow.qml:405
-#, fuzzy, kde-format
-#| msgid ""
-#| "There was an issue during the update or installation process. Please try "
-#| "again later."
+#, kde-format
 msgctxt "@info error message dialog content without technical detail"
 msgid ""
 "There was an issue during the update or installation process. Please try "
@@ -1601,40 +1452,34 @@ msgid "Show Previous"
 msgstr "Erakutsi aurrekoa"
 
 #: discover/qml/DiscoverWindow.qml:452
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Show Next"
+#, kde-format
 msgctxt "@action:button next error if there are multiple"
 msgid "Show Next"
 msgstr "Erakutsi hurrengoa"
 
 #: discover/qml/DiscoverWindow.qml:464
-#, fuzzy, kde-format
-#| msgid "See Technical Details"
+#, kde-format
 msgctxt "@action:button switches technical details on"
 msgid "See Technical Details"
 msgstr "Ikusi xehetasun teknikoak"
 
 #: discover/qml/DiscoverWindow.qml:472
-#, fuzzy, kde-format
-#| msgid "Copy to Clipboard"
+#, kde-format
 msgctxt "@action:button copy error"
 msgid "Copy to Clipboard"
 msgstr "Kopiatu arbelera"
 
 #: discover/qml/DiscoverWindow.qml:504
-#, fuzzy, kde-format
-#| msgid "Error"
+#, kde-format
 msgctxt "@title:window error dialog for distribution-related errors"
 msgid "Error"
 msgstr "Errorea"
 
 #: discover/qml/Feedback.qml:15
-#, fuzzy, kde-format
-#| msgid "Submit Usage Information"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Submit Usage Information"
-msgstr "Bidali erabilerari buruzko informazioa"
+msgstr "Erabilera-informazioa bidali"
 
 #: discover/qml/Feedback.qml:16
 #, fuzzy, kde-format
@@ -1651,32 +1496,28 @@ msgstr ""
 "kde.org/privacypolicy-apps.php."
 
 #: discover/qml/Feedback.qml:21
-#, fuzzy, kde-format
-#| msgid "Submitting usage information…"
+#, kde-format
 msgctxt "@info status passive notification"
 msgid "Submitting usage information…"
-msgstr "Erabilerari buruzko informazioa bidaltzen…"
+msgstr "Erabilera-informazioa bidaltzen…"
 
 #: discover/qml/Feedback.qml:23
-#, fuzzy, kde-format
-#| msgid "Configure"
+#, kde-format
 msgctxt "@action:button on passive notification, opens feedback kcm"
 msgid "Configure"
 msgstr "Konfiguratu"
 
 #: discover/qml/Feedback.qml:28
-#, fuzzy, kde-format
-#| msgid "Configure Feedback…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure Feedback…"
-msgstr "Konfiguratu atzeraelikadura…"
+msgstr "Atzeraelikadura konfiguratu…"
 
 #: discover/qml/Feedback.qml:35
-#, fuzzy, kde-format
-#| msgid "Configure Updates…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Updates…"
-msgstr "Konfiguratu eguneratzeak…"
+msgstr "Eguneratzeak konfiguratu…"
 
 #: discover/qml/Feedback.qml:64
 #, fuzzy, kde-format
@@ -1699,15 +1540,13 @@ msgid "Contribute…"
 msgstr "Lagundu…"
 
 #: discover/qml/Feedback.qml:72
-#, fuzzy, kde-format
-#| msgid "We are looking for your feedback!"
+#, kde-format
 msgctxt "@info passive notification"
 msgid "We are looking for your feedback!"
 msgstr "Zure atzeraelikadura jaso nahi genuke!"
 
 #: discover/qml/Feedback.qml:74
-#, fuzzy, kde-format
-#| msgid "Participate…"
+#, kde-format
 msgctxt "@action:button on passive notification, opens url in browser"
 msgid "Participate…"
 msgstr "Parte hartu…"
@@ -1725,33 +1564,28 @@ msgid "Install from %1"
 msgstr "Instalatu %1(e)tik"
 
 #: discover/qml/InstallApplicationButton.qml:36
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Install"
+#, kde-format
 msgctxt "@action:button install application"
 msgid "Install"
 msgstr "Instalatu"
 
 #: discover/qml/InstallApplicationButton.qml:38
-#, fuzzy, kde-format
-#| msgid "Remove"
+#, kde-format
 msgctxt "@action:button remove application"
 msgid "Remove"
-msgstr "Ezabatu"
+msgstr "Kendu"
 
 #: discover/qml/InstalledPage.qml:15
-#, fuzzy, kde-format
-#| msgid "Installed"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Installed"
 msgstr "Instalatuta"
 
 #: discover/qml/Navigation.qml:37
-#, fuzzy, kde-format
-#| msgid "Resources for “%1”"
+#, kde-format
 msgctxt "@title:window page title %1 is mimetype description"
 msgid "Resources for “%1”"
-msgstr "Honetarako baliabideak: “%1”"
+msgstr "“%1”(e)rako baliabideak"
 
 #: discover/qml/Navigation.qml:61
 #, fuzzy, kde-format
@@ -1761,119 +1595,99 @@ msgid "Addons for %1"
 msgstr "%1(e)n gehigarriak"
 
 #: discover/qml/ProgressView.qml:30
-#, fuzzy, kde-format
-#| msgid "Tasks (%1%)"
+#, kde-format
 msgctxt ""
 "@action:button opens progress overlay sheet, %1 is percentage completion"
 msgid "Tasks (%1%)"
 msgstr "Atazak (%%1)"
 
 #: discover/qml/ProgressView.qml:31
-#, fuzzy, kde-format
-#| msgid "Tasks"
+#, kde-format
 msgctxt "@action:button opens progress overlay sheet"
 msgid "Tasks"
 msgstr "Atazak"
 
 #: discover/qml/ProgressView.qml:61
-#, fuzzy, kde-format
-#| msgid "Tasks"
+#, kde-format
 msgctxt "@title:window overlay sheet title"
 msgid "Tasks"
 msgstr "Atazak"
 
 #: discover/qml/ProgressView.qml:146
-#, fuzzy, kde-format
-#| msgctxt "TransactioName - TransactionStatus: speed, remaining time"
-#| msgid "%1: %2, %3 remaining"
+#, kde-format
 msgctxt "@info TransactioName - TransactionStatus: speed, remaining time"
 msgid "%1: %2, %3 remaining"
-msgstr "%1 - %2: %3 bukatzeko"
+msgstr "%1: %2, %3 bukatzeko"
 
 #: discover/qml/ProgressView.qml:153
-#, fuzzy, kde-format
-#| msgctxt "TransactioName - TransactionStatus: speed"
-#| msgid "%1: %2"
+#, kde-format
 msgctxt "@info TransactioName - TransactionStatus: speed"
 msgid "%1: %2"
 msgstr "%1: %2"
 
 #: discover/qml/ProgressView.qml:164
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#, kde-format
 msgctxt "@action:button stop in-progress transaction"
 msgid "Cancel"
 msgstr "Utzi"
 
 #: discover/qml/Rating.qml:120
-#, fuzzy, kde-format
-#| msgid "Rating"
+#, kde-format
 msgctxt "@label;slider accessible description"
 msgid "Rating"
 msgstr "Balorazioa"
 
 #: discover/qml/ReviewDelegate.qml:59
-#, fuzzy, kde-format
-#| msgid "unknown reviewer"
+#, kde-format
 msgctxt "@info reviewer name not given"
 msgid "unknown reviewer"
-msgstr "Iritzi emaile ezezaguna"
+msgstr "iritzi emaile ezezaguna"
 
 #: discover/qml/ReviewDelegate.qml:61
-#, fuzzy, kde-format
-#| msgid "<b>%1</b> by %2"
+#, kde-format
 msgctxt "@info %1 is summary, %2 is author name"
 msgid "<b>%1</b> by %2"
 msgstr "<b>%1</b> egilea %2"
 
 #: discover/qml/ReviewDelegate.qml:62
-#, fuzzy, kde-format
-#| msgid "Comment by %1"
+#, kde-format
 msgctxt "@info % is comment author name"
 msgid "Comment by %1"
-msgstr "%1(e)ren iritzia"
+msgstr "%1(e)ren iruzkina"
 
 #: discover/qml/ReviewDelegate.qml:76
-#, fuzzy, kde-format
-#| msgid "Version: %1"
+#, kde-format
 msgctxt "@info %1 is version number of reviewed app"
 msgid "Version: %1"
 msgstr "Bertsioa: %1"
 
 #: discover/qml/ReviewDelegate.qml:76
-#, fuzzy, kde-format
-#| msgid "Version: unknown"
+#, kde-format
 msgctxt "@info version number of reviewed app unknown"
 msgid "Version: unknown"
 msgstr "Bertsioa: ezezaguna"
 
 #: discover/qml/ReviewDelegate.qml:90
-#, fuzzy, kde-format
-#| msgid "Votes: %1 out of %2"
+#, kde-format
 msgctxt "@info %1 of %2 total voters consider this review useful"
 msgid "Votes: %1 out of %2"
 msgstr "Bozkak: %1 / %2"
 
 #: discover/qml/ReviewDelegate.qml:97
-#, fuzzy, kde-format
-#| msgid "Was this review useful?"
+#, kde-format
 msgctxt "@label:group for pair of buttons Yes/No"
 msgid "Was this review useful?"
 msgstr "Iritzi hau baliagarria izan da?"
 
 #: discover/qml/ReviewDelegate.qml:109
-#, fuzzy, kde-format
-#| msgctxt "Keep this string as short as humanly possible"
-#| msgid "Yes"
+#, kde-format
 msgctxt ""
 "@action:button useful review Keep this string as short as humanly possible"
 msgid "Yes"
 msgstr "Bai"
 
 #: discover/qml/ReviewDelegate.qml:126
-#, fuzzy, kde-format
-#| msgctxt "Keep this string as short as humanly possible"
-#| msgid "No"
+#, kde-format
 msgctxt ""
 "@action:button review not useful Keep this string as short as humanly "
 "possible"
@@ -1888,11 +1702,10 @@ msgid "Reviewing %1"
 msgstr "%1(e)ri buruzko iritzia"
 
 #: discover/qml/ReviewDialog.qml:34
-#, fuzzy, kde-format
-#| msgid "Submit review"
+#, kde-format
 msgctxt "@action:button"
 msgid "Submit review"
-msgstr "Bidali iritzia"
+msgstr "Iritzia bidali"
 
 #: discover/qml/ReviewDialog.qml:49
 #, fuzzy, kde-format
@@ -1958,22 +1771,19 @@ msgstr ""
 "bestela, deskribatu arazoa hemen zehaztasun handiz."
 
 #: discover/qml/ReviewDialog.qml:121
-#, fuzzy, kde-format
-#| msgid "Rating:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Rating:"
 msgstr "Balorazioa:"
 
 #: discover/qml/ReviewDialog.qml:126
-#, fuzzy, kde-format
-#| msgid "Name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "Izena:"
 
 #: discover/qml/ReviewDialog.qml:134
-#, fuzzy, kde-format
-#| msgid "Title:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Title:"
 msgstr "Izenburua:"
@@ -2011,72 +1821,61 @@ msgstr ""
 "gorrotoa"
 
 #: discover/qml/ReviewDialog.qml:194
-#, fuzzy, kde-format
-#| msgid "Enter a rating"
+#, kde-format
 msgctxt "@info:usagetip rating not set yet"
 msgid "Enter a rating"
-msgstr "Sartu balorazio bat"
+msgstr "Balorazio bat sartu"
 
 #: discover/qml/ReviewDialog.qml:197
-#, fuzzy, kde-format
-#| msgid "Write the title"
+#, kde-format
 msgctxt "@info:usagetip title not set yet"
 msgid "Write the title"
-msgstr "Idatzi izenburua"
+msgstr "Izenburua idatzi"
 
 #: discover/qml/ReviewDialog.qml:200
-#, fuzzy, kde-format
-#| msgid "Write the review"
+#, kde-format
 msgctxt "@info:usagetip no review text"
 msgid "Write the review"
-msgstr "Idatzi iritzia"
+msgstr "Iritzia idatzi"
 
 #: discover/qml/ReviewDialog.qml:203
-#, fuzzy, kde-format
-#| msgid "Keep writing…"
+#, kde-format
 msgctxt "@info:usagetip review text too short"
 msgid "Keep writing…"
 msgstr "Jarraitu idazten…"
 
 #: discover/qml/ReviewDialog.qml:206
-#, fuzzy, kde-format
-#| msgid "Too long!"
+#, kde-format
 msgctxt "@info:usagetip review text too long"
 msgid "Too long!"
 msgstr "Luzeegia!"
 
 #: discover/qml/ReviewDialog.qml:209
-#, fuzzy, kde-format
-#| msgctxt "@info:usagetip"
-#| msgid "Insert a name"
+#, kde-format
 msgctxt "@info:usagetip name not set yet"
 msgid "Insert a name"
-msgstr "Sartu izen bat"
+msgstr "Izen bat sartu"
 
 #: discover/qml/ReviewsPage.qml:44
-#, fuzzy, kde-format
-#| msgid "Reviews for %1"
+#, kde-format
 msgctxt "@title window page title %1 is app name"
 msgid "Reviews for %1"
 msgstr "%1(e)ri buruzko iritziak"
 
 #: discover/qml/ReviewsPage.qml:106
-#, fuzzy, kde-format
-#| msgid "Write a Review…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Write a Review…"
-msgstr "Idatzi iritzia…"
+msgstr "Iritzia bat idatzi…"
 
 #: discover/qml/ReviewsPage.qml:119
-#, fuzzy, kde-format
-#| msgid "Install this app to write a review"
+#, kde-format
 msgctxt "@info:usagetip"
 msgid "Install this app to write a review"
-msgstr "Instalatu aplikazio hau, iritzi bat idazteko"
+msgstr "Aplikazio hau instalatu, iritzi bat idazteko"
 
 #: discover/qml/ReviewsPage.qml:142
-#, fuzzy, kde-format
-#| msgid "Sort: %1"
+#, kde-format
 msgctxt "@label for listbox-like menu %1 is sort criterion e.g. most relevant"
 msgid "Sort: %1"
 msgstr "Sailkatu: %1"
@@ -2100,24 +1899,19 @@ msgid "Highest Ratings"
 msgstr "Balorazio altuenak"
 
 #: discover/qml/ReviewsStats.qml:54
-#, fuzzy, kde-format
-#| msgctxt "how many reviews"
-#| msgid "%1 reviews"
+#, kde-format
 msgctxt "@info how many reviews"
 msgid "%1 reviews"
 msgstr "%1 iritzi"
 
 #: discover/qml/ReviewsStats.qml:77
-#, fuzzy, kde-format
-#| msgctxt "widest character in the language"
-#| msgid "M"
+#, kde-format
 msgctxt "widest character in the language, just for metrics, not used in UI"
 msgid "M"
 msgstr "M"
 
 #: discover/qml/ReviewsStats.qml:168
-#, fuzzy, kde-format
-#| msgid "Unknown reviewer"
+#, kde-format
 msgctxt "@info"
 msgid "Unknown reviewer"
 msgstr "Iritzi emaile ezezaguna"
@@ -2135,32 +1929,28 @@ msgid "„"
 msgstr "„"
 
 #: discover/qml/SearchField.qml:28
-#, fuzzy, kde-format
-#| msgid "Search…"
+#, kde-format
 msgctxt "@info:placeholder for search field"
 msgid "Search…"
 msgstr "Bilatu…"
 
 #: discover/qml/SearchField.qml:29
-#, fuzzy, kde-format
-#| msgid "Search in “%1”…"
+#, kde-format
 msgctxt "@info:placeholder for search field, %1 is category"
 msgid "Search in “%1”…"
-msgstr "Bilatu “%1”(e)an…"
+msgstr "“%1”(e)an bilatu…"
 
 #: discover/qml/SourceDelegate.qml:36
-#, fuzzy, kde-format
-#| msgid "Failed to increase “%1” preference"
+#, kde-format
 msgctxt "@info:status in passive notification %1, is repository name"
 msgid "Failed to increase “%1” preference"
-msgstr "Ezin izan da “%1”(e)ren lehentasuna handitu"
+msgstr "“%1”(e)ren lehentasuna handitzeak huts egin du"
 
 #: discover/qml/SourceDelegate.qml:38
-#, fuzzy, kde-format
-#| msgid "Failed to decrease “%1” preference"
+#, kde-format
 msgctxt "@info:status in passive notification, %1 is repository name"
 msgid "Failed to decrease “%1” preference"
-msgstr "Ezin izan da “%1”(e)ren lehentasuna txikitu"
+msgstr "“%1”(e)ren lehentasuna txikitzeak huts egin du"
 
 #: discover/qml/SourceDelegate.qml:96
 #, kde-format
@@ -2169,107 +1959,92 @@ msgid "Enable this source"
 msgstr "Gaitu sorburu hau"
 
 #: discover/qml/SourceDelegate.qml:108
-#, fuzzy, kde-format
-#| msgid "Remove repository"
+#, kde-format
 msgctxt "@info;tooltip for button"
 msgid "Remove repository"
-msgstr "Kendu gordetegia"
+msgstr "Gordetegia kendu"
 
 #: discover/qml/SourceDelegate.qml:119
-#, fuzzy, kde-format
-#| msgid "Show contents"
+#, kde-format
 msgctxt "@action:button show packages in repository"
 msgid "Show contents"
-msgstr "Erakutsi edukia"
+msgstr "Edukia erakutsi"
 
 #: discover/qml/SourcesPage.qml:20
-#, fuzzy, kde-format
-#| msgid "Settings"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Settings"
 msgstr "Ezarpenak"
 
 #: discover/qml/SourcesPage.qml:98
-#, fuzzy, kde-format
-#| msgid "%1 (Default)"
+#, kde-format
 msgctxt "@info:status this software backend is the default one"
 msgid "Default"
-msgstr "%1 (lehenetsia)"
+msgstr "Lehenetsia"
 
 #: discover/qml/SourcesPage.qml:118
-#, fuzzy, kde-format
-#| msgid "Make Default"
+#, kde-format
 msgctxt "@action:button mark source as default"
 msgid "Make Default"
 msgstr "Lehenetsi"
 
 #: discover/qml/SourcesPage.qml:166
-#, fuzzy, kde-format
-#| msgid "Add Source…"
+#, kde-format
 msgctxt "@action:button add new package repository"
 msgid "Add Source…"
-msgstr "Gehitu sorburua…"
+msgstr "Sorburua gehitu…"
 
 #: discover/qml/SourcesPage.qml:225
-#, fuzzy, kde-format
-#| msgid "Missing Backends"
+#, kde-format
 msgctxt "@title:group for list of missing backends"
 msgid "Missing Backends"
 msgstr "Falta diren bizkarraldekoak"
 
 #: discover/qml/SourcesPage.qml:259
-#, fuzzy, kde-format
-#| msgid "Unable to load applications"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "Unable to load sources"
-msgstr "Ezin ditu aplikazioak zamatu"
+msgstr "Ezin ditu sorburuak zamatu"
 
 #: discover/qml/SourcesPage.qml:264
-#, fuzzy, kde-format
-#| msgid "Configure Updates…"
+#, kde-format
 msgctxt "@action:inmenu opens updates kcm"
 msgid "Configure Updates…"
-msgstr "Konfiguratu eguneratzeak…"
+msgstr "Eguneratzeak konfiguratu…"
 
 #: discover/qml/SourcesPage.qml:295
-#, fuzzy, kde-format
-#| msgid "Proceed"
+#, kde-format
 msgctxt "@action:button"
 msgid "Proceed"
 msgstr "Jarraitu"
 
 #: discover/qml/UpdatesPage.qml:15
-#, fuzzy, kde-format
-#| msgid "Updates"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Updates"
 msgstr "Eguneratzeak"
 
 #: discover/qml/UpdatesPage.qml:49
-#, fuzzy, kde-format
-#| msgid "Update Issue"
+#, kde-format
 msgctxt "@title:window overlay"
 msgid "Update Issue"
 msgstr "Eguneratzeko arazoa"
 
 #: discover/qml/UpdatesPage.qml:50
-#, fuzzy, kde-format
-#| msgid "Technical details"
+#, kde-format
 msgctxt "@title:window overlay"
 msgid "Technical details"
 msgstr "Xehetasun teknikoak"
 
 #: discover/qml/UpdatesPage.qml:66
-#, fuzzy, kde-format
-#| msgid "There was an issue installing this update. Please try again later."
+#, kde-format
 msgctxt "@info non-technical update error message"
 msgid "There was an issue installing this update. Please try again later."
 msgstr ""
 "Eguneratze hau instalatzean arazo bat egon da. Saiatu berriz beranduago."
 
 #: discover/qml/UpdatesPage.qml:72
-#, fuzzy, kde-format
-#| msgid "See Technical Details"
+#, kde-format
 msgctxt "@action:button switches to technical detail view"
 msgid "See Technical Details"
 msgstr "Ikusi xehetasun teknikoak"
@@ -2285,17 +2060,16 @@ msgstr ""
 "errore bat, dela ematen badu, mesedez eman horren berri %1(e)ri, ez KDEri."
 
 #: discover/qml/UpdatesPage.qml:107
-#, fuzzy, kde-format
-#| msgid "Copy Text"
+#, kde-format
 msgctxt "@action:button copy text to clipboard"
 msgid "Copy Text"
-msgstr "Kopiatu testua"
+msgstr "Testua kopiatu"
 
 #: discover/qml/UpdatesPage.qml:111
 #, kde-format
 msgctxt "@info %1 is the name of the user's distro/OS"
 msgid "Error message copied. Remember to report it to %1, not KDE!"
-msgstr "Errore mezua kopiatu da. Gogoratu hura %1(e)ra bidaltzeaz, ez KDEra!"
+msgstr "Errore-mezua kopiatu da. Gogoratu hura %1(e)ra bidaltzeaz, KDEra ez!"
 
 #: discover/qml/UpdatesPage.qml:118
 #, kde-format
@@ -2316,34 +2090,31 @@ msgid "Update All"
 msgstr "Dena eguneratu"
 
 #: discover/qml/UpdatesPage.qml:193
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid "Updates will be installed after the system is restarted"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Some of these updates will be installed next time the system is restarted."
-msgstr "Eguneratzeak sistema berrabiatu ondoren instalatuko dira"
+msgstr ""
+"Eguneratze hauetako batzuk sistema berrabiatzen den hurrengo adian "
+"instalatuko dira."
 
 #: discover/qml/UpdatesPage.qml:214
-#, fuzzy, kde-format
-#| msgid "Ignore"
+#, kde-format
 msgctxt "@action:button ignore inline error message"
 msgid "Ignore"
 msgstr "Ez ikusi egin"
 
 #: discover/qml/UpdatesPage.qml:264
-#, fuzzy, kde-format
-#| msgid "Select All"
+#, kde-format
 msgctxt "@action:button select all updates"
 msgid "Select All"
-msgstr "Hautatu denak"
+msgstr "Denak hautatu"
 
 #: discover/qml/UpdatesPage.qml:272
-#, fuzzy, kde-format
-#| msgid "Select None"
+#, kde-format
 msgctxt "@action:button deselect all updates"
 msgid "Select None"
-msgstr "Bat ere ez hautatu"
+msgstr "Ez hautatu bat ere"
 
 #: discover/qml/UpdatesPage.qml:295
 #, kde-format
@@ -2376,8 +2147,7 @@ msgid "Quit Discover"
 msgstr "Discoverretik irten"
 
 #: discover/qml/UpdatesPage.qml:314
-#, fuzzy, kde-format
-#| msgid "Total size: %1"
+#, kde-format
 msgctxt "@info:status total update side"
 msgid "Total size: %1"
 msgstr "Neurria guztira: %1"
@@ -2389,8 +2159,7 @@ msgid "Restart and Install Updates"
 msgstr "Berrabiarazi eta eguneratzeak instalatu"
 
 #: discover/qml/UpdatesPage.qml:534
-#, fuzzy, kde-format
-#| msgid "Installing"
+#, kde-format
 msgctxt "@info:status progress indicator, updates are being installed"
 msgid "Installing"
 msgstr "Instalatzen"
@@ -2460,8 +2229,7 @@ msgid "Time of last update unknown"
 msgstr "Azken eguneratze ordua ezezaguna"
 
 #: discover/qml/WebflowDialog.qml:42
-#, fuzzy, kde-format
-#| msgid "Cancel"
+#, kde-format
 msgctxt "@action:button cancel Flatpak webflow"
 msgid "Cancel"
 msgstr "Utzi"
